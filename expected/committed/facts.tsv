@@ -1,0 +1,22 @@
+id	value	source
+list_updated	1 December 2026	first line of the foundation's file
+all_committed_bn	$105.7 billion	sum of every grant on the list
+all_grants_n	42,796	grants on the list
+grantees_n	13,731	distinct grantee names on the list
+agree_n	13,703	grantee names both readers put in the same class (data/committed/grantee_classification.tsv)
+media_share_pct	0.54	media-class dollars over all dollars on the list
+names_n	197	grantee names as listed behind the media organisations
+list_first_year	1994	earliest year of a grant on the list
+list_last_year	2026	latest year of a grant on the list
+media_first_year	1997	earliest year of a media-class grant
+left_out_n	33	grantee names both readers called media that the author's rule leaves out (education providers, school software and game makers, book publishers and borderline cases)
+left_out_usd_m	$169 million	their grants of every kind
+khan_usd_m	$99.2 million	grants to: Khan Academy Inc.
+teaching_channel_usd_m	$21.2 million	grants to: The Teaching Channel
+scholastic_usd_m	$6.5 million	grants to: Scholastic Inc.
+common_sense_usd_m	$6.1 million	grants to: Common Sense Media
+since2017_usd_m	$298 million	media-class dollars committed in 2017 or later
+committed_2017_2024_usd_m	$240 million	media-class dollars committed in 2017 to 2024
+paid_2017_2024_usd_m	$238 million	media-class dollars paid on the tax returns of 2017 to 2024 (expected/media_grants.tsv)
+last_year_n	30	media-class grants dated 2026
+largest_org	BBC Media Action	the organisation with the most media-class dollars in this table

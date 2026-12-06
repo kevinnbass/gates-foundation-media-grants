@@ -1,0 +1,381 @@
+id	value	raw	how_computed
+brand.1.first_year	2006	2006	minimum year for brand BBC Media Action
+brand.1.last_year	2026	2026	maximum year for brand BBC Media Action
+brand.1.n_grants	20	20	count grant rows for brand BBC Media Action
+brand.1.total	$64.1M	64067645.00	sum amount_usd for brand BBC Media Action
+brand.10.first_year	2014	2014	minimum year for brand The Moth
+brand.10.last_year	2026	2026	maximum year for brand The Moth
+brand.10.n_grants	8	8	count grant rows for brand The Moth
+brand.10.total	$12.1M	12093412.00	sum amount_usd for brand The Moth
+brand.11.first_year	1999	1999	minimum year for brand Cascade PBS (Crosscut)
+brand.11.last_year	2023	2023	maximum year for brand Cascade PBS (Crosscut)
+brand.11.n_grants	9	9	count grant rows for brand Cascade PBS (Crosscut)
+brand.11.total	$11.8M	11750016.00	sum amount_usd for brand Cascade PBS (Crosscut)
+brand.12.first_year	2004	2004	minimum year for brand Public Radio International
+brand.12.last_year	2016	2016	maximum year for brand Public Radio International
+brand.12.n_grants	6	6	count grant rows for brand Public Radio International
+brand.12.total	$10.2M	10216674.00	sum amount_usd for brand Public Radio International
+brand.13.first_year	2017	2017	minimum year for brand Girl Effect
+brand.13.last_year	2026	2026	maximum year for brand Girl Effect
+brand.13.n_grants	6	6	count grant rows for brand Girl Effect
+brand.13.total	$10.2M	10203699.00	sum amount_usd for brand Girl Effect
+brand.14.first_year	2016	2016	minimum year for brand Nation Media Group
+brand.14.last_year	2025	2025	maximum year for brand Nation Media Group
+brand.14.n_grants	4	4	count grant rows for brand Nation Media Group
+brand.14.total	$8.79M	8791496.00	sum amount_usd for brand Nation Media Group
+brand.15.first_year	2014	2014	minimum year for brand Solutions Journalism Network
+brand.15.last_year	2020	2020	maximum year for brand Solutions Journalism Network
+brand.15.n_grants	8	8	count grant rows for brand Solutions Journalism Network
+brand.15.total	$8.67M	8674755.00	sum amount_usd for brand Solutions Journalism Network
+brand.16.first_year	2016	2016	minimum year for brand The Conversation Africa
+brand.16.last_year	2026	2026	maximum year for brand The Conversation Africa
+brand.16.n_grants	5	5	count grant rows for brand The Conversation Africa
+brand.16.total	$8.31M	8308200.00	sum amount_usd for brand The Conversation Africa
+brand.17.first_year	2017	2017	minimum year for brand The Telegraph
+brand.17.last_year	2025	2025	maximum year for brand The Telegraph
+brand.17.n_grants	3	3	count grant rows for brand The Telegraph
+brand.17.total	$8.28M	8283179.00	sum amount_usd for brand The Telegraph
+brand.18.first_year	2003	2003	minimum year for brand Education Writers Association
+brand.18.last_year	2025	2025	maximum year for brand Education Writers Association
+brand.18.n_grants	13	13	count grant rows for brand Education Writers Association
+brand.18.total	$8.07M	8074475.00	sum amount_usd for brand Education Writers Association
+brand.19.first_year	2017	2017	minimum year for brand RAES
+brand.19.last_year	2022	2022	maximum year for brand RAES
+brand.19.n_grants	2	2	count grant rows for brand RAES
+brand.19.total	$8.06M	8061608.00	sum amount_usd for brand RAES
+brand.2.first_year	2000	2000	minimum year for brand NPR
+brand.2.last_year	2023	2023	maximum year for brand NPR
+brand.2.n_grants	12	12	count grant rows for brand NPR
+brand.2.total	$26.1M	26085165.00	sum amount_usd for brand NPR
+brand.20.first_year	2003	2003	minimum year for brand EdSource
+brand.20.last_year	2026	2026	maximum year for brand EdSource
+brand.20.n_grants	13	13	count grant rows for brand EdSource
+brand.20.total	$7.75M	7747354.00	sum amount_usd for brand EdSource
+brand.21.first_year	2012	2012	minimum year for brand Project Syndicate
+brand.21.last_year	2025	2025	maximum year for brand Project Syndicate
+brand.21.n_grants	5	5	count grant rows for brand Project Syndicate
+brand.21.total	$7.65M	7653467.00	sum amount_usd for brand Project Syndicate
+brand.22.first_year	2023	2023	minimum year for brand Africa No Filter
+brand.22.last_year	2024	2024	maximum year for brand Africa No Filter
+brand.22.n_grants	3	3	count grant rows for brand Africa No Filter
+brand.22.total	$7.56M	7562160.00	sum amount_usd for brand Africa No Filter
+brand.23.first_year	2014	2014	minimum year for brand Le Monde
+brand.23.last_year	2025	2025	maximum year for brand Le Monde
+brand.23.n_grants	7	7	count grant rows for brand Le Monde
+brand.23.total	$7.34M	7338232.00	sum amount_usd for brand Le Monde
+brand.24.first_year	2003	2003	minimum year for brand GBH (WGBH)
+brand.24.last_year	2009	2009	maximum year for brand GBH (WGBH)
+brand.24.n_grants	2	2	count grant rows for brand GBH (WGBH)
+brand.24.total	$7.00M	6999999.00	sum amount_usd for brand GBH (WGBH)
+brand.25.first_year	2025	2025	minimum year for brand Semafor
+brand.25.last_year	2026	2026	maximum year for brand Semafor
+brand.25.n_grants	2	2	count grant rows for brand Semafor
+brand.25.total	$6.08M	6075000.00	sum amount_usd for brand Semafor
+brand.26.first_year	2011	2011	minimum year for brand EdSurge
+brand.26.last_year	2016	2016	maximum year for brand EdSurge
+brand.26.n_grants	7	7	count grant rows for brand EdSurge
+brand.26.total	$6.02M	6022358.00	sum amount_usd for brand EdSurge
+brand.27.first_year	2012	2012	minimum year for brand Univision
+brand.27.last_year	2016	2016	maximum year for brand Univision
+brand.27.n_grants	3	3	count grant rows for brand Univision
+brand.27.total	$5.92M	5924043.00	sum amount_usd for brand Univision
+brand.28.first_year	2013	2013	minimum year for brand El País
+brand.28.last_year	2025	2025	maximum year for brand El País
+brand.28.n_grants	4	4	count grant rows for brand El País
+brand.28.total	$5.86M	5855466.00	sum amount_usd for brand El País
+brand.29.first_year	2018	2018	minimum year for brand Der Spiegel
+brand.29.last_year	2021	2021	maximum year for brand Der Spiegel
+brand.29.n_grants	2	2	count grant rows for brand Der Spiegel
+brand.29.total	$5.44M	5437294.00	sum amount_usd for brand Der Spiegel
+brand.3.first_year	2005	2005	minimum year for brand International Center for Journalists
+brand.3.last_year	2025	2025	maximum year for brand International Center for Journalists
+brand.3.n_grants	14	14	count grant rows for brand International Center for Journalists
+brand.3.total	$22.3M	22265170.00	sum amount_usd for brand International Center for Journalists
+brand.30.first_year	2018	2018	minimum year for brand Bhekisisa
+brand.30.last_year	2025	2025	maximum year for brand Bhekisisa
+brand.30.n_grants	3	3	count grant rows for brand Bhekisisa
+brand.30.total	$5.40M	5398182.00	sum amount_usd for brand Bhekisisa
+brand.31.first_year	2016	2016	minimum year for brand The 74
+brand.31.last_year	2026	2026	maximum year for brand The 74
+brand.31.n_grants	8	8	count grant rows for brand The 74
+brand.31.total	$5.40M	5395295.00	sum amount_usd for brand The 74
+brand.32.first_year	2019	2019	minimum year for brand The Punch
+brand.32.last_year	2025	2025	maximum year for brand The Punch
+brand.32.n_grants	3	3	count grant rows for brand The Punch
+brand.32.total	$5.38M	5378790.00	sum amount_usd for brand The Punch
+brand.33.first_year	1998	1998	minimum year for brand WETA (producer of PBS NewsHour)
+brand.33.last_year	2023	2023	maximum year for brand WETA (producer of PBS NewsHour)
+brand.33.n_grants	5	5	count grant rows for brand WETA (producer of PBS NewsHour)
+brand.33.total	$4.78M	4779400.00	sum amount_usd for brand WETA (producer of PBS NewsHour)
+brand.34.first_year	2020	2020	minimum year for brand The Fuller Project
+brand.34.n_grants	1	1	count grant rows for brand The Fuller Project
+brand.34.total	$4.73M	4729448.00	sum amount_usd for brand The Fuller Project
+brand.35.first_year	2020	2020	minimum year for brand CNN
+brand.35.n_grants	1	1	count grant rows for brand CNN
+brand.35.total	$4.60M	4600000.00	sum amount_usd for brand CNN
+brand.36.first_year	2016	2016	minimum year for brand CJID (ex-Premium Times Centre)
+brand.36.last_year	2025	2025	maximum year for brand CJID (ex-Premium Times Centre)
+brand.36.n_grants	4	4	count grant rows for brand CJID (ex-Premium Times Centre)
+brand.36.total	$4.56M	4555418.00	sum amount_usd for brand CJID (ex-Premium Times Centre)
+brand.37.first_year	2011	2011	minimum year for brand Pulitzer Center
+brand.37.last_year	2023	2023	maximum year for brand Pulitzer Center
+brand.37.n_grants	3	3	count grant rows for brand Pulitzer Center
+brand.37.total	$4.43M	4432552.00	sum amount_usd for brand Pulitzer Center
+brand.38.first_year	2010	2010	minimum year for brand NBCUniversal (NBC News)
+brand.38.last_year	2013	2013	maximum year for brand NBCUniversal (NBC News)
+brand.38.n_grants	3	3	count grant rows for brand NBCUniversal (NBC News)
+brand.38.total	$4.37M	4373500.00	sum amount_usd for brand NBCUniversal (NBC News)
+brand.39.first_year	2015	2015	minimum year for brand The Texas Tribune
+brand.39.last_year	2026	2026	maximum year for brand The Texas Tribune
+brand.39.n_grants	9	9	count grant rows for brand The Texas Tribune
+brand.39.total	$4.22M	4221906.00	sum amount_usd for brand The Texas Tribune
+brand.4.first_year	2012	2012	minimum year for brand European Journalism Centre
+brand.4.last_year	2025	2025	maximum year for brand European Journalism Centre
+brand.4.n_grants	10	10	count grant rows for brand European Journalism Centre
+brand.4.total	$20.7M	20660047.00	sum amount_usd for brand European Journalism Centre
+brand.40.first_year	2010	2010	minimum year for brand Participant
+brand.40.last_year	2013	2013	maximum year for brand Participant
+brand.40.n_grants	2	2	count grant rows for brand Participant
+brand.40.total	$3.91M	3914207.00	sum amount_usd for brand Participant
+brand.41.first_year	1997	1997	minimum year for brand PCI Media
+brand.41.last_year	2003	2003	maximum year for brand PCI Media
+brand.41.n_grants	5	5	count grant rows for brand PCI Media
+brand.41.total	$3.78M	3775000.00	sum amount_usd for brand PCI Media
+brand.42.first_year	2015	2015	minimum year for brand BBC
+brand.42.last_year	2020	2020	maximum year for brand BBC
+brand.42.n_grants	3	3	count grant rows for brand BBC
+brand.42.total	$3.67M	3668657.00	sum amount_usd for brand BBC
+brand.43.first_year	2009	2009	minimum year for brand KCETLink
+brand.43.last_year	2012	2012	maximum year for brand KCETLink
+brand.43.n_grants	3	3	count grant rows for brand KCETLink
+brand.43.total	$3.52M	3520703.00	sum amount_usd for brand KCETLink
+brand.44.first_year	2017	2017	minimum year for brand Africa Check
+brand.44.last_year	2026	2026	maximum year for brand Africa Check
+brand.44.n_grants	3	3	count grant rows for brand Africa Check
+brand.44.total	$3.52M	3517662.00	sum amount_usd for brand Africa Check
+brand.45.first_year	2014	2014	minimum year for brand Civic News Company (Chalkbeat)
+brand.45.last_year	2025	2025	maximum year for brand Civic News Company (Chalkbeat)
+brand.45.n_grants	7	7	count grant rows for brand Civic News Company (Chalkbeat)
+brand.45.total	$3.49M	3492491.00	sum amount_usd for brand Civic News Company (Chalkbeat)
+brand.46.first_year	2021	2021	minimum year for brand Foreign Policy (The Slate Group)
+brand.46.last_year	2026	2026	maximum year for brand Foreign Policy (The Slate Group)
+brand.46.n_grants	5	5	count grant rows for brand Foreign Policy (The Slate Group)
+brand.46.total	$3.38M	3376888.00	sum amount_usd for brand Foreign Policy (The Slate Group)
+brand.47.first_year	2016	2016	minimum year for brand National Newspaper Publishers Association
+brand.47.last_year	2021	2021	maximum year for brand National Newspaper Publishers Association
+brand.47.n_grants	3	3	count grant rows for brand National Newspaper Publishers Association
+brand.47.total	$3.25M	3249176.00	sum amount_usd for brand National Newspaper Publishers Association
+brand.48.first_year	2015	2015	minimum year for brand Kurzgesagt – In a Nutshell
+brand.48.last_year	2025	2025	maximum year for brand Kurzgesagt – In a Nutshell
+brand.48.n_grants	2	2	count grant rows for brand Kurzgesagt – In a Nutshell
+brand.48.total	$3.08M	3079557.00	sum amount_usd for brand Kurzgesagt – In a Nutshell
+brand.5.first_year	2013	2013	minimum year for brand Shujaaz (Well Told Story)
+brand.5.last_year	2022	2022	maximum year for brand Shujaaz (Well Told Story)
+brand.5.n_grants	5	5	count grant rows for brand Shujaaz (Well Told Story)
+brand.5.total	$20.3M	20319781.00	sum amount_usd for brand Shujaaz (Well Told Story)
+brand.6.first_year	2008	2008	minimum year for brand MTV Staying Alive Foundation
+brand.6.last_year	2026	2026	maximum year for brand MTV Staying Alive Foundation
+brand.6.n_grants	9	9	count grant rows for brand MTV Staying Alive Foundation
+brand.6.total	$19.0M	19013307.00	sum amount_usd for brand MTV Staying Alive Foundation
+brand.7.first_year	2011	2011	minimum year for brand The Guardian
+brand.7.last_year	2023	2023	maximum year for brand The Guardian
+brand.7.n_grants	8	8	count grant rows for brand The Guardian
+brand.7.total	$17.4M	17354391.00	sum amount_usd for brand The Guardian
+brand.8.first_year	2005	2005	minimum year for brand Education Week
+brand.8.last_year	2026	2026	maximum year for brand Education Week
+brand.8.n_grants	16	16	count grant rows for brand Education Week
+brand.8.total	$16.6M	16567777.00	sum amount_usd for brand Education Week
+brand.9.first_year	2011	2011	minimum year for brand TED
+brand.9.last_year	2026	2026	maximum year for brand TED
+brand.9.n_grants	6	6	count grant rows for brand TED
+brand.9.total	$14.1M	14103758.00	sum amount_usd for brand TED
+built	2026-12-06T16:41:59Z	2026-12-06T16:41:59Z	copy.json built_utc
+class.journalism_org.n	35	35	count distinct brand for journalism_org
+class.journalism_org.total	$100.0M	100029950.00	sum amount_usd for journalism_org
+class.media_content.n	52	52	count distinct brand for media_content
+class.media_content.total	$190.9M	190878199.00	sum amount_usd for media_content
+class.news_outlet.n	97	97	count distinct brand for news_outlet
+class.news_outlet.total	$283.2M	283211292.00	sum amount_usd for news_outlet
+external.agree_n	13,703	13,703	grantee names both readers put in the same class (data/committed/grantee_classification.tsv)
+external.all_committed_bn	$105.7 billion	$105.7 billion	sum of every grant on the list
+external.all_grants_n	42,796	42,796	grants on the list
+external.committed_2017_2024_usd_m	$240 million	$240 million	media-class dollars committed in 2017 to 2024
+external.common_sense_usd_m	$6.1 million	$6.1 million	grants to: Common Sense Media
+external.grantees_n	13,731	13,731	distinct grantee names on the list
+external.khan_usd_m	$99.2 million	$99.2 million	grants to: Khan Academy Inc.
+external.largest_org	BBC Media Action	BBC Media Action	the organisation with the most media-class dollars in this table
+external.list_first_year	1994	1994	earliest year of a grant on the list
+external.list_last_year	2026	2026	latest year of a grant on the list
+external.list_updated	1 December 2026	1 December 2026	first line of the foundation's file
+external.media_first_year	1997	1997	earliest year of a media-class grant
+external.media_share_pct	0.54	0.54	media-class dollars over all dollars on the list
+external.names_n	197	197	grantee names as listed behind the media organisations
+external.paid_2017_2024_usd_m	$238 million	$238 million	media-class dollars paid on the tax returns of 2017 to 2024 (expected/media_grants.tsv)
+external.scholastic_usd_m	$6.5 million	$6.5 million	grants to: Scholastic Inc.
+external.teaching_channel_usd_m	$21.2 million	$21.2 million	grants to: The Teaching Channel
+literal.brand.130.name.4	19	19	grant data row 169 display_name
+literal.brand.31.name.4	74	74	grant data row 278 display_name
+literal.brand.52.name.6	25	25	grant data row 68 display_name
+literal.notes.3.0.2.18	2017	2017	literal text in copy.json notes.3
+literal.notes.3.0.2.26	2024	2024	literal text in copy.json notes.3
+more.journalism_org.26.m1	$17.0 million	17038535.00	sum amount_usd for grouped brands in journalism_org
+more.journalism_org.26.n	26	26	count grouped brands in journalism_org
+more.media_content.42.m1	$32.2 million	32246225.00	sum amount_usd for grouped brands in media_content
+more.media_content.42.n	42	42	count grouped brands in media_content
+more.news_outlet.68.m1	$63.9 million	63865921.00	sum amount_usd for grouped brands in news_outlet
+more.news_outlet.68.n	68	68	count grouped brands in news_outlet
+n_countries	23	23	count distinct nonblank country
+n_grants	524	524	count grant rows
+n_orgs	184	184	count distinct brand
+source.total	$574.1M	574119441.00	sum amount_usd of all grant rows
+total.m0	$574 million	574119441.00	sum amount_usd of all grant rows
+year.1997.journalism_org	$0	0.00	sum amount_usd for 1997 and journalism_org
+year.1997.media_content	$600,000	600000.00	sum amount_usd for 1997 and media_content
+year.1997.news_outlet	$0	0.00	sum amount_usd for 1997 and news_outlet
+year.1997.total	$600K	600000.00	sum amount_usd for 1997
+year.1997.year	1997	1997	grant year
+year.1998.journalism_org	$25,000	25000.00	sum amount_usd for 1998 and journalism_org
+year.1998.media_content	$0	0.00	sum amount_usd for 1998 and media_content
+year.1998.news_outlet	$250,000	250000.00	sum amount_usd for 1998 and news_outlet
+year.1998.total	$275K	275000.00	sum amount_usd for 1998
+year.1998.year	1998	1998	grant year
+year.1999.journalism_org	$225,000	225000.00	sum amount_usd for 1999 and journalism_org
+year.1999.media_content	$2,900,000	2900000.00	sum amount_usd for 1999 and media_content
+year.1999.news_outlet	$9,985,021	9985021.00	sum amount_usd for 1999 and news_outlet
+year.1999.total	$13.1M	13110021.00	sum amount_usd for 1999
+year.1999.year	1999	1999	grant year
+year.2000.journalism_org	$0	0.00	sum amount_usd for 2000 and journalism_org
+year.2000.media_content	$87,000	87000.00	sum amount_usd for 2000 and media_content
+year.2000.news_outlet	$541,000	541000.00	sum amount_usd for 2000 and news_outlet
+year.2000.total	$628K	628000.00	sum amount_usd for 2000
+year.2000.year	2000	2000	grant year
+year.2001.journalism_org	$29,550	29550.00	sum amount_usd for 2001 and journalism_org
+year.2001.media_content	$2,007,500	2007500.00	sum amount_usd for 2001 and media_content
+year.2001.news_outlet	$45,420	45420.00	sum amount_usd for 2001 and news_outlet
+year.2001.total	$2.08M	2082470.00	sum amount_usd for 2001
+year.2001.year	2001	2001	grant year
+year.2002.journalism_org	$1,683,700	1683700.00	sum amount_usd for 2002 and journalism_org
+year.2002.media_content	$0	0.00	sum amount_usd for 2002 and media_content
+year.2002.news_outlet	$807,800	807800.00	sum amount_usd for 2002 and news_outlet
+year.2002.total	$2.49M	2491500.00	sum amount_usd for 2002
+year.2002.year	2002	2002	grant year
+year.2003.journalism_org	$273,196	273196.00	sum amount_usd for 2003 and journalism_org
+year.2003.media_content	$275,000	275000.00	sum amount_usd for 2003 and media_content
+year.2003.news_outlet	$6,021,678	6021678.00	sum amount_usd for 2003 and news_outlet
+year.2003.total	$6.57M	6569874.00	sum amount_usd for 2003
+year.2003.year	2003	2003	grant year
+year.2004.journalism_org	$229,500	229500.00	sum amount_usd for 2004 and journalism_org
+year.2004.media_content	$390,261	390261.00	sum amount_usd for 2004 and media_content
+year.2004.news_outlet	$1,492,000	1492000.00	sum amount_usd for 2004 and news_outlet
+year.2004.total	$2.11M	2111761.00	sum amount_usd for 2004
+year.2004.year	2004	2004	grant year
+year.2005.journalism_org	$399,000	399000.00	sum amount_usd for 2005 and journalism_org
+year.2005.media_content	$120,000	120000.00	sum amount_usd for 2005 and media_content
+year.2005.news_outlet	$2,659,757	2659757.00	sum amount_usd for 2005 and news_outlet
+year.2005.total	$3.18M	3178757.00	sum amount_usd for 2005
+year.2005.year	2005	2005	grant year
+year.2006.journalism_org	$366,276	366276.00	sum amount_usd for 2006 and journalism_org
+year.2006.media_content	$6,787,383	6787383.00	sum amount_usd for 2006 and media_content
+year.2006.news_outlet	$2,544,932	2544932.00	sum amount_usd for 2006 and news_outlet
+year.2006.total	$9.70M	9698591.00	sum amount_usd for 2006
+year.2006.year	2006	2006	grant year
+year.2007.journalism_org	$4,057,074	4057074.00	sum amount_usd for 2007 and journalism_org
+year.2007.media_content	$0	0.00	sum amount_usd for 2007 and media_content
+year.2007.news_outlet	$6,407,622	6407622.00	sum amount_usd for 2007 and news_outlet
+year.2007.total	$10.5M	10464696.00	sum amount_usd for 2007
+year.2007.year	2007	2007	grant year
+year.2008.journalism_org	$5,595,892	5595892.00	sum amount_usd for 2008 and journalism_org
+year.2008.media_content	$1,338,060	1338060.00	sum amount_usd for 2008 and media_content
+year.2008.news_outlet	$4,845,904	4845904.00	sum amount_usd for 2008 and news_outlet
+year.2008.total	$11.8M	11779856.00	sum amount_usd for 2008
+year.2008.year	2008	2008	grant year
+year.2009.journalism_org	$1,070,126	1070126.00	sum amount_usd for 2009 and journalism_org
+year.2009.media_content	$1,436,302	1436302.00	sum amount_usd for 2009 and media_content
+year.2009.news_outlet	$7,071,406	7071406.00	sum amount_usd for 2009 and news_outlet
+year.2009.total	$9.58M	9577834.00	sum amount_usd for 2009
+year.2009.year	2009	2009	grant year
+year.2010.journalism_org	$5,482,007	5482007.00	sum amount_usd for 2010 and journalism_org
+year.2010.media_content	$33,983,605	33983605.00	sum amount_usd for 2010 and media_content
+year.2010.news_outlet	$7,398,274	7398274.00	sum amount_usd for 2010 and news_outlet
+year.2010.total	$46.9M	46863886.00	sum amount_usd for 2010
+year.2010.year	2010	2010	grant year
+year.2011.journalism_org	$955,149	955149.00	sum amount_usd for 2011 and journalism_org
+year.2011.media_content	$4,427,764	4427764.00	sum amount_usd for 2011 and media_content
+year.2011.news_outlet	$9,190,232	9190232.00	sum amount_usd for 2011 and news_outlet
+year.2011.total	$14.6M	14573145.00	sum amount_usd for 2011
+year.2011.year	2011	2011	grant year
+year.2012.journalism_org	$10,644,439	10644439.00	sum amount_usd for 2012 and journalism_org
+year.2012.media_content	$5,205,207	5205207.00	sum amount_usd for 2012 and media_content
+year.2012.news_outlet	$13,175,195	13175195.00	sum amount_usd for 2012 and news_outlet
+year.2012.total	$29.0M	29024841.00	sum amount_usd for 2012
+year.2012.year	2012	2012	grant year
+year.2013.journalism_org	$1,932,443	1932443.00	sum amount_usd for 2013 and journalism_org
+year.2013.media_content	$16,323,976	16323976.00	sum amount_usd for 2013 and media_content
+year.2013.news_outlet	$10,877,309	10877309.00	sum amount_usd for 2013 and news_outlet
+year.2013.total	$29.1M	29133728.00	sum amount_usd for 2013
+year.2013.year	2013	2013	grant year
+year.2014.journalism_org	$6,807,491	6807491.00	sum amount_usd for 2014 and journalism_org
+year.2014.media_content	$2,556,910	2556910.00	sum amount_usd for 2014 and media_content
+year.2014.news_outlet	$9,323,616	9323616.00	sum amount_usd for 2014 and news_outlet
+year.2014.total	$18.7M	18688017.00	sum amount_usd for 2014
+year.2014.year	2014	2014	grant year
+year.2015.journalism_org	$2,606,921	2606921.00	sum amount_usd for 2015 and journalism_org
+year.2015.media_content	$4,029,216	4029216.00	sum amount_usd for 2015 and media_content
+year.2015.news_outlet	$11,359,414	11359414.00	sum amount_usd for 2015 and news_outlet
+year.2015.total	$18.0M	17995551.00	sum amount_usd for 2015
+year.2015.year	2015	2015	grant year
+year.2016.journalism_org	$10,784,189	10784189.00	sum amount_usd for 2016 and journalism_org
+year.2016.media_content	$12,270,953	12270953.00	sum amount_usd for 2016 and media_content
+year.2016.news_outlet	$24,198,638	24198638.00	sum amount_usd for 2016 and news_outlet
+year.2016.total	$47.3M	47253780.00	sum amount_usd for 2016
+year.2016.year	2016	2016	grant year
+year.2017.journalism_org	$2,167,731	2167731.00	sum amount_usd for 2017 and journalism_org
+year.2017.media_content	$8,831,467	8831467.00	sum amount_usd for 2017 and media_content
+year.2017.news_outlet	$9,595,114	9595114.00	sum amount_usd for 2017 and news_outlet
+year.2017.total	$20.6M	20594312.00	sum amount_usd for 2017
+year.2017.year	2017	2017	grant year
+year.2018.journalism_org	$2,695,962	2695962.00	sum amount_usd for 2018 and journalism_org
+year.2018.media_content	$6,838,491	6838491.00	sum amount_usd for 2018 and media_content
+year.2018.news_outlet	$12,111,480	12111480.00	sum amount_usd for 2018 and news_outlet
+year.2018.total	$21.6M	21645933.00	sum amount_usd for 2018
+year.2018.year	2018	2018	grant year
+year.2019.journalism_org	$10,027,245	10027245.00	sum amount_usd for 2019 and journalism_org
+year.2019.media_content	$6,605,058	6605058.00	sum amount_usd for 2019 and media_content
+year.2019.news_outlet	$17,214,064	17214064.00	sum amount_usd for 2019 and news_outlet
+year.2019.total	$33.8M	33846367.00	sum amount_usd for 2019
+year.2019.year	2019	2019	grant year
+year.2020.journalism_org	$4,627,633	4627633.00	sum amount_usd for 2020 and journalism_org
+year.2020.media_content	$7,190,356	7190356.00	sum amount_usd for 2020 and media_content
+year.2020.news_outlet	$22,701,538	22701538.00	sum amount_usd for 2020 and news_outlet
+year.2020.total	$34.5M	34519527.00	sum amount_usd for 2020
+year.2020.year	2020	2020	grant year
+year.2021.journalism_org	$8,948,811	8948811.00	sum amount_usd for 2021 and journalism_org
+year.2021.media_content	$6,616,223	6616223.00	sum amount_usd for 2021 and media_content
+year.2021.news_outlet	$9,154,404	9154404.00	sum amount_usd for 2021 and news_outlet
+year.2021.total	$24.7M	24719438.00	sum amount_usd for 2021
+year.2021.year	2021	2021	grant year
+year.2022.journalism_org	$1,650,500	1650500.00	sum amount_usd for 2022 and journalism_org
+year.2022.media_content	$13,354,682	13354682.00	sum amount_usd for 2022 and media_content
+year.2022.news_outlet	$27,182,260	27182260.00	sum amount_usd for 2022 and news_outlet
+year.2022.total	$42.2M	42187442.00	sum amount_usd for 2022
+year.2022.year	2022	2022	grant year
+year.2023.journalism_org	$8,712,160	8712160.00	sum amount_usd for 2023 and journalism_org
+year.2023.media_content	$14,308,527	14308527.00	sum amount_usd for 2023 and media_content
+year.2023.news_outlet	$18,704,346	18704346.00	sum amount_usd for 2023 and news_outlet
+year.2023.total	$41.7M	41725033.00	sum amount_usd for 2023
+year.2023.year	2023	2023	grant year
+year.2024.journalism_org	$4,849,141	4849141.00	sum amount_usd for 2024 and journalism_org
+year.2024.media_content	$8,927,101	8927101.00	sum amount_usd for 2024 and media_content
+year.2024.news_outlet	$6,874,819	6874819.00	sum amount_usd for 2024 and news_outlet
+year.2024.total	$20.7M	20651061.00	sum amount_usd for 2024
+year.2024.year	2024	2024	grant year
+year.2025.journalism_org	$2,380,061	2380061.00	sum amount_usd for 2025 and journalism_org
+year.2025.media_content	$11,303,712	11303712.00	sum amount_usd for 2025 and media_content
+year.2025.news_outlet	$21,568,288	21568288.00	sum amount_usd for 2025 and news_outlet
+year.2025.total	$35.3M	35252061.00	sum amount_usd for 2025
+year.2025.year	2025	2025	grant year
+year.2026.journalism_org	$803,753	803753.00	sum amount_usd for 2026 and journalism_org
+year.2026.media_content	$12,163,445	12163445.00	sum amount_usd for 2026 and media_content
+year.2026.news_outlet	$9,909,761	9909761.00	sum amount_usd for 2026 and news_outlet
+year.2026.total	$22.9M	22876959.00	sum amount_usd for 2026
+year.2026.year	2026	2026	grant year

@@ -1,0 +1,60 @@
+The readers' brief, adapted for this repository. See METHOD.md.
+
+Classify grantees in the Bill & Melinda Gates Foundation's list of grants
+committed. Work independently. Read every exact grantee name. Keep the
+published classifications closed until your own table is complete.
+
+Use data/committed/grants_committed.tsv and its names, places, websites and
+topics. The original readers also saw purpose excerpts from the foundation's
+CSV. Those excerpts are omitted here. Use the saved foundation CSV if you
+want to repeat the reading with its purpose text. Group its rows by exact
+grantee name. The original brief gave each reader up to three distinct
+purpose excerpts, limited to 200 characters each, from the largest grants.
+
+The class definitions between the two rules are word for word the ones both
+readers had. In them, purpose_hits.tsv refers to the optional notes
+described at the end of this brief.
+
+------------------------------------------------------------------------
+THE CLASSES (exactly one per distinct recipient name as filed)
+  news_outlet     An organisation whose main activity is publishing or broadcasting news or current-affairs journalism to the public under its own
+                  name: newspapers, magazines, news sites, wire services, radio and television broadcasters with newsrooms, nonprofit newsrooms,
+                  and a foundation or fund that exists to finance one named outlet. The legal entity often differs from the masthead (a publisher,
+                  a holding company, "Limited", "GmbH", "SL", "Inc"): judge what it is, not what the name says.
+  journalism_org  An organisation whose main activity is supporting journalism without itself being a general news outlet: training and
+                  fellowships for reporters, press and publisher associations, centres that fund or coordinate reporting published by others,
+                  fact-checking bodies, journalism institutes, media-development organisations that work with newsrooms.
+  media_content   An organisation whose main activity is producing broadcast, film, entertainment, educational or campaign media for the public
+                  that is not news journalism: behaviour-change drama producers, children's television, documentary and film producers, the charity
+                  arms of broadcasters that make development programming, ratings and review sites for media.
+  not_media       Everything else, including universities, research institutes, health bodies, advocacy and communications or public-relations
+                  firms, publishers of scientific journals and scholarly presses, think tanks, conference organisers, and government bodies, EVEN
+                  WHEN a grant's purpose mentions communications, awareness, storytelling or a publication. A university is not_media even when
+                  one of its grants funds a journalism programme (that grant goes in purpose_hits.tsv, below).
+A recipient that is truly on a border gets the class you judge closer, sure=unsure, and its reason in what_it_is.
+------------------------------------------------------------------------
+
+The published rulings applied narrower exclusions to some media_content
+cases, as described in METHOD.md. Use the exact listed name, including the
+blank name for the grants with no named grantee. Class that entry not_media.
+
+Write a tab separated table with these fields.
+
+  grantee, n_grants, total_usd, class, display_name, brand,
+  country, what_it_is, basis, sure
+
+For a media class, use the name people know as display_name. Use one brand
+for alternate names of one organisation or its dedicated fund. Use the
+country where the organisation is based. Write a short description of
+what it does. Use name, website, purpose or knowledge as the basis. Use yes,
+likely or unsure for sure. If you cannot identify a grantee, use not_media,
+unsure and the description "unknown organisation".
+
+Check coverage of exact names, grant counts and amounts against the
+input. Each media entry needs a display name, brand, country and description.
+
+If you use the foundation's CSV, you can separately note grants with an
+explicit media purpose to a grantee classed not_media. Those notes do not
+move a grantee into a media class.
+
+A grant record shows money and its stated purpose, not what an outlet published.

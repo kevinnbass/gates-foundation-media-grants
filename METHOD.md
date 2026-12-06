@@ -125,3 +125,69 @@ descriptions, and some entities lacked information about their main activity.
 The figure counts payments by recipient, regardless of the grant's purpose.
 Indirect payments, sponsorships and contracts are outside its scope.
 A grant record shows money and its stated purpose, not what an outlet published.
+
+## Grants committed
+
+### Source
+
+The foundation's [downloadable grant list](https://www.gatesfoundation.org/about/committed-grants/download) is marked
+“Updated 1 December, 2026”. The saved file contains 42,796 grants dated
+1994 to 2026, with 13,731 distinct grantee entries
+including the blank name. The published table keeps the list's order and
+each listed name, place and amount. The purpose text is omitted, and website
+cells that contain an email address are blank. The source note records the
+saved file's name, size and SHA-256. The foundation replaces this file over time.
+
+### Readers and rulings
+
+Two model readers worked apart. They used the listed names, places, websites,
+topics and purpose excerpts. They assigned the same class to 13,703
+of the 13,731 distinct entries and agreed on media inclusion for
+13,708. The [reader brief](method/reader_brief_committed.txt)
+preserves their class definitions. The published rulings applied a narrower
+rule to some cases in the media producer class.
+
+The author ruled on disagreements, names the readers put in a media class
+and some unidentified grantees. The [classifications](data/committed/grantee_classification.tsv)
+record 262 such rulings, with the reason for each. The author also
+ruled to include TED and Africa No Filter. Each grant joins to the classification
+by its exact listed grantee name. The figure groups alternate names and funds
+dedicated to one organisation. The [exclusions](expected/committed/left_out_by_rule.tsv)
+show 56 names that at least one reader put in a media class and
+the rule leaves out.
+
+### Third reading and page checks
+
+Another model reader re-read inclusions and looked for missed recipients
+among exclusions. That reading covered the largest excluded grantees, a
+random sample of the rest and exclusions whose names suggested media work.
+It also compared similar organisations on different sides of the rule and
+recomputed the totals for the earlier figure.
+
+The [grant list findings](method/audit_findings_grant_list.tsv) record
+66 findings, including 16 marked as errors and
+50 as qualifications, with a decision for each. The
+[page checks](method/checks_of_own_pages.tsv) record 31 entries.
+Readers used organisations' own pages to address findings that needed more
+evidence. A blank address means no page supplied the evidence relied on.
+The [changes table](method/changes_from_previous_version_committed.tsv)
+shows the changes in grant counts and amounts by organisation.
+
+### Comparison with the paid figure
+
+For 2017 to 2024, the foundation's list shows
+$240 million committed to media organisations. The tax returns show
+$238 million paid. There are 95 organisations in both tables
+for that period, 12 only in the paid table and 3
+only in the grant list. Across all years of the grant list, 103
+organisations appear on both figures. Each shared organisation has the same
+name and class in both.
+
+### Limits
+
+The list covers only the foundation and ends at its update date. The figure
+counts direct grants by recipient, whatever the purpose. It excludes
+indirect payments, sponsorships and contracts. It also excludes 3
+grants that lack a grantee name. Each organisation has one assigned country
+on the figure. No person checked the figure or its data. The changes after
+the third model reading did not receive another such reading.

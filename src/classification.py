@@ -28,8 +28,8 @@ def prepare(master, out):
     print(f'{len(roster):,} distinct filed names written to {path}')
 
 
-def compare(reference, candidate, out):
-    actual = keyed(read_tsv(candidate), KEY)
+def compare(reference, candidate, out, key=KEY):
+    actual = keyed(read_tsv(candidate), key)
     if set(actual) != set(reference):
         raise ValueError(f'coverage differs: {len(reference.keys() - actual.keys())} missing, '
                          f'{len(actual.keys() - reference.keys())} extra')
@@ -47,10 +47,10 @@ def compare(reference, candidate, out):
         total[0] += 1
         total[1] += grants
         total[2] += dollars
-        deltas.append({KEY: name, 'published_class': before, 'candidate_class': after,
+        deltas.append({key: name, 'published_class': before, 'candidate_class': after,
                        'grants': grants, 'total_usd': dollars})
     path = out / 'classification_differences.tsv'
-    write_tsv(path, (KEY, 'published_class', 'candidate_class', 'grants', 'total_usd'), deltas)
+    write_tsv(path, (key, 'published_class', 'candidate_class', 'grants', 'total_usd'), deltas)
     print(f'{len(reference):,} names covered; {len(deltas):,} class differences')
     for (before, after), (names, grants, dollars) in sorted(crossings.items()):
         print(f'{before} to {after}: {names:,} names, {grants:,} grants, ${dollars:,}')

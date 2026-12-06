@@ -1,0 +1,235 @@
+element	text
+mast_left	Gates Foundation grants · 1994–2026
+mast_right	From the foundation's own list of grants
+kicker	Grants committed to media organisations, 1997–2026
+headline	The Gates Foundation has committed $574 million to 184 media organisations
+sub	Every grant on the Bill & Melinda Gates Foundation's own list of grants committed, 1994 to 1 December 2026, to a news outlet, a journalism organisation or another media producer: 524 grants to 197 grantees, grouped here into 184 organisations based in 23 countries.
+years_caption	Committed to media organisations each year (2026 runs to 1 December 2026)
+year.1997.amount	$600K
+year.1997.tick	1997
+year.1998.amount	$275K
+year.1998.tick	1998
+year.1999.amount	$13.1M
+year.1999.tick	1999
+year.2000.amount	$628K
+year.2000.tick	2000
+year.2001.amount	$2.08M
+year.2001.tick	2001
+year.2002.amount	$2.49M
+year.2002.tick	2002
+year.2003.amount	$6.57M
+year.2003.tick	2003
+year.2004.amount	$2.11M
+year.2004.tick	2004
+year.2005.amount	$3.18M
+year.2005.tick	2005
+year.2006.amount	$9.70M
+year.2006.tick	2006
+year.2007.amount	$10.5M
+year.2007.tick	2007
+year.2008.amount	$11.8M
+year.2008.tick	2008
+year.2009.amount	$9.58M
+year.2009.tick	2009
+year.2010.amount	$46.9M
+year.2010.tick	2010
+year.2011.amount	$14.6M
+year.2011.tick	2011
+year.2012.amount	$29.0M
+year.2012.tick	2012
+year.2013.amount	$29.1M
+year.2013.tick	2013
+year.2014.amount	$18.7M
+year.2014.tick	2014
+year.2015.amount	$18.0M
+year.2015.tick	2015
+year.2016.amount	$47.3M
+year.2016.tick	2016
+year.2017.amount	$20.6M
+year.2017.tick	2017
+year.2018.amount	$21.6M
+year.2018.tick	2018
+year.2019.amount	$33.8M
+year.2019.tick	2019
+year.2020.amount	$34.5M
+year.2020.tick	2020
+year.2021.amount	$24.7M
+year.2021.tick	2021
+year.2022.amount	$42.2M
+year.2022.tick	2022
+year.2023.amount	$41.7M
+year.2023.tick	2023
+year.2024.amount	$20.7M
+year.2024.tick	2024
+year.2025.amount	$35.3M
+year.2025.tick	2025
+year.2026.amount	$22.9M
+year.2026.tick	2026
+source.name	Bill & Melinda Gates Foundation
+source.amount	$574.1M
+class.news_outlet.name	News outlets
+class.news_outlet.amount	$283.2M
+class.news_outlet.count	97 organisations
+class.news_outlet.heading	News outlets
+brand.2.name	NPR
+brand.2.amount	$26.1M
+brand.2.metadata	US · 12 grants · 2000–2023
+brand.7.name	The Guardian
+brand.7.amount	$17.4M
+brand.7.metadata	UK · 8 grants · 2011–2023
+brand.8.name	Education Week
+brand.8.amount	$16.6M
+brand.8.metadata	US · 16 grants · 2005–2026
+brand.11.name	Cascade PBS (Crosscut)
+brand.11.amount	$11.8M
+brand.11.metadata	US · 9 grants · 1999–2023
+brand.12.name	Public Radio International
+brand.12.amount	$10.2M
+brand.12.metadata	US · 6 grants · 2004–2016
+brand.14.name	Nation Media Group
+brand.14.amount	$8.79M
+brand.14.metadata	Kenya · 4 grants · 2016–2025
+brand.16.name	The Conversation Africa
+brand.16.amount	$8.31M
+brand.16.metadata	South Africa · 5 grants · 2016–2026
+brand.17.name	The Telegraph
+brand.17.amount	$8.28M
+brand.17.metadata	UK · 3 grants · 2017–2025
+brand.20.name	EdSource
+brand.20.amount	$7.75M
+brand.20.metadata	US · 13 grants · 2003–2026
+brand.21.name	Project Syndicate
+brand.21.amount	$7.65M
+brand.21.metadata	Czechia · 5 grants · 2012–2025
+brand.23.name	Le Monde
+brand.23.amount	$7.34M
+brand.23.metadata	France · 7 grants · 2014–2025
+brand.24.name	GBH (WGBH)
+brand.24.amount	$7.00M
+brand.24.metadata	US · 2 grants · 2003–2009
+brand.25.name	Semafor
+brand.25.amount	$6.08M
+brand.25.metadata	US · 2 grants · 2025–2026
+brand.26.name	EdSurge
+brand.26.amount	$6.02M
+brand.26.metadata	US · 7 grants · 2011–2016
+brand.27.name	Univision
+brand.27.amount	$5.92M
+brand.27.metadata	US · 3 grants · 2012–2016
+brand.28.name	El País
+brand.28.amount	$5.86M
+brand.28.metadata	Spain · 4 grants · 2013–2025
+brand.29.name	Der Spiegel
+brand.29.amount	$5.44M
+brand.29.metadata	Germany · 2 grants · 2018–2021
+brand.30.name	Bhekisisa
+brand.30.amount	$5.40M
+brand.30.metadata	South Africa · 3 grants · 2018–2025
+brand.31.name	The 74
+brand.31.amount	$5.40M
+brand.31.metadata	US · 8 grants · 2016–2026
+brand.32.name	The Punch
+brand.32.amount	$5.38M
+brand.32.metadata	Nigeria · 3 grants · 2019–2025
+brand.33.name	WETA (producer of PBS NewsHour)
+brand.33.amount	$4.78M
+brand.33.metadata	US · 5 grants · 1998–2023
+brand.34.name	The Fuller Project
+brand.34.amount	$4.73M
+brand.34.metadata	US · 1 grant · 2020
+brand.35.name	CNN
+brand.35.amount	$4.60M
+brand.35.metadata	US · 1 grant · 2020
+brand.38.name	NBCUniversal (NBC News)
+brand.38.amount	$4.37M
+brand.38.metadata	US · 3 grants · 2010–2013
+brand.39.name	The Texas Tribune
+brand.39.amount	$4.22M
+brand.39.metadata	US · 9 grants · 2015–2026
+brand.42.name	BBC
+brand.42.amount	$3.67M
+brand.42.metadata	UK · 3 grants · 2015–2020
+brand.43.name	KCETLink
+brand.43.amount	$3.52M
+brand.43.metadata	US · 3 grants · 2009–2012
+brand.45.name	Civic News Company (Chalkbeat)
+brand.45.amount	$3.49M
+brand.45.metadata	US · 7 grants · 2014–2025
+brand.46.name	Foreign Policy (The Slate Group)
+brand.46.amount	$3.38M
+brand.46.metadata	US · 5 grants · 2021–2026
+more.news_outlet.label	68 more, $63.9 million
+more.news_outlet.names	The Asahi Shimbun · Willow Health Media · The Bureau of Investigative Journalism · Shega · Euractiv (Fondation EurActiv Politech) · Financial Times · Washington Monthly · Brut · Associated Press · Jeune Afrique · The Economist Group · The Atlantic · The Independent · The Conversation (Australia) · News Deeply · The New Humanitarian (ex-IRIN) · Black Enterprise (Graves Ventures) · Center for Rural Strategies (The Daily Yonder) · Big Cabal Media · Inside Higher Ed · Center for Investigative Reporting · DeFrontera Media · GOOD · Minnesota Public Radio · Devex · YR Media (Youth Radio) · Learning Matters · Sheger FM (Adey Tensae Media) · Al Jazeera · ProPublica · NDTV · The WNET Group · Grist · Youth Today · PBS North Carolina · Radio KDNA (Northwest Communities Education Center) · AOL (Oath) · RELEVANT · Sojourners · PBS · Gannett · Mail & Guardian · Open Campus · BusinessDay · EducationNC · The 19th · Les Glorieuses · Real Change · Caixin · The Outlier (Media Hack Collective) · New America Media · National Journal · TVW · New York Public Radio · The Chronicle of Higher Education · Nonprofit Quarterly · e.Republic · Mississippi Center for Investigative Reporting · The Seattle Globalist · WhereBy.Us (The Evergrey) · The Spectator · Deep South Today · International Examiner · Georgia Public Broadcasting · Evening Standard · Global Voices · Alliance magazine · KUOW
+class.journalism_org.name	Journalism organisations
+class.journalism_org.amount	$100.0M
+class.journalism_org.count	35 organisations
+class.journalism_org.heading	Journalism organisations
+brand.3.name	International Center for Journalists
+brand.3.amount	$22.3M
+brand.3.metadata	US · 14 grants · 2005–2025
+brand.4.name	European Journalism Centre
+brand.4.amount	$20.7M
+brand.4.metadata	Netherlands · 10 grants · 2012–2025
+brand.15.name	Solutions Journalism Network
+brand.15.amount	$8.67M
+brand.15.metadata	US · 8 grants · 2014–2020
+brand.18.name	Education Writers Association
+brand.18.amount	$8.07M
+brand.18.metadata	US · 13 grants · 2003–2025
+brand.22.name	Africa No Filter
+brand.22.amount	$7.56M
+brand.22.metadata	Mauritius · 3 grants · 2023–2024
+brand.36.name	CJID (ex-Premium Times Centre)
+brand.36.amount	$4.56M
+brand.36.metadata	Nigeria · 4 grants · 2016–2025
+brand.37.name	Pulitzer Center
+brand.37.amount	$4.43M
+brand.37.metadata	US · 3 grants · 2011–2023
+brand.44.name	Africa Check
+brand.44.amount	$3.52M
+brand.44.metadata	South Africa · 3 grants · 2017–2026
+brand.47.name	National Newspaper Publishers Association
+brand.47.amount	$3.25M
+brand.47.metadata	US · 3 grants · 2016–2021
+more.journalism_org.label	26 more, $17.0 million
+more.journalism_org.names	AllAfrica Foundation · National Press Foundation · Panos Institute West Africa · Sparknews · International Women’s Media Foundation · Internews · Corporation for Public Broadcasting · Thomson Foundation · Washington News Council · Media Impact Funders · Institute for Nonprofit News · Wole Soyinka Centre for Investigative Journalism · Association des journalistes en santé, population et développement · Poynter Institute · Baraza Media Lab · Institute for Advanced Journalism Studies · American Society of News Editors Foundation · CENOZO · Quote This Woman+ · fraycollege · UNITY Journalists of Color · REMAPSEN · National Conference of Editorial Writers Foundation · Reporters Committee for Freedom of the Press · The Aftermath Project · Washington Association of Black Journalists
+class.media_content.name	Other media producers
+class.media_content.amount	$190.9M
+class.media_content.count	52 organisations
+class.media_content.heading	Other media producers
+brand.1.name	BBC Media Action
+brand.1.amount	$64.1M
+brand.1.metadata	UK · 20 grants · 2006–2026
+brand.5.name	Shujaaz (Well Told Story)
+brand.5.amount	$20.3M
+brand.5.metadata	Kenya · 5 grants · 2013–2022
+brand.6.name	MTV Staying Alive Foundation
+brand.6.amount	$19.0M
+brand.6.metadata	US · 9 grants · 2008–2026
+brand.9.name	TED
+brand.9.amount	$14.1M
+brand.9.metadata	US · 6 grants · 2011–2026
+brand.10.name	The Moth
+brand.10.amount	$12.1M
+brand.10.metadata	US · 8 grants · 2014–2026
+brand.13.name	Girl Effect
+brand.13.amount	$10.2M
+brand.13.metadata	UK · 6 grants · 2017–2026
+brand.19.name	RAES
+brand.19.amount	$8.06M
+brand.19.metadata	Senegal · 2 grants · 2017–2022
+brand.40.name	Participant
+brand.40.amount	$3.91M
+brand.40.metadata	US · 2 grants · 2010–2013
+brand.41.name	PCI Media
+brand.41.amount	$3.78M
+brand.41.metadata	US · 5 grants · 1997–2003
+brand.48.name	Kurzgesagt – In a Nutshell
+brand.48.amount	$3.08M
+brand.48.metadata	Germany · 2 grants · 2015–2025
+more.media_content.label	42 more, $32.2 million
+more.media_content.names	Sesame Workshop · Polio 25 · Rockhopper TV · Upworthy (Cloud Tiger Media) · Roadtrip Nation · Steps International · Gram Vaani · Lincoln Square Productions (ABC) · SMART (Radio Mewat) · Urban One (Radio One) · Worldwide Documentaries · Moxie Firecracker Films · Guokr · Endemol Shine · Three Frame Media · Togethxr · FLOW media company · Helianthus Media · Classical KING FM · Information Is Beautiful · Films of Record · Nutopia · ITVS · Soledad O'Brien Productions (Starfish Media Group) · DCTV · StoryCorps · Medical History Pictures · Babel Doc · The Class (Senior Class Project) · Development Media International · Kindling Group · Lapham’s Quarterly · Video Veracity · Little Voice Productions · Epox Productions · Falkland Road · Jack Straw Cultural Center · Mesdames Productions · Wisdom of the Elders · The Root of the Science Podcast · KEXP · FilmAid
+notes.1	Counted: grants committed directly to the organisation, whatever the grant was for. A commitment is a promise that can be paid over several years. Not counted: money that reached an outlet through another recipient, sponsorships and contracts, and grants to universities, think tanks, charities, communications or campaign agencies, education providers and makers of instructional video, makers of school software and games, book and reference publishers, and festivals, sponsors and funders of other people's films.
+notes.2	Left out by that rule, among others: Khan Academy ($99.2 million), The Teaching Channel ($21.2 million), Scholastic ($6.5 million) and Common Sense Media ($6.1 million). BBC Media Action, the largest recipient, and the BBC are separate grantees on the list and are shown apart.
+notes.3	These grants are 0.54% of the $105.7 billion on the list. For 2017 to 2024 the list shows $240 million committed to media organisations; the foundation's tax returns for the same years show $238 million paid to them.
+foot	A grant record shows money and its stated purpose, not what an outlet published. Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), the list as updated 1 December 2026: 42,796 grants to 13,731 grantees. Each grantee was sorted by two model readers working apart (they agreed on 13,703); differences were settled by hand, a third reader re-read the list in both directions, and the organisations it could not settle were checked against their own web pages. Draft, built 2026-12-06T16:41:59Z; not checked by a person.
