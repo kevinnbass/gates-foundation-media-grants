@@ -2,7 +2,7 @@ PASS | page shape | 1600 × 2875 CSS px (1.797 height/width) | control: PASS (pa
 PASS | money and grant counts | 23799528400 cents; 434 grants; 51 labels; 54 right nodes | control: PASS (source: node amount disagrees with input cents)
 PASS | organisation names | 107 of 107 brands named once; 51 labelled, 56 gathered | control: PASS (brand coverage is missing or repeats a brand)
 PASS | years strip | 8 years, 24 segments, 23799528400 cents on one scale | control: PASS (year bars do not sum to all input cents)
-PASS | numeric markup and ledger | 277 fact IDs, 258 annotated text occurrences, 24 bar segments | control: PASS (source.total: printed value or calculation source disagrees with numbers.tsv)
+PASS | numeric markup and ledger | 273 fact IDs, 254 annotated text occurrences, 24 bar segments | control: PASS (source.total: printed value or calculation source disagrees with numbers.tsv)
 PASS | text geometry | 305 measured rectangles; 54 separated right-hand labels | control: PASS (text overlap: brand.5.name:1 and brand.5.metadata:1)
 PASS | recipient columns | 51 same-line labels, 0 wrapped; 30 px normal pitch | control: PASS (brand.5: amount leaves its right-aligned column)
 PASS | ribbon geometry | 57 equal-width cubic bands; common scale and ordered, tiled endpoints | control: PASS (source to class.news_outlet: ribbon end widths differ)

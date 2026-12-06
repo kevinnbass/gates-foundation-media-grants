@@ -25,10 +25,6 @@ CSV_FIELDS = {
     'region_served': 'REGION SERVED', 'topic': 'TOPIC',
 }
 UPDATE = re.compile(r'"?Updated (\d{1,2}) ([A-Z][a-z]+), (\d{4})"?')
-EMAIL = re.compile(
-    r"(?<![\w.!#$%&'*+/=?^`{|}~-])[\w.!#$%&'*+/=?^`{|}~-]{1,64}"
-    r"@[\w.-]{1,253}\.[A-Za-z]{2,63}\b", re.ASCII
-)
 
 
 def parse(path):
@@ -55,12 +51,6 @@ def parse(path):
     return update, rows
 
 
-def publication_rows(rows):
-    """Omit website cells that contain an email address."""
-    for row in rows:
-        yield dict(row, website='') if EMAIL.search(row['website']) else row
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('csv', type=Path, metavar='SAVED_CSV')
@@ -70,7 +60,7 @@ def main():
         parent = Path('out')
         parent.mkdir(exist_ok=True)
         target = parent / Path(mkdtemp(prefix='run-', dir=parent)).name / GRANTS
-        write_tsv(target, OUTPUT_FIELDS, publication_rows(rows))
+        write_tsv(target, OUTPUT_FIELDS, rows)
         print(update)
         print(f'{len(rows):,} grants written to {target}')
         published = Path('data/committed') / GRANTS

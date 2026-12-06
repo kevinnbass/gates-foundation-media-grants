@@ -1,0 +1,28 @@
+id	value	source
+lookup_n	280	recipient names sent to the lookup (at least one reader could not identify them)
+lookup_identified_n	202	of those, identified against the foundation's own grant list or the organisation's site
+unidentified_n	77	lookup rows not identified and finally not media
+unidentified_usd_m	$0.3 million	their grants, 2015-2024
+unidentified_usd	$307,808	the same, exact dollars
+pa_share_pct	47	media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (all years of the table; every grant has text on the returns)
+pa_base_usd_m	$305 million	media-grant dollars with program-area text on file
+all_grants_bn	$51.0 billion	sum of every grant in the master table, 2015-2024
+all_grants_n	40,809	rows of the master table
+recipients_n	8,717	distinct recipient names as filed
+agree_n	8,696	names both readers put in the same class (data/paid_2015_2024/payee_classification.tsv)
+media_share_pct	0.60	media-class dollars over all grant dollars
+unknown_n	277	recipients finally not media that at least one reader could not identify
+unknown_usd_m	$250 million	their grants, 2015-2024
+names_n	156	recipient names as filed behind the media organisations
+committed_same_years_usd_m	$305 million	media-class dollars committed in 2015 to 2024 on the foundation's own list (expected/committed/media_grants.tsv)
+paid_usd_m	$305 million	media-class dollars paid, this table
+unidentified_max_usd	$100,000	the largest of the unidentified payees
+unidentified_under_50k_n	76	unidentified payees whose grants total under $50,000
+matching_rows_n	56	employee matching gifts to media-class payees on the 2015 and 2016 returns, not counted (data/paid_2015_2024/employee_matching_gifts_not_counted.tsv)
+matching_usd	$197,880	their dollars
+matching_orgs_n	34	media organisations with such a row
+matching_orgs_off_n	24	of those, organisations with no other row (not on the figure)
+matching_all_rows_n	3,033	all employee matching gift rows on the 2015 and 2016 returns, to any payee
+unidentified_other_usd	$100,000	the one unidentified payee whose grants are not employee matching gifts
+unidentified_matching_n	76	unidentified payees all of whose grants are employee matching gifts (not counted either way)
+largest_org	BBC Media Action	the organisation with the most media-class dollars in this table

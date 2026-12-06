@@ -18,7 +18,7 @@ import committed_tables
 import compare_outputs
 from committed_parse import GRANTS as COMMITTED_MASTER
 from tables import (
-    MEDIA, MEDIA_FIELDS, ORG_FIELDS, facts, join, keyed, left_out, organisations,
+    MEDIA, MEDIA_FIELDS, ORG_FIELDS, exclude_matching_gifts, facts, join, keyed, left_out, organisations,
     payee_totals, read_tsv, return_totals, summary, write_tsv,
 )
 
@@ -27,6 +27,13 @@ EXPECTED = Path('expected')
 MASTER_NAME = 'grants_paid_2017_2024.tsv'
 PAYEE_NAME = 'payee_classification.tsv'
 ORIGINAL_PNG = Path('figure/gates-media-2017-2024-paid.png')
+LONG_PAID = 'paid-2015-2024'
+LONG_SUBDIR = 'paid_2015_2024'
+LONG_DATA = DATA / LONG_SUBDIR
+LONG_MASTER = 'grants_paid_2015_2024.tsv'
+LONG_PNG = Path('figure/gates-media-2015-2024-paid.png')
+EXCLUDED_GIFTS = 'employee_matching_gifts_not_counted.tsv'
+FIGURES = ('paid', 'committed', LONG_PAID)
 COMMITTED_DATA = DATA / 'committed'
 COMMITTED_ROSTER = 'grantee_classification.tsv'
 COMMITTED_PNG = Path('figure/gates-media-1997-2026-committed.png')
@@ -94,26 +101,38 @@ def write_tables(out, media, orgs, excluded, computed_facts):
     write_tsv(out / 'facts.tsv', ('id', 'value', 'source'), computed_facts)
 
 
-def rebuild(out, self_test, render):
-    master = read_tsv(DATA / MASTER_NAME)
-    roster = keyed(read_tsv(DATA / PAYEE_NAME), 'recipient_as_filed')
+def rebuild_paid(out, self_test, render, long_window):
+    data, master_name = (LONG_DATA, LONG_MASTER) if long_window else (DATA, MASTER_NAME)
+    expected = EXPECTED / LONG_SUBDIR if long_window else EXPECTED
+    master = read_tsv(data / master_name)
+    roster = keyed(read_tsv(data / PAYEE_NAME), 'recipient_as_filed')
     if self_test:
-        master = changed_master(master, roster, out)
+        master = changed_master(master, roster, out, master_name)
     media = join(master, roster)
+    matching = None
+    passed = True
+    if long_window:
+        media, matching = exclude_matching_gifts(media, {'2015', '2016'})
+        write_tsv(out / EXCLUDED_GIFTS, MEDIA_FIELDS, matching)
+        passed &= report(EXCLUDED_GIFTS, (out / EXCLUDED_GIFTS).read_bytes() == (data / EXCLUDED_GIFTS).read_bytes())
     orgs = organisations(media)
     excluded = left_out(roster.values())
-    lookup = keyed(read_tsv(DATA / 'lookup_payees.tsv'), 'recipient_as_filed')
-    computed_facts = facts(master, media, orgs, roster, lookup,
-                           read_tsv(DATA / 'committed_list_media_grants_2017_2024.tsv'))
+    lookup = keyed(read_tsv(data / 'lookup_payees.tsv'), 'recipient_as_filed')
+    unknown = [row['recipient_as_filed'] for row in read_tsv(data / 'reader_unidentified_payees.tsv')]
+    commitments = (EXPECTED / 'committed/media_grants.tsv' if long_window
+                   else DATA / 'committed_list_media_grants_2017_2024.tsv')
+    computed_facts = facts(master, media, orgs, roster, lookup, read_tsv(commitments), data, unknown, matching)
     write_tables(out, media, orgs, excluded, computed_facts)
 
     declared_payees = {name: (int(row['n_grants']), int(row['total_usd'])) for name, row in roster.items()}
+    years = {row['tax_year'] for row in master}
     declared_returns = {(row['tax_year'], row['object_id']): (int(row['grants']), int(row['total_usd']))
-                        for row in read_tsv(DATA / 'returns.tsv')}
-    passed = report('grant counts and dollars by exact filed payee', payee_totals(master) == declared_payees)
+                        for row in read_tsv(DATA / 'returns.tsv') if row['tax_year'] in years}
+    passed &= report('grant counts and dollars by exact filed payee', payee_totals(master) == declared_payees)
     passed &= report('grant counts and dollars by return', return_totals(master) == declared_returns)
-    return compare_figure(out, EXPECTED, DATA, ORIGINAL_PNG, '1000000', summary(media, orgs, computed_facts),
-                          'figure summary', render, passed)
+    png, marker = (LONG_PNG, 'ten-year figure summary') if long_window else (ORIGINAL_PNG, 'figure summary')
+    return compare_figure(out, expected, data, png, '1000000', summary(media, orgs, computed_facts),
+                          marker, render, passed)
 
 
 def rebuild_committed(out, self_test, render):
@@ -128,8 +147,9 @@ def rebuild_committed(out, self_test, render):
     sources = read_tsv(COMMITTED_DATA / 'SOURCE.tsv')
     if len(sources) != 1:
         raise ValueError('expected one foundation source record')
-    paid = join(read_tsv(DATA / MASTER_NAME), keyed(read_tsv(DATA / PAYEE_NAME), 'recipient_as_filed'))
-    years = [row['tax_year'] for row in read_tsv(DATA / 'returns.tsv')]
+    paid_master = read_tsv(DATA / MASTER_NAME)
+    paid = join(paid_master, keyed(read_tsv(DATA / PAYEE_NAME), 'recipient_as_filed'))
+    years = [row['tax_year'] for row in paid_master]
     computed_facts = committed_tables.facts(master, media, orgs, roster, sources[0], paid, (min(years), max(years)))
     write_tables(out, media, orgs, excluded, computed_facts)
     declared = {name: (int(row['n_grants']), int(row['total_usd'])) for name, row in roster.items()}
@@ -171,8 +191,9 @@ def compare_figure(out, expected, data, png, minimum, content, marker, render, p
 
 
 def classification_action(figure, out, prepare, candidate):
-    if figure == 'paid':
-        data, master, roster_name, key = DATA, MASTER_NAME, PAYEE_NAME, 'recipient_as_filed'
+    if figure in ('paid', LONG_PAID):
+        data, master = (LONG_DATA, LONG_MASTER) if figure == LONG_PAID else (DATA, MASTER_NAME)
+        roster_name, key = PAYEE_NAME, 'recipient_as_filed'
         prepare_roster = classification.prepare
     else:
         data, master, roster_name, key = COMMITTED_DATA, COMMITTED_MASTER, COMMITTED_ROSTER, committed_tables.GRANTEE
@@ -186,7 +207,7 @@ def classification_action(figure, out, prepare, candidate):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--figure', choices=('paid', 'committed', 'all'), default='paid')
+    parser.add_argument('--figure', choices=(*FIGURES, 'all'), default='paid')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--verify-files', action='store_true')
     mode.add_argument('--self-test', action='store_true')
@@ -196,13 +217,13 @@ def main():
     args = parser.parse_args()
     classification_mode = args.prepare_classification or args.compare_classification is not None
     if args.figure == 'all' and args.compare_classification is not None:
-        parser.error('compare each figure with its own candidate TSV using --figure paid or --figure committed')
+        parser.error('compare each figure with its own candidate TSV using its own --figure option')
     try:
         if args.verify_files:
             return 0 if verify_files() else 1
         out = output_dir()
         print(f'Output: {out}')
-        figures = ('paid', 'committed') if args.figure == 'all' else (args.figure,)
+        figures = FIGURES if args.figure == 'all' else (args.figure,)
         passed = True
         for figure in figures:
             target = out
@@ -212,9 +233,10 @@ def main():
                 target.mkdir()
             if classification_mode:
                 classification_action(figure, target, args.prepare_classification, args.compare_classification)
+            elif figure == 'committed':
+                passed &= rebuild_committed(target, args.self_test, args.render)
             else:
-                build = rebuild if figure == 'paid' else rebuild_committed
-                passed &= build(target, args.self_test, args.render)
+                passed &= rebuild_paid(target, args.self_test, args.render, figure == LONG_PAID)
         if classification_mode:
             return 0
     except (OSError, ValueError, KeyError, TypeError, DecimalException, csv.Error) as exc:

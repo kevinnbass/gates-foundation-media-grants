@@ -130,37 +130,121 @@ def left_out(classifications):
     return output
 
 
-def facts(master, media, orgs, classifications, lookup, commitments):
+MATCHING_GIFT = 'EMPLOYEE MATCHING GIFT'
+AWARENESS = 'PUBLIC AWARENESS AND ANALYSIS'
+
+
+def is_matching_gift(purpose):
+    return MATCHING_GIFT in purpose.upper()
+
+
+def exclude_matching_gifts(media, itemised_years):
+    kept, excluded = [], []
+    for row in media:
+        if is_matching_gift(row['purpose']):
+            if row['year'] not in itemised_years:
+                raise ValueError('a media-class matching gift falls outside the itemised years')
+            excluded.append(row)
+        else:
+            kept.append(row)
+    return kept, excluded
+
+
+def awareness_share(rows):
+    awareness = grant_dollars(row for row in rows if AWARENESS in row['purpose'].upper())
+    return str(quantize(100 * awareness / grant_dollars(rows), '1'))
+
+
+def facts(master, media, orgs, classifications, lookup, commitments, data, unknown, matching=None):
     paid = grant_dollars(media)
     all_paid = sum(int(row['grant_amount']) for row in master)
+    years = sorted({int(row['tax_year']) for row in master})
+    first, last = years[0], years[-1]
+    if years != list(range(first, last + 1)):
+        raise ValueError('the paid table must cover consecutive years')
     totals = payee_totals(master)
-    unidentified = [name for name, row in lookup.items()
-                    if row['identified'] != 'yes' and classifications[name]['class'] == 'not_media']
-    with_program = [row for row in media if row['purpose'].strip()]
-    awareness = grant_dollars(row for row in with_program if 'PUBLIC AWARENESS AND ANALYSIS' in row['purpose'].upper())
-    committed = sum((int(Decimal(row['amount_usd'])) for row in commitments if 2017 <= int(row['year']) <= 2024))
+    unidentified = {name for name, row in lookup.items()
+                    if row['identified'] != 'yes' and classifications[name]['class'] == 'not_media'}
+    unknown = {name for name in unknown if classifications[name]['class'] == 'not_media'}
+    unknown_dollars = sum(totals[name][1] for name in unknown)
+    unidentified_dollars = sum(totals[name][1] for name in unidentified)
+    if any(not row['purpose'].strip() for row in media):
+        raise ValueError('a media grant lacks its filed program area')
+    committed = grant_dollars(row for row in commitments if first <= int(row['year']) <= last)
     if len(orgs) > 1 and orgs[0]['total_usd'] == orgs[1]['total_usd']:
         raise ValueError('two organisations tie for the largest')
     if not any(row['brand'] == 'BBC' for row in media):
         raise ValueError('the BBC and BBC Media Action note needs the BBC')
+    period = f'{first}-{last}'
+    program_years = f'{period};' if matching is None else 'all years of the table;'
     rows = [
-        ('unidentified_usd', f'${sum(totals[name][1] for name in unidentified):,}', 'the same, exact dollars'),
-        ('pa_share_pct', str(quantize(100 * awareness / grant_dollars(with_program), '1')),
-         'media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (2020-2024)'),
+        ('lookup_n', f'{len(lookup):,}', 'recipient names sent to the lookup (at least one reader could not identify them)'),
+        ('lookup_identified_n', f"{sum(row['identified'] == 'yes' for row in lookup.values()):,}",
+         "of those, identified against the foundation's own grant list or the organisation's site"),
+        ('unidentified_n', f'{len(unidentified):,}', 'lookup rows not identified and finally not media'),
+        ('unidentified_usd_m', rounded_dollars(Decimal(unidentified_dollars), 6, 'million', '0.1'),
+         f'their grants, {period}'),
+        ('unidentified_usd', f'${unidentified_dollars:,}', 'the same, exact dollars'),
+        ('pa_share_pct', awareness_share(media),
+         f'media-grant dollars whose filed program-area text holds {AWARENESS}, over media-grant dollars '
+         f'with any text on file ({program_years} every grant has text on the returns)'),
+        ('pa_base_usd_m', rounded_dollars(paid, 6, 'million'), 'media-grant dollars with program-area text on file'),
         ('all_grants_bn', rounded_dollars(Decimal(all_paid), 9, 'billion', '0.1'),
-         'sum of every grant in the master table, 2017-2024'),
+         f'sum of every grant in the master table, {period}'),
+        ('all_grants_n', f'{len(master):,}', 'rows of the master table'),
         ('recipients_n', f'{len(classifications):,}', 'distinct recipient names as filed'),
         ('agree_n', f"{sum(row['class_1'] == row['class_2'] for row in classifications.values()):,}",
-         'names both readers put in the same class (data/payee_classification.tsv)'),
+         f'names both readers put in the same class ({data / "payee_classification.tsv"})'),
         ('media_share_pct', str(quantize(100 * paid / all_paid, '0.01')), 'media-class dollars over all grant dollars'),
+        ('unknown_n', f'{len(unknown):,}', 'recipients finally not media that at least one reader could not identify'),
+        ('unknown_usd_m', rounded_dollars(Decimal(unknown_dollars), 6, 'million'), f'their grants, {period}'),
         ('names_n', f"{len({row['recipient_as_filed'] for row in media}):,}",
          'recipient names as filed behind the media organisations'),
-        ('committed_2017_2024_usd_m', rounded_dollars(Decimal(committed), 6, 'million'),
-         "media-class dollars committed in 2017 to 2024 on the foundation's own list (data/committed_list_media_grants_2017_2024.tsv)"),
-        ('paid_usd_m', rounded_dollars(paid, 6, 'million'), 'media-class dollars paid, this table'),
-        ('largest_org', orgs[0]['organisation'], 'the organisation with the most media-class dollars in this table'),
     ]
+    commitment_id = 'committed_2017_2024_usd_m'
+    commitment_file = 'data/committed_list_media_grants_2017_2024.tsv'
+    if matching is not None:
+        commitment_id = 'committed_same_years_usd_m'
+        commitment_file = 'expected/committed/media_grants.tsv'
+    rows.extend((
+        (commitment_id, rounded_dollars(committed, 6, 'million'),
+         f"media-class dollars committed in {first} to {last} on the foundation's own list ({commitment_file})"),
+        ('paid_usd_m', rounded_dollars(paid, 6, 'million'), 'media-class dollars paid, this table'),
+    ))
+    if matching is not None:
+        rows.extend(matching_facts(master, media, matching, totals, unidentified, years, data))
+    rows.append(('largest_org', orgs[0]['organisation'],
+                 'the organisation with the most media-class dollars in this table'))
     return [dict(zip(('id', 'value', 'source'), row)) for row in rows]
+
+
+def matching_facts(master, media, matching, totals, unidentified, years, data):
+    other = {row['recipient_name'] for row in master if row['recipient_name'] in unidentified
+             and not is_matching_gift(row['grant_purpose'])}
+    if len(other) != 1:
+        raise ValueError('the note needs one unidentified payee with a grant other than a matching gift')
+    other_name, = other
+    first, second = map(str, years[:2])
+    matching_brands = {row['brand'] for row in matching}
+    missing_brands = matching_brands - {row['brand'] for row in media}
+    all_matching = sum(row['tax_year'] in {first, second} and is_matching_gift(row['grant_purpose'])
+                       for row in master)
+    return [
+        ('unidentified_max_usd', f'${max(totals[name][1] for name in unidentified):,}', 'the largest of the unidentified payees'),
+        ('unidentified_under_50k_n', f'{sum(totals[name][1] < 50000 for name in unidentified):,}',
+         'unidentified payees whose grants total under $50,000'),
+        ('matching_rows_n', f'{len(matching):,}',
+         f'employee matching gifts to media-class payees on the {first} and {second} returns, not counted '
+         f'({data / "employee_matching_gifts_not_counted.tsv"})'),
+        ('matching_usd', f'${int(grant_dollars(matching)):,}', 'their dollars'),
+        ('matching_orgs_n', f'{len(matching_brands):,}', 'media organisations with such a row'),
+        ('matching_orgs_off_n', f'{len(missing_brands):,}', 'of those, organisations with no other row (not on the figure)'),
+        ('matching_all_rows_n', f'{all_matching:,}', f'all employee matching gift rows on the {first} and {second} returns, to any payee'),
+        ('unidentified_other_usd', f'${totals[other_name][1]:,}',
+         'the one unidentified payee whose grants are not employee matching gifts'),
+        ('unidentified_matching_n', f'{len(unidentified - other):,}',
+         'unidentified payees all of whose grants are employee matching gifts (not counted either way)'),
+    ]
 
 
 def summary(media, orgs, fact_rows):
@@ -176,11 +260,12 @@ def summary(media, orgs, fact_rows):
         n_orgs = len({row['brand'] for row in rows})
         lines.append(f'- {label} received ${int(grant_dollars(rows)):,} in {len(rows):,} grants to {n_orgs:,} organisations.')
     largest = orgs[0]
+    commitment = values.get('committed_same_years_usd_m', values.get('committed_2017_2024_usd_m'))
     lines.extend((
         '',
         f"These grants were {values['media_share_pct']}% of the {values['all_grants_bn']} recorded on the returns. "
         f"The largest recipient was {largest['organisation']}, at ${int(largest['total_usd']):,}.",
-        f"The foundation's own list reports {values['committed_2017_2024_usd_m']} committed "
+        f"The foundation's own list reports {commitment} committed "
         f"to media organisations over the same years.",
     ))
     return '\n'.join(lines)

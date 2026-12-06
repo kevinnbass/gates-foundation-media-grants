@@ -9,7 +9,7 @@ All build outputs go into new folders under `out/`.
 python3 -I reproduce.py --verify-files
 ```
 
-The manifest covers both figures. Each listed file must pass. The command
+The manifest covers all three figures. Each listed file must pass. The command
 exits with status 1 if a file is missing or has a different SHA-256.
 
 ## 2. Rebuild and compare
@@ -17,14 +17,16 @@ exits with status 1 if a file is missing or has a different SHA-256.
 ```sh
 python3 -I reproduce.py
 python3 -I reproduce.py --figure committed
+python3 -I reproduce.py --figure paid-2015-2024
 python3 -I reproduce.py --figure all
 ```
 
-The first command rebuilds the paid figure, the second rebuilds the
-committed figure, and the third runs both with a single verdict. For each
+The commands select the eight-year paid figure, the committed figure, the
+ten-year paid figure and all three figures. All mode emits one verdict. For each
 figure the command joins grants to classifications and compares its tables,
-HTML and text, numbers and geometry ledgers against `expected/` or
-`expected/committed/`. The counts, dollars, names and printed text must match exactly.
+HTML and text, numbers and geometry ledgers against `expected/` and its
+`committed/` and `paid_2015_2024/` subfolders. The ten-year rebuild applies
+the employee matching gift rule and compares the excluded rows. The counts, dollars, names and printed text must match exactly.
 Geometry can differ by up to 0.01 CSS pixels. It reruns the figure checker's
 16 checks and their controls. The last line is `REPRODUCED` on exit 0
 or `NOT REPRODUCED` on exit 1.
@@ -32,6 +34,7 @@ or `NOT REPRODUCED` on exit 1.
 ```sh
 python3 -I reproduce.py --self-test
 python3 -I reproduce.py --figure committed --self-test
+python3 -I reproduce.py --figure paid-2015-2024 --self-test
 ```
 
 Each command adds a dollar to one counted grant in a copy of the input.
@@ -49,6 +52,7 @@ python3 -m pip install playwright
 python3 -m playwright install chromium
 python3 -I reproduce.py --render
 python3 -I reproduce.py --figure committed --render
+python3 -I reproduce.py --figure paid-2015-2024 --render
 ```
 
 Each render command reruns Level 2 for its figure. It renders the new HTML
@@ -67,21 +71,18 @@ This command needs the network and was not run by the builder.
 python3 -I src/returns_fetch_and_parse.py --fetch
 ```
 
-It downloads the 8 IRS public XML files listed in `data/returns.tsv`
-into the new output folder. It writes `parsed_grants.tsv` and
-`comparable_grants.tsv`, the latter using the column conventions of the
-published input table. It checks the EIN, filing period, grant count and
-amounts, the filing's own total line and the aligned columns of each
-grant row. It reports any differences by year and field. The local
-parser was tested on saved copies of the 2021 and 2024 returns.
+It downloads the 10 public IRS XML files listed in
+`data/returns.tsv` into the new output folder. Every row of every year is
+read from its return. The parser writes `parsed_grants.tsv` and
+`comparable_grants.tsv`, the latter with the published columns. It checks
+the EIN, filing period, grant count, amount and filed total line, and
+compares each row in filing order. Every column should match the
+ten-year master. Its 2017 to 2024 rows are the corrected
+eight-year input, in the same order.
 
-On 6 December 2026 the author ran this comparison with `--xml` on copies of
-all eight returns fetched from the addresses in `data/returns.tsv`. Every
-year's row count, names, amounts and filed total line match. The column
-`grant_purpose` differs in 2020, 2022 and 2023 (1,518, 1,534, 1,755 rows), where
-the table's text came from a second extraction. Expect the same result:
-three FAIL lines naming `grant_purpose` and exit status 1, until the table is
-replaced. Report any other difference you find.
+For saved copies, pass `--xml YEAR FILE` once per return. The builder ran
+this local mode on all 10 saved returns. Use it to
+check any subset.
 
 ### Committed grants from the foundation's CSV
 
@@ -96,7 +97,7 @@ python3 -I src/committed_parse.py ../gates-committed-grants-download.csv
 
 The parser reads only the file you supply. It writes the grants table under
 `out/` and compares it with the published snapshot. It drops purpose text
-and leaves website cells containing an email address blank. The builder
+and keeps every other column as listed. The builder
 ran this comparison on the saved source named in `SOURCE.tsv`. The
 foundation replaces the list over time, so expect differences when you
 obtain a later file. Check the update line and source hash.
@@ -130,6 +131,26 @@ are counted by filed name. Compare proposed organisation names and groupings
 by inspecting the model's other columns. The builder tested the comparison
 with supplied classes and with a planted change. The independent reading
 requires a model.
+
+### Ten-year paid grants
+
+```sh
+python3 -I reproduce.py --figure paid-2015-2024 --prepare-classification
+```
+
+The prepared roster covers all 8,717 names. Follow the paid
+instructions above for names on the 2017 to 2024 returns.
+Give the model the [brief for the new names](method/reader_brief_2015_2016_names.txt)
+for the remaining 2,783 names on the 2015 and 2016
+returns. Use the same candidate columns for both sets and save the combined
+results as `out/independent-ten-year.tsv`.
+
+```sh
+python3 -I reproduce.py --figure paid-2015-2024 --compare-classification out/independent-ten-year.tsv
+```
+
+The comparison counts all classified payees. The matching gift rule is
+applied to grant rows during the rebuild.
 
 ### Committed grants
 

@@ -199,7 +199,7 @@ brand.9.first_year	2017	2017	minimum year for brand RAES
 brand.9.last_year	2024	2024	maximum year for brand RAES
 brand.9.n_grants	6	6	count grant rows for brand RAES
 brand.9.total	$7.50M	7500534.00	sum amount_usd for brand RAES
-built	2026-12-06T16:41:59Z	2026-12-06T16:41:59Z	copy.json built_utc
+built	2026-12-06T17:43:00Z	2026-12-06T17:43:00Z	copy.json built_utc
 class.journalism_org.n	18	18	count distinct brand for journalism_org
 class.journalism_org.total	$41.0M	41036262.00	sum amount_usd for journalism_org
 class.media_content.n	25	25	count distinct brand for media_content
@@ -212,7 +212,7 @@ external.committed_2017_2024_usd_m	$240 million	$240 million	media-class dollars
 external.largest_org	BBC Media Action	BBC Media Action	the organisation with the most media-class dollars in this table
 external.media_share_pct	0.55	0.55	media-class dollars over all grant dollars
 external.names_n	136	136	recipient names as filed behind the media organisations
-external.pa_share_pct	63	63	media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (2020-2024)
+external.pa_share_pct	52	52	media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (2017-2024; every grant has text on the returns)
 external.recipients_n	5,934	5,934	distinct recipient names as filed
 external.unidentified_usd	$100,000	$100,000	the same, exact dollars
 first_year	2017	2017	minimum year
@@ -220,10 +220,6 @@ last_year	2024	2024	maximum year
 literal.brand.25.name.4	74	74	grant data row 47 display_name
 literal.brand.76.name.4	19	19	grant data row 194 display_name
 literal.foot.2.0.47	990	990	literal text in copy.json foot
-literal.notes.2.0.3.100	2024	2024	literal text in copy.json notes.2
-literal.notes.2.0.3.92	2020	2020	literal text in copy.json notes.2
-literal.notes.3.0.1.50	2021	2021	literal text in copy.json notes.3
-literal.notes.3.0.1.59	2024	2024	literal text in copy.json notes.3
 more.journalism_org.9.m1	$2.3 million	2332373.00	sum amount_usd for grouped brands in journalism_org
 more.journalism_org.9.n	9	9	count grouped brands in journalism_org
 more.media_content.16.m1	$6.4 million	6431410.00	sum amount_usd for grouped brands in media_content

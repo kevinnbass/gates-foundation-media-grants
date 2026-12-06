@@ -1,21 +1,21 @@
 {
-  "mast_left": "Gates Foundation grants · {first_year}–{last_year}",
-  "mast_right": "From the foundation's tax returns",
-  "kicker": "Grants paid to media organisations",
-  "headline": "The Gates Foundation paid {total:m0} to {n_orgs} media organisations in {n_years} years",
-  "sub": "Every grant the Bill & Melinda Gates Foundation reported as paid on its tax returns, {first_year} to {last_year}, to a news outlet, a journalism organisation or another media producer: {n_grants} grants to {fact:names_n} payees, grouped here into {n_orgs} organisations based in {n_countries} countries.",
-  "years_caption": "Paid to media organisations each year",
-  "class_labels": {
-    "news_outlet": "News outlets",
-    "journalism_org": "Journalism organisations",
-    "media_content": "Other media producers"
-  },
-  "notes": [
-    "Counted: grants paid directly to the organisation, whatever the grant was for. Not counted: money that reached an outlet through another recipient, sponsorships and contracts, and grants to universities, think tanks, charities, communications or campaign agencies, education providers and makers of instructional video, makers of school software and games, book and reference publishers, and festivals, sponsors and funders of other people's films. Left out by that rule, among others: Khan Academy, Common Sense Media and Comic Relief. {fact:largest_org}, the largest recipient, and the BBC are separate payees on the returns and are shown apart.",
-    "These grants are {fact:media_share_pct}% of the {fact:all_grants_bn} in grants recorded on those returns. The foundation's own list of grants shows {fact:committed_2017_2024_usd_m} committed to media organisations in the same years. Where the returns give a program area (2020 to 2024), {fact:pa_share_pct}% of these dollars were filed under “Public Awareness and Analysis”.",
-    "One payee ({fact:unidentified_usd}) could not be identified and is not counted. For 2021 and 2024 the full list of grants was checked against the return's own total; the other six years were not."
-  ],
-  "foot": "**A grant record shows money and its stated purpose, not what an outlet published.** Source: Bill & Melinda Gates Foundation, Form 990-PF, Supplementary Information (grants and contributions paid during the year), tax years {first_year}–{last_year}, as e-filed with the IRS; names the readers could not identify were looked up in the foundation's own list of grants. Each of the {fact:recipients_n} payees was sorted by two model readers working apart (they agreed on {fact:agree_n}); differences were settled by hand, a third reader re-read the list in both directions, and the findings of the same checks on the foundation's own list of grants were applied here too. Draft, built {built}; not checked by a person.",
-  "built_utc": "2026-12-06T16:41:59Z",
-  "more_label": "{n} more, {usd:m1}"
+ "mast_left": "Gates Foundation grants · {first_year}–{last_year}",
+ "mast_right": "From the foundation's tax returns",
+ "kicker": "Grants paid to media organisations",
+ "headline": "The Gates Foundation paid {total:m0} to {n_orgs} media organisations in {n_years} years",
+ "sub": "Every grant the Bill & Melinda Gates Foundation reported as paid on its tax returns, {first_year} to {last_year}, to a news outlet, a journalism organisation or another media producer: {n_grants} grants to {fact:names_n} payees, grouped here into {n_orgs} organisations based in {n_countries} countries.",
+ "years_caption": "Paid to media organisations each year",
+ "class_labels": {
+  "news_outlet": "News outlets",
+  "journalism_org": "Journalism organisations",
+  "media_content": "Other media producers"
+ },
+ "notes": [
+  "Counted: grants paid directly to the organisation, whatever the grant was for. Not counted: money that reached an outlet through another recipient, sponsorships and contracts, and grants to universities, think tanks, charities, communications or campaign agencies, education providers and makers of instructional video, makers of school software and games, book and reference publishers, and festivals, sponsors and funders of other people's films. Left out by that rule, among others: Khan Academy, Common Sense Media and Comic Relief. {fact:largest_org}, the largest recipient, and the BBC are separate payees on the returns and are shown apart.",
+  "These grants are {fact:media_share_pct}% of the {fact:all_grants_bn} in grants recorded on those returns. The foundation's own list of grants shows {fact:committed_2017_2024_usd_m} committed to media organisations in the same years. On the returns, {fact:pa_share_pct}% of these dollars are grants whose program area includes “Public Awareness and Analysis”.",
+  "One payee ({fact:unidentified_usd}) could not be identified and is not counted. Every year's list of grants was read from the return itself and adds up to the return's own total."
+ ],
+ "foot": "**A grant record shows money and its stated purpose, not what an outlet published.** Source: Bill & Melinda Gates Foundation, Form 990-PF, Supplementary Information (grants and contributions paid during the year), tax years {first_year}–{last_year}, as e-filed with the IRS; names the readers could not identify were looked up in the foundation's own list of grants. Each of the {fact:recipients_n} payees was sorted by two model readers working apart (they agreed on {fact:agree_n}); differences were settled by hand, a third reader re-read the list in both directions, and the findings of the same checks on the foundation's own list of grants were applied here too. Draft, built {built}; not checked by a person.",
+ "built_utc": "2026-12-06T17:43:00Z",
+ "more_label": "{n} more, {usd:m1}"
 }

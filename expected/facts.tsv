@@ -1,10 +1,18 @@
 id	value	source
+lookup_n	183	recipient names sent to the lookup (at least one reader could not identify them)
+lookup_identified_n	182	of those, identified against the foundation's own grant list or the organisation's site
+unidentified_n	1	lookup rows not identified and finally not media
+unidentified_usd_m	$0.1 million	their grants, 2017-2024
 unidentified_usd	$100,000	the same, exact dollars
-pa_share_pct	63	media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (2020-2024)
+pa_share_pct	52	media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (2017-2024; every grant has text on the returns)
+pa_base_usd_m	$238 million	media-grant dollars with program-area text on file
 all_grants_bn	$42.9 billion	sum of every grant in the master table, 2017-2024
+all_grants_n	31,917	rows of the master table
 recipients_n	5,934	distinct recipient names as filed
 agree_n	5,922	names both readers put in the same class (data/payee_classification.tsv)
 media_share_pct	0.55	media-class dollars over all grant dollars
+unknown_n	181	recipients finally not media that at least one reader could not identify
+unknown_usd_m	$187 million	their grants, 2017-2024
 names_n	136	recipient names as filed behind the media organisations
 committed_2017_2024_usd_m	$240 million	media-class dollars committed in 2017 to 2024 on the foundation's own list (data/committed_list_media_grants_2017_2024.tsv)
 paid_usd_m	$238 million	media-class dollars paid, this table

@@ -4,41 +4,19 @@
 
 The source is the grants and contributions paid during the year section of
 the Bill & Melinda Gates Foundation's public Form 990-PF filings, EIN
-56-2618866, for tax years 2017 to 2024. The table follows the order of the
-grant rows in each return. It keeps repeated grants, including multiple
-grants to the same payee for the same amount. The IRS index lists two
-electronic returns for 2017. The table uses the later one, object ID
-201941489349100174. Each return is listed in [data/returns.tsv](data/returns.tsv).
+56-2618866, for tax years 2015 to 2024. Every row of every year
+is read from its return's public XML. The table follows the filed grant order
+and keeps repeated grants. Each year's grants add to the return's own total
+line. The IRS index lists two electronic returns for 2017. The
+tables use the later one, object ID 201941489349100174. All returns are listed
+in [data/returns.tsv](data/returns.tsv).
 
-The grant rows for 2017 to 2020 and 2022 to 2024 came from a bulk extraction
-of the IRS public filings. The grant rows for 2021 came directly from the
-public XML. The earlier working table for 2021 retained one grant per
-combination of payee and amount. Reading the return restored the repeated
-entries. On 6 December 2026 the author compared every year with its return's public
-XML. The names, amounts and order of all 31,917 grants are the returns', and
-each year's count and sum equal the return's own total line.
+The columns `source` and `purpose_source` identify the return as the source
+of the row and its program area. Every grant in both tables has a filed
+program area. The figures use a country label for each organisation. A label
+can describe a group whose affiliated payees filed different addresses.
 
-The extraction lacked program areas. The 2021 and 2024 text came directly
-from the XML. The 2020, 2022 and 2023 text was attached from a second
-extraction using return ID, exact payee and amount. When that key repeated,
-one row received the text and the rest stayed blank. This match cannot
-establish which repeated row had that text. The comparison of 6 December
-2026 showed more: in 4,807 rows of 2020, 2022 and 2023 the attached text
-differs from the return's own text. The figure's sentence on program areas
-rests on the attached text and is wrong, as the README states. The returns
-give a program area for every grant of all eight years. The 2017 to 2019 program areas
-are blank. The older extraction had no foreign postal codes. The figure
-uses filed payee names and assigned organisation countries. A country's
-label can describe a group whose affiliated payees filed different addresses.
-
-## Labels in the tables
-
-In [data/grants_paid_2017_2024.tsv](data/grants_paid_2017_2024.tsv) the column
-`source` says `raw` for a row from the bulk extraction and `return XML` for a
-row read from the return itself. The column `purpose_source` says `return XML`
-for text read from the return, `lake` for text attached from the second
-extraction, and `blank:` with the reason where no text was attached. `lake` is
-the working name of the database copy that held the second extraction.
+## Eight-year paid figure
 
 In the tables under [method/](method/) and in the reasons of the published
 roster, "audit" and "audit finding" mean the third model reading described
@@ -103,8 +81,7 @@ finding E0320. A blank address means no page supplied the evidence relied on.
 
 ## Comparison with the foundation's list
 
-The foundation's own downloadable grant list was marked “Updated 1 December,
-2026”. The figure uses the media grants with commitment dates in the same years
+The foundation's own downloadable grant list was marked “Updated 1 December, 2026”. The figure uses the media grants with commitment dates in the same years
 as the tax returns. A commitment date and a payment year measure different
 events. The shared period has 95 organisations in both sources and
 their assigned names and classes agree. 12 appear only in the
@@ -126,6 +103,77 @@ The figure counts payments by recipient, regardless of the grant's purpose.
 Indirect payments, sponsorships and contracts are outside its scope.
 A grant record shows money and its stated purpose, not what an outlet published.
 
+## Ten-year paid figure
+
+### Source and readers
+
+The 10 returns give 40,809 rows, including
+2,783 filed names in 2015 and 2016 that do not
+appear in the later returns. The 2017 to 2024 slice
+contains the corrected eight-year figure's grants in the same order.
+
+Two model readers working apart classified the additional names. They
+assigned the same class to 2,774 and agreed on inclusion for
+2,777. Across all 8,717 names, the two readers
+assigned the same class to 8,696. The [reader brief](method/reader_brief_2015_2016_names.txt)
+says the older returns cut names at 35 characters. Many names
+are shortened. The longest filed name in those returns has
+75 characters.
+
+### Rulings and lookup
+
+The author ruled on class disagreements and reviewed every proposed media
+payee. An organisation already ruled on the foundation's own grant list
+keeps that ruling and its label. The [ten-year classifications](data/paid_2015_2024/payee_classification.tsv)
+record 380 rulings. The grant rows join to the classifications
+on the exact filed name. Filed variants and dedicated funds can share a
+label. Borderline cases are left out.
+
+The [combined lookup](data/paid_2015_2024/lookup_payees.tsv) covers
+280 filed names and records 202 identified
+through the foundation's list, public registers or organisations' own pages.
+Of the unidentified names left out, 77 account for
+$307,808. For 76 of those names,
+every grant was an employee matching gift.
+
+### Third reading
+
+The third model reader re-read 57 new names counted as
+media at the time. It also read 790 distinct new names
+that were left out. The four groups overlapped. They covered the
+300 largest by dollars, a seeded random sample of
+400 of the rest, 105 with a media word or
+broadcast call sign, and 22 ruled out after at least one
+reader called them media. The reader proposed 0 additions
+from the random sample. The [reading counts](method/third_reading_2015_2016_counts.tsv)
+give the group sizes and the sample result.
+
+The [findings table](method/audit_findings_2015_2016_names.tsv) gives a
+decision for each of the 15 findings. It records
+4 applied, 1 taken out,
+6 kept with a reason and 4 marked
+as no change.
+
+### Employee matching gifts
+
+The 2015 and 2016 returns name the charity chosen by
+each employee in 3,033 separate rows. The later returns put
+these gifts in payments to giving platforms. To apply the same rule across
+the period, the builder leaves out the 56 itemised
+matching gifts to media-class payees. These total $197,880 for
+34 organisations. 24
+of those organisations have no other grant and do not appear on the figure.
+The rule changes which rows count. It keeps the payee's class.
+
+### Limits
+
+No person checked the figure. The table after the third reader's findings
+and after the matching gift step was not re-read. Whether an earlier return
+than 2015 exists in a file a script can read is undetermined.
+The returns record program areas. They give no account of what an outlet
+published. The figure excludes indirect payments, sponsorships and
+contracts.
+
 ## Grants committed
 
 ### Source
@@ -134,8 +182,8 @@ The foundation's [downloadable grant list](https://www.gatesfoundation.org/about
 “Updated 1 December, 2026”. The saved file contains 42,796 grants dated
 1994 to 2026, with 13,731 distinct grantee entries
 including the blank name. The published table keeps the list's order and
-each listed name, place and amount. The purpose text is omitted, and website
-cells that contain an email address are blank. The source note records the
+each listed name, place and amount. The purpose text is omitted; every
+other column is published as listed. The source note records the
 saved file's name, size and SHA-256. The foundation replaces this file over time.
 
 ### Readers and rulings
@@ -173,14 +221,14 @@ evidence. A blank address means no page supplied the evidence relied on.
 The [changes table](method/changes_from_previous_version_committed.tsv)
 shows the changes in grant counts and amounts by organisation.
 
-### Comparison with the paid figure
+### Comparison with the eight-year paid figure
 
 For 2017 to 2024, the foundation's list shows
 $240 million committed to media organisations. The tax returns show
 $238 million paid. There are 95 organisations in both tables
 for that period, 12 only in the paid table and 3
 only in the grant list. Across all years of the grant list, 103
-organisations appear on both figures. Each shared organisation has the same
+organisations appear on both the committed and eight-year paid figures. Each shared organisation has the same
 name and class in both.
 
 ### Limits

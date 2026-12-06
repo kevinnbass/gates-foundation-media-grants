@@ -1,7 +1,6 @@
 """Read the grant entries of the listed public IRS returns."""
 
 import argparse
-from collections import Counter
 from html import unescape
 from pathlib import Path
 import re
@@ -49,31 +48,20 @@ def parse(path):
 
 def project(year, object_id, rows):
     """Apply the column and source conventions of the published input table."""
-    repeated = Counter()
     for i, row in enumerate(rows, 1):
-        key = row['recipient_name'], row['grant_amount']
-        repeated[key] += 1
         purpose = row['grant_purpose']
-        if year in ('2021', '2024'):
-            purpose_source = 'return XML'
-        elif year in ('2020', '2022', '2023') and repeated[key] == 1:
-            purpose_source = 'lake'
-        elif year in ('2020', '2022', '2023'):
-            purpose, purpose_source = '', 'blank: repeat of recipient and amount, lake holds one'
-        else:
-            purpose, purpose_source = '', 'blank: not in the extraction'
         yield {
-            'source': 'return XML' if year == '2021' else 'raw',
+            'source': 'return XML',
             'object_id': object_id,
             'tax_year': year,
             'row': str(i),
             'recipient_name': row['recipient_name'],
             'recipient_city': row['recipient_city'],
             'recipient_state': row['recipient_state'],
-            'recipient_zip': row['recipient_zip'] if year == '2021' or not row['country'] else '',
+            'recipient_zip': row['recipient_zip'],
             'grant_amount': row['grant_amount'],
             'grant_purpose': purpose,
-            'purpose_source': purpose_source,
+            'purpose_source': 'return XML' if purpose else 'blank in the return',
         }
 
 
@@ -109,7 +97,7 @@ def main():
         out = output_root / Path(mkdtemp(prefix='returns-', dir=output_root)).name
         print(f'Output: {out}')
         returns = {row['tax_year']: row for row in read_tsv(Path('data/returns.tsv'))}
-        reference = read_tsv(Path('data/grants_paid_2017_2024.tsv'))
+        reference = read_tsv(Path('data/paid_2015_2024/grants_paid_2015_2024.tsv'))
         if args.fetch:
             inputs = []
             for year, meta in returns.items():

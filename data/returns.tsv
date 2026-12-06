@@ -1,4 +1,6 @@
 tax_year	object_id	url	grants	total_usd	checked_against_return_total
+2015	201623169349100822	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201623169349100822_public.xml	4681	3860217004	yes
+2016	201743179349101119	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201743179349101119_public.xml	4211	4280463865	yes
 2017	201941489349100174	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201941489349100174_public.xml	3125	4415204265	yes
 2018	201933119349101423	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201933119349101423_public.xml	3460	4607760270	yes
 2019	202033179349101943	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202033179349101943_public.xml	3712	4707427531	yes

@@ -1,0 +1,34 @@
+Reader brief for the new names on the 2015 and 2016 returns
+
+Classify each exact filed name in the additional years that does not occur in
+the 2017 to 2024 returns. Read each name and use the filed location and program
+area to identify the recipient. Keep the name as filed and record the class,
+your confidence and your reason. For a media organisation, also record the
+display name, grouping label and country. Where the identity remains unclear,
+record it as unknown and use the not_media class with unsure confidence.
+
+NAMES IN THESE TWO RETURNS ARE ABBREVIATED. The 2015 and 2016 returns shorten recipient names and cut them at 35 characters ("FDN FOR NATL INSTS OF HEALTH
+INC", "TRSTEES OF COLUMBIA U IN CITY OF NY", "IMPERIAL COLLGE OF SCI TECH AND MED"). Work out the organisation from the abbreviation, the city and the
+program area; most are organisations whose full name the later returns give. Where you cannot tell, say so ("unknown organisation"), do not guess.
+
+------------------------------------------------------------------------
+THE CLASSES (exactly one per distinct recipient name as filed)
+  news_outlet     An organisation whose main activity is publishing or broadcasting news or current-affairs journalism to the public under its own
+                  name: newspapers, magazines, news sites, wire services, radio and television broadcasters with newsrooms, nonprofit newsrooms,
+                  and a foundation or fund that exists to finance one named outlet. The legal entity often differs from the masthead (a publisher,
+                  a holding company, "Limited", "GmbH", "SL", "Inc"): judge what it is, not what the name says.
+  journalism_org  An organisation whose main activity is supporting journalism without itself being a general news outlet: training and
+                  fellowships for reporters, press and publisher associations, centres that fund or coordinate reporting published by others,
+                  fact-checking bodies, journalism institutes, media-development organisations that work with newsrooms.
+  media_content   An organisation whose main activity is producing broadcast, film, entertainment, educational or campaign media for the public
+                  that is not news journalism: behaviour-change drama producers, children's television, documentary and film producers, the charity
+                  arms of broadcasters that make development programming, ratings and review sites for media.
+  not_media       Everything else, including universities, research institutes, health bodies, advocacy and communications or public-relations
+                  firms, publishers of scientific journals and scholarly presses, think tanks, conference organisers, and government bodies, EVEN
+                  WHEN a grant's purpose mentions communications, awareness, storytelling or a publication. A university is not_media even when
+                  one of its grants funds a journalism programme (that grant goes in purpose_hits.tsv, below).
+------------------------------------------------------------------------
+
+For a borderline case, choose the closer class, mark it unsure and give the
+reason. Record any grants to other payees that name journalism, coverage,
+broadcast, media programming, film or media partnerships in purpose_hits.tsv.

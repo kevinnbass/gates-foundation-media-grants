@@ -2,9 +2,12 @@ Draft. A third model reader re-read the list in both directions; not checked by 
 
 # Gates Foundation grants to media organisations
 
-Two figures from two sources: what the foundation's own list shows as committed, and what its tax returns show as paid.
+The author posted the committed figure shown first below.
 A commitment is a promise that can be paid over several years.
 A payment is what a tax return reports for one year.
+
+This repository holds three figures from two sources: one of what the foundation's own list shows as committed, and two of what its tax returns
+show as paid (2015 to 2024, and the earlier figure for 2017 to 2024).
 
 ## Grants committed to media organisations, 1997 to 2026
 
@@ -46,6 +49,51 @@ worth $1,347,648 that name no grantee. The chart uses one country per
 organisation. The source table retains the place listed for each grant.
 The foundation replaces its list over time. No person checked the figure.
 
+## Grants paid to media organisations, 2015 to 2024
+
+[Open the ten-year figure](figure/gates-media-2015-2024-paid.png)
+
+<!-- ten-year figure summary -->
+The Bill & Melinda Gates Foundation reported paying $304,834,836 to 120 media organisations in 540 grants in tax years 2015 to 2024.
+
+- News outlets received $155,120,064 in 300 grants to 68 organisations.
+- Journalism organisations received $52,968,537 in 108 grants to 20 organisations.
+- Other media producers received $96,746,235 in 132 grants to 32 organisations.
+
+These grants were 0.60% of the $51.0 billion recorded on the returns. The largest recipient was BBC Media Action, at $27,571,251.
+The foundation's own list reports $305 million committed to media organisations over the same years.
+<!-- end ten-year figure summary -->
+
+![Grants paid to media organisations, 2015 to 2024](figure/gates-media-2015-2024-paid.png)
+
+### What counts
+
+The figure counts direct payments reported on the foundation's returns to
+news outlets, journalism organisations and other producers of media for the
+public. It uses the same recipient rule as the eight-year figure below.
+Except for employee matching gifts, all grants to a qualifying recipient
+count. Several filed payee names can belong to one organisation.
+
+### Employee matching gifts are not counted
+
+The 2015 and 2016 returns list 3,033 employee matching gifts
+separately. From 2017, the returns report them as lump sums paid to giving
+platforms in 3 or 4 rows a year. The figure leaves out
+56 itemised gifts worth $197,880 to 34 media
+organisations. For 24 of these organisations, matching gifts were
+their only payments on the returns. Counting the itemised gifts would put
+organisations on the figure by a rule that the other eight years' returns
+cannot support. The [excluded rows](data/paid_2015_2024/employee_matching_gifts_not_counted.tsv)
+are published separately.
+
+### Limits
+
+The figure covers one foundation and the tax years shown. It excludes money
+an outlet received through another payee, sponsorships and contracts. The
+returns give a program area. They do not describe the funded work in detail.
+The table after the third reader's findings and the matching gift step was
+not re-read. No person checked the figure.
+
 ## Grants paid to media organisations, 2017 to 2024
 
 [Open the figure](figure/gates-media-2017-2024-paid.png)
@@ -63,16 +111,13 @@ The foundation's own list reports $240 million committed to media organisations 
 
 ![The figure: grants paid to media organisations, 2017 to 2024](figure/gates-media-2017-2024-paid.png)
 
-### Known error in this version of the figure
+This was the first paid figure published here. The ten-year figure above contains its table, grant for grant.
 
-The second note on the figure says that where the returns give a program
-area (2020 to 2024), 63% of these dollars were filed under Public Awareness
-and Analysis. That sentence is wrong in two ways. The program-area text of
-this table for 2020, 2022 and 2023 came from a second extraction, and it
-differs from the returns' own text in 4,807 rows. With the returns' own text
-the share for 2020 to 2024 is 62%. The returns give a program area in all
-eight years, and over 2017 to 2024 the share is 52%. No name, amount, count
-or total on the figure changes. A corrected figure will replace this one.
+### Corrected on 6 December 2026
+
+The first published figure said that for 2020 to 2024, 63% of media dollars with a program area were filed under Public Awareness and Analysis.
+Program areas for 2020, 2022 and 2023 came from a second extraction and differed from the returns in 4,807 rows.
+The returns give a program area in all eight years, and the corrected share for 2017 to 2024 is 52% (the earlier image is in the repository's history, commits `5dc8d73` to `45bff74`).
 
 ### What counts
 
@@ -96,11 +141,9 @@ grant table.
 
 The figure covers only the Bill & Melinda Gates Foundation and the tax years
 shown. It excludes indirect payments, sponsorships and contracts. One
-unidentified payee was left out. Only the stated program area is available
-for some years. On 6 December 2026 every year of the grant table was
-compared with its return. The names, amounts and order of all 31,917 grants
-are the returns', and each year's sum equals the return's own total line.
-The program-area text is the exception described above. Earlier filings are outside this table.
+unidentified payee was left out. The returns give a program area for each
+grant. All 31,917 rows come from the returns themselves. Each year's
+grants add to the return's own total line. Earlier filings are outside this table.
 The model readers' findings describe earlier tables. The changes that followed
 were not re-read by another reader.
 
@@ -116,35 +159,46 @@ python3 -I reproduce.py --figure all
 
 Use Python 3.10 or newer. The last command writes a new folder under `out/`.
 It rebuilds the media grants, organisations, exclusions, facts, HTML and
-figure ledgers for both figures. Run `python3 -I reproduce.py` for the paid
-figure or `python3 -I reproduce.py --figure committed` for the committed
-figure. See [AGENTS.md](AGENTS.md) for the optional steps.
+figure ledgers for all three figures.
+Use `--figure committed` for commitments and `--figure paid-2015-2024` for the ten-year figure.
+With no flag or with `--figure paid`, the command rebuilds the eight-year figure. See [AGENTS.md](AGENTS.md) for the optional steps.
 
 ## Data provenance
 
 | File | Source |
 | --- | --- |
-| [grants_paid_2017_2024.tsv](data/grants_paid_2017_2024.tsv) | The foundation's public IRS Form 990-PF returns. It combines an extraction of the grants paid sections with the 2021 return as read from XML. The 2024 program areas also come from XML. See [METHOD.md](METHOD.md) for the coverage of the other fields. |
+| [grants_paid_2017_2024.tsv](data/grants_paid_2017_2024.tsv) | Every grant row read from the foundation's public IRS Form 990-PF XML files. |
 | [payee_classification.tsv](data/payee_classification.tsv) | Both model readers' classes for each distinct filed name, the author's final class and reasons for rulings, and the organisation labels used in the figure. |
 | [lookup_payees.tsv](data/lookup_payees.tsv) | Filed names sent to lookup and whether the foundation's grant list or an organisation's page established the identity. |
 | [committed_list_media_grants_2017_2024.tsv](data/committed_list_media_grants_2017_2024.tsv) | Media grants dated within the window from the foundation's list of grants committed, marked “Updated 1 December, 2026”. Reproduces the comparison sentence on the figure. |
 | [returns.tsv](data/returns.tsv) | IRS object IDs and public XML addresses, with totals computed from the grants table and a record of which filed total lines were checked. |
 | [copy.json](data/copy.json) | Figure text templates and the original figure build time. |
-| [grants_committed.tsv](data/committed/grants_committed.tsv) | All grants in the saved foundation list, with the purpose column omitted and website cells that contain an email address left blank. |
+| [grants_committed.tsv](data/committed/grants_committed.tsv) | All grants in the saved foundation list, with the purpose column omitted. Every other column is published as listed. |
 | [grantee_classification.tsv](data/committed/grantee_classification.tsv) | The two model readers' classes, final class, organisation labels and countries, and the author's reasons for rulings. |
 | [SOURCE.tsv](data/committed/SOURCE.tsv) | The saved foundation CSV's name and address, its size, SHA-256 and update line. |
 | [Committed copy.json](data/committed/copy.json) | Figure text templates and the original figure build time. |
+| [grants_paid_2015_2024.tsv](data/paid_2015_2024/grants_paid_2015_2024.tsv) | Grant rows in order from each public IRS return. |
+| [Ten-year payee classifications](data/paid_2015_2024/payee_classification.tsv) | Both readers' classes for each filed name, final class, organisation labels, country and reasons for rulings. |
+| [Ten-year payee lookups](data/paid_2015_2024/lookup_payees.tsv) | Filed names looked up for both paid tables and whether the lookup identified them. |
+| [Employee matching gifts](data/paid_2015_2024/employee_matching_gifts_not_counted.tsv) | Itemised grants to media-class payees left out of the ten-year figure under the matching-gift rule. |
+| [Ten-year copy.json](data/paid_2015_2024/copy.json) | Ten-year figure text templates and the original build time. |
+| [Eight-year unidentified names](data/reader_unidentified_payees.tsv) and [ten-year unidentified names](data/paid_2015_2024/reader_unidentified_payees.tsv) | Filed names that at least one initial reader marked as an unknown organisation. |
 
 [expected/](expected/) holds the reference tables, HTML, ledgers and checks
-for the paid figure. [expected/committed/](expected/committed/) holds the
-same files for the committed figure. In each number ledger the provenance
+for the eight-year figure. [expected/paid_2015_2024/](expected/paid_2015_2024/)
+holds the ten-year references, and [expected/committed/](expected/committed/)
+holds the committed references. In each number ledger the provenance
 labels refer to the published inputs. The values and visible text match
 the delivered figures.
 The HTML loads the original fonts from embedded copies.
 The foundation's purpose text is left out of the tables. Three reasons and
 findings quote a few words of a grant's purpose as their basis.
-[method/](method/) holds the reader brief, the findings and dispositions,
-the page checks and changes from the previous versions. The PNGs are the
+On 5 rows of the ten-year grant table (1 of them in the eight-year table) the tax return itself gives a sentence
+that also appears on the foundation's list, in place of a program area. The returns' text is published as filed.
+[method/](method/) holds the reader briefs, the findings and dispositions,
+the page checks and changes from the previous versions. The [correction's
+changes table](method/changes_in_corrected_paid_figure.tsv) lists no
+organisation with a changed amount. The PNGs are the
 delivered images. Their SHA-256 values are in [figure/SHA256SUMS](figure/SHA256SUMS).
 
 ## Licence
