@@ -1,0 +1,11 @@
+id	value	source
+unidentified_usd	$100,000	the same, exact dollars
+pa_share_pct	63	media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (2020-2024)
+all_grants_bn	$42.9 billion	sum of every grant in the master table, 2017-2024
+recipients_n	5,934	distinct recipient names as filed
+agree_n	5,922	names both readers put in the same class (data/payee_classification.tsv)
+media_share_pct	0.55	media-class dollars over all grant dollars
+names_n	136	recipient names as filed behind the media organisations
+committed_2017_2024_usd_m	$240 million	media-class dollars committed in 2017 to 2024 on the foundation's own list (data/committed_list_media_grants_2017_2024.tsv)
+paid_usd_m	$238 million	media-class dollars paid, this table
+largest_org	BBC Media Action	the organisation with the most media-class dollars in this table

@@ -1,0 +1,70 @@
+The readers' brief, adapted for this repository. See METHOD.md.
+
+Classify the payees of the Bill & Melinda Gates Foundation's paid grants.
+Work independently. Read every distinct filed name. Keep the other reader's
+work and the published classifications closed until your own table is complete.
+
+Use data/grants_paid_2017_2024.tsv. It covers the grants paid section on the
+foundation's Form 990-PF returns for tax years 2017 to 2024. Use the filed names,
+locations and available purpose text. Generate a roster with one line per
+exact filed name. Include the grant count, total dollars, locations and up to
+three distinct purpose examples of at most 160 characters each. Read the full
+roster in batches of a few hundred names. A keyword search can help on a second
+pass. A legal name may differ from the name of the publication. Words such as
+"press", "media", "journal", "times" and "post" do not establish what a payee does.
+
+The class definitions between the two rules are word for word the ones both
+readers had. In them, purpose_hits.tsv is the optional list of grants described
+at the end of this brief.
+
+------------------------------------------------------------------------
+THE CLASSES (exactly one per distinct recipient name as filed)
+  news_outlet     An organisation whose main activity is publishing or broadcasting news or current-affairs journalism to the public under its own
+                  name: newspapers, magazines, news sites, wire services, radio and television broadcasters with newsrooms, nonprofit newsrooms,
+                  and a foundation or fund that exists to finance one named outlet. The legal entity often differs from the masthead (a publisher,
+                  a holding company, "Limited", "GmbH", "SL", "Inc"): judge what it is, not what the name says.
+  journalism_org  An organisation whose main activity is supporting journalism without itself being a general news outlet: training and
+                  fellowships for reporters, press and publisher associations, centres that fund or coordinate reporting published by others,
+                  fact-checking bodies, journalism institutes, media-development organisations that work with newsrooms.
+  media_content   An organisation whose main activity is producing broadcast, film, entertainment, educational or campaign media for the public
+                  that is not news journalism: behaviour-change drama producers, children's television, documentary and film producers, the charity
+                  arms of broadcasters that make development programming, ratings and review sites for media.
+  not_media       Everything else, including universities, research institutes, health bodies, advocacy and communications or public-relations
+                  firms, publishers of scientific journals and scholarly presses, think tanks, conference organisers, and government bodies, EVEN
+                  WHEN a grant's purpose mentions communications, awareness, storytelling or a publication. A university is not_media even when
+                  one of its grants funds a journalism programme (that grant goes in purpose_hits.tsv, below).
+A recipient that is truly on a border gets the class you judge closer, sure=unsure, and its reason in what_it_is.
+------------------------------------------------------------------------
+
+The published rulings applied narrower exclusions to some media_content
+cases, as described in METHOD.md.
+
+Write a tab separated file with these fields. The counts and amounts must
+match the input. Use the full filed name with its original case and spelling.
+
+  recipient_as_filed, n_grants, total_usd, class, display_name, brand,
+  country, what_it_is, basis, sure
+
+For a media class, write the name people know as display_name. Give the same
+brand to alternate filed names of one organisation or its dedicated fund.
+Give the country where the organisation is based. Write in at most 15 words
+what the payee does. Use name, purpose or knowledge as the basis, and yes,
+likely or unsure for sure. For not_media, a short explanation helps where the
+name or purpose might suggest media. Use the grant table as the evidence
+for amounts and filed text. Keep names and amounts in the public record as
+filed.
+
+Check that every name appears exactly once, four classes are used, and the
+grant totals reconcile to the inputs. Check that each media row has its
+display name, brand, country and explanation. Test the checks on a copy with
+a changed amount. Record how you read the roster, which calls were closest
+and what you could not decide.
+
+Optionally, list in purpose_hits.tsv grants to a not_media payee whose filed purpose explicitly
+funds journalism, a newsroom, news coverage, broadcasting, a documentary,
+a film or a media partnership. Record the return object ID, tax year, exact
+payee name, amount, verbatim purpose and a short reason. Reconcile each row
+to the input. A generic communications, advocacy or awareness purpose by
+itself does not qualify. These notes do not move a payee into a media class.
+
+A grant record shows money and its stated purpose, not what an outlet published.

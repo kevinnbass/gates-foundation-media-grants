@@ -1,0 +1,200 @@
+element	text
+mast_left	Gates Foundation grants · 2017–2024
+mast_right	From the foundation's tax returns
+kicker	Grants paid to media organisations
+headline	The Gates Foundation paid $238 million to 107 media organisations in 8 years
+sub	Every grant the Bill & Melinda Gates Foundation reported as paid on its tax returns, 2017 to 2024, to a news outlet, a journalism organisation or another media producer: 434 grants to 136 payees, grouped here into 107 organisations based in 19 countries.
+years_caption	Paid to media organisations each year
+year.2017.amount	$24.4M
+year.2017.tick	2017
+year.2018.amount	$25.1M
+year.2018.tick	2018
+year.2019.amount	$28.6M
+year.2019.tick	2019
+year.2020.amount	$27.2M
+year.2020.tick	2020
+year.2021.amount	$31.7M
+year.2021.tick	2021
+year.2022.amount	$32.8M
+year.2022.tick	2022
+year.2023.amount	$36.4M
+year.2023.tick	2023
+year.2024.amount	$31.8M
+year.2024.tick	2024
+source.name	Bill & Melinda Gates Foundation
+source.amount	$238.0M
+class.news_outlet.name	News outlets
+class.news_outlet.amount	$124.6M
+class.news_outlet.count	64 organisations
+class.news_outlet.heading	News outlets
+brand.5.name	The Guardian
+brand.5.amount	$9.52M
+brand.5.metadata	UK · 11 grants · 2017–2024
+brand.6.name	NPR
+brand.6.amount	$8.95M
+brand.6.metadata	US · 6 grants · 2018–2023
+brand.10.name	Nation Media Group
+brand.10.amount	$7.29M
+brand.10.metadata	Kenya · 7 grants · 2017–2024
+brand.11.name	The Conversation Africa
+brand.11.amount	$6.02M
+brand.11.metadata	South Africa · 5 grants · 2018–2024
+brand.12.name	The Telegraph
+brand.12.amount	$5.88M
+brand.12.metadata	UK · 7 grants · 2017–2024
+brand.15.name	Der Spiegel
+brand.15.amount	$5.44M
+brand.15.metadata	Germany · 7 grants · 2018–2024
+brand.16.name	Le Monde
+brand.16.amount	$4.81M
+brand.16.metadata	France · 7 grants · 2017–2024
+brand.17.name	The Fuller Project
+brand.17.amount	$4.73M
+brand.17.metadata	US · 5 grants · 2020–2024
+brand.18.name	CNN
+brand.18.amount	$4.60M
+brand.18.metadata	US · 4 grants · 2020–2024
+brand.20.name	The Punch
+brand.20.amount	$4.20M
+brand.20.metadata	Nigeria · 5 grants · 2019–2024
+brand.21.name	EdSource
+brand.21.amount	$4.19M
+brand.21.metadata	US · 8 grants · 2017–2024
+brand.22.name	Bhekisisa
+brand.22.amount	$3.99M
+brand.22.metadata	South Africa · 6 grants · 2018–2024
+brand.23.name	Education Week
+brand.23.amount	$3.93M
+brand.23.metadata	US · 11 grants · 2017–2024
+brand.25.name	The 74
+brand.25.amount	$3.59M
+brand.25.metadata	US · 7 grants · 2018–2024
+brand.27.name	Project Syndicate
+brand.27.amount	$3.52M
+brand.27.metadata	Czechia · 5 grants · 2018–2024
+brand.28.name	The Texas Tribune
+brand.28.amount	$2.82M
+brand.28.metadata	US · 9 grants · 2017–2024
+brand.31.name	El País
+brand.31.amount	$2.70M
+brand.31.metadata	Spain · 7 grants · 2018–2024
+brand.32.name	Foreign Policy (The Slate Group)
+brand.32.amount	$2.60M
+brand.32.metadata	US · 4 grants · 2021–2024
+brand.33.name	BBC
+brand.33.amount	$2.32M
+brand.33.metadata	UK · 5 grants · 2017–2023
+brand.34.name	Civic News Company (Chalkbeat)
+brand.34.amount	$2.31M
+brand.34.metadata	US · 7 grants · 2017–2024
+brand.35.name	EdSurge
+brand.35.amount	$2.13M
+brand.35.metadata	US · 2 grants · 2017–2018
+brand.36.name	The Bureau of Investigative Journalism
+brand.36.amount	$2.11M
+brand.36.metadata	UK · 5 grants · 2019–2024
+brand.37.name	Washington Monthly
+brand.37.amount	$1.92M
+brand.37.metadata	US · 8 grants · 2017–2024
+brand.41.name	The Economist Group
+brand.41.amount	$1.50M
+brand.41.metadata	UK · 2 grants · 2022–2023
+brand.42.name	The New Humanitarian (ex-IRIN)
+brand.42.amount	$1.45M
+brand.42.metadata	Switzerland · 5 grants · 2017–2024
+brand.43.name	The Atlantic
+brand.43.amount	$1.40M
+brand.43.metadata	US · 6 grants · 2017–2021
+brand.44.name	The Asahi Shimbun
+brand.44.amount	$1.40M
+brand.44.metadata	Japan · 2 grants · 2022–2024
+brand.45.name	Financial Times
+brand.45.amount	$1.34M
+brand.45.metadata	UK · 4 grants · 2017–2022
+brand.46.name	Center for Rural Strategies (The Daily Yonder)
+brand.46.amount	$1.30M
+brand.46.metadata	US · 5 grants · 2019–2024
+brand.47.name	Associated Press
+brand.47.amount	$1.28M
+brand.47.metadata	US · 1 grant · 2024
+brand.48.name	YR Media (Youth Radio)
+brand.48.amount	$1.13M
+brand.48.metadata	US · 5 grants · 2020–2022
+brand.49.name	Shega
+brand.49.amount	$1.01M
+brand.49.metadata	Ethiopia · 2 grants · 2023–2024
+brand.51.name	Willow Health Media
+brand.51.amount	$1.00M
+brand.51.metadata	Kenya · 1 grant · 2024
+more.news_outlet.label	31 more, $12.2 million
+more.news_outlet.names	Inside Higher Ed · Center for Investigative Reporting · Sheger FM (Adey Tensae Media) · Univision · Public Radio International · Grist · The Independent · News Deeply · WETA (producer of PBS NewsHour) · Euractiv (Fondation EurActiv Politech) · Cascade PBS (Crosscut) · Gannett · Big Cabal Media · EducationNC · Open Campus · The 19th · Les Glorieuses · Die Zeit · The Outlier (Media Hack Collective) · BusinessDay · New York Public Radio · The Chronicle of Higher Education · Real Change · Caixin · Mississippi Center for Investigative Reporting · The Seattle Globalist · WhereBy.Us (The Evergrey) · The Spectator · Evening Standard · AOL (Oath) · KUOW
+class.journalism_org.name	Journalism organisations
+class.journalism_org.amount	$41.0M
+class.journalism_org.count	18 organisations
+class.journalism_org.heading	Journalism organisations
+brand.2.name	European Journalism Centre
+brand.2.amount	$12.0M
+brand.2.metadata	Netherlands · 11 grants · 2017–2024
+brand.13.name	Solutions Journalism Network
+brand.13.amount	$5.85M
+brand.13.metadata	US · 12 grants · 2017–2024
+brand.14.name	International Center for Journalists
+brand.14.amount	$5.57M
+brand.14.metadata	US · 10 grants · 2017–2024
+brand.24.name	Education Writers Association
+brand.24.amount	$3.79M
+brand.24.metadata	US · 8 grants · 2017–2024
+brand.26.name	CJID (ex-Premium Times Centre)
+brand.26.amount	$3.54M
+brand.26.metadata	Nigeria · 8 grants · 2017–2024
+brand.29.name	National Newspaper Publishers Association
+brand.29.amount	$2.75M
+brand.29.metadata	US · 7 grants · 2017–2022
+brand.30.name	Africa Check
+brand.30.amount	$2.71M
+brand.30.metadata	South Africa · 6 grants · 2017–2024
+brand.40.name	Sparknews
+brand.40.amount	$1.54M
+brand.40.metadata	France · 3 grants · 2022–2024
+brand.50.name	Pulitzer Center
+brand.50.amount	$1.00M
+brand.50.metadata	US · 1 grant · 2023
+more.journalism_org.label	9 more, $2.3 million
+more.journalism_org.names	Institute for Nonprofit News · Media Impact Funders · Wole Soyinka Centre for Investigative Journalism · CENOZO · Association des journalistes en santé, population et développement · Quote This Woman+ · Global Forum for Media Development · The Aftermath Project · Washington Association of Black Journalists
+class.media_content.name	Other media producers
+class.media_content.amount	$72.4M
+class.media_content.count	25 organisations
+class.media_content.heading	Other media producers
+brand.1.name	BBC Media Action
+brand.1.amount	$15.0M
+brand.1.metadata	UK · 20 grants · 2017–2024
+brand.3.name	Shujaaz (Well Told Story)
+brand.3.amount	$10.1M
+brand.3.metadata	Kenya · 9 grants · 2017–2024
+brand.4.name	MTV Staying Alive Foundation
+brand.4.amount	$9.78M
+brand.4.metadata	US · 8 grants · 2018–2024
+brand.7.name	TED
+brand.7.amount	$7.95M
+brand.7.metadata	US · 6 grants · 2020–2023
+brand.8.name	The Moth
+brand.8.amount	$7.72M
+brand.8.metadata	US · 8 grants · 2017–2024
+brand.9.name	RAES
+brand.9.amount	$7.50M
+brand.9.metadata	Senegal · 6 grants · 2017–2024
+brand.19.name	Girl Effect
+brand.19.amount	$4.21M
+brand.19.metadata	UK · 7 grants · 2017–2024
+brand.38.name	Gram Vaani
+brand.38.amount	$1.85M
+brand.38.metadata	India · 8 grants · 2018–2024
+brand.39.name	Sixth Wave Productions
+brand.39.amount	$1.80M
+brand.39.metadata	UK · 1 grant · 2024
+more.media_content.label	16 more, $6.4 million
+more.media_content.names	Urban One (Radio One) · Guokr · SMART (Radio Mewat) · Togethxr · Upworthy (Cloud Tiger Media) · Roadtrip Nation · Endemol Shine · Sesame Workshop · Kurzgesagt – In a Nutshell · Soledad O'Brien Productions (Starfish Media Group) · Medical History Pictures · The Class (Senior Class Project) · Classical KING FM · Ruka Creatives (Boresha Live) · Epox Productions · The Root of the Science Podcast
+notes.1	Counted: grants paid directly to the organisation, whatever the grant was for. Not counted: money that reached an outlet through another recipient, sponsorships and contracts, and grants to universities, think tanks, charities, communications or campaign agencies, education providers and makers of instructional video, makers of school software and games, book and reference publishers, and festivals, sponsors and funders of other people's films. Left out by that rule, among others: Khan Academy, Common Sense Media and Comic Relief. BBC Media Action, the largest recipient, and the BBC are separate payees on the returns and are shown apart.
+notes.2	These grants are 0.55% of the $42.9 billion in grants recorded on those returns. The foundation's own list of grants shows $240 million committed to media organisations in the same years. Where the returns give a program area (2020 to 2024), 63% of these dollars were filed under “Public Awareness and Analysis”.
+notes.3	One payee ($100,000) could not be identified and is not counted. For 2021 and 2024 the full list of grants was checked against the return's own total; the other six years were not.
+foot	A grant record shows money and its stated purpose, not what an outlet published. Source: Bill & Melinda Gates Foundation, Form 990-PF, Supplementary Information (grants and contributions paid during the year), tax years 2017–2024, as e-filed with the IRS; names the readers could not identify were looked up in the foundation's own list of grants. Each of the 5,934 payees was sorted by two model readers working apart (they agreed on 5,922); differences were settled by hand, a third reader re-read the list in both directions, and the findings of the same checks on the foundation's own list of grants were applied here too. Draft, built 2026-12-06T16:41:59Z; not checked by a person.

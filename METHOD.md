@@ -1,0 +1,123 @@
+# Method
+
+## IRS source
+
+The source is the grants and contributions paid during the year section of
+the Bill & Melinda Gates Foundation's public Form 990-PF filings, EIN
+56-2618866, for tax years 2017 to 2024. The table follows the order of the
+grant rows in each return. It keeps repeated grants, including multiple
+grants to the same payee for the same amount. The IRS index lists two
+electronic returns for 2017. The table uses the later one, object ID
+201941489349100174. Each return is listed in [data/returns.tsv](data/returns.tsv).
+
+The grant rows for 2017 to 2020 and 2022 to 2024 came from a bulk extraction
+of the IRS public filings. The grant rows for 2021 came directly from the
+public XML. The earlier working table for 2021 retained one grant per
+combination of payee and amount. Reading the return restored the repeated
+entries. The 2021 and 2024 grant counts and sums matched their return
+total lines. Neither the project nor the repository builder checked
+the other six years against the original files.
+
+The extraction lacked program areas. The 2021 and 2024 text came directly
+from the XML. The 2020, 2022 and 2023 text was attached from a second
+extraction using return ID, exact payee and amount. When that key repeated,
+one row received the text and the rest stayed blank. This match cannot
+establish which repeated row had that text. The 2017 to 2019 program areas
+are blank. The older extraction had no foreign postal codes. The figure
+uses filed payee names and assigned organisation countries. A country's
+label can describe a group whose affiliated payees filed different addresses.
+
+## Labels in the tables
+
+In [data/grants_paid_2017_2024.tsv](data/grants_paid_2017_2024.tsv) the column
+`source` says `raw` for a row from the bulk extraction and `return XML` for a
+row read from the return itself. The column `purpose_source` says `return XML`
+for text read from the return, `lake` for text attached from the second
+extraction, and `blank:` with the reason where no text was attached. `lake` is
+the working name of the database copy that held the second extraction.
+
+In the tables under [method/](method/) and in the reasons of the published
+roster, "audit" and "audit finding" mean the third model reading described
+below and its findings. No person and no independent party audited the figure
+or the data.
+
+[method/reader_brief.txt](method/reader_brief.txt) is the readers' brief
+adapted for this repository. Its class definitions are word for word the ones
+both readers had. The rest was rewritten: file locations and working
+directions were removed.
+
+## Readers, rulings and lookup
+
+Two model readers worked apart in each batch and assigned each exact filed
+name to a news outlet, journalism organisation, other media producer or
+other payee. They assigned the same four-way class to 5,922 of the
+5,934 filed names, and agreed on inclusion for 5,925.
+Intersection and totals use exact filed names. The
+[reader brief](method/reader_brief.txt) gives the initial instructions.
+
+The author ruled on disagreements, on names either reader put in a media
+class and on names with at least $250,000 in grants when either reader
+was unsure or could not identify the payee. The author also acted on
+additional findings, including names identified during lookup. The published
+roster records the class from each reader and the final name, class and reason
+where ruled. Labels group spelling variants, affiliates and funds dedicated
+to one operation. The final rule excludes educational providers, reference
+publishers, film support groups and communications firms working for
+clients. It leaves out borderline cases. The author ruled on 6 December 2026
+to include TED as a media producer and Africa No Filter as a journalism
+organisation in the relevant tables.
+
+Lookup used the foundation's grant list and, where needed, organisations'
+own pages. Of 183 names looked up, 182 were identified.
+The remaining name accounts for $100,000 and was left out. The
+grant table is built by an exact join of the filed payee name to the roster.
+Every grant of a payee in one of the three media classes counts.
+
+## Third reading and page checks
+
+A third model reader re-read inclusions and looked for missed recipients
+among exclusions. It read selected exclusions in several groups, including
+a random sample, and checked the totals and wording of the earlier figure.
+A parallel reading of the foundation's list checked inclusions and sampled
+exclusions. Its findings also informed the paid classifications. The lists
+record 36 findings on the tax return table and
+66 on the grant list, each with its disposition and
+the action taken. The dispositions describe the earlier rounds in which
+they were written. The final classifications reflect later rulings as well.
+For example, International Documentary Association and Ikana Media were
+left out after application of the narrower rule.
+[Tax return findings](method/audit_findings_tax_returns.tsv),
+[grant list findings](method/audit_findings_grant_list.tsv) and
+[changes from the previous paid figure](method/changes_from_previous_version.tsv).
+
+Model readers checked organisations' own pages for 31 entries.
+Each entry names the finding, organisation, class proposed, confidence, the
+relied on page address where available, and the recorded decision. Two checks
+under C05 share a group decision. The TED entry points to the main grant list
+finding E0320. A blank address means no page supplied the evidence relied on.
+[Page checks](method/checks_of_own_pages.tsv).
+
+## Comparison with the foundation's list
+
+The foundation's own downloadable grant list was marked “Updated 1 December,
+2026”. The figure uses the media grants with commitment dates in the same years
+as the tax returns. A commitment date and a payment year measure different
+events. The shared period has 95 organisations in both sources and
+their assigned names and classes agree. 12 appear only in the
+paid table for that period, and 3 only in the commitment
+list for that period. The source comparison against the full list, which
+includes years outside this window, found 103 organisations on
+both and 4 on the returns only. The published comparison
+input retains the grant IDs,
+dates as years, listed grantee names, grouped names, classes and amounts.
+[Foundation grant list](https://www.gatesfoundation.org/about/committed-grants/download).
+
+## Limits
+
+This was draft work by model readers with rulings. No person checked the
+figure or data, and the changes after the third reading did not receive
+another such reading. Some classifications relied on the names or available
+descriptions, and some entities lacked information about their main activity.
+The figure counts payments by recipient, regardless of the grant's purpose.
+Indirect payments, sponsorships and contracts are outside its scope.
+A grant record shows money and its stated purpose, not what an outlet published.

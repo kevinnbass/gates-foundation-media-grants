@@ -1,0 +1,278 @@
+id	value	raw	how_computed
+brand.1.first_year	2017	2017	minimum year for brand BBC Media Action
+brand.1.last_year	2024	2024	maximum year for brand BBC Media Action
+brand.1.n_grants	20	20	count grant rows for brand BBC Media Action
+brand.1.total	$15.0M	15013491.00	sum amount_usd for brand BBC Media Action
+brand.10.first_year	2017	2017	minimum year for brand Nation Media Group
+brand.10.last_year	2024	2024	maximum year for brand Nation Media Group
+brand.10.n_grants	7	7	count grant rows for brand Nation Media Group
+brand.10.total	$7.29M	7286037.00	sum amount_usd for brand Nation Media Group
+brand.11.first_year	2018	2018	minimum year for brand The Conversation Africa
+brand.11.last_year	2024	2024	maximum year for brand The Conversation Africa
+brand.11.n_grants	5	5	count grant rows for brand The Conversation Africa
+brand.11.total	$6.02M	6016535.00	sum amount_usd for brand The Conversation Africa
+brand.12.first_year	2017	2017	minimum year for brand The Telegraph
+brand.12.last_year	2024	2024	maximum year for brand The Telegraph
+brand.12.n_grants	7	7	count grant rows for brand The Telegraph
+brand.12.total	$5.88M	5881248.00	sum amount_usd for brand The Telegraph
+brand.13.first_year	2017	2017	minimum year for brand Solutions Journalism Network
+brand.13.last_year	2024	2024	maximum year for brand Solutions Journalism Network
+brand.13.n_grants	12	12	count grant rows for brand Solutions Journalism Network
+brand.13.total	$5.85M	5848481.00	sum amount_usd for brand Solutions Journalism Network
+brand.14.first_year	2017	2017	minimum year for brand International Center for Journalists
+brand.14.last_year	2024	2024	maximum year for brand International Center for Journalists
+brand.14.n_grants	10	10	count grant rows for brand International Center for Journalists
+brand.14.total	$5.57M	5566032.00	sum amount_usd for brand International Center for Journalists
+brand.15.first_year	2018	2018	minimum year for brand Der Spiegel
+brand.15.last_year	2024	2024	maximum year for brand Der Spiegel
+brand.15.n_grants	7	7	count grant rows for brand Der Spiegel
+brand.15.total	$5.44M	5437294.00	sum amount_usd for brand Der Spiegel
+brand.16.first_year	2017	2017	minimum year for brand Le Monde
+brand.16.last_year	2024	2024	maximum year for brand Le Monde
+brand.16.n_grants	7	7	count grant rows for brand Le Monde
+brand.16.total	$4.81M	4807465.00	sum amount_usd for brand Le Monde
+brand.17.first_year	2020	2020	minimum year for brand The Fuller Project
+brand.17.last_year	2024	2024	maximum year for brand The Fuller Project
+brand.17.n_grants	5	5	count grant rows for brand The Fuller Project
+brand.17.total	$4.73M	4729448.00	sum amount_usd for brand The Fuller Project
+brand.18.first_year	2020	2020	minimum year for brand CNN
+brand.18.last_year	2024	2024	maximum year for brand CNN
+brand.18.n_grants	4	4	count grant rows for brand CNN
+brand.18.total	$4.60M	4600000.00	sum amount_usd for brand CNN
+brand.19.first_year	2017	2017	minimum year for brand Girl Effect
+brand.19.last_year	2024	2024	maximum year for brand Girl Effect
+brand.19.n_grants	7	7	count grant rows for brand Girl Effect
+brand.19.total	$4.21M	4205489.00	sum amount_usd for brand Girl Effect
+brand.2.first_year	2017	2017	minimum year for brand European Journalism Centre
+brand.2.last_year	2024	2024	maximum year for brand European Journalism Centre
+brand.2.n_grants	11	11	count grant rows for brand European Journalism Centre
+brand.2.total	$12.0M	11957564.00	sum amount_usd for brand European Journalism Centre
+brand.20.first_year	2019	2019	minimum year for brand The Punch
+brand.20.last_year	2024	2024	maximum year for brand The Punch
+brand.20.n_grants	5	5	count grant rows for brand The Punch
+brand.20.total	$4.20M	4195675.00	sum amount_usd for brand The Punch
+brand.21.first_year	2017	2017	minimum year for brand EdSource
+brand.21.last_year	2024	2024	maximum year for brand EdSource
+brand.21.n_grants	8	8	count grant rows for brand EdSource
+brand.21.total	$4.19M	4192013.00	sum amount_usd for brand EdSource
+brand.22.first_year	2018	2018	minimum year for brand Bhekisisa
+brand.22.last_year	2024	2024	maximum year for brand Bhekisisa
+brand.22.n_grants	6	6	count grant rows for brand Bhekisisa
+brand.22.total	$3.99M	3990182.00	sum amount_usd for brand Bhekisisa
+brand.23.first_year	2017	2017	minimum year for brand Education Week
+brand.23.last_year	2024	2024	maximum year for brand Education Week
+brand.23.n_grants	11	11	count grant rows for brand Education Week
+brand.23.total	$3.93M	3927795.00	sum amount_usd for brand Education Week
+brand.24.first_year	2017	2017	minimum year for brand Education Writers Association
+brand.24.last_year	2024	2024	maximum year for brand Education Writers Association
+brand.24.n_grants	8	8	count grant rows for brand Education Writers Association
+brand.24.total	$3.79M	3786000.00	sum amount_usd for brand Education Writers Association
+brand.25.first_year	2018	2018	minimum year for brand The 74
+brand.25.last_year	2024	2024	maximum year for brand The 74
+brand.25.n_grants	7	7	count grant rows for brand The 74
+brand.25.total	$3.59M	3587471.00	sum amount_usd for brand The 74
+brand.26.first_year	2017	2017	minimum year for brand CJID (ex-Premium Times Centre)
+brand.26.last_year	2024	2024	maximum year for brand CJID (ex-Premium Times Centre)
+brand.26.n_grants	8	8	count grant rows for brand CJID (ex-Premium Times Centre)
+brand.26.total	$3.54M	3543458.00	sum amount_usd for brand CJID (ex-Premium Times Centre)
+brand.27.first_year	2018	2018	minimum year for brand Project Syndicate
+brand.27.last_year	2024	2024	maximum year for brand Project Syndicate
+brand.27.n_grants	5	5	count grant rows for brand Project Syndicate
+brand.27.total	$3.52M	3519861.00	sum amount_usd for brand Project Syndicate
+brand.28.first_year	2017	2017	minimum year for brand The Texas Tribune
+brand.28.last_year	2024	2024	maximum year for brand The Texas Tribune
+brand.28.n_grants	9	9	count grant rows for brand The Texas Tribune
+brand.28.total	$2.82M	2819620.00	sum amount_usd for brand The Texas Tribune
+brand.29.first_year	2017	2017	minimum year for brand National Newspaper Publishers Association
+brand.29.last_year	2022	2022	maximum year for brand National Newspaper Publishers Association
+brand.29.n_grants	7	7	count grant rows for brand National Newspaper Publishers Association
+brand.29.total	$2.75M	2749176.00	sum amount_usd for brand National Newspaper Publishers Association
+brand.3.first_year	2017	2017	minimum year for brand Shujaaz (Well Told Story)
+brand.3.last_year	2024	2024	maximum year for brand Shujaaz (Well Told Story)
+brand.3.n_grants	9	9	count grant rows for brand Shujaaz (Well Told Story)
+brand.3.total	$10.1M	10124676.00	sum amount_usd for brand Shujaaz (Well Told Story)
+brand.30.first_year	2017	2017	minimum year for brand Africa Check
+brand.30.last_year	2024	2024	maximum year for brand Africa Check
+brand.30.n_grants	6	6	count grant rows for brand Africa Check
+brand.30.total	$2.71M	2712678.00	sum amount_usd for brand Africa Check
+brand.31.first_year	2018	2018	minimum year for brand El País
+brand.31.last_year	2024	2024	maximum year for brand El País
+brand.31.n_grants	7	7	count grant rows for brand El País
+brand.31.total	$2.70M	2700000.00	sum amount_usd for brand El País
+brand.32.first_year	2021	2021	minimum year for brand Foreign Policy (The Slate Group)
+brand.32.last_year	2024	2024	maximum year for brand Foreign Policy (The Slate Group)
+brand.32.n_grants	4	4	count grant rows for brand Foreign Policy (The Slate Group)
+brand.32.total	$2.60M	2597469.00	sum amount_usd for brand Foreign Policy (The Slate Group)
+brand.33.first_year	2017	2017	minimum year for brand BBC
+brand.33.last_year	2023	2023	maximum year for brand BBC
+brand.33.n_grants	5	5	count grant rows for brand BBC
+brand.33.total	$2.32M	2315380.00	sum amount_usd for brand BBC
+brand.34.first_year	2017	2017	minimum year for brand Civic News Company (Chalkbeat)
+brand.34.last_year	2024	2024	maximum year for brand Civic News Company (Chalkbeat)
+brand.34.n_grants	7	7	count grant rows for brand Civic News Company (Chalkbeat)
+brand.34.total	$2.31M	2312047.00	sum amount_usd for brand Civic News Company (Chalkbeat)
+brand.35.first_year	2017	2017	minimum year for brand EdSurge
+brand.35.last_year	2018	2018	maximum year for brand EdSurge
+brand.35.n_grants	2	2	count grant rows for brand EdSurge
+brand.35.total	$2.13M	2128886.00	sum amount_usd for brand EdSurge
+brand.36.first_year	2019	2019	minimum year for brand The Bureau of Investigative Journalism
+brand.36.last_year	2024	2024	maximum year for brand The Bureau of Investigative Journalism
+brand.36.n_grants	5	5	count grant rows for brand The Bureau of Investigative Journalism
+brand.36.total	$2.11M	2110419.00	sum amount_usd for brand The Bureau of Investigative Journalism
+brand.37.first_year	2017	2017	minimum year for brand Washington Monthly
+brand.37.last_year	2024	2024	maximum year for brand Washington Monthly
+brand.37.n_grants	8	8	count grant rows for brand Washington Monthly
+brand.37.total	$1.92M	1921395.00	sum amount_usd for brand Washington Monthly
+brand.38.first_year	2018	2018	minimum year for brand Gram Vaani
+brand.38.last_year	2024	2024	maximum year for brand Gram Vaani
+brand.38.n_grants	8	8	count grant rows for brand Gram Vaani
+brand.38.total	$1.85M	1853885.00	sum amount_usd for brand Gram Vaani
+brand.39.first_year	2024	2024	minimum year for brand Sixth Wave Productions
+brand.39.n_grants	1	1	count grant rows for brand Sixth Wave Productions
+brand.39.total	$1.80M	1800000.00	sum amount_usd for brand Sixth Wave Productions
+brand.4.first_year	2018	2018	minimum year for brand MTV Staying Alive Foundation
+brand.4.last_year	2024	2024	maximum year for brand MTV Staying Alive Foundation
+brand.4.n_grants	8	8	count grant rows for brand MTV Staying Alive Foundation
+brand.4.total	$9.78M	9778808.00	sum amount_usd for brand MTV Staying Alive Foundation
+brand.40.first_year	2022	2022	minimum year for brand Sparknews
+brand.40.last_year	2024	2024	maximum year for brand Sparknews
+brand.40.n_grants	3	3	count grant rows for brand Sparknews
+brand.40.total	$1.54M	1540500.00	sum amount_usd for brand Sparknews
+brand.41.first_year	2022	2022	minimum year for brand The Economist Group
+brand.41.last_year	2023	2023	maximum year for brand The Economist Group
+brand.41.n_grants	2	2	count grant rows for brand The Economist Group
+brand.41.total	$1.50M	1500000.00	sum amount_usd for brand The Economist Group
+brand.42.first_year	2017	2017	minimum year for brand The New Humanitarian (ex-IRIN)
+brand.42.last_year	2024	2024	maximum year for brand The New Humanitarian (ex-IRIN)
+brand.42.n_grants	5	5	count grant rows for brand The New Humanitarian (ex-IRIN)
+brand.42.total	$1.45M	1446457.00	sum amount_usd for brand The New Humanitarian (ex-IRIN)
+brand.43.first_year	2017	2017	minimum year for brand The Atlantic
+brand.43.last_year	2021	2021	maximum year for brand The Atlantic
+brand.43.n_grants	6	6	count grant rows for brand The Atlantic
+brand.43.total	$1.40M	1403453.00	sum amount_usd for brand The Atlantic
+brand.44.first_year	2022	2022	minimum year for brand The Asahi Shimbun
+brand.44.last_year	2024	2024	maximum year for brand The Asahi Shimbun
+brand.44.n_grants	2	2	count grant rows for brand The Asahi Shimbun
+brand.44.total	$1.40M	1399600.00	sum amount_usd for brand The Asahi Shimbun
+brand.45.first_year	2017	2017	minimum year for brand Financial Times
+brand.45.last_year	2022	2022	maximum year for brand Financial Times
+brand.45.n_grants	4	4	count grant rows for brand Financial Times
+brand.45.total	$1.34M	1339704.00	sum amount_usd for brand Financial Times
+brand.46.first_year	2019	2019	minimum year for brand Center for Rural Strategies (The Daily Yonder)
+brand.46.last_year	2024	2024	maximum year for brand Center for Rural Strategies (The Daily Yonder)
+brand.46.n_grants	5	5	count grant rows for brand Center for Rural Strategies (The Daily Yonder)
+brand.46.total	$1.30M	1304887.00	sum amount_usd for brand Center for Rural Strategies (The Daily Yonder)
+brand.47.first_year	2024	2024	minimum year for brand Associated Press
+brand.47.n_grants	1	1	count grant rows for brand Associated Press
+brand.47.total	$1.28M	1275000.00	sum amount_usd for brand Associated Press
+brand.48.first_year	2020	2020	minimum year for brand YR Media (Youth Radio)
+brand.48.last_year	2022	2022	maximum year for brand YR Media (Youth Radio)
+brand.48.n_grants	5	5	count grant rows for brand YR Media (Youth Radio)
+brand.48.total	$1.13M	1125000.00	sum amount_usd for brand YR Media (Youth Radio)
+brand.49.first_year	2023	2023	minimum year for brand Shega
+brand.49.last_year	2024	2024	maximum year for brand Shega
+brand.49.n_grants	2	2	count grant rows for brand Shega
+brand.49.total	$1.01M	1007740.00	sum amount_usd for brand Shega
+brand.5.first_year	2017	2017	minimum year for brand The Guardian
+brand.5.last_year	2024	2024	maximum year for brand The Guardian
+brand.5.n_grants	11	11	count grant rows for brand The Guardian
+brand.5.total	$9.52M	9517897.00	sum amount_usd for brand The Guardian
+brand.50.first_year	2023	2023	minimum year for brand Pulitzer Center
+brand.50.n_grants	1	1	count grant rows for brand Pulitzer Center
+brand.50.total	$1.00M	1000000.00	sum amount_usd for brand Pulitzer Center
+brand.51.first_year	2024	2024	minimum year for brand Willow Health Media
+brand.51.n_grants	1	1	count grant rows for brand Willow Health Media
+brand.51.total	$1.00M	1000000.00	sum amount_usd for brand Willow Health Media
+brand.6.first_year	2018	2018	minimum year for brand NPR
+brand.6.last_year	2023	2023	maximum year for brand NPR
+brand.6.n_grants	6	6	count grant rows for brand NPR
+brand.6.total	$8.95M	8950000.00	sum amount_usd for brand NPR
+brand.7.first_year	2020	2020	minimum year for brand TED
+brand.7.last_year	2023	2023	maximum year for brand TED
+brand.7.n_grants	6	6	count grant rows for brand TED
+brand.7.total	$7.95M	7948346.00	sum amount_usd for brand TED
+brand.8.first_year	2017	2017	minimum year for brand The Moth
+brand.8.last_year	2024	2024	maximum year for brand The Moth
+brand.8.n_grants	8	8	count grant rows for brand The Moth
+brand.8.total	$7.72M	7723942.00	sum amount_usd for brand The Moth
+brand.9.first_year	2017	2017	minimum year for brand RAES
+brand.9.last_year	2024	2024	maximum year for brand RAES
+brand.9.n_grants	6	6	count grant rows for brand RAES
+brand.9.total	$7.50M	7500534.00	sum amount_usd for brand RAES
+built	2026-12-06T16:41:59Z	2026-12-06T16:41:59Z	copy.json built_utc
+class.journalism_org.n	18	18	count distinct brand for journalism_org
+class.journalism_org.total	$41.0M	41036262.00	sum amount_usd for journalism_org
+class.media_content.n	25	25	count distinct brand for media_content
+class.media_content.total	$72.4M	72380581.00	sum amount_usd for media_content
+class.news_outlet.n	64	64	count distinct brand for news_outlet
+class.news_outlet.total	$124.6M	124578441.00	sum amount_usd for news_outlet
+external.agree_n	5,922	5,922	names both readers put in the same class (data/payee_classification.tsv)
+external.all_grants_bn	$42.9 billion	$42.9 billion	sum of every grant in the master table, 2017-2024
+external.committed_2017_2024_usd_m	$240 million	$240 million	media-class dollars committed in 2017 to 2024 on the foundation's own list (data/committed_list_media_grants_2017_2024.tsv)
+external.largest_org	BBC Media Action	BBC Media Action	the organisation with the most media-class dollars in this table
+external.media_share_pct	0.55	0.55	media-class dollars over all grant dollars
+external.names_n	136	136	recipient names as filed behind the media organisations
+external.pa_share_pct	63	63	media-grant dollars whose filed program-area text holds PUBLIC AWARENESS AND ANALYSIS, over media-grant dollars with any text on file (2020-2024)
+external.recipients_n	5,934	5,934	distinct recipient names as filed
+external.unidentified_usd	$100,000	$100,000	the same, exact dollars
+first_year	2017	2017	minimum year
+last_year	2024	2024	maximum year
+literal.brand.25.name.4	74	74	grant data row 47 display_name
+literal.brand.76.name.4	19	19	grant data row 194 display_name
+literal.foot.2.0.47	990	990	literal text in copy.json foot
+literal.notes.2.0.3.100	2024	2024	literal text in copy.json notes.2
+literal.notes.2.0.3.92	2020	2020	literal text in copy.json notes.2
+literal.notes.3.0.1.50	2021	2021	literal text in copy.json notes.3
+literal.notes.3.0.1.59	2024	2024	literal text in copy.json notes.3
+more.journalism_org.9.m1	$2.3 million	2332373.00	sum amount_usd for grouped brands in journalism_org
+more.journalism_org.9.n	9	9	count grouped brands in journalism_org
+more.media_content.16.m1	$6.4 million	6431410.00	sum amount_usd for grouped brands in media_content
+more.media_content.16.n	16	16	count grouped brands in media_content
+more.news_outlet.31.m1	$12.2 million	12232463.00	sum amount_usd for grouped brands in news_outlet
+more.news_outlet.31.n	31	31	count grouped brands in news_outlet
+n_countries	19	19	count distinct nonblank country
+n_grants	434	434	count grant rows
+n_orgs	107	107	count distinct brand
+n_years	8	8	count distinct year
+source.total	$238.0M	237995284.00	sum amount_usd of all grant rows
+total.m0	$238 million	237995284.00	sum amount_usd of all grant rows
+year.2017.journalism_org	$3,699,226	3699226.00	sum amount_usd for 2017 and journalism_org
+year.2017.media_content	$7,629,388	7629388.00	sum amount_usd for 2017 and media_content
+year.2017.news_outlet	$13,101,209	13101209.00	sum amount_usd for 2017 and news_outlet
+year.2017.total	$24.4M	24429823.00	sum amount_usd for 2017
+year.2017.year	2017	2017	grant year
+year.2018.journalism_org	$5,599,719	5599719.00	sum amount_usd for 2018 and journalism_org
+year.2018.media_content	$7,648,757	7648757.00	sum amount_usd for 2018 and media_content
+year.2018.news_outlet	$11,870,331	11870331.00	sum amount_usd for 2018 and news_outlet
+year.2018.total	$25.1M	25118807.00	sum amount_usd for 2018
+year.2018.year	2018	2018	grant year
+year.2019.journalism_org	$5,774,369	5774369.00	sum amount_usd for 2019 and journalism_org
+year.2019.media_content	$8,416,229	8416229.00	sum amount_usd for 2019 and media_content
+year.2019.news_outlet	$14,361,703	14361703.00	sum amount_usd for 2019 and news_outlet
+year.2019.total	$28.6M	28552301.00	sum amount_usd for 2019
+year.2019.year	2019	2019	grant year
+year.2020.journalism_org	$5,577,040	5577040.00	sum amount_usd for 2020 and journalism_org
+year.2020.media_content	$6,846,017	6846017.00	sum amount_usd for 2020 and media_content
+year.2020.news_outlet	$14,769,643	14769643.00	sum amount_usd for 2020 and news_outlet
+year.2020.total	$27.2M	27192700.00	sum amount_usd for 2020
+year.2020.year	2020	2020	grant year
+year.2021.journalism_org	$7,102,266	7102266.00	sum amount_usd for 2021 and journalism_org
+year.2021.media_content	$8,127,789	8127789.00	sum amount_usd for 2021 and media_content
+year.2021.news_outlet	$16,434,348	16434348.00	sum amount_usd for 2021 and news_outlet
+year.2021.total	$31.7M	31664403.00	sum amount_usd for 2021
+year.2021.year	2021	2021	grant year
+year.2022.journalism_org	$2,903,986	2903986.00	sum amount_usd for 2022 and journalism_org
+year.2022.media_content	$9,098,328	9098328.00	sum amount_usd for 2022 and media_content
+year.2022.news_outlet	$20,847,293	20847293.00	sum amount_usd for 2022 and news_outlet
+year.2022.total	$32.8M	32849607.00	sum amount_usd for 2022
+year.2022.year	2022	2022	grant year
+year.2023.journalism_org	$6,265,080	6265080.00	sum amount_usd for 2023 and journalism_org
+year.2023.media_content	$14,383,992	14383992.00	sum amount_usd for 2023 and media_content
+year.2023.news_outlet	$15,785,499	15785499.00	sum amount_usd for 2023 and news_outlet
+year.2023.total	$36.4M	36434571.00	sum amount_usd for 2023
+year.2023.year	2023	2023	grant year
+year.2024.journalism_org	$4,114,576	4114576.00	sum amount_usd for 2024 and journalism_org
+year.2024.media_content	$10,230,081	10230081.00	sum amount_usd for 2024 and media_content
+year.2024.news_outlet	$17,408,415	17408415.00	sum amount_usd for 2024 and news_outlet
+year.2024.total	$31.8M	31753072.00	sum amount_usd for 2024
+year.2024.year	2024	2024	grant year
