@@ -17,6 +17,17 @@ The foundation's own list reports $240 million committed to media organisations 
 
 ![The figure: grants paid to media organisations, 2017 to 2024](figure/gates-media-2017-2024-paid.png)
 
+## Known error in this version of the figure
+
+The second note on the figure says that where the returns give a program
+area (2020 to 2024), 63% of these dollars were filed under Public Awareness
+and Analysis. That sentence is wrong in two ways. The program-area text of
+this table for 2020, 2022 and 2023 came from a second extraction, and it
+differs from the returns' own text in 4,807 rows. With the returns' own text
+the share for 2020 to 2024 is 62%. The returns give a program area in all
+eight years, and over 2017 to 2024 the share is 52%. No name, amount, count
+or total on the figure changes. A corrected figure will replace this one.
+
 ## What counts
 
 The figure counts grants the foundation reported as paid directly to a news
@@ -40,9 +51,10 @@ grant table.
 The figure covers only the Bill & Melinda Gates Foundation and the tax years
 shown. It excludes indirect payments, sponsorships and contracts. One
 unidentified payee was left out. Only the stated program area is available
-for some years. The grant counts and dollars for 2021 and 2024 were checked
-against the total lines on those returns. The other six years came from an
-extraction of the public filings. Earlier filings are outside this table.
+for some years. On 6 December 2026 every year of the grant table was
+compared with its return. The names, amounts and order of all 31,917 grants
+are the returns', and each year's sum equals the return's own total line.
+The program-area text is the exception described above. Earlier filings are outside this table.
 The model readers' findings describe earlier tables. The changes that followed
 were not re-read by another reader.
 

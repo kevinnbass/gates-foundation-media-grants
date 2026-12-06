@@ -68,13 +68,13 @@ amounts, the filing's own total line and the aligned columns of each
 grant row. It reports any differences by year and field. The local
 parser was tested on saved copies of the 2021 and 2024 returns.
 
-For the other six years this comparison was never run. In those years a
-difference in `recipient_state`, `recipient_zip`, `grant_purpose` or
-`purpose_source` can come from the conventions of the bulk extraction: how it
-recorded foreign addresses, and which of several equal rows carries the
-program area. Such a difference need not mean a different grant. The row
-count, the names, the amounts and the match with each return's own total line
-are the test. Report every difference you find.
+On 6 December 2026 the author ran this comparison with `--xml` on copies of
+all eight returns fetched from the addresses in `data/returns.tsv`. Every
+year's row count, names, amounts and filed total line match. The column
+`grant_purpose` differs in 2020, 2022 and 2023 (1,518, 1,534, 1,755 rows), where
+the table's text came from a second extraction. Expect the same result:
+three FAIL lines naming `grant_purpose` and exit status 1, until the table is
+replaced. Report any other difference you find.
 
 ## 5. Classify payees independently (optional)
 

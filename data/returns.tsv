@@ -1,9 +1,9 @@
 tax_year	object_id	url	grants	total_usd	checked_against_return_total
-2017	201941489349100174	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201941489349100174_public.xml	3125	4415204265	no
-2018	201933119349101423	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201933119349101423_public.xml	3460	4607760270	no
-2019	202033179349101943	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202033179349101943_public.xml	3712	4707427531	no
-2020	202143159349100004	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202143159349100004_public.xml	4000	5368705958	no
+2017	201941489349100174	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201941489349100174_public.xml	3125	4415204265	yes
+2018	201933119349101423	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201933119349101423_public.xml	3460	4607760270	yes
+2019	202033179349101943	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202033179349101943_public.xml	3712	4707427531	yes
+2020	202143159349100004	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202143159349100004_public.xml	4000	5368705958	yes
 2021	202243159349100839	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202243159349100839_public.xml	4113	5512746580	yes
-2022	202303179349101020	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202303179349101020_public.xml	3994	5749658666	no
-2023	202433189349102233	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202433189349102233_public.xml	4539	6234014535	no
+2022	202303179349101020	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202303179349101020_public.xml	3994	5749658666	yes
+2023	202433189349102233	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202433189349102233_public.xml	4539	6234014535	yes
 2024	202523189349103667	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202523189349103667_public.xml	4974	6311161824	yes

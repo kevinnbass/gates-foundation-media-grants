@@ -14,15 +14,19 @@ The grant rows for 2017 to 2020 and 2022 to 2024 came from a bulk extraction
 of the IRS public filings. The grant rows for 2021 came directly from the
 public XML. The earlier working table for 2021 retained one grant per
 combination of payee and amount. Reading the return restored the repeated
-entries. The 2021 and 2024 grant counts and sums matched their return
-total lines. Neither the project nor the repository builder checked
-the other six years against the original files.
+entries. On 6 December 2026 the author compared every year with its return's public
+XML. The names, amounts and order of all 31,917 grants are the returns', and
+each year's count and sum equal the return's own total line.
 
 The extraction lacked program areas. The 2021 and 2024 text came directly
 from the XML. The 2020, 2022 and 2023 text was attached from a second
 extraction using return ID, exact payee and amount. When that key repeated,
 one row received the text and the rest stayed blank. This match cannot
-establish which repeated row had that text. The 2017 to 2019 program areas
+establish which repeated row had that text. The comparison of 6 December
+2026 showed more: in 4,807 rows of 2020, 2022 and 2023 the attached text
+differs from the return's own text. The figure's sentence on program areas
+rests on the attached text and is wrong, as the README states. The returns
+give a program area for every grant of all eight years. The 2017 to 2019 program areas
 are blank. The older extraction had no foreign postal codes. The figure
 uses filed payee names and assigned organisation countries. A country's
 label can describe a group whose affiliated payees filed different addresses.
