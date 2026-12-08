@@ -1,0 +1,140 @@
+element	text
+title	The 51 media organisations, by the year of the grant
+subtitle	Every media organisation with a grant dated 2025 or 2026 on the Gates Foundation's list of committed grants, largest first in each year, with the dollars committed that year. By my count: 31 news outlets, 8 journalism organisations, 12 other media producers.
+legend0	news outlet
+legend1	journalism organisation
+legend2	other media producer
+c0_year	2025
+c0_head	$35,252,061 committed, 34 grants, 32 organisations
+c0l0_name	BBC Media Action
+c0l0_extra	(not the BBC)
+c0l0_usd	$7,499,998
+c0l1_name	Semafor
+c0l1_usd	$4,700,000
+c0l2_name	Kurzgesagt – In a Nutshell
+c0l2_usd	$2,509,557
+c0l3_name	The Telegraph
+c0l3_usd	$2,450,000
+c0l4_name	Brut
+c0l4_usd	$2,228,586
+c0l5_name	Bhekisisa
+c0l5_usd	$1,408,000
+c0l6_name	DeFrontera Media
+c0l6_usd	$1,400,000
+c0l7_name	Le Monde
+c0l7_usd	$1,200,649
+c0l8_name	Devex
+c0l8_usd	$1,109,029
+c0l9_name	Nation Media Group
+c0l9_usd	$1,050,000
+c0l10_name	Education Week
+c0l10_grants	2 grants
+c0l10_usd	$855,000
+c0l11_name	CJID (ex-Premium Times Centre)
+c0l11_usd	$755,061
+c0l12_name	Project Syndicate
+c0l12_usd	$723,866
+c0l13_name	The Punch
+c0l13_usd	$708,453
+c0l14_name	El País
+c0l14_usd	$682,266
+c0l15_name	Sesame Workshop
+c0l15_usd	$615,000
+c0l16_name	European Journalism Centre
+c0l16_usd	$600,000
+c0l17_name	The 74
+c0l17_usd	$589,976
+c0l18_name	The Conversation Africa
+c0l18_usd	$500,446
+c0l19_name	Information Is Beautiful
+c0l19_usd	$500,000
+c0l20_name	Foreign Policy (The Slate Group)
+c0l20_grants	2 grants
+c0l20_usd	$494,999
+c0l21_name	The Texas Tribune
+c0l21_usd	$487,018
+c0l22_name	Education Writers Association
+c0l22_usd	$425,000
+c0l23_name	EdSource
+c0l23_usd	$400,000
+c0l24_name	Baraza Media Lab
+c0l24_usd	$300,000
+c0l25_name	Inside Higher Ed
+c0l25_usd	$300,000
+c0l26_name	International Center for Journalists
+c0l26_usd	$300,000
+c0l27_name	Babel Doc
+c0l27_usd	$179,157
+c0l28_name	Civic News Company (Chalkbeat)
+c0l28_usd	$120,000
+c0l29_name	Open Campus
+c0l29_usd	$100,000
+c0l30_name	International Examiner
+c0l30_usd	$50,000
+c0l31_name	Alliance magazine
+c0l31_usd	$10,000
+c1_year	2026 (to Dec. 1)
+c1_head	$22,876,959 committed, 30 grants, 29 organisations
+c1l0_name	Girl Effect
+c1l0_usd	$4,999,900
+c1l1_name	The Moth
+c1l1_grants	2 grants
+c1l1_usd	$2,310,000
+c1l2_name	TED
+c1l2_usd	$2,000,000
+c1l3_name	Jeune Afrique
+c1l3_usd	$1,901,868
+c1l4_name	Semafor
+c1l4_usd	$1,375,000
+c1l5_name	MTV Staying Alive Foundation
+c1l5_usd	$1,149,983
+c1l6_name	Shega
+c1l6_usd	$1,011,447
+c1l7_name	The Independent
+c1l7_usd	$954,115
+c1l8_name	Three Frame Media
+c1l8_usd	$754,600
+c1l9_name	FLOW media company
+c1l9_usd	$688,962
+c1l10_name	The 74
+c1l10_usd	$589,976
+c1l11_name	Education Week
+c1l11_usd	$550,000
+c1l12_name	RELEVANT
+c1l12_usd	$500,005
+c1l13_name	Sojourners
+c1l13_usd	$500,000
+c1l14_name	Africa Check
+c1l14_usd	$499,984
+c1l15_name	The Conversation Africa
+c1l15_usd	$424,350
+c1l16_name	The Economist Group
+c1l16_usd	$400,000
+c1l17_name	GOOD
+c1l17_usd	$363,000
+c1l18_name	Foreign Policy (The Slate Group)
+c1l18_usd	$295,000
+c1l19_name	The Texas Tribune
+c1l19_usd	$245,000
+c1l20_name	Association des journalistes en santé, population et développement
+c1l20_usd	$228,420
+c1l21_name	BBC Media Action
+c1l21_extra	(not the BBC)
+c1l21_usd	$200,000
+c1l22_name	EdSource
+c1l22_usd	$200,000
+c1l23_name	Inside Higher Ed
+c1l23_usd	$200,000
+c1l24_name	Washington Monthly
+c1l24_usd	$200,000
+c1l25_name	Devex
+c1l25_usd	$150,000
+c1l26_name	REMAPSEN
+c1l26_usd	$75,349
+c1l27_name	Mesdames Productions
+c1l27_usd	$60,000
+c1l28_name	Deep South Today
+c1l28_usd	$50,000
+foot0	An organisation with grants in both years appears under each (10 do). BBC Media Action is the BBC's international development charity, a separate body from the broadcaster.
+foot1	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+foot2	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.

@@ -1,0 +1,98 @@
+{
+ "values": {
+  "S1 first year": "1999",
+  "S1 last year": "2026",
+  "S1 top ten": [
+   [
+    1,
+    "NPR",
+    26085165,
+    12,
+    "2000",
+    "2023",
+    "National Public Radio, Inc."
+   ],
+   [
+    2,
+    "The Guardian",
+    17354391,
+    8,
+    "2011",
+    "2023",
+    "Guardian News & Media LLC | Guardian News & Media Ltd | theguardian.org"
+   ],
+   [
+    3,
+    "Education Week",
+    16567777,
+    16,
+    "2005",
+    "2026",
+    "Education Week"
+   ],
+   [
+    4,
+    "Cascade PBS (Crosscut)",
+    11750016,
+    9,
+    "1999",
+    "2023",
+    "Cascade Public Media | Crosscut Public Media"
+   ],
+   [
+    5,
+    "Public Radio International",
+    10216674,
+    6,
+    "2004",
+    "2016",
+    "Public Radio International"
+   ],
+   [
+    6,
+    "Nation Media Group",
+    8791496,
+    4,
+    "2016",
+    "2025",
+    "Nation Media Group"
+   ],
+   [
+    7,
+    "The Conversation Africa",
+    8308200,
+    5,
+    "2016",
+    "2026",
+    "The Conversation Africa"
+   ],
+   [
+    8,
+    "The Telegraph",
+    8283179,
+    3,
+    "2017",
+    "2025",
+    "Telegraph Media Group Holdings Limited | The Daily Telegraph"
+   ],
+   [
+    9,
+    "EdSource",
+    7747354,
+    13,
+    "2003",
+    "2026",
+    "EdSource Inc."
+   ],
+   [
+    10,
+    "Project Syndicate",
+    7653467,
+    5,
+    "2012",
+    "2025",
+    "The Project Syndicate, o.p.s."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+element	text
+kicker	Gates Foundation grants to media organisations, by the region each grant is labelled as serving
+title	Of $175,225,025 in grants labelled as serving Africa, $87,097,770, nearly half, is committed to grantees located outside Africa
+subtitle	Dollars the Bill & Melinda Gates Foundation committed to 184 media organisations, 1997 to 1 December 2026, by the region the foundation's list labels each grant as serving (its column region_served): the part to grantees the list locates in that region, and the part to grantees located outside it. A grant listing several regions is divided equally among them.
+legend_in	to grantees located in the region the grant is labelled as serving
+legend_out	to grantees located outside it
+head_share	Located in the region
+AMERICA_head	AMERICA $163,492,455
+AMERICA_share_in	97.1%
+AMERICA_lab_in	97.1% to grantees located in the United States
+AMERICA_in_usd	$158,700,179
+AMERICA_lab_out	2.9% to grantees located outside the United States
+AMERICA_out_usd	$4,792,275
+EUROPE_head	EUROPE $46,022,065
+EUROPE_share_in	89.7%
+EUROPE_lab_in	89.7% to grantees located in Europe
+EUROPE_in_usd	$41,271,717
+EUROPE_lab_out	10.3% to grantees located outside Europe
+EUROPE_out_usd	$4,750,348
+AFRICA_head	AFRICA $175,225,025
+AFRICA_share_in	50.3%
+AFRICA_seg_United_States	United States
+AFRICA_seg_United_Kingdom	United Kingdom
+AFRICA_lab_in	50.3% to grantees located in Africa
+AFRICA_in_usd	$88,127,255
+AFRICA_lab_out	49.7% to grantees located outside Africa
+AFRICA_out_usd	$87,097,770
+AFRICA_where_head	WHERE THE LIST LOCATES THE GRANTEE
+AFRICA_Africa_lead	Africa $88,127,255 (50.3%, 27 organisations)
+AFRICA_Africa_names	Shujaaz (Well Told Story) $20.3M · The Conversation Africa $8.31M · RAES $8.06M · Africa No Filter $7.56M
+AFRICA_Africa_0_org	Shujaaz (Well Told Story)
+AFRICA_Africa_0_usd	$20.3M
+AFRICA_Africa_1_org	The Conversation Africa
+AFRICA_Africa_1_usd	$8.31M
+AFRICA_Africa_2_org	RAES
+AFRICA_Africa_2_usd	$8.06M
+AFRICA_Africa_3_org	Africa No Filter
+AFRICA_Africa_3_usd	$7.56M
+AFRICA_United_States_lead	United States $48,220,796 (27.5%, 23 organisations)
+AFRICA_United_States_names	International Center for Journalists $19.8M · MTV Staying Alive Foundation $8.95M · Semafor $3.73M · The Moth $2.23M
+AFRICA_United_States_0_org	International Center for Journalists
+AFRICA_United_States_0_usd	$19.8M
+AFRICA_United_States_1_org	MTV Staying Alive Foundation
+AFRICA_United_States_1_usd	$8.95M
+AFRICA_United_States_2_org	Semafor
+AFRICA_United_States_2_usd	$3.73M
+AFRICA_United_States_3_org	The Moth
+AFRICA_United_States_3_usd	$2.23M
+AFRICA_United_Kingdom_lead	United Kingdom $30,175,685 (17.2%, 9 organisations)
+AFRICA_United_Kingdom_names	BBC Media Action (not the BBC) $14.0M · Girl Effect $8.80M · BBC $2.93M · The Telegraph $1.61M
+AFRICA_United_Kingdom_0_org	BBC Media Action
+AFRICA_United_Kingdom_0_extra	(not the BBC)
+AFRICA_United_Kingdom_0_usd	$14.0M
+AFRICA_United_Kingdom_1_org	Girl Effect
+AFRICA_United_Kingdom_1_usd	$8.80M
+AFRICA_United_Kingdom_2_org	BBC
+AFRICA_United_Kingdom_2_usd	$2.93M
+AFRICA_United_Kingdom_3_org	The Telegraph
+AFRICA_United_Kingdom_3_usd	$1.61M
+AFRICA_Other_Europe_lead	Other Europe $6,865,418 (3.9%, 5 organisations)
+AFRICA_Other_Europe_names	Le Monde $2.98M · Jeune Afrique $1.90M · Brut $1.11M · Project Syndicate $825K
+AFRICA_Other_Europe_0_org	Le Monde
+AFRICA_Other_Europe_0_usd	$2.98M
+AFRICA_Other_Europe_1_org	Jeune Afrique
+AFRICA_Other_Europe_1_usd	$1.90M
+AFRICA_Other_Europe_2_org	Brut
+AFRICA_Other_Europe_2_usd	$1.11M
+AFRICA_Other_Europe_3_org	Project Syndicate
+AFRICA_Other_Europe_3_usd	$825K
+AFRICA_Asia_and_the_Pacific_lead	Asia and the Pacific $1,835,870 (1.0%, 2 organisations)
+AFRICA_Asia_and_the_Pacific_names	Al Jazeera $1.00M · The Conversation (Australia) $836K
+AFRICA_Asia_and_the_Pacific_0_org	Al Jazeera
+AFRICA_Asia_and_the_Pacific_0_usd	$1.00M
+AFRICA_Asia_and_the_Pacific_1_org	The Conversation (Australia)
+AFRICA_Asia_and_the_Pacific_1_usd	$836K
+ASIA_head	ASIA $76,086,761
+ASIA_share_in	10.6%
+ASIA_seg_United_Kingdom	United Kingdom
+ASIA_seg_United_States	United States
+ASIA_lab_in	10.6% to grantees located in Asia
+ASIA_in_usd	$8,078,763
+ASIA_lab_out	89.4% to grantees located outside Asia
+ASIA_out_usd	$68,007,998
+ASIA_where_head	WHERE THE LIST LOCATES THE GRANTEE
+ASIA_Asia_and_the_Pacific_lead	Asia and the Pacific $8,078,763 (10.6%, 6 organisations)
+ASIA_Asia_and_the_Pacific_names	The Asahi Shimbun $2.80M · Gram Vaani $1.80M · SMART (Radio Mewat) $1.50M
+ASIA_Asia_and_the_Pacific_0_org	The Asahi Shimbun
+ASIA_Asia_and_the_Pacific_0_usd	$2.80M
+ASIA_Asia_and_the_Pacific_1_org	Gram Vaani
+ASIA_Asia_and_the_Pacific_1_usd	$1.80M
+ASIA_Asia_and_the_Pacific_2_org	SMART (Radio Mewat)
+ASIA_Asia_and_the_Pacific_2_usd	$1.50M
+ASIA_United_Kingdom_lead	United Kingdom $52,371,232 (68.8%, 5 organisations)
+ASIA_United_Kingdom_names	BBC Media Action (not the BBC) $48.3M · The Telegraph $1.61M · Girl Effect $1.30M
+ASIA_United_Kingdom_0_org	BBC Media Action
+ASIA_United_Kingdom_0_extra	(not the BBC)
+ASIA_United_Kingdom_0_usd	$48.3M
+ASIA_United_Kingdom_1_org	The Telegraph
+ASIA_United_Kingdom_1_usd	$1.61M
+ASIA_United_Kingdom_2_org	Girl Effect
+ASIA_United_Kingdom_2_usd	$1.30M
+ASIA_United_States_lead	United States $13,589,588 (17.9%, 19 organisations)
+ASIA_United_States_names	Semafor $2.35M · International Center for Journalists $2.32M · KCETLink $1.43M
+ASIA_United_States_0_org	Semafor
+ASIA_United_States_0_usd	$2.35M
+ASIA_United_States_1_org	International Center for Journalists
+ASIA_United_States_1_usd	$2.32M
+ASIA_United_States_2_org	KCETLink
+ASIA_United_States_2_usd	$1.43M
+ASIA_Africa_lead	Africa $1,375,000 (1.8%, 1 organisation)
+ASIA_Africa_names	Willow Health Media $1.38M
+ASIA_Africa_0_org	Willow Health Media
+ASIA_Africa_0_usd	$1.38M
+ASIA_Other_Europe_lead	Other Europe $672,178 (0.9%, 2 organisations)
+ASIA_Other_Europe_names	Kurzgesagt – In a Nutshell $627K · Babel Doc $45K
+ASIA_Other_Europe_0_org	Kurzgesagt – In a Nutshell
+ASIA_Other_Europe_0_usd	$627K
+ASIA_Other_Europe_1_org	Babel Doc
+ASIA_Other_Europe_1_usd	$45K
+note_located	Located means the country the foundation's list prints for the grantee on each grant. An organisation with grantees in two countries is on two flows: MTV Staying Alive Foundation has $7,194,952 through its grantee in South Africa and $8,950,128 through its grantee in the United States.
+note_notdrawn	Not drawn: GLOBAL, $113,107,348, and OCEANIA, $185,788; the list locates none of their grantees in them.
+foot_bbcma	BBC Media Action is the BBC's international development charity, a separate body from the broadcaster; the BBC is a separate grantee on the list.
+foot_commit	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+foot_source	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.

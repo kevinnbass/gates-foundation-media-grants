@@ -1,0 +1,165 @@
+id	kind	text	states	fixed	source
+kicker	kicker	Gates Foundation grants to media organisations: the 15 largest		15 = the number of grants shown	wording
+title	title	The 15 largest grants to media organisations, $113,779,977, in the foundation's own words	fifteen.total_usd|usd	15 = the number of grants shown	facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): fifteen.total_usd
+subtitle	subtitle	The fifteen largest single grants among the 524 on the Bill & Melinda Gates Foundation's list of committed grants to 184 media organisations, 1997 to 1 December 2026: $113,779,977 committed, 19.8% of the $574,119,441. Largest first.	media.grants|int ; media.organisations|int ; media.first_year|raw ; fifteen.total_usd|usd ; fifteen.share|pct1 ; media.total_usd|usd	1 December 2026 = the list's update line, data/committed/SOURCE.tsv column updated_line ("Updated 1 December, 2026")	facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): media.grants, media.organisations, media.first_year, fifteen.total_usd, fifteen.share, media.total_usd
+legend_news	legend	news outlet (3 of the 15)	fifteen.class.News outlet|int	15 = the number of grants shown	facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): fifteen.class.News outlet
+legend_journ	legend	journalism organisation (3)	fifteen.class.Journalism organisation|int		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): fifteen.class.Journalism organisation
+legend_other	legend	other media producer (9)	fifteen.class.Other media producer|int		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): fifteen.class.Other media producer
+legend_whose	legend	classes by my count			wording
+whose	note	Purpose as the foundation's list prints it, in quotation marks; " ..." marks a cut. Words in red: emphasis mine.			wording
+r1_place	rank	1	rank.1.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.1.place
+r1_org	organisation	BBC Media Action	rank.1.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.1.organisation (grant OPP1017359)
+r1_note	note on name	(not the BBC)			wording: BBC Media Action is not the BBC
+r1_date	date	Dec. 2010	rank.1.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.1.date
+r1_usd	dollars	$27,637,483	rank.1.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.1.usd
+r1_quote	quotation	"to shape demand and social norms and improve family health practices in Bihar, through an integrated and sustainable communication strategy, empowering those who currently lack the information to make informed decisions about their health"			grant OPP1017359: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r1_accent	accent words	to shape demand and social norms			grant OPP1017359: words of the quotation set in red (emphasis the author's)
+r2_place	rank	2	rank.2.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.2.place
+r2_org	organisation	Cascade PBS (Crosscut)	rank.2.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.2.organisation (grant OPP439)
+r2_date	date	Dec. 1999	rank.2.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.2.date
+r2_usd	dollars	$9,985,021	rank.2.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.2.usd
+r2_quote	quotation	"to support a public television's conversion to digital broadcasting"			grant OPP439: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r2_accent	accent words	a public television's conversion to digital broadcasting			grant OPP439: words of the quotation set in red (emphasis the author's)
+r3_place	rank	3	rank.3.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.3.place
+r3_org	organisation	Shujaaz (Well Told Story)	rank.3.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.3.organisation (grant OPP1089212)
+r3_date	date	Nov. 2013	rank.3.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.3.date
+r3_usd	dollars	$7,870,569	rank.3.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.3.usd
+r3_quote	quotation	"to support a trans-media campaign in Kenya and Tanzania promoting public health and agribusiness"			grant OPP1089212: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r3_accent	accent words	a trans-media campaign			grant OPP1089212: words of the quotation set in red (emphasis the author's)
+r4_place	rank	4	rank.4.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.4.place
+r4_org	organisation	BBC Media Action	rank.4.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.4.organisation (grant INV-072698)
+r4_note	note on name	(not the BBC)			wording: BBC Media Action is not the BBC
+r4_date	date	Nov. 2025	rank.4.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.4.date
+r4_usd	dollars	$7,499,998	rank.4.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.4.usd
+r4_quote	quotation	"To advance public health and improve the well-being of women, girls, and families in Northern Nigeria facing limited access to healthcare due to poverty, by expanding access to information on voluntary family planning."			grant INV-072698: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r4_accent	accent words	expanding access to information on voluntary family planning			grant INV-072698: words of the quotation set in red (emphasis the author's)
+r5_place	rank	5	rank.5.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.5.place
+r5_org	organisation	BBC Media Action	rank.5.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.5.organisation (grant OPP42572)
+r5_note	note on name	(not the BBC)			wording: BBC Media Action is not the BBC
+r5_date	date	Nov. 2006	rank.5.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.5.date
+r5_usd	dollars	$6,392,782	rank.5.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.5.usd
+r5_quote	quotation	"to prevent HIV/AIDS transmission in high prevalence districts of four Indian states by using mass media to promote condom use"			grant OPP42572: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r5_accent	accent words	using mass media to promote condom use			grant OPP42572: words of the quotation set in red (emphasis the author's)
+r6_place	rank	6	rank.6.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.6.place
+r6_org	organisation	International Center for Journalists	rank.6.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.6.organisation (grant OPP1119346)
+r6_date	date	Nov. 2014	rank.6.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.6.date
+r6_usd	dollars	$6,207,491	rank.6.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.6.usd
+r6_quote	quotation	"to boost African news media organizations to deliver high-quality health and development news that engages their audiences and leads to healthier behavior and better policies"			grant OPP1119346: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r6_accent	accent words	leads to healthier behavior and better policies			grant OPP1119346: words of the quotation set in red (emphasis the author's)
+r7_place	rank	7	rank.7.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.7.place
+r7_org	organisation	MTV Staying Alive Foundation	rank.7.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.7.organisation (grant INV-061966)
+r7_date	date	Oct. 2023	rank.7.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.7.date
+r7_usd	dollars	$6,044,969	rank.7.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.7.usd
+r7_quote	quotation	"To support the development of social norms that support positive health and livelihood outcomes for adolescent girls and young women."			grant INV-061966: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r7_accent	accent words	the development of social norms			grant INV-061966: words of the quotation set in red (emphasis the author's)
+r8_place	rank	8	rank.8.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.8.place
+r8_org	organisation	GBH (WGBH)	rank.8.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.8.organisation (grant OPP20237)
+r8_date	date	April 2003	rank.8.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.8.date
+r8_usd	dollars	$6,000,000	rank.8.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.8.usd
+r8_quote	quotation	"to produce a television series on global public health"			grant OPP20237: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r8_accent	accent words	a television series on global public health			grant OPP20237: words of the quotation set in red (emphasis the author's)
+r9_place	rank	9	rank.9.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.9.place
+r9_org	organisation	The Guardian	rank.9.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.9.organisation (grant OPP1034962)
+r9_date	date	Aug. 2011	rank.9.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.9.date
+r9_usd	dollars	$5,686,494	rank.9.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.9.usd
+r9_quote	quotation	"to support an online micro-site focused on providing compelling, evidence-based content, discussion and debate on the Millennium Development Goals and related health and development themes"			grant OPP1034962: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r9_accent	accent words	an online micro-site			grant OPP1034962: words of the quotation set in red (emphasis the author's)
+r10_place	rank	10	rank.10.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.10.place
+r10_org	organisation	European Journalism Centre	rank.10.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.10.organisation (grant INV-008398)
+r10_date	date	June 2019	rank.10.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.10.date
+r10_usd	dollars	$5,571,747	rank.10.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.10.usd
+r10_quote	quotation	"to increase the capacity of the journalism community in Europe to report on global health and development issues"			grant INV-008398: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r10_accent	accent words	to report on global health and development issues			grant INV-008398: words of the quotation set in red (emphasis the author's)
+r11_place	rank	11	rank.11.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.11.place
+r11_org	organisation	TED	rank.11.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.11.organisation (grant INV-005235)
+r11_date	date	Oct. 2020	rank.11.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.11.date
+r11_usd	dollars	$5,000,000	rank.11.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.11.usd
+r11_quote	quotation	"to increase charitable giving to address global inequities by researching and overcoming barriers to large scale giving by ultra-high net worth donors."			grant INV-005235: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r11_accent	accent words	large scale giving by ultra-high net worth donors			grant INV-005235: words of the quotation set in red (emphasis the author's)
+r12_place	rank	12	rank.12.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.12.place
+r12_org	organisation	Girl Effect	rank.12.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.12.organisation (grant INV-103573)
+r12_date	date	Sept. 2026	rank.12.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.12.date
+r12_usd	dollars	$4,999,900	rank.12.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.12.usd
+r12_quote	quotation	"To scale Girl Effect's youth-centered digital and multimedia programming to improve the health, education, and life outcomes of adolescent girls and young women in Kenya and Nigeria."			grant INV-103573: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r12_accent	accent words	digital and multimedia programming			grant INV-103573: words of the quotation set in red (emphasis the author's)
+r13_place	rank	13	rank.13.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.13.place
+r13_org	organisation	Shujaaz (Well Told Story)	rank.13.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.13.organisation (grant INV-009926)
+r13_date	date	Nov. 2018	rank.13.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.13.date
+r13_usd	dollars	$4,999,559	rank.13.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.13.usd
+r13_quote	quotation	"To be used to create a normative and behavior change campaign in Tanzania and Kenya to increase uptake of contraception among 15-24-year-old ..."		15 = words of the quoted purpose ; 24 = words of the quoted purpose	grant INV-009926: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r13_accent	accent words	a normative and behavior change campaign			grant INV-009926: words of the quotation set in red (emphasis the author's)
+r14_place	rank	14	rank.14.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.14.place
+r14_org	organisation	MTV Staying Alive Foundation	rank.14.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.14.organisation (grant INV-009671)
+r14_date	date	Nov. 2016	rank.14.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.14.date
+r14_usd	dollars	$4,989,573	rank.14.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.14.usd
+r14_quote	quotation	"to expand the MTV Shuga media campaign in Nigeria over the next 3 years, and shift the focus from HIV to include increased messaging on family planning and contraceptive use"		3 = words of the quoted purpose	grant INV-009671: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r14_accent	accent words	increased messaging on family planning and contraceptive use			grant INV-009671: words of the quotation set in red (emphasis the author's)
+r15_place	rank	15	rank.15.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.15.place
+r15_org	organisation	European Journalism Centre	rank.15.organisation|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.15.organisation (grant OPP1066334)
+r15_date	date	Nov. 2012	rank.15.date|mon		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.15.date
+r15_usd	dollars	$4,894,391	rank.15.usd|usd		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.15.usd
+r15_quote	quotation	"to support the Innovation in Development Reporting fund"			grant OPP1066334: the purpose of the grant as the foundation's list prints it (column PURPOSE of the download; not published in this repository); quotes.tsv
+r15_accent	accent words	the Innovation in Development Reporting fund			grant OPP1066334: words of the quotation set in red (emphasis the author's)
+foot_bbcma	foot	BBC Media Action is the BBC's international development charity, a separate body from the broadcaster.			wording
+foot_commit	foot	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.			wording
+foot_source	foot	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.		1 December 2026 = the list's update line, data/committed/SOURCE.tsv column updated_line ("Updated 1 December, 2026")	wording
+r1_bar	mark	bar 1: $27,637,483 against $27,637,483 (the longest bar)	rank.1.usd|usd ; rank.1.usd|usd ; rank.1.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.1.usd (bar width in build.py own_words_html)
+r1_marker	mark	marker 1: class Other media producer	rank.1.class|raw ; rank.1.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.1.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W1_usd_value	input	27637483	rank.1.usd|raw		input/record_as_drawn.tsv row W1_usd_value; facts.tsv rank.1.usd
+input:W1_class	input	Other media producer	rank.1.class|raw		input/record_as_drawn.tsv row W1_class; facts.tsv rank.1.class
+r2_bar	mark	bar 2: $9,985,021 against $27,637,483 (the longest bar)	rank.2.usd|usd ; rank.1.usd|usd ; rank.2.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.2.usd (bar width in build.py own_words_html)
+r2_marker	mark	marker 2: class News outlet	rank.2.class|raw ; rank.2.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.2.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W2_usd_value	input	9985021	rank.2.usd|raw		input/record_as_drawn.tsv row W2_usd_value; facts.tsv rank.2.usd
+input:W2_class	input	News outlet	rank.2.class|raw		input/record_as_drawn.tsv row W2_class; facts.tsv rank.2.class
+r3_bar	mark	bar 3: $7,870,569 against $27,637,483 (the longest bar)	rank.3.usd|usd ; rank.1.usd|usd ; rank.3.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.3.usd (bar width in build.py own_words_html)
+r3_marker	mark	marker 3: class Other media producer	rank.3.class|raw ; rank.3.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.3.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W3_usd_value	input	7870569	rank.3.usd|raw		input/record_as_drawn.tsv row W3_usd_value; facts.tsv rank.3.usd
+input:W3_class	input	Other media producer	rank.3.class|raw		input/record_as_drawn.tsv row W3_class; facts.tsv rank.3.class
+r4_bar	mark	bar 4: $7,499,998 against $27,637,483 (the longest bar)	rank.4.usd|usd ; rank.1.usd|usd ; rank.4.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.4.usd (bar width in build.py own_words_html)
+r4_marker	mark	marker 4: class Other media producer	rank.4.class|raw ; rank.4.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.4.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W4_usd_value	input	7499998	rank.4.usd|raw		input/record_as_drawn.tsv row W4_usd_value; facts.tsv rank.4.usd
+input:W4_class	input	Other media producer	rank.4.class|raw		input/record_as_drawn.tsv row W4_class; facts.tsv rank.4.class
+r5_bar	mark	bar 5: $6,392,782 against $27,637,483 (the longest bar)	rank.5.usd|usd ; rank.1.usd|usd ; rank.5.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.5.usd (bar width in build.py own_words_html)
+r5_marker	mark	marker 5: class Other media producer	rank.5.class|raw ; rank.5.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.5.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W5_usd_value	input	6392782	rank.5.usd|raw		input/record_as_drawn.tsv row W5_usd_value; facts.tsv rank.5.usd
+input:W5_class	input	Other media producer	rank.5.class|raw		input/record_as_drawn.tsv row W5_class; facts.tsv rank.5.class
+r6_bar	mark	bar 6: $6,207,491 against $27,637,483 (the longest bar)	rank.6.usd|usd ; rank.1.usd|usd ; rank.6.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.6.usd (bar width in build.py own_words_html)
+r6_marker	mark	marker 6: class Journalism organisation	rank.6.class|raw ; rank.6.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.6.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W6_usd_value	input	6207491	rank.6.usd|raw		input/record_as_drawn.tsv row W6_usd_value; facts.tsv rank.6.usd
+input:W6_class	input	Journalism organisation	rank.6.class|raw		input/record_as_drawn.tsv row W6_class; facts.tsv rank.6.class
+r7_bar	mark	bar 7: $6,044,969 against $27,637,483 (the longest bar)	rank.7.usd|usd ; rank.1.usd|usd ; rank.7.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.7.usd (bar width in build.py own_words_html)
+r7_marker	mark	marker 7: class Other media producer	rank.7.class|raw ; rank.7.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.7.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W7_usd_value	input	6044969	rank.7.usd|raw		input/record_as_drawn.tsv row W7_usd_value; facts.tsv rank.7.usd
+input:W7_class	input	Other media producer	rank.7.class|raw		input/record_as_drawn.tsv row W7_class; facts.tsv rank.7.class
+r8_bar	mark	bar 8: $6,000,000 against $27,637,483 (the longest bar)	rank.8.usd|usd ; rank.1.usd|usd ; rank.8.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.8.usd (bar width in build.py own_words_html)
+r8_marker	mark	marker 8: class News outlet	rank.8.class|raw ; rank.8.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.8.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W8_usd_value	input	6000000	rank.8.usd|raw		input/record_as_drawn.tsv row W8_usd_value; facts.tsv rank.8.usd
+input:W8_class	input	News outlet	rank.8.class|raw		input/record_as_drawn.tsv row W8_class; facts.tsv rank.8.class
+r9_bar	mark	bar 9: $5,686,494 against $27,637,483 (the longest bar)	rank.9.usd|usd ; rank.1.usd|usd ; rank.9.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.9.usd (bar width in build.py own_words_html)
+r9_marker	mark	marker 9: class News outlet	rank.9.class|raw ; rank.9.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.9.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W9_usd_value	input	5686494	rank.9.usd|raw		input/record_as_drawn.tsv row W9_usd_value; facts.tsv rank.9.usd
+input:W9_class	input	News outlet	rank.9.class|raw		input/record_as_drawn.tsv row W9_class; facts.tsv rank.9.class
+r10_bar	mark	bar 10: $5,571,747 against $27,637,483 (the longest bar)	rank.10.usd|usd ; rank.1.usd|usd ; rank.10.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.10.usd (bar width in build.py own_words_html)
+r10_marker	mark	marker 10: class Journalism organisation	rank.10.class|raw ; rank.10.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.10.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W10_usd_value	input	5571747	rank.10.usd|raw		input/record_as_drawn.tsv row W10_usd_value; facts.tsv rank.10.usd
+input:W10_class	input	Journalism organisation	rank.10.class|raw		input/record_as_drawn.tsv row W10_class; facts.tsv rank.10.class
+r11_bar	mark	bar 11: $5,000,000 against $27,637,483 (the longest bar)	rank.11.usd|usd ; rank.1.usd|usd ; rank.11.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.11.usd (bar width in build.py own_words_html)
+r11_marker	mark	marker 11: class Other media producer	rank.11.class|raw ; rank.11.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.11.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W11_usd_value	input	5000000	rank.11.usd|raw		input/record_as_drawn.tsv row W11_usd_value; facts.tsv rank.11.usd
+input:W11_class	input	Other media producer	rank.11.class|raw		input/record_as_drawn.tsv row W11_class; facts.tsv rank.11.class
+r12_bar	mark	bar 12: $4,999,900 against $27,637,483 (the longest bar)	rank.12.usd|usd ; rank.1.usd|usd ; rank.12.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.12.usd (bar width in build.py own_words_html)
+r12_marker	mark	marker 12: class Other media producer	rank.12.class|raw ; rank.12.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.12.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W12_usd_value	input	4999900	rank.12.usd|raw		input/record_as_drawn.tsv row W12_usd_value; facts.tsv rank.12.usd
+input:W12_class	input	Other media producer	rank.12.class|raw		input/record_as_drawn.tsv row W12_class; facts.tsv rank.12.class
+r13_bar	mark	bar 13: $4,999,559 against $27,637,483 (the longest bar)	rank.13.usd|usd ; rank.1.usd|usd ; rank.13.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.13.usd (bar width in build.py own_words_html)
+r13_marker	mark	marker 13: class Other media producer	rank.13.class|raw ; rank.13.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.13.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W13_usd_value	input	4999559	rank.13.usd|raw		input/record_as_drawn.tsv row W13_usd_value; facts.tsv rank.13.usd
+input:W13_class	input	Other media producer	rank.13.class|raw		input/record_as_drawn.tsv row W13_class; facts.tsv rank.13.class
+r14_bar	mark	bar 14: $4,989,573 against $27,637,483 (the longest bar)	rank.14.usd|usd ; rank.1.usd|usd ; rank.14.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.14.usd (bar width in build.py own_words_html)
+r14_marker	mark	marker 14: class Other media producer	rank.14.class|raw ; rank.14.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.14.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W14_usd_value	input	4989573	rank.14.usd|raw		input/record_as_drawn.tsv row W14_usd_value; facts.tsv rank.14.usd
+input:W14_class	input	Other media producer	rank.14.class|raw		input/record_as_drawn.tsv row W14_class; facts.tsv rank.14.class
+r15_bar	mark	bar 15: $4,894,391 against $27,637,483 (the longest bar)	rank.15.usd|usd ; rank.1.usd|usd ; rank.15.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.15.usd (bar width in build.py own_words_html)
+r15_marker	mark	marker 15: class Journalism organisation	rank.15.class|raw ; rank.15.place|raw		facts.tsv (counted by derive.py from data/committed/grants_committed.tsv and grantee_classification.tsv): rank.15.class (circle news outlet, square journalism organisation, diamond other media producer)
+input:W15_usd_value	input	4894391	rank.15.usd|raw		input/record_as_drawn.tsv row W15_usd_value; facts.tsv rank.15.usd
+input:W15_class	input	Journalism organisation	rank.15.class|raw		input/record_as_drawn.tsv row W15_class; facts.tsv rank.15.class

@@ -1,0 +1,176 @@
+id	text_or_value
+B_AMERICA_total	163492454.52
+B_AMERICA_total_txt	$163,492,455
+B_AMERICA_in	158700179.18
+B_AMERICA_in_txt	$158,700,179
+B_AMERICA_share_in	97.1%
+B_AMERICA_out	4792275.33
+B_AMERICA_out_txt	$4,792,275
+B_AMERICA_share_out	2.9%
+B_AMERICA_lab_in	97.1% to grantees located in the United States
+B_AMERICA_lab_out	2.9% to grantees located outside the United States
+B_AMERICA_head	AMERICA $163,492,455
+B_EUROPE_total	46022064.77
+B_EUROPE_total_txt	$46,022,065
+B_EUROPE_in	41271716.83
+B_EUROPE_in_txt	$41,271,717
+B_EUROPE_share_in	89.7%
+B_EUROPE_out	4750347.93
+B_EUROPE_out_txt	$4,750,348
+B_EUROPE_share_out	10.3%
+B_EUROPE_lab_in	89.7% to grantees located in Europe
+B_EUROPE_lab_out	10.3% to grantees located outside Europe
+B_EUROPE_head	EUROPE $46,022,065
+B_AFRICA_total	175225025.10
+B_AFRICA_total_txt	$175,225,025
+B_AFRICA_in	88127255.00
+B_AFRICA_in_txt	$88,127,255
+B_AFRICA_share_in	50.3%
+B_AFRICA_out	87097770.10
+B_AFRICA_out_txt	$87,097,770
+B_AFRICA_share_out	49.7%
+B_AFRICA_lab_in	50.3% to grantees located in Africa
+B_AFRICA_lab_out	49.7% to grantees located outside Africa
+B_AFRICA_head	AFRICA $175,225,025
+B_ASIA_total	76086761.02
+B_ASIA_total_txt	$76,086,761
+B_ASIA_in	8078763.00
+B_ASIA_in_txt	$8,078,763
+B_ASIA_share_in	10.6%
+B_ASIA_out	68007998.02
+B_ASIA_out_txt	$68,007,998
+B_ASIA_share_out	89.4%
+B_ASIA_lab_in	10.6% to grantees located in Asia
+B_ASIA_lab_out	89.4% to grantees located outside Asia
+B_ASIA_head	ASIA $76,086,761
+B_GLOBAL_total	113107348.10
+B_GLOBAL_total_txt	$113,107,348
+B_OCEANIA_total	185787.50
+B_OCEANIA_total_txt	$185,788
+B_AFRICA_Africa_usd	88127255.00
+B_AFRICA_Africa_usd_txt	$88,127,255
+B_AFRICA_Africa_share	50.3%
+B_AFRICA_Africa_n	27
+B_AFRICA_Africa_lead	Africa $88,127,255 (50.3%, 27 organisations)
+B_AFRICA_Africa_0_org	Shujaaz (Well Told Story)
+B_AFRICA_Africa_0_usd	$20.3M
+B_AFRICA_Africa_1_org	The Conversation Africa
+B_AFRICA_Africa_1_usd	$8.31M
+B_AFRICA_Africa_2_org	RAES
+B_AFRICA_Africa_2_usd	$8.06M
+B_AFRICA_Africa_3_org	Africa No Filter
+B_AFRICA_Africa_3_usd	$7.56M
+B_AFRICA_United_States_usd	48220796.02
+B_AFRICA_United_States_usd_txt	$48,220,796
+B_AFRICA_United_States_share	27.5%
+B_AFRICA_United_States_n	23
+B_AFRICA_United_States_lead	United States $48,220,796 (27.5%, 23 organisations)
+B_AFRICA_United_States_0_org	International Center for Journalists
+B_AFRICA_United_States_0_usd	$19.8M
+B_AFRICA_United_States_1_org	MTV Staying Alive Foundation
+B_AFRICA_United_States_1_usd	$8.95M
+B_AFRICA_United_States_2_org	Semafor
+B_AFRICA_United_States_2_usd	$3.73M
+B_AFRICA_United_States_3_org	The Moth
+B_AFRICA_United_States_3_usd	$2.23M
+B_AFRICA_United_Kingdom_usd	30175685.33
+B_AFRICA_United_Kingdom_usd_txt	$30,175,685
+B_AFRICA_United_Kingdom_share	17.2%
+B_AFRICA_United_Kingdom_n	9
+B_AFRICA_United_Kingdom_lead	United Kingdom $30,175,685 (17.2%, 9 organisations)
+B_AFRICA_United_Kingdom_0_org	BBC Media Action
+B_AFRICA_United_Kingdom_0_usd	$14.0M
+B_AFRICA_United_Kingdom_1_org	Girl Effect
+B_AFRICA_United_Kingdom_1_usd	$8.80M
+B_AFRICA_United_Kingdom_2_org	BBC
+B_AFRICA_United_Kingdom_2_usd	$2.93M
+B_AFRICA_United_Kingdom_3_org	The Telegraph
+B_AFRICA_United_Kingdom_3_usd	$1.61M
+B_AFRICA_Other_Europe_usd	6865418.25
+B_AFRICA_Other_Europe_usd_txt	$6,865,418
+B_AFRICA_Other_Europe_share	3.9%
+B_AFRICA_Other_Europe_n	5
+B_AFRICA_Other_Europe_lead	Other Europe $6,865,418 (3.9%, 5 organisations)
+B_AFRICA_Other_Europe_0_org	Le Monde
+B_AFRICA_Other_Europe_0_usd	$2.98M
+B_AFRICA_Other_Europe_1_org	Jeune Afrique
+B_AFRICA_Other_Europe_1_usd	$1.90M
+B_AFRICA_Other_Europe_2_org	Brut
+B_AFRICA_Other_Europe_2_usd	$1.11M
+B_AFRICA_Other_Europe_3_org	Project Syndicate
+B_AFRICA_Other_Europe_3_usd	$825K
+B_AFRICA_Asia_and_the_Pacific_usd	1835870.50
+B_AFRICA_Asia_and_the_Pacific_usd_txt	$1,835,870
+B_AFRICA_Asia_and_the_Pacific_share	1.0%
+B_AFRICA_Asia_and_the_Pacific_n	2
+B_AFRICA_Asia_and_the_Pacific_lead	Asia and the Pacific $1,835,870 (1.0%, 2 organisations)
+B_AFRICA_Asia_and_the_Pacific_0_org	Al Jazeera
+B_AFRICA_Asia_and_the_Pacific_0_usd	$1.00M
+B_AFRICA_Asia_and_the_Pacific_1_org	The Conversation (Australia)
+B_AFRICA_Asia_and_the_Pacific_1_usd	$836K
+B_ASIA_Asia_and_the_Pacific_usd	8078763.00
+B_ASIA_Asia_and_the_Pacific_usd_txt	$8,078,763
+B_ASIA_Asia_and_the_Pacific_share	10.6%
+B_ASIA_Asia_and_the_Pacific_n	6
+B_ASIA_Asia_and_the_Pacific_lead	Asia and the Pacific $8,078,763 (10.6%, 6 organisations)
+B_ASIA_Asia_and_the_Pacific_0_org	The Asahi Shimbun
+B_ASIA_Asia_and_the_Pacific_0_usd	$2.80M
+B_ASIA_Asia_and_the_Pacific_1_org	Gram Vaani
+B_ASIA_Asia_and_the_Pacific_1_usd	$1.80M
+B_ASIA_Asia_and_the_Pacific_2_org	SMART (Radio Mewat)
+B_ASIA_Asia_and_the_Pacific_2_usd	$1.50M
+B_ASIA_United_Kingdom_usd	52371231.50
+B_ASIA_United_Kingdom_usd_txt	$52,371,232
+B_ASIA_United_Kingdom_share	68.8%
+B_ASIA_United_Kingdom_n	5
+B_ASIA_United_Kingdom_lead	United Kingdom $52,371,232 (68.8%, 5 organisations)
+B_ASIA_United_Kingdom_0_org	BBC Media Action
+B_ASIA_United_Kingdom_0_usd	$48.3M
+B_ASIA_United_Kingdom_1_org	The Telegraph
+B_ASIA_United_Kingdom_1_usd	$1.61M
+B_ASIA_United_Kingdom_2_org	Girl Effect
+B_ASIA_United_Kingdom_2_usd	$1.30M
+B_ASIA_United_States_usd	13589588.02
+B_ASIA_United_States_usd_txt	$13,589,588
+B_ASIA_United_States_share	17.9%
+B_ASIA_United_States_n	19
+B_ASIA_United_States_lead	United States $13,589,588 (17.9%, 19 organisations)
+B_ASIA_United_States_0_org	Semafor
+B_ASIA_United_States_0_usd	$2.35M
+B_ASIA_United_States_1_org	International Center for Journalists
+B_ASIA_United_States_1_usd	$2.32M
+B_ASIA_United_States_2_org	KCETLink
+B_ASIA_United_States_2_usd	$1.43M
+B_ASIA_Africa_usd	1375000.00
+B_ASIA_Africa_usd_txt	$1,375,000
+B_ASIA_Africa_share	1.8%
+B_ASIA_Africa_n	1
+B_ASIA_Africa_lead	Africa $1,375,000 (1.8%, 1 organisation)
+B_ASIA_Africa_0_org	Willow Health Media
+B_ASIA_Africa_0_usd	$1.38M
+B_ASIA_Other_Europe_usd	672178.50
+B_ASIA_Other_Europe_usd_txt	$672,178
+B_ASIA_Other_Europe_share	0.9%
+B_ASIA_Other_Europe_n	2
+B_ASIA_Other_Europe_lead	Other Europe $672,178 (0.9%, 2 organisations)
+B_ASIA_Other_Europe_0_org	Kurzgesagt – In a Nutshell
+B_ASIA_Other_Europe_0_usd	$627K
+B_ASIA_Other_Europe_1_org	Babel Doc
+B_ASIA_Other_Europe_1_usd	$45K
+B_mark_not_bbc	(not the BBC)
+B_bbcma_asia	$48,338,122
+B_mtv_africa_sa	$7,194,952
+B_mtv_africa_us	$8,950,128
+B_kicker	Gates Foundation grants to media organisations, by the region each grant is labelled as serving
+B_title	Of $175,225,025 in grants labelled as serving Africa, $87,097,770, nearly half, is committed to grantees located outside Africa
+B_subtitle	Dollars the Bill & Melinda Gates Foundation committed to 184 media organisations, 1997 to 1 December 2026, by the region the foundation's list labels each grant as serving (its column region_served): the part to grantees the list locates in that region, and the part to grantees located outside it. A grant listing several regions is divided equally among them.
+B_head_share	Located in the region
+B_head_where	WHERE THE LIST LOCATES THE GRANTEE
+B_legend_in	to grantees located in the region the grant is labelled as serving
+B_legend_out	to grantees located outside it
+B_note_located	Located means the country the foundation's list prints for the grantee on each grant. An organisation with grantees in two countries is on two flows: MTV Staying Alive Foundation has $7,194,952 through its grantee in South Africa and $8,950,128 through its grantee in the United States.
+B_note_notdrawn	Not drawn: GLOBAL, $113,107,348, and OCEANIA, $185,788; the list locates none of their grantees in them.
+B_foot_bbcma	BBC Media Action is the BBC's international development charity, a separate body from the broadcaster; the BBC is a separate grantee on the list.
+B_foot_commit	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+B_foot_source	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.
+B_claim	Of $175,225,025 committed in Gates Foundation grants the foundation labels as serving Africa, $87,097,770 (49.7%) is to media grantees its list locates outside Africa: the United States $48,220,796, the United Kingdom $30,175,685.

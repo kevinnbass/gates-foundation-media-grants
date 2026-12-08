@@ -5,7 +5,8 @@ A commitment is a promise that can be paid over several years.
 A payment is what a tax return reports for one year.
 
 This repository holds three figures from two sources: one of what the foundation's own list shows as committed, and two of what its tax returns
-show as paid (2015 to 2024, and the earlier figure for 2017 to 2024).
+show as paid (2015 to 2024, and the earlier figure for 2017 to 2024). It also holds the figures drawn from the same list and posted on X
+since, each with its tables and build script (see "Figures as posted" below).
 
 ## Grants committed to media organisations, 1997 to 2026
 
@@ -171,6 +172,18 @@ figure ledgers for all three figures.
 Use `--figure committed` for commitments and `--figure paid-2015-2024` for the ten-year figure.
 With no flag or with `--figure paid`, the command rebuilds the eight-year figure. See [AGENTS.md](AGENTS.md) for the optional steps.
 
+The figures under [posted/](posted/) have their own command:
+
+```sh
+python3 -I reproduce_posted.py --verify-files --figure all
+python3 -I reproduce_posted.py --figure all
+```
+
+It recounts each figure from `data/committed/`, writes its page without a browser and compares the tables, the record of every
+element and the page with the folder's expected files. Use `--figure GO1` (or GO3, GS5, GR4, GQ1, GR2, GR3) for one figure.
+The last line is `REPRODUCED` or `NOT REPRODUCED`. Each folder's `REPRODUCE.md` gives the levels reached and how far a render
+with another browser can differ.
+
 ## Data provenance
 
 | File | Source |
@@ -191,6 +204,7 @@ With no flag or with `--figure paid`, the command rebuilds the eight-year figure
 | [Employee matching gifts](data/paid_2015_2024/employee_matching_gifts_not_counted.tsv) | Itemised grants to media-class payees left out of the ten-year figure under the matching-gift rule. |
 | [Ten-year copy.json](data/paid_2015_2024/copy.json) | Ten-year figure text templates and the original build time. |
 | [Eight-year unidentified names](data/reader_unidentified_payees.tsv) and [ten-year unidentified names](data/paid_2015_2024/reader_unidentified_payees.tsv) | Filed names that at least one initial reader marked as an unknown organisation. |
+| [posted/](posted/) | For each posted figure: the picture, `facts.tsv` and `rows.tsv` counted from `data/committed/`, `record.tsv`, the build script and its inputs, `MANIFEST.tsv` with each file's source, and `REPRODUCE.md`. The crops of the foundation's six grant pages are under `posted/GQ1-six-grants-in-the-foundations-own-words/input/crops/`, each with its page address. |
 
 [expected/](expected/) holds the reference tables, HTML, ledgers and checks
 for the eight-year figure. [expected/paid_2015_2024/](expected/paid_2015_2024/)
@@ -212,7 +226,24 @@ delivered images. Their SHA-256 values are in [figure/SHA256SUMS](figure/SHA256S
 ## Figures as posted
 
 [POSTED.md](POSTED.md) lists every figure of this repository that has been posted on X, with the post, its time and the
-file here. The figures posted on 7 December 2026 are under [posted/](posted/); their tables and build scripts follow.
+file here. The figures posted on 7 December 2026 are under [posted/](posted/), one folder each. A folder holds the picture as
+posted, the tables behind every mark and printed number (`facts.tsv`, `rows.tsv`, `record.tsv`), the build script with every
+input it reads, and `REPRODUCE.md`, directions for rebuilding the figure. All are drawn from the foundation's list of
+committed grants and the classification of its media grantees in [data/committed/](data/committed/), by my count.
+
+| Figure | What it counts |
+|---|---|
+| [The ten news outlets with the most committed](posted/GO1-top-ten-news-outlets/) | News outlets ranked by the total committed to each. NPR is first with $26,085,165; the ten together have $122,757,719 in 81 grants. |
+| [Media grants by the year of the grant](posted/GO3-media-grants-by-year/) | Every media grant counted whole in the year of its date, split by class. The largest year is 2016, with $47,253,780; $345,271,913 of $574,119,441 is in grants dated from that year on. |
+| [Committed to media organisations since January 2025 (two panels)](posted/GS5-committed-since-january-2025/) | Grants dated January 2025 or later: $58,129,020 committed to 51 media organisations in 64 grants, with every organisation listed by the year of its grants. |
+| [Media grants by the region each grant is labelled as serving](posted/GR4-region-served-four-regions/) | Each grant divided equally among the regions it is labelled as serving; where the grantee is located is the country the list prints on the grant's row. Of $175,225,025 in grants labelled as serving AFRICA, 50.3% is committed to grantees located in Africa. |
+| [Six of its media grants in the foundation's own words](posted/GQ1-six-grants-in-the-foundations-own-words/) | The foundation's own pages for six of its media grants, chosen by the author for the plainness of their words: a selection, not a sample. Together the six grants are $11,506,420 committed. |
+| [Media grants filed under Global Policy and Advocacy](posted/GR2-filed-under-global-policy-and-advocacy/) | Grants to news outlets and journalism organisations by the division the list files them under, a grant filed under several divisions divided equally: $257,979,267 of $383,241,242 (67.3%) is filed under "Global Policy and Advocacy". |
+| [The fifteen largest grants to media in the foundation's own words](posted/GR3-fifteen-largest-grants-in-the-foundations-own-words/) | The fifteen largest single grants to media organisations, $113,779,977 together, each with its purpose as the list prints it. |
+
+A figure that quotes grant purposes, or shows the foundation's own pages, has a `quotes.tsv` in its folder with the quoted
+purposes exactly as the figure prints them; these are the only purposes in this repository. The six pages are a
+selection, not a sample. No person checked these figures or their tables.
 
 ## Licence
 

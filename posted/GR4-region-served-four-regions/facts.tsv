@@ -1,0 +1,144 @@
+key	value	how
+media.organisations	184	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of distinct display_name
+media.first_year	1997	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year
+media.total_usd	574119441	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd
+map.Australia	OCEANIA / Asia and the Pacific	the figure's map of the country printed on the grant row to a region and a group
+map.Belgium	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.Burkina Faso	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.China	ASIA / Asia and the Pacific	the figure's map of the country printed on the grant row to a region and a group
+map.Czechia	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.Côte d'Ivoire	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.Denmark	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.Ethiopia	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.France	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.Germany	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.India	ASIA / Asia and the Pacific	the figure's map of the country printed on the grant row to a region and a group
+map.Japan	ASIA / Asia and the Pacific	the figure's map of the country printed on the grant row to a region and a group
+map.Kenya	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.Mauritius	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.Netherlands	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.Nigeria	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.Qatar	ASIA / Asia and the Pacific	the figure's map of the country printed on the grant row to a region and a group
+map.Senegal	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.South Africa	AFRICA / Africa	the figure's map of the country printed on the grant row to a region and a group
+map.Spain	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.Switzerland	EUROPE / Other Europe	the figure's map of the country printed on the grant row to a region and a group
+map.United Kingdom	EUROPE / United Kingdom	the figure's map of the country printed on the grant row to a region and a group
+map.United States	AMERICA / United States	the figure's map of the country printed on the grant row to a region and a group
+grants.split	56	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: rows whose region_served lists more than one region
+region.AFRICA.total	175225025.10	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is AFRICA
+region.AFRICA.in	88127255.00	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is AFRICA and the row's country lies in it
+region.AFRICA.out	87097770.10	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is AFRICA and the row's country lies outside it
+region.AFRICA.share_in	50.2938	region.AFRICA.in / region.AFRICA.total, percent
+region.AFRICA.share_out	49.7062	region.AFRICA.out / region.AFRICA.total, percent
+region.AMERICA.total	163492454.52	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is AMERICA
+region.AMERICA.in	158700179.18	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is AMERICA and the row's country lies in it
+region.AMERICA.out	4792275.33	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is AMERICA and the row's country lies outside it
+region.AMERICA.share_in	97.0688	region.AMERICA.in / region.AMERICA.total, percent
+region.AMERICA.share_out	2.9312	region.AMERICA.out / region.AMERICA.total, percent
+region.ASIA.total	76086761.02	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is ASIA
+region.ASIA.in	8078763.00	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is ASIA and the row's country lies in it
+region.ASIA.out	68007998.02	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is ASIA and the row's country lies outside it
+region.ASIA.share_in	10.6178	region.ASIA.in / region.ASIA.total, percent
+region.ASIA.share_out	89.3822	region.ASIA.out / region.ASIA.total, percent
+region.EUROPE.total	46022064.77	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is EUROPE
+region.EUROPE.in	41271716.83	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is EUROPE and the row's country lies in it
+region.EUROPE.out	4750347.93	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is EUROPE and the row's country lies outside it
+region.EUROPE.share_in	89.6781	region.EUROPE.in / region.EUROPE.total, percent
+region.EUROPE.share_out	10.3219	region.EUROPE.out / region.EUROPE.total, percent
+region.GLOBAL.total	113107348.10	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is GLOBAL
+region.OCEANIA.total	185787.50	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd divided equally among the regions of region_served, summed where the region is OCEANIA
+cell.AFRICA.Africa.usd	88127255.00	as region.AFRICA.total, where the row's country is in the group Africa
+cell.AFRICA.Africa.share	50.2938	cell.AFRICA.Africa.usd / region.AFRICA.total, percent
+cell.AFRICA.Africa.organisations	27	count of distinct display_name in cell.AFRICA.Africa
+cell.AFRICA.Africa.1.organisation	Shujaaz (Well Told Story)	organisation 1 by dollars in cell.AFRICA.Africa
+cell.AFRICA.Africa.1.usd	20319781.00	as cell.AFRICA.Africa.usd, where display_name = Shujaaz (Well Told Story)
+cell.AFRICA.Africa.2.organisation	The Conversation Africa	organisation 2 by dollars in cell.AFRICA.Africa
+cell.AFRICA.Africa.2.usd	8308200.00	as cell.AFRICA.Africa.usd, where display_name = The Conversation Africa
+cell.AFRICA.Africa.3.organisation	RAES	organisation 3 by dollars in cell.AFRICA.Africa
+cell.AFRICA.Africa.3.usd	8061608.00	as cell.AFRICA.Africa.usd, where display_name = RAES
+cell.AFRICA.Africa.4.organisation	Africa No Filter	organisation 4 by dollars in cell.AFRICA.Africa
+cell.AFRICA.Africa.4.usd	7562160.00	as cell.AFRICA.Africa.usd, where display_name = Africa No Filter
+cell.AFRICA.United States.usd	48220796.02	as region.AFRICA.total, where the row's country is in the group United States
+cell.AFRICA.United States.share	27.5194	cell.AFRICA.United States.usd / region.AFRICA.total, percent
+cell.AFRICA.United States.organisations	23	count of distinct display_name in cell.AFRICA.United States
+cell.AFRICA.United States.1.organisation	International Center for Journalists	organisation 1 by dollars in cell.AFRICA.United States
+cell.AFRICA.United States.1.usd	19816236.00	as cell.AFRICA.United States.usd, where display_name = International Center for Journalists
+cell.AFRICA.United States.2.organisation	MTV Staying Alive Foundation	organisation 2 by dollars in cell.AFRICA.United States
+cell.AFRICA.United States.2.usd	8950128.00	as cell.AFRICA.United States.usd, where display_name = MTV Staying Alive Foundation
+cell.AFRICA.United States.3.organisation	Semafor	organisation 3 by dollars in cell.AFRICA.United States
+cell.AFRICA.United States.3.usd	3725000.00	as cell.AFRICA.United States.usd, where display_name = Semafor
+cell.AFRICA.United States.4.organisation	The Moth	organisation 4 by dollars in cell.AFRICA.United States
+cell.AFRICA.United States.4.usd	2229164.08	as cell.AFRICA.United States.usd, where display_name = The Moth
+cell.AFRICA.United Kingdom.usd	30175685.33	as region.AFRICA.total, where the row's country is in the group United Kingdom
+cell.AFRICA.United Kingdom.share	17.2211	cell.AFRICA.United Kingdom.usd / region.AFRICA.total, percent
+cell.AFRICA.United Kingdom.organisations	9	count of distinct display_name in cell.AFRICA.United Kingdom
+cell.AFRICA.United Kingdom.1.organisation	BBC Media Action	organisation 1 by dollars in cell.AFRICA.United Kingdom
+cell.AFRICA.United Kingdom.1.usd	13989053.50	as cell.AFRICA.United Kingdom.usd, where display_name = BBC Media Action
+cell.AFRICA.United Kingdom.2.organisation	Girl Effect	organisation 2 by dollars in cell.AFRICA.United Kingdom
+cell.AFRICA.United Kingdom.2.usd	8800669.50	as cell.AFRICA.United Kingdom.usd, where display_name = Girl Effect
+cell.AFRICA.United Kingdom.3.organisation	BBC	organisation 3 by dollars in cell.AFRICA.United Kingdom
+cell.AFRICA.United Kingdom.3.usd	2925702.50	as cell.AFRICA.United Kingdom.usd, where display_name = BBC
+cell.AFRICA.United Kingdom.4.organisation	The Telegraph	organisation 4 by dollars in cell.AFRICA.United Kingdom
+cell.AFRICA.United Kingdom.4.usd	1612126.00	as cell.AFRICA.United Kingdom.usd, where display_name = The Telegraph
+cell.AFRICA.Other Europe.usd	6865418.25	as region.AFRICA.total, where the row's country is in the group Other Europe
+cell.AFRICA.Other Europe.share	3.9181	cell.AFRICA.Other Europe.usd / region.AFRICA.total, percent
+cell.AFRICA.Other Europe.organisations	5	count of distinct display_name in cell.AFRICA.Other Europe
+cell.AFRICA.Other Europe.1.organisation	Le Monde	organisation 1 by dollars in cell.AFRICA.Other Europe
+cell.AFRICA.Other Europe.1.usd	2979760.50	as cell.AFRICA.Other Europe.usd, where display_name = Le Monde
+cell.AFRICA.Other Europe.2.organisation	Jeune Afrique	organisation 2 by dollars in cell.AFRICA.Other Europe
+cell.AFRICA.Other Europe.2.usd	1901868.00	as cell.AFRICA.Other Europe.usd, where display_name = Jeune Afrique
+cell.AFRICA.Other Europe.3.organisation	Brut	organisation 3 by dollars in cell.AFRICA.Other Europe
+cell.AFRICA.Other Europe.3.usd	1114293.00	as cell.AFRICA.Other Europe.usd, where display_name = Brut
+cell.AFRICA.Other Europe.4.organisation	Project Syndicate	organisation 4 by dollars in cell.AFRICA.Other Europe
+cell.AFRICA.Other Europe.4.usd	824707.50	as cell.AFRICA.Other Europe.usd, where display_name = Project Syndicate
+cell.AFRICA.Asia and the Pacific.usd	1835870.50	as region.AFRICA.total, where the row's country is in the group Asia and the Pacific
+cell.AFRICA.Asia and the Pacific.share	1.0477	cell.AFRICA.Asia and the Pacific.usd / region.AFRICA.total, percent
+cell.AFRICA.Asia and the Pacific.organisations	2	count of distinct display_name in cell.AFRICA.Asia and the Pacific
+cell.AFRICA.Asia and the Pacific.1.organisation	Al Jazeera	organisation 1 by dollars in cell.AFRICA.Asia and the Pacific
+cell.AFRICA.Asia and the Pacific.1.usd	1000000.00	as cell.AFRICA.Asia and the Pacific.usd, where display_name = Al Jazeera
+cell.AFRICA.Asia and the Pacific.2.organisation	The Conversation (Australia)	organisation 2 by dollars in cell.AFRICA.Asia and the Pacific
+cell.AFRICA.Asia and the Pacific.2.usd	835870.50	as cell.AFRICA.Asia and the Pacific.usd, where display_name = The Conversation (Australia)
+cell.ASIA.Asia and the Pacific.usd	8078763.00	as region.ASIA.total, where the row's country is in the group Asia and the Pacific
+cell.ASIA.Asia and the Pacific.share	10.6178	cell.ASIA.Asia and the Pacific.usd / region.ASIA.total, percent
+cell.ASIA.Asia and the Pacific.organisations	6	count of distinct display_name in cell.ASIA.Asia and the Pacific
+cell.ASIA.Asia and the Pacific.1.organisation	The Asahi Shimbun	organisation 1 by dollars in cell.ASIA.Asia and the Pacific
+cell.ASIA.Asia and the Pacific.1.usd	2799600.00	as cell.ASIA.Asia and the Pacific.usd, where display_name = The Asahi Shimbun
+cell.ASIA.Asia and the Pacific.2.organisation	Gram Vaani	organisation 2 by dollars in cell.ASIA.Asia and the Pacific
+cell.ASIA.Asia and the Pacific.2.usd	1804101.00	as cell.ASIA.Asia and the Pacific.usd, where display_name = Gram Vaani
+cell.ASIA.Asia and the Pacific.3.organisation	SMART (Radio Mewat)	organisation 3 by dollars in cell.ASIA.Asia and the Pacific
+cell.ASIA.Asia and the Pacific.3.usd	1502858.00	as cell.ASIA.Asia and the Pacific.usd, where display_name = SMART (Radio Mewat)
+cell.ASIA.United Kingdom.usd	52371231.50	as region.ASIA.total, where the row's country is in the group United Kingdom
+cell.ASIA.United Kingdom.share	68.8309	cell.ASIA.United Kingdom.usd / region.ASIA.total, percent
+cell.ASIA.United Kingdom.organisations	5	count of distinct display_name in cell.ASIA.United Kingdom
+cell.ASIA.United Kingdom.1.organisation	BBC Media Action	organisation 1 by dollars in cell.ASIA.United Kingdom
+cell.ASIA.United Kingdom.1.usd	48338121.50	as cell.ASIA.United Kingdom.usd, where display_name = BBC Media Action
+cell.ASIA.United Kingdom.2.organisation	The Telegraph	organisation 2 by dollars in cell.ASIA.United Kingdom
+cell.ASIA.United Kingdom.2.usd	1612126.00	as cell.ASIA.United Kingdom.usd, where display_name = The Telegraph
+cell.ASIA.United Kingdom.3.organisation	Girl Effect	organisation 3 by dollars in cell.ASIA.United Kingdom
+cell.ASIA.United Kingdom.3.usd	1303029.50	as cell.ASIA.United Kingdom.usd, where display_name = Girl Effect
+cell.ASIA.United States.usd	13589588.02	as region.ASIA.total, where the row's country is in the group United States
+cell.ASIA.United States.share	17.8606	cell.ASIA.United States.usd / region.ASIA.total, percent
+cell.ASIA.United States.organisations	19	count of distinct display_name in cell.ASIA.United States
+cell.ASIA.United States.1.organisation	Semafor	organisation 1 by dollars in cell.ASIA.United States
+cell.ASIA.United States.1.usd	2350000.00	as cell.ASIA.United States.usd, where display_name = Semafor
+cell.ASIA.United States.2.organisation	International Center for Journalists	organisation 2 by dollars in cell.ASIA.United States
+cell.ASIA.United States.2.usd	2323934.00	as cell.ASIA.United States.usd, where display_name = International Center for Journalists
+cell.ASIA.United States.3.organisation	KCETLink	organisation 3 by dollars in cell.ASIA.United States
+cell.ASIA.United States.3.usd	1434258.00	as cell.ASIA.United States.usd, where display_name = KCETLink
+cell.ASIA.Africa.usd	1375000.00	as region.ASIA.total, where the row's country is in the group Africa
+cell.ASIA.Africa.share	1.8071	cell.ASIA.Africa.usd / region.ASIA.total, percent
+cell.ASIA.Africa.organisations	1	count of distinct display_name in cell.ASIA.Africa
+cell.ASIA.Africa.1.organisation	Willow Health Media	organisation 1 by dollars in cell.ASIA.Africa
+cell.ASIA.Africa.1.usd	1375000.00	as cell.ASIA.Africa.usd, where display_name = Willow Health Media
+cell.ASIA.Other Europe.usd	672178.50	as region.ASIA.total, where the row's country is in the group Other Europe
+cell.ASIA.Other Europe.share	0.8834	cell.ASIA.Other Europe.usd / region.ASIA.total, percent
+cell.ASIA.Other Europe.organisations	2	count of distinct display_name in cell.ASIA.Other Europe
+cell.ASIA.Other Europe.1.organisation	Kurzgesagt – In a Nutshell	organisation 1 by dollars in cell.ASIA.Other Europe
+cell.ASIA.Other Europe.1.usd	627389.25	as cell.ASIA.Other Europe.usd, where display_name = Kurzgesagt – In a Nutshell
+cell.ASIA.Other Europe.2.organisation	Babel Doc	organisation 2 by dollars in cell.ASIA.Other Europe
+cell.ASIA.Other Europe.2.usd	44789.25	as cell.ASIA.Other Europe.usd, where display_name = Babel Doc
+org.ASIA.United Kingdom.BBC Media Action.usd	48338121.50	as cell.ASIA.United Kingdom.usd, where display_name = BBC Media Action
+org.AFRICA.Africa.MTV Staying Alive Foundation.usd	7194952.00	as cell.AFRICA.Africa.usd, where display_name = MTV Staying Alive Foundation
+org.AFRICA.United States.MTV Staying Alive Foundation.usd	8950128.00	as cell.AFRICA.United States.usd, where display_name = MTV Staying Alive Foundation
+list.updated	Updated 1 December, 2026	data/committed/SOURCE.tsv column updated_line

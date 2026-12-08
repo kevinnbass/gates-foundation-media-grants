@@ -1,0 +1,37 @@
+element	text
+kicker	Gates Foundation grants committed to media organisations, 1997 to 2026
+title	More is committed to NPR than to any other news outlet: $26,085,165
+subtitle	Committed by the Gates Foundation to media organisations, from the foundation's own list of committed grants; classes by my count. The ten news outlets with the most committed, grants dated 1999 to 2026, list as of 1 December 2026.
+bar0_label	NPR
+bar0_note	12 grants, 2000 to 2023
+bar0_value	$26,085,165
+bar1_label	The Guardian
+bar1_note	8 grants, 2011 to 2023
+bar1_value	$17,354,391
+bar2_label	Education Week
+bar2_note	16 grants, 2005 to 2026
+bar2_value	$16,567,777
+bar3_label	Cascade PBS (Crosscut)
+bar3_note	9 grants, 1999 to 2023
+bar3_value	$11,750,016
+bar4_label	Public Radio International
+bar4_note	6 grants, 2004 to 2016
+bar4_value	$10,216,674
+bar5_label	Nation Media Group
+bar5_note	4 grants, 2016 to 2025
+bar5_value	$8,791,496
+bar6_label	The Conversation Africa
+bar6_note	5 grants, 2016 to 2026
+bar6_value	$8,308,200
+bar7_label	The Telegraph
+bar7_note	3 grants, 2017 to 2025
+bar7_value	$8,283,179
+bar8_label	EdSource
+bar8_note	13 grants, 2003 to 2026
+bar8_value	$7,747,354
+bar9_label	Project Syndicate
+bar9_note	5 grants, 2012 to 2025
+bar9_value	$7,653,467
+note0	Cascade PBS: $9,985,021 of its $11,750,016 is one December 1999 grant "to support a public television's conversion to digital broadcasting".
+foot0	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+foot1	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.

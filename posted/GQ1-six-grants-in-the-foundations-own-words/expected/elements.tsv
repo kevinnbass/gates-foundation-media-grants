@@ -1,0 +1,36 @@
+element	text
+ALL.kicker	GATES FOUNDATION GRANTS TO MEDIA ORGANISATIONS · IN ITS OWN WORDS
+ALL.title	Six grants to media organisations, as the Gates Foundation's own pages describe them
+ALL.sub	Six of the 524 grants to media organisations on the foundation's list of committed grants (by my count), dated 2007 to 2026, chosen for the plainest words. Each is a screenshot of the foundation's own grant page, saved Dec. 7, 2026; the red underlines are added.
+ALL.S1.num	1
+ALL.S1.org	The Guardian
+ALL.S1.amtdate	$4,300,000 committed, August 2023
+ALL.S1.note	Grantee on the page: theguardian.org, a U.S. nonprofit in Washington
+ALL.S1.addr	www.gatesfoundation.org/about/committed-grants/2023/08/inv-055778
+ALL.S2.num	2
+ALL.S2.org	The Moth
+ALL.S2.amtdate	$2,000,000 committed, April 2024
+ALL.S2.note	Grantee on the page: The Moth
+ALL.S2.addr	www.gatesfoundation.org/about/committed-grants/2024/04/inv-069777
+ALL.S3.num	3
+ALL.S3.org	Project Syndicate
+ALL.S3.amtdate	$1,619,861 committed, October 2019
+ALL.S3.note	Grantee on the page: The Project Syndicate, o.p.s.
+ALL.S3.addr	www.gatesfoundation.org/about/committed-grants/2019/10/inv-010022
+ALL.S4.num	4
+ALL.S4.org	Upworthy (Cloud Tiger Media)
+ALL.S4.amtdate	$688,998 committed, November 2018
+ALL.S4.note	Grantee on the page: Cloud Tiger Media Inc.
+ALL.S4.addr	www.gatesfoundation.org/about/committed-grants/2018/11/opp1203372
+ALL.S5.num	5
+ALL.S5.org	Public Radio International
+ALL.S5.amtdate	$2,497,561 committed, October 2007
+ALL.S5.note	Grantee on the page: Public Radio International
+ALL.S5.addr	www.gatesfoundation.org/about/committed-grants/2007/10/opp47921
+ALL.S6.num	6
+ALL.S6.org	The Economist Group
+ALL.S6.amtdate	$400,000 committed, June 2026
+ALL.S6.note	Grantee on the page: The Economist Group Limited
+ALL.S6.addr	www.gatesfoundation.org/about/committed-grants/2026/06/inv-107181
+ALL.foot1	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+ALL.source	Source: Bill & Melinda Gates Foundation, committed grants (gatesfoundation.org/about/committed-grants), the six grant pages, each address under its screenshot. The 524 grants: github.com/kevinnbass/gates-foundation-media-grants; which grantees are media organisations is the author's classification. Draft, not checked by a person.

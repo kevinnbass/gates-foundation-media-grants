@@ -1,0 +1,193 @@
+{
+ "values": {
+  "O2 total usd": 574119441,
+  "O3 2010 BBC Media Action grant": 27637483,
+  "O3 by year": {
+   "1997": {
+    "Journalism organisation": 0,
+    "News outlet": 0,
+    "Other media producer": 600000,
+    "total": 600000
+   },
+   "1998": {
+    "Journalism organisation": 25000,
+    "News outlet": 250000,
+    "Other media producer": 0,
+    "total": 275000
+   },
+   "1999": {
+    "Journalism organisation": 225000,
+    "News outlet": 9985021,
+    "Other media producer": 2900000,
+    "total": 13110021
+   },
+   "2000": {
+    "Journalism organisation": 0,
+    "News outlet": 541000,
+    "Other media producer": 87000,
+    "total": 628000
+   },
+   "2001": {
+    "Journalism organisation": 29550,
+    "News outlet": 45420,
+    "Other media producer": 2007500,
+    "total": 2082470
+   },
+   "2002": {
+    "Journalism organisation": 1683700,
+    "News outlet": 807800,
+    "Other media producer": 0,
+    "total": 2491500
+   },
+   "2003": {
+    "Journalism organisation": 273196,
+    "News outlet": 6021678,
+    "Other media producer": 275000,
+    "total": 6569874
+   },
+   "2004": {
+    "Journalism organisation": 229500,
+    "News outlet": 1492000,
+    "Other media producer": 390261,
+    "total": 2111761
+   },
+   "2005": {
+    "Journalism organisation": 399000,
+    "News outlet": 2659757,
+    "Other media producer": 120000,
+    "total": 3178757
+   },
+   "2006": {
+    "Journalism organisation": 366276,
+    "News outlet": 2544932,
+    "Other media producer": 6787383,
+    "total": 9698591
+   },
+   "2007": {
+    "Journalism organisation": 4057074,
+    "News outlet": 6407622,
+    "Other media producer": 0,
+    "total": 10464696
+   },
+   "2008": {
+    "Journalism organisation": 5595892,
+    "News outlet": 4845904,
+    "Other media producer": 1338060,
+    "total": 11779856
+   },
+   "2009": {
+    "Journalism organisation": 1070126,
+    "News outlet": 7071406,
+    "Other media producer": 1436302,
+    "total": 9577834
+   },
+   "2010": {
+    "Journalism organisation": 5482007,
+    "News outlet": 7398274,
+    "Other media producer": 33983605,
+    "total": 46863886
+   },
+   "2011": {
+    "Journalism organisation": 955149,
+    "News outlet": 9190232,
+    "Other media producer": 4427764,
+    "total": 14573145
+   },
+   "2012": {
+    "Journalism organisation": 10644439,
+    "News outlet": 13175195,
+    "Other media producer": 5205207,
+    "total": 29024841
+   },
+   "2013": {
+    "Journalism organisation": 1932443,
+    "News outlet": 10877309,
+    "Other media producer": 16323976,
+    "total": 29133728
+   },
+   "2014": {
+    "Journalism organisation": 6807491,
+    "News outlet": 9323616,
+    "Other media producer": 2556910,
+    "total": 18688017
+   },
+   "2015": {
+    "Journalism organisation": 2606921,
+    "News outlet": 11359414,
+    "Other media producer": 4029216,
+    "total": 17995551
+   },
+   "2016": {
+    "Journalism organisation": 10784189,
+    "News outlet": 24198638,
+    "Other media producer": 12270953,
+    "total": 47253780
+   },
+   "2017": {
+    "Journalism organisation": 2167731,
+    "News outlet": 9595114,
+    "Other media producer": 8831467,
+    "total": 20594312
+   },
+   "2018": {
+    "Journalism organisation": 2695962,
+    "News outlet": 12111480,
+    "Other media producer": 6838491,
+    "total": 21645933
+   },
+   "2019": {
+    "Journalism organisation": 10027245,
+    "News outlet": 17214064,
+    "Other media producer": 6605058,
+    "total": 33846367
+   },
+   "2020": {
+    "Journalism organisation": 4627633,
+    "News outlet": 22701538,
+    "Other media producer": 7190356,
+    "total": 34519527
+   },
+   "2021": {
+    "Journalism organisation": 8948811,
+    "News outlet": 9154404,
+    "Other media producer": 6616223,
+    "total": 24719438
+   },
+   "2022": {
+    "Journalism organisation": 1650500,
+    "News outlet": 27182260,
+    "Other media producer": 13354682,
+    "total": 42187442
+   },
+   "2023": {
+    "Journalism organisation": 8712160,
+    "News outlet": 18704346,
+    "Other media producer": 14308527,
+    "total": 41725033
+   },
+   "2024": {
+    "Journalism organisation": 4849141,
+    "News outlet": 6874819,
+    "Other media producer": 8927101,
+    "total": 20651061
+   },
+   "2025": {
+    "Journalism organisation": 2380061,
+    "News outlet": 21568288,
+    "Other media producer": 11303712,
+    "total": 35252061
+   },
+   "2026": {
+    "Journalism organisation": 803753,
+    "News outlet": 9909761,
+    "Other media producer": 12163445,
+    "total": 22876959
+   }
+  },
+  "O3 dated 2016 or later": 345271913,
+  "O3 largest year": [
+   "2016",
+   47253780
+  ]
+ }
+}

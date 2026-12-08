@@ -1,0 +1,138 @@
+element	text
+D.kicker	Gates Foundation grants committed to news outlets and journalism organisations, by division
+D.title	Two thirds, $257,979,267 of $383,241,242, is filed under one division: "Global Policy and Advocacy"
+D.baseline	On the foundation's whole list of committed grants the same division holds 4.6% of the dollars: $4,845,065,357 of $105,742,498,514.
+D.subtitle	Every grant on the Gates Foundation's own list of committed grants (updated 1 December 2026) to a news outlet or a journalism organisation, by my count: 396 grants to 132 organisations. Left, the foundation's divisions as its list prints them, sized by dollars. Right, every organisation with $1,000,000 or more filed under "Global Policy and Advocacy".
+D.div0.name	"Global Policy and Advocacy"
+D.div0.usd	$257,979,267
+D.div0.share	67.3% of $383,241,242
+D.div1.name	"U.S. Program"
+D.div1.usd	$57,651,852
+D.div2.name	"Gender Equality"
+D.div2.usd	$17,191,116
+D.div3.name	"Executive"
+D.div3.usd	$13,948,271
+D.div4.name	"Global Health"
+D.div4.usd	$13,707,069
+D.div5.name	"Global Growth & Opportunity"
+D.div5.usd	$11,643,490
+D.div6.name	"Africa & India Offices"
+D.div6.usd	$5,498,965
+D.div7.name	"Global Development"
+D.div7.usd	$5,185,634
+D.div8.name	"Communications"
+D.div8.usd	$435,578
+D.n.head	News outlets
+D.n.stat	$187,061,320 of their $283,211,292 (66.1%), 67 outlets, by my count
+D.n.0.name	NPR
+D.n.0.usd	$24,794,165
+D.n.1.name	The Guardian
+D.n.1.usd	$17,204,391
+D.n.2.name	Public Radio International
+D.n.2.usd	$10,216,674
+D.n.3.name	The Telegraph
+D.n.3.usd	$8,283,179
+D.n.4.name	The Conversation Africa
+D.n.4.usd	$8,096,025
+D.n.5.name	Project Syndicate
+D.n.5.usd	$7,653,467
+D.n.6.name	Le Monde
+D.n.6.usd	$7,338,232
+D.n.7.name	Univision
+D.n.7.usd	$5,924,043
+D.n.8.name	El País
+D.n.8.usd	$5,855,466
+D.n.9.name	Der Spiegel
+D.n.9.usd	$5,437,294
+D.n.10.name	The Punch
+D.n.10.usd	$5,378,790
+D.n.11.name	Education Week
+D.n.11.usd	$4,972,760
+D.n.12.name	The Fuller Project
+D.n.12.usd	$4,729,448
+D.n.13.name	Bhekisisa
+D.n.13.usd	$4,694,182
+D.n.14.name	CNN
+D.n.14.usd	$4,600,000
+D.n.15.name	Nation Media Group
+D.n.15.usd	$4,224,414
+D.n.16.name	WETA (producer of PBS NewsHour)
+D.n.16.usd	$3,879,400
+D.n.17.name	KCETLink
+D.n.17.usd	$3,520,703
+D.n.18.name	NBCUniversal (NBC News)
+D.n.18.usd	$3,356,750
+D.n.19.name	The Asahi Shimbun
+D.n.19.usd	$2,799,600
+D.n.20.name	The Bureau of Investigative Journalism
+D.n.20.usd	$2,484,893
+D.n.21.name	Euractiv (Fondation EurActiv Politech)
+D.n.21.usd	$2,368,300
+D.n.22.name	Semafor
+D.n.22.usd	$2,350,000
+D.n.23.name	Brut
+D.n.23.usd	$2,228,586
+D.n.24.name	Civic News Company (Chalkbeat)
+D.n.24.usd	$2,172,491
+D.n.25.name	Associated Press
+D.n.25.usd	$2,152,723
+D.n.26.name	The Texas Tribune
+D.n.26.usd	$1,810,670
+D.n.27.name	The Independent
+D.n.27.usd	$1,678,566
+D.n.28.name	The Conversation (Australia)
+D.n.28.usd	$1,671,741
+D.n.29.name	News Deeply
+D.n.29.usd	$1,612,122
+D.n.30.name	Black Enterprise (Graves Ventures)
+D.n.30.usd	$1,534,668
+D.n.31.name	Center for Rural Strategies (The Daily Yonder)
+D.n.31.usd	$1,499,945
+D.n.32.name	BBC
+D.n.32.usd	$1,485,909
+D.n.33.name	Center for Investigative Reporting
+D.n.33.usd	$1,446,639
+D.n.34.name	DeFrontera Media
+D.n.34.usd	$1,400,000
+D.n.35.name	Willow Health Media
+D.n.35.usd	$1,375,000
+D.n.36.name	Devex
+D.n.36.usd	$1,259,029
+D.n.37.name	Financial Times
+D.n.37.usd	$1,175,563
+D.n.38.name	GOOD
+D.n.38.usd	$1,174,277
+D.n.39.name	Foreign Policy (The Slate Group)
+D.n.39.usd	$1,016,062
+D.n.40.name	Al Jazeera
+D.n.40.usd	$1,000,000
+D.n.more	26 more, each under $1,000,000: $9,205,154 together
+D.j.head	Journalism organisations
+D.j.stat	$70,917,946 of their $100,029,950 (70.9%), 24 organisations, by my count
+D.j.0.name	European Journalism Centre
+D.j.0.usd	$17,826,192
+D.j.1.name	International Center for Journalists
+D.j.1.usd	$17,257,820
+D.j.2.name	Solutions Journalism Network
+D.j.2.usd	$6,431,610
+D.j.3.name	Pulitzer Center
+D.j.3.usd	$4,432,552
+D.j.4.name	Education Writers Association
+D.j.4.usd	$4,060,279
+D.j.5.name	CJID (ex-Premium Times Centre)
+D.j.5.usd	$3,805,418
+D.j.6.name	Africa Check
+D.j.6.usd	$3,517,662
+D.j.7.name	AllAfrica Foundation
+D.j.7.usd	$2,311,529
+D.j.8.name	Panos Institute West Africa
+D.j.8.usd	$1,809,850
+D.j.9.name	National Newspaper Publishers Association
+D.j.9.usd	$1,699,176
+D.j.10.name	International Women's Media Foundation
+D.j.10.usd	$1,500,000
+D.j.more	13 more, each under $1,000,000: $6,265,858 together
+D.note0	A division is where the foundation's list files a grant today; the list applies today's divisions to old grants as well. A grant filed under several divisions is divided equally among them.
+D.note1	Not drawn: the third class, other media producers (by my count), has $52,119,734 of its $190,878,199 (27.3%) filed under "Global Policy and Advocacy". All three classes: $310,099,001 of $574,119,441 (54.0%).
+D.foot0	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+D.foot1	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.

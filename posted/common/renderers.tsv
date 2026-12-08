@@ -1,0 +1,4 @@
+renderer	name	version	evidence
+original	Playwright for Python	1.62.0	the library the figures' builders rendered with
+original	Chrome Headless Shell	151.0.7922.34	the browser build that Playwright 1.62.0 lists for Chromium (its browsers.json); the six page captures behind GQ1 record the same browser version (input/pages.tsv)
+this tree	Google Chrome	158.0.8127.88	the browser this tree was rendered with (named by POSTED_CHROMIUM), its version as the browser reports it (expected/render_check.tsv of each figure)

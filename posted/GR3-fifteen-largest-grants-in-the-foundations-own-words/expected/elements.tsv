@@ -1,0 +1,105 @@
+element	text
+kicker	Gates Foundation grants to media organisations: the 15 largest
+title	The 15 largest grants to media organisations, $113,779,977, in the foundation's own words
+subtitle	The fifteen largest single grants among the 524 on the Bill & Melinda Gates Foundation's list of committed grants to 184 media organisations, 1997 to 1 December 2026: $113,779,977 committed, 19.8% of the $574,119,441. Largest first.
+legend_news	news outlet (3 of the 15)
+legend_journ	journalism organisation (3)
+legend_other	other media producer (9)
+legend_whose	classes by my count
+whose	Purpose as the foundation's list prints it, in quotation marks; " ..." marks a cut. Words in red: emphasis mine.
+r1_place	1
+r1_org	BBC Media Action
+r1_note	(not the BBC)
+r1_date	Dec. 2010
+r1_usd	$27,637,483
+r1_quote	"to shape demand and social norms and improve family health practices in Bihar, through an integrated and sustainable communication strategy, empowering those who currently lack the information to make informed decisions about their health"
+r1_accent	to shape demand and social norms
+r2_place	2
+r2_org	Cascade PBS (Crosscut)
+r2_date	Dec. 1999
+r2_usd	$9,985,021
+r2_quote	"to support a public television's conversion to digital broadcasting"
+r2_accent	a public television's conversion to digital broadcasting
+r3_place	3
+r3_org	Shujaaz (Well Told Story)
+r3_date	Nov. 2013
+r3_usd	$7,870,569
+r3_quote	"to support a trans-media campaign in Kenya and Tanzania promoting public health and agribusiness"
+r3_accent	a trans-media campaign
+r4_place	4
+r4_org	BBC Media Action
+r4_note	(not the BBC)
+r4_date	Nov. 2025
+r4_usd	$7,499,998
+r4_quote	"To advance public health and improve the well-being of women, girls, and families in Northern Nigeria facing limited access to healthcare due to poverty, by expanding access to information on voluntary family planning."
+r4_accent	expanding access to information on voluntary family planning
+r5_place	5
+r5_org	BBC Media Action
+r5_note	(not the BBC)
+r5_date	Nov. 2006
+r5_usd	$6,392,782
+r5_quote	"to prevent HIV/AIDS transmission in high prevalence districts of four Indian states by using mass media to promote condom use"
+r5_accent	using mass media to promote condom use
+r6_place	6
+r6_org	International Center for Journalists
+r6_date	Nov. 2014
+r6_usd	$6,207,491
+r6_quote	"to boost African news media organizations to deliver high-quality health and development news that engages their audiences and leads to healthier behavior and better policies"
+r6_accent	leads to healthier behavior and better policies
+r7_place	7
+r7_org	MTV Staying Alive Foundation
+r7_date	Oct. 2023
+r7_usd	$6,044,969
+r7_quote	"To support the development of social norms that support positive health and livelihood outcomes for adolescent girls and young women."
+r7_accent	the development of social norms
+r8_place	8
+r8_org	GBH (WGBH)
+r8_date	April 2003
+r8_usd	$6,000,000
+r8_quote	"to produce a television series on global public health"
+r8_accent	a television series on global public health
+r9_place	9
+r9_org	The Guardian
+r9_date	Aug. 2011
+r9_usd	$5,686,494
+r9_quote	"to support an online micro-site focused on providing compelling, evidence-based content, discussion and debate on the Millennium Development Goals and related health and development themes"
+r9_accent	an online micro-site
+r10_place	10
+r10_org	European Journalism Centre
+r10_date	June 2019
+r10_usd	$5,571,747
+r10_quote	"to increase the capacity of the journalism community in Europe to report on global health and development issues"
+r10_accent	to report on global health and development issues
+r11_place	11
+r11_org	TED
+r11_date	Oct. 2020
+r11_usd	$5,000,000
+r11_quote	"to increase charitable giving to address global inequities by researching and overcoming barriers to large scale giving by ultra-high net worth donors."
+r11_accent	large scale giving by ultra-high net worth donors
+r12_place	12
+r12_org	Girl Effect
+r12_date	Sept. 2026
+r12_usd	$4,999,900
+r12_quote	"To scale Girl Effect's youth-centered digital and multimedia programming to improve the health, education, and life outcomes of adolescent girls and young women in Kenya and Nigeria."
+r12_accent	digital and multimedia programming
+r13_place	13
+r13_org	Shujaaz (Well Told Story)
+r13_date	Nov. 2018
+r13_usd	$4,999,559
+r13_quote	"To be used to create a normative and behavior change campaign in Tanzania and Kenya to increase uptake of contraception among 15-24-year-old ..."
+r13_accent	a normative and behavior change campaign
+r14_place	14
+r14_org	MTV Staying Alive Foundation
+r14_date	Nov. 2016
+r14_usd	$4,989,573
+r14_quote	"to expand the MTV Shuga media campaign in Nigeria over the next 3 years, and shift the focus from HIV to include increased messaging on family planning and contraceptive use"
+r14_accent	increased messaging on family planning and contraceptive use
+r15_place	15
+r15_org	European Journalism Centre
+r15_date	Nov. 2012
+r15_usd	$4,894,391
+r15_quote	"to support the Innovation in Development Reporting fund"
+r15_accent	the Innovation in Development Reporting fund
+foot_bbcma	BBC Media Action is the BBC's international development charity, a separate body from the broadcaster.
+foot_commit	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+foot_source	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.

@@ -1,0 +1,17 @@
+path	sha256	bytes	what	origin
+REPRODUCE.md	2ba36f7ac1e7d0fb339fd128c7179b404848c0a9432257d4f2c0535f096c2541	9046	directions for an agent: inputs, commands, expected outputs, levels, checks	written for this repository
+SHA256SUMS	3aee0fc6bc85d1bead72c34cc8c1dbb4c049dd57d16476d4f32f7b4e066663cb	77	SHA-256 of the picture(s)	written for this repository
+build/build.py	8aec97249f06c1a51c02bcde4ce057f90dec4e3e9557479d2db217b0539c774e	853	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
+build/figlib.py	9af9731ebb937d3046c244539312798bc1eaeae16acd3b39d442fafb4de43c5d	10537	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
+build/figspecs.py	1f8d08ec7372133cd5d1dc4f25dfb451a1a2c4323ab36d3694ac50489cd00a75	7480	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
+derive.py	b6374fe958b9dd1b71870ef7999b5d86336bf9514d32a9bcc342e564782d4db9	4923	recounts every number of the figure from data/committed/ by script; writes facts.tsv and rows.tsv (and input/values.json where the builder reads values)	written for this repository
+expected/elements.tsv	00887c52768b4a078204ac081ae1b50bd882db515d624c9309341ed613f33f51	1836	the text of every element of the page (element id, text)	build/build.py --page-only, read by posted/common/page_text.py
+expected/figure-without-fonts.html	7d83c644cdb970809147916e487a1b8be17aadf9841c87dc76b18c8bc115deb4	7452	the page the builder writes, with the embedded font data replaced by the font file names (for reading and diffing)	build/build.py --page-only
+expected/page.sha256	024c11ac95de6ab024dce18d5be30e34ee95bedea7d05de51cfa379974868647	78	SHA-256 of the page(s) the builder writes	build/build.py --page-only
+expected/render_check.tsv	e5f0aea8a121bc845520bd84a9ca211873773b4b454c3e4c235b4bf96236e421	302	the render of this tree: renderer, whether the PNG is byte-identical, pixels that differ, and what the side-by-side look showed	reproduce_posted.py --render
+facts.tsv	368dca4be47dc9f8e0cf2bbd4bbb38877ebe24792cd9eabfe6eba8915430ea5d	9477	every number and name the figure states: key, value, how it is counted (file, rows, column)	derive.py from data/committed/ (the foundation's list, https://www.gatesfoundation.org/about/committed-grants/download)
+figure.png	d1d955c288af2e543aaf1f2e7bbefd9aea02931008b0916dc8a9575d7929c4dc	471875	the picture as posted, byte for byte	https://x.com/kevinnbass/status/2130001566719430705
+input/values.json	2bb0c42a2bc51ad6ae17155fe77967c31212e9c2b2b4c7886695f9292e6fb776	1354	the values the builder reads (the keys of the figure's original recount)	derive.py from data/committed/
+quotes.tsv	28bd0c654fc37f1b60d995d967ac7e8e79a429aeef740a482161f94b9969ad71	150	the purposes the figure quotes, exactly as it prints them, with the grant id and the words in red or underlined	the foundation's list, column PURPOSE (https://www.gatesfoundation.org/about/committed-grants/download); checked with posted/common/check_quotes.py
+record.tsv	bd62f391633d0652274fe36a1ec14185388a6c7df13a4688540657d121d101f1	10703	every element of the picture: id, kind, text as printed, the facts it states, fixed wording numbers, source in this repository	written for this repository from the page the builder writes
+rows.tsv	772323dce49943a73af1169d8655050e683f79c45f4ffa3fbe8ed4929f72f556	10160	the grant rows the figure counts, with the columns of data/committed/ they are joined from	derive.py from data/committed/ (https://www.gatesfoundation.org/about/committed-grants/download)

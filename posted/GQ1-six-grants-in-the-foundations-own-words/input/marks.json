@@ -1,0 +1,158 @@
+{
+ "S1": {
+  "grant_id": "INV-055778",
+  "phrase": "to continue its positive influence on priority audiences on key foundation strategic topics",
+  "crop_css": [
+   30,
+   0,
+   1250,
+   898.3125
+  ],
+  "device_scale": 2,
+  "underline_px_in_crop": [
+   [
+    784,
+    1239,
+    1403,
+    1251
+   ],
+   [
+    50,
+    1316,
+    1425,
+    1328
+   ],
+   [
+    50,
+    1393,
+    451,
+    1405
+   ]
+  ]
+ },
+ "S2": {
+  "grant_id": "INV-069777",
+  "phrase": "as a targeted advocacy tactic",
+  "crop_css": [
+   30,
+   0,
+   1250,
+   946.3125
+  ],
+  "device_scale": 2,
+  "underline_px_in_crop": [
+   [
+    605,
+    1239,
+    1383,
+    1251
+   ]
+  ]
+ },
+ "S3": {
+  "grant_id": "INV-010022",
+  "phrase": "to commission expert commentary",
+  "crop_css": [
+   30,
+   0,
+   1250,
+   859.921875
+  ],
+  "device_scale": 2,
+  "underline_px_in_crop": [
+   [
+    822,
+    1163,
+    1415,
+    1175
+   ],
+   [
+    50,
+    1239,
+    406,
+    1251
+   ]
+  ]
+ },
+ "S4": {
+  "grant_id": "OPP1203372",
+  "phrase": "narratives with demonstrated potential to change how Americans view poverty",
+  "crop_css": [
+   30,
+   0,
+   1250,
+   936.703125
+  ],
+  "device_scale": 2,
+  "underline_px_in_crop": [
+   [
+    50,
+    1393,
+    1423,
+    1405
+   ],
+   [
+    50,
+    1470,
+    873,
+    1482
+   ]
+  ]
+ },
+ "S5": {
+  "grant_id": "OPP47921",
+  "phrase": "to elevate the prominence of global health/development issues within the US news agenda",
+  "crop_css": [
+   30,
+   0,
+   1250,
+   936.703125
+  ],
+  "device_scale": 2,
+  "underline_px_in_crop": [
+   [
+    50,
+    1163,
+    1022,
+    1175
+   ],
+   [
+    50,
+    1239,
+    1353,
+    1251
+   ],
+   [
+    50,
+    1316,
+    255,
+    1328
+   ]
+  ]
+ },
+ "S6": {
+  "grant_id": "INV-107181",
+  "phrase": "To help sustain and strengthen global health investment",
+  "crop_css": [
+   30,
+   0,
+   1250,
+   898.3125
+  ],
+  "device_scale": 2,
+  "underline_px_in_crop": [
+   [
+    50,
+    1163,
+    1277,
+    1175
+   ],
+   [
+    50,
+    1239,
+    368,
+    1251
+   ]
+  ]
+ }
+}

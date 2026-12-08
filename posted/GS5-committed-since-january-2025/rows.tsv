@@ -1,0 +1,65 @@
+grant_id	date_committed	grantee_as_listed	amount_usd	division	region_served	grantee_country	organisation_on_figure	category	organisation_country_on_figure
+INV-085721	2025-02	Civic News Company	120000	U.S. Program	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+INV-086504	2025-02	Alliance Magazine	10000	Global Policy and Advocacy	AMERICA	United Kingdom	Alliance magazine	News outlet	UK
+INV-085652	2025-03	Telegraph Media Group Holdings Limited	2450000	Global Policy and Advocacy	AFRICA|ASIA|EUROPE	United Kingdom	The Telegraph	News outlet	UK
+INV-075381	2025-05	Sesame Workshop	615000	Gender Equality	AFRICA	United States	Sesame Workshop	Other media producer	US
+INV-087530	2025-07	Inside Higher Ed, Inc	300000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-091764	2025-07	International Examiner	50000	Executive	AMERICA	United States	International Examiner	News outlet	US
+INV-071897	2025-08	Education Week	680000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-076513	2025-08	Stichting European Journalism Centre	600000	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+INV-087707	2025-08	The 74 Media, Inc.	589976	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-088346	2025-08	Semafor	4700000	Global Growth & Opportunity|Global Policy and Advocacy	AFRICA|ASIA	United States	Semafor	News outlet	US
+INV-089047	2025-08	BRUT	2228586	Global Policy and Advocacy	AFRICA|EUROPE	France	Brut	News outlet	France
+INV-089176	2025-08	Information Is Beautiful	500000	Global Policy and Advocacy	GLOBAL	United Kingdom	Information Is Beautiful	Other media producer	UK
+INV-093396	2025-08	Open Campus Media Inc.	100000	U.S. Program	AMERICA	United States	Open Campus	News outlet	US
+INV-081681	2025-09	DeFrontera Media Organization	1400000	Global Policy and Advocacy	AFRICA	Kenya	DeFrontera Media	News outlet	Kenya
+INV-086741	2025-09	Nation Media Group	1050000	Gender Equality|Global Growth & Opportunity|Global Policy and Advocacy	AFRICA	Kenya	Nation Media Group	News outlet	Kenya
+INV-086751	2025-09	The Conversation Africa	500446	Global Policy and Advocacy	AFRICA	South Africa	The Conversation Africa	News outlet	South Africa
+INV-086897	2025-09	Le Monde	1200649	Global Policy and Advocacy	EUROPE	France	Le Monde	News outlet	France
+INV-087254	2025-09	Education Week	175000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-087888	2025-09	Education Writers Association	425000	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+INV-087891	2025-09	The Texas Tribune	487018	U.S. Program	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-089083	2025-09	Kurzgesagt	2509557	Global Policy and Advocacy	AMERICA|ASIA|EUROPE|GLOBAL	Germany	Kurzgesagt – In a Nutshell	Other media producer	Germany
+INV-092648	2025-09	The Slate Group LLC	250000	Communications|Global Health|Global Policy and Advocacy	GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-093908	2025-09	Devex	1109029	Global Policy and Advocacy	AFRICA|AMERICA|EUROPE	United States	Devex	News outlet	US
+INV-094352	2025-09	The Slate Group LLC	244999	Africa & India Offices|Gender Equality|Global Development	GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-095299	2025-09	EdSource Inc.	400000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-086743	2025-10	Ediciones El País, S.L.	682266	Global Policy and Advocacy	EUROPE	Spain	El País	News outlet	Spain
+INV-086744	2025-10	Premium Times Centre for Investigative Journalism	755061	Global Policy and Advocacy	AFRICA	Nigeria	CJID (ex-Premium Times Centre)	Journalism organisation	Nigeria
+INV-086747	2025-10	PUNCH Nigeria Limited	708453	Global Policy and Advocacy	AFRICA	Nigeria	The Punch	News outlet	Nigeria
+INV-086748	2025-10	Bhekisisa Development Media NPC	1408000	Global Health|Global Policy and Advocacy	AFRICA	South Africa	Bhekisisa	News outlet	South Africa
+INV-086813	2025-10	The Project Syndicate, o.p.s.	723866	Global Policy and Advocacy	GLOBAL	Czechia	Project Syndicate	News outlet	Czechia
+INV-087159	2025-10	International Center for Journalists, Inc.	300000	Global Growth & Opportunity	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+INV-088494	2025-10	Baraza Media Lab	300000	Gender Equality|Global Policy and Advocacy	AFRICA	Kenya	Baraza Media Lab	Journalism organisation	Kenya
+INV-072698	2025-11	BBC Media Action	7499998	Gender Equality	AFRICA	United Kingdom	BBC Media Action	Other media producer	UK
+INV-081904	2025-11	BABEL DOC	179157	Communications|Global Policy and Advocacy	AFRICA|AMERICA|ASIA|EUROPE	France	Babel Doc	Other media producer	France
+INV-101126	2026-01	African Media Network for the Promotion of Health and Environment	75349	Global Health	AFRICA	Côte d'Ivoire	REMAPSEN	Journalism organisation	Côte d'Ivoire
+INV-098890	2026-03	The Independent	954115	Global Policy and Advocacy	GLOBAL	United Kingdom	The Independent	News outlet	UK
+INV-103436	2026-04	The Moth	710000	Global Policy and Advocacy	AFRICA|AMERICA|ASIA|EUROPE	United States	The Moth	Other media producer	US
+INV-105460	2026-04	The Washington Monthly	200000	U.S. Program	AMERICA	United States	Washington Monthly	News outlet	US
+INV-103316	2026-05	Staying Alive South Africa	1149983	Communications|Gender Equality	AFRICA	South Africa	MTV Staying Alive Foundation	Other media producer	US
+INV-107181	2026-06	The Economist Group Limited	400000	Global Policy and Advocacy	GLOBAL	United Kingdom	The Economist Group	News outlet	UK
+INV-104966	2026-08	Three Frame Media, Inc.	754600	U.S. Program	AMERICA	United States	Three Frame Media	Other media producer	US
+INV-108282	2026-08	Mesdames productions	60000	Global Policy and Advocacy	EUROPE	France	Mesdames Productions	Other media producer	France
+INV-108455	2026-08	Sojourners	500000	Global Policy and Advocacy	AMERICA	United States	Sojourners	News outlet	US
+INV-103573	2026-09	Girl Effect	4999900	Gender Equality	AFRICA	United Kingdom	Girl Effect	Other media producer	UK
+INV-104500	2026-09	TED Foundation, Inc.	2000000	Global Policy and Advocacy	GLOBAL	United States	TED	Other media producer	US
+INV-104759	2026-09	Semafor	1375000	Global Growth & Opportunity	AFRICA	United States	Semafor	News outlet	US
+INV-106618	2026-09	Inside Higher Ed, Inc	200000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-106803	2026-09	EdSource Inc.	200000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-106804	2026-09	The Texas Tribune	245000	U.S. Program	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-106903	2026-09	The 74 Media, Inc.	589976	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-108453	2026-09	Relevant Magazine	500005	Global Policy and Advocacy	AMERICA	United States	RELEVANT	News outlet	US
+INV-108637	2026-09	Deep South Today	50000	Global Policy and Advocacy	AMERICA	United States	Deep South Today	News outlet	US
+INV-102206	2026-10	BBC Media Action	200000	Gender Equality	AFRICA|GLOBAL	United Kingdom	BBC Media Action	Other media producer	UK
+INV-106274	2026-10	The Moth	1600000	Communications	AFRICA	United States	The Moth	Other media producer	US
+INV-106935	2026-10	Education Week	550000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-109358	2026-10	Foreign Policy LLC	295000	Global Development	GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-110613	2026-10	FLOW media company GmbH	688962	Global Policy and Advocacy	EUROPE	Germany	FLOW media company	Other media producer	Germany
+INV-112386	2026-10	Good Worldwide Inc	363000	Communications|Global Policy and Advocacy	AMERICA	United States	GOOD	News outlet	US
+INV-112608	2026-10	Devex	150000	Global Policy and Advocacy	AFRICA|AMERICA|ASIA|EUROPE	United States	Devex	News outlet	US
+INV-112720	2026-10	The Conversation Africa	424350	Global Growth & Opportunity|Global Policy and Advocacy	AFRICA	South Africa	The Conversation Africa	News outlet	South Africa
+INV-112744	2026-10	Africa Check	499984	Global Policy and Advocacy	AFRICA	South Africa	Africa Check	Journalism organisation	South Africa
+INV-113281	2026-10	Jeune Afrique	1901868	Africa & India Offices	AFRICA	France	Jeune Afrique	News outlet	France
+INV-103792	2026-11	Association Des journalistes en Santé Population et Développement	228420	Africa & India Offices	AFRICA	Senegal	Association des journalistes en santé, population et développement	Journalism organisation	Senegal
+INV-113305	2026-11	Shega Media and Technology PLC	1011447	Global Growth & Opportunity	AFRICA	Ethiopia	Shega	News outlet	Ethiopia

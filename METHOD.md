@@ -239,3 +239,45 @@ indirect payments, sponsorships and contracts. It also excludes 3
 grants that lack a grantee name. Each organisation has one assigned country
 on the figure. No person checked the figure or its data. The changes after
 the third model reading did not receive another such reading.
+
+## Figures as posted
+
+The figures under [posted/](posted/) count grants on the foundation's list of committed grants, as saved and published
+in [data/committed/](data/committed/). A grant counts as a grant to a media organisation when its exact listed grantee name is
+classed as a news outlet, a journalism organisation or another media producer in the
+[classifications](data/committed/grantee_classification.tsv), by my count, as for the committed figure above. Grants are summed
+by the organisation they are grouped under. Each folder's `derive.py` makes every count by script and writes it to `facts.tsv`
+with how it was made; `rows.tsv` lists the grants it counts.
+
+### How each count is made
+
+- **The ten news outlets with the most committed.** News outlets ranked by the total committed to each. NPR is first with $26,085,165; the ten together have $122,757,719 in 81 grants. The tenth and eleventh are not tied: the eleventh, Le Monde, has $7,338,232.
+- **Media grants by the year of the grant.** Every media grant counted whole in the year of its date, split by class. The largest year is 2016, with $47,253,780; $345,271,913 of $574,119,441 is in grants dated from that year on. The last year runs to the list's update date.
+- **Committed to media organisations since January 2025 (two panels).** Grants dated January 2025 or later: $58,129,020 committed to 51 media organisations in 64 grants, with every organisation listed by the year of its grants. An organisation with grants in both years is listed under each (10 are).
+- **Media grants by the region each grant is labelled as serving.** Each grant divided equally among the regions it is labelled as serving; where the grantee is located is the country the list prints on the grant's row. Of $175,225,025 in grants labelled as serving AFRICA, 50.3% is committed to grantees located in Africa. The map of countries to regions is in the folder's `derive.py`. The column `region_served` is the foundation's label for the grant, not a place of spending. Grants labelled as serving GLOBAL ($113,107,348) or OCEANIA ($185,788) are not drawn.
+- **Six of its media grants in the foundation's own words.** The foundation's own pages for six of its media grants, chosen by the author for the plainness of their words: a selection, not a sample. Together the six grants are $11,506,420 committed. Each cell is a crop of the foundation's page for the grant, as a browser drew it when the page was fetched; `input/pages.tsv` gives each page's address, the time it was fetched and the SHA-256 of the capture. The captures are not published.
+- **Media grants filed under Global Policy and Advocacy.** Grants to news outlets and journalism organisations by the division the list files them under, a grant filed under several divisions divided equally: $257,979,267 of $383,241,242 (67.3%) is filed under "Global Policy and Advocacy". The column `division` is where the foundation's list files a grant today. Sums are exact fractions printed to the nearest dollar. On the whole list the same division holds 4.6% of the dollars.
+- **The fifteen largest grants to media in the foundation's own words.** The fifteen largest single grants to media organisations, $113,779,977 together, each with its purpose as the list prints it. Ties are broken by grant id; the sixteenth is not tied ($4,862,160).
+
+### Quoted purposes
+
+The list's purpose column is not published here. The figures print purposes in three places: one grant's purpose in a note
+under the top ten, the fifteen largest grants' purposes, and the six pages, which show their purposes as the foundation's
+pages print them.
+Each folder's `quotes.tsv` holds them exactly as printed. The builder of this update compared them with the saved download
+named in `data/committed/SOURCE.tsv` by script, and every one matched.
+
+### Records and reproduction
+
+Each folder's `record.tsv` has one row for every element of the picture: its text as printed, the facts it states and
+where they come from. A script checks that each fact appears in the text and that no other number does without a stated
+source. On one figure a name is printed with a straight apostrophe where the classification has a curly one; the record
+says so. The figures' build scripts are published as they were used, changed only so that they run from this repository;
+each `REPRODUCE.md` lists the changes. The pages they write are byte-identical to the pages the posted pictures were
+rendered from, except for the figure of six pages, whose page now embeds the repository's fonts in place of the system's.
+
+### Limits
+
+No person checked these figures or their tables. The counts were recounted by script from the published tables. The
+classification of grantees is the same draft classification as for the committed figure. A grant record shows money and its
+stated purpose, not what an organisation published. The foundation replaces its list and its pages over time.

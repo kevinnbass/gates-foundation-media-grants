@@ -1,0 +1,396 @@
+{
+ "values": {
+  "P1": {
+   "2025": {
+    "grants": 34,
+    "lines": [
+     [
+      "BBC Media Action",
+      7499998,
+      1,
+      "Other media producer"
+     ],
+     [
+      "Semafor",
+      4700000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Kurzgesagt – In a Nutshell",
+      2509557,
+      1,
+      "Other media producer"
+     ],
+     [
+      "The Telegraph",
+      2450000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Brut",
+      2228586,
+      1,
+      "News outlet"
+     ],
+     [
+      "Bhekisisa",
+      1408000,
+      1,
+      "News outlet"
+     ],
+     [
+      "DeFrontera Media",
+      1400000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Le Monde",
+      1200649,
+      1,
+      "News outlet"
+     ],
+     [
+      "Devex",
+      1109029,
+      1,
+      "News outlet"
+     ],
+     [
+      "Nation Media Group",
+      1050000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Education Week",
+      855000,
+      2,
+      "News outlet"
+     ],
+     [
+      "CJID (ex-Premium Times Centre)",
+      755061,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "Project Syndicate",
+      723866,
+      1,
+      "News outlet"
+     ],
+     [
+      "The Punch",
+      708453,
+      1,
+      "News outlet"
+     ],
+     [
+      "El País",
+      682266,
+      1,
+      "News outlet"
+     ],
+     [
+      "Sesame Workshop",
+      615000,
+      1,
+      "Other media producer"
+     ],
+     [
+      "European Journalism Centre",
+      600000,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "The 74",
+      589976,
+      1,
+      "News outlet"
+     ],
+     [
+      "The Conversation Africa",
+      500446,
+      1,
+      "News outlet"
+     ],
+     [
+      "Information Is Beautiful",
+      500000,
+      1,
+      "Other media producer"
+     ],
+     [
+      "Foreign Policy (The Slate Group)",
+      494999,
+      2,
+      "News outlet"
+     ],
+     [
+      "The Texas Tribune",
+      487018,
+      1,
+      "News outlet"
+     ],
+     [
+      "Education Writers Association",
+      425000,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "EdSource",
+      400000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Baraza Media Lab",
+      300000,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "Inside Higher Ed",
+      300000,
+      1,
+      "News outlet"
+     ],
+     [
+      "International Center for Journalists",
+      300000,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "Babel Doc",
+      179157,
+      1,
+      "Other media producer"
+     ],
+     [
+      "Civic News Company (Chalkbeat)",
+      120000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Open Campus",
+      100000,
+      1,
+      "News outlet"
+     ],
+     [
+      "International Examiner",
+      50000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Alliance magazine",
+      10000,
+      1,
+      "News outlet"
+     ]
+    ],
+    "organisations": 32,
+    "total": 35252061
+   },
+   "2026": {
+    "grants": 30,
+    "lines": [
+     [
+      "Girl Effect",
+      4999900,
+      1,
+      "Other media producer"
+     ],
+     [
+      "The Moth",
+      2310000,
+      2,
+      "Other media producer"
+     ],
+     [
+      "TED",
+      2000000,
+      1,
+      "Other media producer"
+     ],
+     [
+      "Jeune Afrique",
+      1901868,
+      1,
+      "News outlet"
+     ],
+     [
+      "Semafor",
+      1375000,
+      1,
+      "News outlet"
+     ],
+     [
+      "MTV Staying Alive Foundation",
+      1149983,
+      1,
+      "Other media producer"
+     ],
+     [
+      "Shega",
+      1011447,
+      1,
+      "News outlet"
+     ],
+     [
+      "The Independent",
+      954115,
+      1,
+      "News outlet"
+     ],
+     [
+      "Three Frame Media",
+      754600,
+      1,
+      "Other media producer"
+     ],
+     [
+      "FLOW media company",
+      688962,
+      1,
+      "Other media producer"
+     ],
+     [
+      "The 74",
+      589976,
+      1,
+      "News outlet"
+     ],
+     [
+      "Education Week",
+      550000,
+      1,
+      "News outlet"
+     ],
+     [
+      "RELEVANT",
+      500005,
+      1,
+      "News outlet"
+     ],
+     [
+      "Sojourners",
+      500000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Africa Check",
+      499984,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "The Conversation Africa",
+      424350,
+      1,
+      "News outlet"
+     ],
+     [
+      "The Economist Group",
+      400000,
+      1,
+      "News outlet"
+     ],
+     [
+      "GOOD",
+      363000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Foreign Policy (The Slate Group)",
+      295000,
+      1,
+      "News outlet"
+     ],
+     [
+      "The Texas Tribune",
+      245000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Association des journalistes en santé, population et développement",
+      228420,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "BBC Media Action",
+      200000,
+      1,
+      "Other media producer"
+     ],
+     [
+      "EdSource",
+      200000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Inside Higher Ed",
+      200000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Washington Monthly",
+      200000,
+      1,
+      "News outlet"
+     ],
+     [
+      "Devex",
+      150000,
+      1,
+      "News outlet"
+     ],
+     [
+      "REMAPSEN",
+      75349,
+      1,
+      "Journalism organisation"
+     ],
+     [
+      "Mesdames Productions",
+      60000,
+      1,
+      "Other media producer"
+     ],
+     [
+      "Deep South Today",
+      50000,
+      1,
+      "News outlet"
+     ]
+    ],
+    "organisations": 29,
+    "total": 22876959
+   }
+  },
+  "P1 organisations Journalism organisation": 8,
+  "P1 organisations News outlet": 31,
+  "P1 organisations Other media producer": 12,
+  "P1 organisations in both years": 10,
+  "latest month": "2026-11",
+  "latest month name": "November 2026",
+  "since 2025 dated 2026": 30,
+  "since 2025 grants": 64,
+  "since 2025 organisations": 51,
+  "since 2025 total": 58129020
+ }
+}

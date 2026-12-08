@@ -1,0 +1,138 @@
+id	figure	text	kind
+D.kicker	division	Gates Foundation grants committed to news outlets and journalism organisations, by division	kicker
+D.title	division	Two thirds, $257,979,267 of $383,241,242, is filed under one division: "Global Policy and Advocacy"	title
+D.baseline	division	On the foundation's whole list of committed grants the same division holds 4.6% of the dollars: $4,845,065,357 of $105,742,498,514.	baseline line under the title
+D.subtitle	division	Every grant on the Gates Foundation's own list of committed grants (updated 1 December 2026) to a news outlet or a journalism organisation, by my count: 396 grants to 132 organisations. Left, the foundation's divisions as its list prints them, sized by dollars. Right, every organisation with $1,000,000 or more filed under "Global Policy and Advocacy".	subtitle
+D.div0.name	division	"Global Policy and Advocacy"	division label
+D.div0.usd	division	$257,979,267	division dollars
+D.div1.name	division	"U.S. Program"	division label
+D.div1.usd	division	$57,651,852	division dollars
+D.div2.name	division	"Gender Equality"	division label
+D.div2.usd	division	$17,191,116	division dollars
+D.div3.name	division	"Executive"	division label
+D.div3.usd	division	$13,948,271	division dollars
+D.div4.name	division	"Global Health"	division label
+D.div4.usd	division	$13,707,069	division dollars
+D.div5.name	division	"Global Growth & Opportunity"	division label
+D.div5.usd	division	$11,643,490	division dollars
+D.div6.name	division	"Africa & India Offices"	division label
+D.div6.usd	division	$5,498,965	division dollars
+D.div7.name	division	"Global Development"	division label
+D.div7.usd	division	$5,185,634	division dollars
+D.div8.name	division	"Communications"	division label
+D.div8.usd	division	$435,578	division dollars
+D.div0.share	division	67.3% of $383,241,242	division share
+D.n.head	division	News outlets	class head
+D.n.stat	division	$187,061,320 of their $283,211,292 (66.1%), 67 outlets, by my count	class dollars under the division
+D.n.0.name	division	NPR	organisation
+D.n.0.usd	division	$24,794,165	dollars filed under the division
+D.n.1.name	division	The Guardian	organisation
+D.n.1.usd	division	$17,204,391	dollars filed under the division
+D.n.2.name	division	Public Radio International	organisation
+D.n.2.usd	division	$10,216,674	dollars filed under the division
+D.n.3.name	division	The Telegraph	organisation
+D.n.3.usd	division	$8,283,179	dollars filed under the division
+D.n.4.name	division	The Conversation Africa	organisation
+D.n.4.usd	division	$8,096,025	dollars filed under the division
+D.n.5.name	division	Project Syndicate	organisation
+D.n.5.usd	division	$7,653,467	dollars filed under the division
+D.n.6.name	division	Le Monde	organisation
+D.n.6.usd	division	$7,338,232	dollars filed under the division
+D.n.7.name	division	Univision	organisation
+D.n.7.usd	division	$5,924,043	dollars filed under the division
+D.n.8.name	division	El País	organisation
+D.n.8.usd	division	$5,855,466	dollars filed under the division
+D.n.9.name	division	Der Spiegel	organisation
+D.n.9.usd	division	$5,437,294	dollars filed under the division
+D.n.10.name	division	The Punch	organisation
+D.n.10.usd	division	$5,378,790	dollars filed under the division
+D.n.11.name	division	Education Week	organisation
+D.n.11.usd	division	$4,972,760	dollars filed under the division
+D.n.12.name	division	The Fuller Project	organisation
+D.n.12.usd	division	$4,729,448	dollars filed under the division
+D.n.13.name	division	Bhekisisa	organisation
+D.n.13.usd	division	$4,694,182	dollars filed under the division
+D.n.14.name	division	CNN	organisation
+D.n.14.usd	division	$4,600,000	dollars filed under the division
+D.n.15.name	division	Nation Media Group	organisation
+D.n.15.usd	division	$4,224,414	dollars filed under the division
+D.n.16.name	division	WETA (producer of PBS NewsHour)	organisation
+D.n.16.usd	division	$3,879,400	dollars filed under the division
+D.n.17.name	division	KCETLink	organisation
+D.n.17.usd	division	$3,520,703	dollars filed under the division
+D.n.18.name	division	NBCUniversal (NBC News)	organisation
+D.n.18.usd	division	$3,356,750	dollars filed under the division
+D.n.19.name	division	The Asahi Shimbun	organisation
+D.n.19.usd	division	$2,799,600	dollars filed under the division
+D.n.20.name	division	The Bureau of Investigative Journalism	organisation
+D.n.20.usd	division	$2,484,893	dollars filed under the division
+D.n.21.name	division	Euractiv (Fondation EurActiv Politech)	organisation
+D.n.21.usd	division	$2,368,300	dollars filed under the division
+D.n.22.name	division	Semafor	organisation
+D.n.22.usd	division	$2,350,000	dollars filed under the division
+D.n.23.name	division	Brut	organisation
+D.n.23.usd	division	$2,228,586	dollars filed under the division
+D.n.24.name	division	Civic News Company (Chalkbeat)	organisation
+D.n.24.usd	division	$2,172,491	dollars filed under the division
+D.n.25.name	division	Associated Press	organisation
+D.n.25.usd	division	$2,152,723	dollars filed under the division
+D.n.26.name	division	The Texas Tribune	organisation
+D.n.26.usd	division	$1,810,670	dollars filed under the division
+D.n.27.name	division	The Independent	organisation
+D.n.27.usd	division	$1,678,566	dollars filed under the division
+D.n.28.name	division	The Conversation (Australia)	organisation
+D.n.28.usd	division	$1,671,741	dollars filed under the division
+D.n.29.name	division	News Deeply	organisation
+D.n.29.usd	division	$1,612,122	dollars filed under the division
+D.n.30.name	division	Black Enterprise (Graves Ventures)	organisation
+D.n.30.usd	division	$1,534,668	dollars filed under the division
+D.n.31.name	division	Center for Rural Strategies (The Daily Yonder)	organisation
+D.n.31.usd	division	$1,499,945	dollars filed under the division
+D.n.32.name	division	BBC	organisation
+D.n.32.usd	division	$1,485,909	dollars filed under the division
+D.n.33.name	division	Center for Investigative Reporting	organisation
+D.n.33.usd	division	$1,446,639	dollars filed under the division
+D.n.34.name	division	DeFrontera Media	organisation
+D.n.34.usd	division	$1,400,000	dollars filed under the division
+D.n.35.name	division	Willow Health Media	organisation
+D.n.35.usd	division	$1,375,000	dollars filed under the division
+D.n.36.name	division	Devex	organisation
+D.n.36.usd	division	$1,259,029	dollars filed under the division
+D.n.37.name	division	Financial Times	organisation
+D.n.37.usd	division	$1,175,563	dollars filed under the division
+D.n.38.name	division	GOOD	organisation
+D.n.38.usd	division	$1,174,277	dollars filed under the division
+D.n.39.name	division	Foreign Policy (The Slate Group)	organisation
+D.n.39.usd	division	$1,016,062	dollars filed under the division
+D.n.40.name	division	Al Jazeera	organisation
+D.n.40.usd	division	$1,000,000	dollars filed under the division
+D.n.more	division	26 more, each under $1,000,000: $9,205,154 together	rest counted in one line
+D.j.head	division	Journalism organisations	class head
+D.j.stat	division	$70,917,946 of their $100,029,950 (70.9%), 24 organisations, by my count	class dollars under the division
+D.j.0.name	division	European Journalism Centre	organisation
+D.j.0.usd	division	$17,826,192	dollars filed under the division
+D.j.1.name	division	International Center for Journalists	organisation
+D.j.1.usd	division	$17,257,820	dollars filed under the division
+D.j.2.name	division	Solutions Journalism Network	organisation
+D.j.2.usd	division	$6,431,610	dollars filed under the division
+D.j.3.name	division	Pulitzer Center	organisation
+D.j.3.usd	division	$4,432,552	dollars filed under the division
+D.j.4.name	division	Education Writers Association	organisation
+D.j.4.usd	division	$4,060,279	dollars filed under the division
+D.j.5.name	division	CJID (ex-Premium Times Centre)	organisation
+D.j.5.usd	division	$3,805,418	dollars filed under the division
+D.j.6.name	division	Africa Check	organisation
+D.j.6.usd	division	$3,517,662	dollars filed under the division
+D.j.7.name	division	AllAfrica Foundation	organisation
+D.j.7.usd	division	$2,311,529	dollars filed under the division
+D.j.8.name	division	Panos Institute West Africa	organisation
+D.j.8.usd	division	$1,809,850	dollars filed under the division
+D.j.9.name	division	National Newspaper Publishers Association	organisation
+D.j.9.usd	division	$1,699,176	dollars filed under the division
+D.j.10.name	division	International Women's Media Foundation	organisation
+D.j.10.usd	division	$1,500,000	dollars filed under the division
+D.j.more	division	13 more, each under $1,000,000: $6,265,858 together	rest counted in one line
+D.note0	division	A division is where the foundation's list files a grant today; the list applies today's divisions to old grants as well. A grant filed under several divisions is divided equally among them.	note
+D.note1	division	Not drawn: the third class, other media producers (by my count), has $52,119,734 of its $190,878,199 (27.3%) filed under "Global Policy and Advocacy". All three classes: $310,099,001 of $574,119,441 (54.0%).	note
+D.foot0	division	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.	foot
+D.foot1	division	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.	foot

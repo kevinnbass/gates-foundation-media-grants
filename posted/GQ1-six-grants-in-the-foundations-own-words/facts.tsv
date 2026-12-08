@@ -1,0 +1,53 @@
+key	value	how
+media.grants	524	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of the media grants
+S1.grant_id	INV-055778	input/six.json
+S1.grantee	theguardian.org	data/committed/grants_committed.tsv grant_id=INV-055778, column grantee
+S1.organisation	The Guardian	data/committed/grantee_classification.tsv grantee=theguardian.org, column display_name
+S1.class	News outlet	data/committed/grantee_classification.tsv grantee=theguardian.org, column class
+S1.usd	4300000	data/committed/grants_committed.tsv grant_id=INV-055778, column amount_usd
+S1.date	2023-08	data/committed/grants_committed.tsv grant_id=INV-055778, column date
+S1.city	Washington	data/committed/grants_committed.tsv grant_id=INV-055778, column city
+S1.country	United States	data/committed/grants_committed.tsv grant_id=INV-055778, column country
+S2.grant_id	INV-069777	input/six.json
+S2.grantee	The Moth	data/committed/grants_committed.tsv grant_id=INV-069777, column grantee
+S2.organisation	The Moth	data/committed/grantee_classification.tsv grantee=The Moth, column display_name
+S2.class	Other media producer	data/committed/grantee_classification.tsv grantee=The Moth, column class
+S2.usd	2000000	data/committed/grants_committed.tsv grant_id=INV-069777, column amount_usd
+S2.date	2024-04	data/committed/grants_committed.tsv grant_id=INV-069777, column date
+S2.city	New York	data/committed/grants_committed.tsv grant_id=INV-069777, column city
+S2.country	United States	data/committed/grants_committed.tsv grant_id=INV-069777, column country
+S3.grant_id	INV-010022	input/six.json
+S3.grantee	The Project Syndicate, o.p.s.	data/committed/grants_committed.tsv grant_id=INV-010022, column grantee
+S3.organisation	Project Syndicate	data/committed/grantee_classification.tsv grantee=The Project Syndicate, o.p.s., column display_name
+S3.class	News outlet	data/committed/grantee_classification.tsv grantee=The Project Syndicate, o.p.s., column class
+S3.usd	1619861	data/committed/grants_committed.tsv grant_id=INV-010022, column amount_usd
+S3.date	2019-10	data/committed/grants_committed.tsv grant_id=INV-010022, column date
+S3.city	Prague 2	data/committed/grants_committed.tsv grant_id=INV-010022, column city
+S3.country	Czechia	data/committed/grants_committed.tsv grant_id=INV-010022, column country
+S4.grant_id	OPP1203372	input/six.json
+S4.grantee	Cloud Tiger Media Inc.	data/committed/grants_committed.tsv grant_id=OPP1203372, column grantee
+S4.organisation	Upworthy (Cloud Tiger Media)	data/committed/grantee_classification.tsv grantee=Cloud Tiger Media Inc., column display_name
+S4.class	Other media producer	data/committed/grantee_classification.tsv grantee=Cloud Tiger Media Inc., column class
+S4.usd	688998	data/committed/grants_committed.tsv grant_id=OPP1203372, column amount_usd
+S4.date	2018-11	data/committed/grants_committed.tsv grant_id=OPP1203372, column date
+S4.city	New York	data/committed/grants_committed.tsv grant_id=OPP1203372, column city
+S4.country	United States	data/committed/grants_committed.tsv grant_id=OPP1203372, column country
+S5.grant_id	OPP47921	input/six.json
+S5.grantee	Public Radio International	data/committed/grants_committed.tsv grant_id=OPP47921, column grantee
+S5.organisation	Public Radio International	data/committed/grantee_classification.tsv grantee=Public Radio International, column display_name
+S5.class	News outlet	data/committed/grantee_classification.tsv grantee=Public Radio International, column class
+S5.usd	2497561	data/committed/grants_committed.tsv grant_id=OPP47921, column amount_usd
+S5.date	2007-10	data/committed/grants_committed.tsv grant_id=OPP47921, column date
+S5.city	Minneapolis	data/committed/grants_committed.tsv grant_id=OPP47921, column city
+S5.country	United States	data/committed/grants_committed.tsv grant_id=OPP47921, column country
+S6.grant_id	INV-107181	input/six.json
+S6.grantee	The Economist Group Limited	data/committed/grants_committed.tsv grant_id=INV-107181, column grantee
+S6.organisation	The Economist Group	data/committed/grantee_classification.tsv grantee=The Economist Group Limited, column display_name
+S6.class	News outlet	data/committed/grantee_classification.tsv grantee=The Economist Group Limited, column class
+S6.usd	400000	data/committed/grants_committed.tsv grant_id=INV-107181, column amount_usd
+S6.date	2026-06	data/committed/grants_committed.tsv grant_id=INV-107181, column date
+S6.city	London	data/committed/grants_committed.tsv grant_id=INV-107181, column city
+S6.country	United Kingdom	data/committed/grants_committed.tsv grant_id=INV-107181, column country
+six.first_year	2007	smallest year of the six
+six.last_year	2026	largest year of the six
+six.total_usd	11506420	sum of the six amounts

@@ -1,0 +1,65 @@
+key	value	how
+media.first_year	1997	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year of the media grants
+media.last_year	2026	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year of the media grants
+news.organisations	97	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of organisations (display_name) whose class is news_outlet
+rank.1.organisation	NPR	news outlet ranked 1 by total amount_usd committed (display_name)
+rank.1.total_usd	26085165	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = NPR
+rank.1.grants	12	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = NPR
+rank.1.first_year	2000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = NPR
+rank.1.last_year	2023	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = NPR
+rank.2.organisation	The Guardian	news outlet ranked 2 by total amount_usd committed (display_name)
+rank.2.total_usd	17354391	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = The Guardian
+rank.2.grants	8	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = The Guardian
+rank.2.first_year	2011	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = The Guardian
+rank.2.last_year	2023	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = The Guardian
+rank.3.organisation	Education Week	news outlet ranked 3 by total amount_usd committed (display_name)
+rank.3.total_usd	16567777	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = Education Week
+rank.3.grants	16	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = Education Week
+rank.3.first_year	2005	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = Education Week
+rank.3.last_year	2026	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = Education Week
+rank.4.organisation	Cascade PBS (Crosscut)	news outlet ranked 4 by total amount_usd committed (display_name)
+rank.4.total_usd	11750016	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = Cascade PBS (Crosscut)
+rank.4.grants	9	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = Cascade PBS (Crosscut)
+rank.4.first_year	1999	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = Cascade PBS (Crosscut)
+rank.4.last_year	2023	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = Cascade PBS (Crosscut)
+rank.5.organisation	Public Radio International	news outlet ranked 5 by total amount_usd committed (display_name)
+rank.5.total_usd	10216674	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = Public Radio International
+rank.5.grants	6	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = Public Radio International
+rank.5.first_year	2004	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = Public Radio International
+rank.5.last_year	2016	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = Public Radio International
+rank.6.organisation	Nation Media Group	news outlet ranked 6 by total amount_usd committed (display_name)
+rank.6.total_usd	8791496	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = Nation Media Group
+rank.6.grants	4	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = Nation Media Group
+rank.6.first_year	2016	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = Nation Media Group
+rank.6.last_year	2025	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = Nation Media Group
+rank.7.organisation	The Conversation Africa	news outlet ranked 7 by total amount_usd committed (display_name)
+rank.7.total_usd	8308200	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = The Conversation Africa
+rank.7.grants	5	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = The Conversation Africa
+rank.7.first_year	2016	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = The Conversation Africa
+rank.7.last_year	2026	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = The Conversation Africa
+rank.8.organisation	The Telegraph	news outlet ranked 8 by total amount_usd committed (display_name)
+rank.8.total_usd	8283179	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = The Telegraph
+rank.8.grants	3	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = The Telegraph
+rank.8.first_year	2017	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = The Telegraph
+rank.8.last_year	2025	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = The Telegraph
+rank.9.organisation	EdSource	news outlet ranked 9 by total amount_usd committed (display_name)
+rank.9.total_usd	7747354	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = EdSource
+rank.9.grants	13	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = EdSource
+rank.9.first_year	2003	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = EdSource
+rank.9.last_year	2026	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = EdSource
+rank.10.organisation	Project Syndicate	news outlet ranked 10 by total amount_usd committed (display_name)
+rank.10.total_usd	7653467	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = Project Syndicate
+rank.10.grants	5	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where display_name = Project Syndicate
+rank.10.first_year	2012	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year where display_name = Project Syndicate
+rank.10.last_year	2025	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year where display_name = Project Syndicate
+rank.11.organisation	Le Monde	news outlet ranked 11 (shows the tenth is not tied)
+rank.11.total_usd	7338232	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where display_name = Le Monde
+ten.first_year	1999	smallest first_year of the ten
+ten.last_year	2026	largest last_year of the ten
+ten.total_usd	122757719	sum of the ten totals
+ten.grants	81	sum of the ten grant counts
+grant.OPP439.grantee	Cascade Public Media	data/committed/grants_committed.tsv grant_id=OPP439, column grantee
+grant.OPP439.organisation	Cascade PBS (Crosscut)	data/committed/grantee_classification.tsv grantee=Cascade Public Media, column display_name
+grant.OPP439.amount_usd	9985021	data/committed/grants_committed.tsv grant_id=OPP439, column amount_usd
+grant.OPP439.date	1999-12	data/committed/grants_committed.tsv grant_id=OPP439, column date
+list.updated	Updated 1 December, 2026	data/committed/SOURCE.tsv column updated_line

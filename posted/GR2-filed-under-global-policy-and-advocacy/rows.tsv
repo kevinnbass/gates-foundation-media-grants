@@ -1,0 +1,397 @@
+grant_id	date_committed	grantee_as_listed	amount_usd	division	region_served	grantee_country	organisation_on_figure	category	organisation_country_on_figure
+OPP295	1998-02	WETA	250000	U.S. Program	AMERICA	United States	WETA (producer of PBS NewsHour)	News outlet	US
+OPP294	1998-12	Washington News Council	25000	U.S. Program	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP12	1999-09	Washington News Council	225000	U.S. Program	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP439	1999-12	Cascade Public Media	9985021	Executive	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+OPP377	2000-02	National Public Radio, Inc.	541000	U.S. Program	AMERICA	United States	NPR	News outlet	US
+OPP21365	2001-05	Reporters Committee for Freedom of the Press	25000	Global Development	AMERICA	United States	Reporters Committee for Freedom of the Press	Journalism organisation	US
+OPP17009	2001-11	Washington News Council	4550	U.S. Program	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP12356	2001-12	Real Change Homeless Empowerment Project	45420	U.S. Program	AMERICA	United States	Real Change	News outlet	US
+OPP21974	2002-07	National Press Foundation	104000	Global Health	GLOBAL	United States	National Press Foundation	Journalism organisation	US
+OPP19447	2002-10	Washington News Council	75000	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP22017	2002-10	National Public Radio, Inc.	807800	Global Policy and Advocacy	AMERICA	United States	NPR	News outlet	US
+OPP24876	2002-10	Washington News Council	4700	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP24867	2002-12	International Women's Media Foundation	1500000	Global Policy and Advocacy	AFRICA	United States	International Women’s Media Foundation	Journalism organisation	US
+OPP27353	2003-03	EdSource Inc.	21678	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+OPP20237	2003-04	WGBH Educational Foundation	6000000	Global Health	GLOBAL	United States	GBH (WGBH)	News outlet	US
+OPP29914	2003-09	Education Writers Association	268196	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPP31493	2003-11	Washington News Council	5000	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP29990	2004-07	Public Radio International	842000	Global Policy and Advocacy	GLOBAL	United States	Public Radio International	News outlet	US
+OPP33487	2004-07	National Press Foundation	150000	Global Health	AFRICA|AMERICA|ASIA	United States	National Press Foundation	Journalism organisation	US
+OPP33913	2004-07	EdSource Inc.	450000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+OPP34614	2004-07	Learning Matters, Inc.	200000	U.S. Program	AMERICA	United States	Learning Matters	News outlet	US
+OPP35037	2004-07	National Conference of Editorial Writers Foundation, Inc.	75000	Global Health	AMERICA|ASIA|GLOBAL	United States	National Conference of Editorial Writers Foundation	Journalism organisation	US
+OPP36673	2004-10	Washington News Council	4500	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP37627	2005-01	EdSource Inc.	25000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+OPP39232	2005-07	Education Week	100000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+OPP39454	2005-09	Education Writers Association	75000	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPP40390	2005-09	Washington News Council	14000	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP40407	2005-09	International Center for Journalists, Inc.	10000	Executive	AMERICA	United States	International Center for Journalists	Journalism organisation	US
+OPP39494	2005-10	Internews Network	300000	Global Health	AMERICA	United States	Internews	Journalism organisation	US
+OPP40121	2005-11	Education Week	2534757	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+OPP41472	2006-01	EdSource Inc.	20000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+OPP41081	2006-02	Northwest Communities Education Center	600000	U.S. Program	AMERICA	United States	Radio KDNA (Northwest Communities Education Center)	News outlet	US
+OPP39990	2006-04	National Public Radio, Inc.	974932	Global Policy and Advocacy	AMERICA	United States	NPR	News outlet	US
+OPP42011	2006-05	National Press Foundation	361776	Global Health	AFRICA|ASIA	United States	National Press Foundation	Journalism organisation	US
+OPP42383	2006-06	Washington Public Affairs Network	200000	U.S. Program	AMERICA	United States	TVW	News outlet	US
+OPP47059	2006-10	Washington News Council	4500	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP46718	2006-12	National Public Radio, Inc.	750000	U.S. Program	AMERICA	United States	NPR	News outlet	US
+OPP47919	2007-02	Washington Public Affairs Network	4500	Executive	AMERICA	United States	TVW	News outlet	US
+OPP48286	2007-05	National Press Foundation	304664	Global Health	AFRICA|ASIA	United States	National Press Foundation	Journalism organisation	US
+OPP48451	2007-05	Nonprofit Information Networking Association	100000	Global Policy and Advocacy	AMERICA	United States	Nonprofit Quarterly	News outlet	US
+OPP48525	2007-07	EdSource Inc.	1000000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+OPP48928	2007-07	Washington News Council	9550	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP47921	2007-10	Public Radio International	2497561	Global Policy and Advocacy	AMERICA|GLOBAL	United States	Public Radio International	News outlet	US
+OPP47921_01	2007-10	Public Radio International	2497561	Global Policy and Advocacy	AMERICA|GLOBAL	United States	Public Radio International	News outlet	US
+OPP48731	2007-10	International Center for Journalists, Inc.	3742860	Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+OPP49352	2007-11	Learning Matters, Inc.	308000	U.S. Program	AMERICA	United States	Learning Matters	News outlet	US
+OPP49695	2008-02	National Press Foundation	995732	Global Policy and Advocacy	AFRICA|ASIA|EUROPE	United States	National Press Foundation	Journalism organisation	US
+OPP50106	2008-03	Nonprofit Information Networking Association	30000	Global Policy and Advocacy	AMERICA	United States	Nonprofit Quarterly	News outlet	US
+OPP50109	2008-03	Educational Broadcasting Corp	506504	U.S. Program	AMERICA	United States	The WNET Group	News outlet	US
+OPP51426	2008-06	Washington News Council	29000	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP50562	2008-07	Education Writers Association	1300962	Global Policy and Advocacy	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPP50650	2008-07	American Youth Work Center	750000	U.S. Program	AMERICA	United States	Youth Today	News outlet	US
+OPP51433	2008-07	Unity Journalists of Color, Inc.	100000	Global Policy and Advocacy	AMERICA	United States	UNITY Journalists of Color	Journalism organisation	US
+OPP49287	2008-10	WETA	3559400	Global Policy and Advocacy	AMERICA	United States	WETA (producer of PBS NewsHour)	News outlet	US
+OPP51938	2008-10	International Center for Journalists, Inc.	2890698	Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+OPP52581	2008-10	Internews Network	25000	Executive	AMERICA	United States	Internews	Journalism organisation	US
+OPP50612	2008-12	Institute for Advanced Journalism Studies	254500	Global Policy and Advocacy	AMERICA	United States	Institute for Advanced Journalism Studies	Journalism organisation	US
+OPP53250	2009-05	Education Week	2597280	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Education Week	News outlet	US
+OPP1003588	2009-07	Education Writers Association	110000	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPPAD06	2009-07	Learning Matters, Inc.	525048	Global Policy and Advocacy	AMERICA|GLOBAL	United States	Learning Matters	News outlet	US
+OPPGD1254	2009-07	Internews Network	660126	Global Policy and Advocacy	GLOBAL	United States	Internews	Journalism organisation	US
+OPP1002978	2009-10	KCETLink	1547311	Global Policy and Advocacy	GLOBAL	United States	KCETLink	News outlet	US
+OPP1006420	2009-11	WGBH Educational Foundation	999999	Global Policy and Advocacy	AMERICA	United States	GBH (WGBH)	News outlet	US
+OPP1013497	2009-11	Washington News Council	300000	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPPAD17	2009-11	National Public Radio, Inc.	750000	Global Policy and Advocacy	AMERICA	United States	NPR	News outlet	US
+OPPSI079	2009-11	Minnesota Public Radio	651768	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Minnesota Public Radio	News outlet	US
+OPP1014675	2010-03	Stichting Global Voices	20000	Global Development	GLOBAL	Netherlands	Global Voices	News outlet	Netherlands
+OPP1016563	2010-04	Crosscut Public Media	800000	Executive	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+OPP1022451	2010-06	KCETLink	539134	Global Policy and Advocacy	GLOBAL	United States	KCETLink	News outlet	US
+OPP1016719	2010-07	National Journal Group Inc.	90638	Global Policy and Advocacy	AMERICA	United States	National Journal	News outlet	US
+OPP1023373	2010-07	NBCUniversal Media, LLC	2033500	Global Policy and Advocacy|U.S. Program	AMERICA	United States	NBCUniversal (NBC News)	News outlet	US
+OPPGD1461	2010-07	National Public Radio, Inc.	2390005	Global Policy and Advocacy	GLOBAL	United States	NPR	News outlet	US
+OPP1022671	2010-08	Pro Publica, Inc.	1000000	Executive	AMERICA	United States	ProPublica	News outlet	US
+OPP1025410	2010-09	Foundation for Public Broadcasting in Georgia Inc.	25000	Global Policy and Advocacy	AMERICA	United States	Georgia Public Broadcasting	News outlet	US
+OPP1011624	2010-10	AllAfrica Foundation	2311529	Global Policy and Advocacy	AFRICA|AMERICA|EUROPE	United States	AllAfrica Foundation	Journalism organisation	US
+OPP1025659	2010-10	Public Broadcasting Service	499997	U.S. Program	AMERICA	United States	PBS	News outlet	US
+OPP1005454	2010-11	The Thomson Media Foundation	860628	Global Policy and Advocacy	AFRICA	United Kingdom	Thomson Foundation	Journalism organisation	UK
+OPP1029497	2010-11	Corporation for Public Broadcasting	500000	U.S. Program	AMERICA	United States	Corporation for Public Broadcasting	Journalism organisation	US
+OPPGD1260	2010-11	Panos Institute West Africa	1809850	Global Policy and Advocacy	AFRICA	Senegal	Panos Institute West Africa	Journalism organisation	Senegal
+OPP1031006	2011-02	Corporation for Public Broadcasting	445040	U.S. Program	AMERICA	United States	Corporation for Public Broadcasting	Journalism organisation	US
+OPP1025857	2011-03	New Delhi Television	872204	Gender Equality	ASIA	India	NDTV	News outlet	India
+OPP1033870	2011-03	WNET	50000	U.S. Program	AMERICA	United States	The WNET Group	News outlet	US
+OPP1037681	2011-04	Washington Public Affairs Network	2500	Executive	AMERICA	United States	TVW	News outlet	US
+OPP1038962	2011-07	EdSurge	100000	U.S. Program	AMERICA	United States	EdSurge	News outlet	US
+OPP1034962	2011-08	Guardian News & Media Ltd	5686494	Global Policy and Advocacy	GLOBAL	United Kingdom	The Guardian	News outlet	UK
+OPP1035362	2011-08	Cascade Public Media	150000	U.S. Program	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+OPP1048246	2011-09	Washington News Council	10000	Executive	AMERICA	United States	Washington News Council	Journalism organisation	US
+OPP1044847	2011-10	Pulitzer Center on Crisis Reporting	500109	Global Policy and Advocacy	GLOBAL	United States	Pulitzer Center	Journalism organisation	US
+OPP1049802	2011-11	Education Week	2000000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+OPP1052031	2011-12	UNC-TV	329034	U.S. Program	AMERICA	United States	PBS North Carolina	News outlet	US
+OPP1054274	2012-03	WNET	250000	U.S. Program	AMERICA	United States	The WNET Group	News outlet	US
+OPP1062810	2012-04	NBCUniversal Media, LLC	1000000	Global Policy and Advocacy	AMERICA	United States	NBCUniversal (NBC News)	News outlet	US
+OPP1044208	2012-05	Public Radio International	1615000	Global Policy and Advocacy	GLOBAL	United States	Public Radio International	News outlet	US
+OPP1061461	2012-05	EdSurge	100025	U.S. Program	AMERICA	United States	EdSurge	News outlet	US
+OPP1064106	2012-07	Univision Communications Inc.	2206459	Global Policy and Advocacy	AMERICA	United States	Univision	News outlet	US
+OPP1064842	2012-10	KCETLink	1434258	Global Policy and Advocacy	ASIA	United States	KCETLink	News outlet	US
+OPP1068681	2012-10	Cascade Public Media	50000	U.S. Program	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+OPP1068747	2012-10	Education Writers Association	1466817	Global Policy and Advocacy	GLOBAL	United States	Education Writers Association	Journalism organisation	US
+OPP1069673	2012-10	UNC-TV	349998	Global Health	AFRICA	United States	PBS North Carolina	News outlet	US
+OPP1034975	2012-11	International Center for Journalists, Inc.	4283231	Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+OPP1064832	2012-11	GOOD Worldwide LLC	992777	Global Policy and Advocacy	GLOBAL	United States	GOOD	News outlet	US
+OPP1064853	2012-11	AlJazeera Media Network	1000000	Global Policy and Advocacy	AFRICA	Qatar	Al Jazeera	News outlet	Qatar
+OPP1064857	2012-11	The Project Syndicate, o.p.s.	2007220	Global Policy and Advocacy	GLOBAL	Czechia	Project Syndicate	News outlet	Czechia
+OPP1066334	2012-11	Stichting European Journalism Centre	4894391	Global Policy and Advocacy	GLOBAL	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+OPP1070674	2012-11	EdSurge	410929	U.S. Program	AMERICA	United States	EdSurge	News outlet	US
+OPP1076482	2012-11	EdSurge	250000	U.S. Program	AMERICA	United States	EdSurge	News outlet	US
+OPP1080582	2012-11	Learning Matters, Inc.	20000	U.S. Program	AMERICA	United States	Learning Matters	News outlet	US
+OPP1067144	2012-12	Fondation EurActiv Politech	1488529	Global Policy and Advocacy	GLOBAL	Belgium	Euractiv (Fondation EurActiv Politech)	News outlet	Belgium
+OPP1088892	2013-05	Pulitzer Center on Crisis Reporting	1932443	Global Policy and Advocacy	AMERICA|EUROPE|GLOBAL	United States	Pulitzer Center	Journalism organisation	US
+OPP1095727	2013-09	NBCUniversal Media, LLC	1340000	Global Policy and Advocacy	AMERICA	United States	NBCUniversal (NBC News)	News outlet	US
+OPP1096206	2013-09	Minnesota Public Radio	639130	Global Policy and Advocacy	AMERICA	United States	Minnesota Public Radio	News outlet	US
+OPP1098533	2013-09	National Journal Group Inc.	130000	Global Policy and Advocacy	AMERICA	United States	National Journal	News outlet	US
+OPP1090828	2013-10	Ediciones El País, S.L.	1968184	Global Policy and Advocacy	GLOBAL	Spain	El País	News outlet	Spain
+OPP1096218	2013-10	Cascade Public Media	249995	U.S. Program	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+OPP1098729	2013-10	National Public Radio, Inc.	1800000	Global Policy and Advocacy	AMERICA	United States	NPR	News outlet	US
+OPP1100759	2013-10	Learning Matters, Inc.	25000	U.S. Program	AMERICA	United States	Learning Matters	News outlet	US
+OPP1070478	2013-11	Pacific News Service	225000	U.S. Program	AMERICA	United States	New America Media	News outlet	US
+OPP1099979	2013-11	National Public Radio, Inc.	4500000	Global Policy and Advocacy	GLOBAL	United States	NPR	News outlet	US
+OPP1099534	2014-03	Civic News Company	797444	Global Policy and Advocacy	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+OPP1109707	2014-06	Univision Communications Inc.	2117584	Global Policy and Advocacy	AMERICA	United States	Univision	News outlet	US
+OPP1109571	2014-07	e.Republic, Inc.	105000	Global Policy and Advocacy	AMERICA	United States	e.Republic	News outlet	US
+OPP1110962	2014-07	Education Week	750000	Global Policy and Advocacy	AMERICA	United States	Education Week	News outlet	US
+OPP1113244	2014-07	EdSource Inc.	768070	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+OPP1113219	2014-08	Public Radio International	1280000	Global Policy and Advocacy	AMERICA	United States	Public Radio International	News outlet	US
+OPP1117438	2014-10	Solutions Journalism Network Inc	600000	Global Policy and Advocacy	AMERICA	United States	Solutions Journalism Network	Journalism organisation	US
+OPP1107562	2014-11	Graves Ventures, LLC	1534668	Global Policy and Advocacy	AMERICA	United States	Black Enterprise (Graves Ventures)	News outlet	US
+OPP1113772	2014-11	Le Monde	299109	Global Policy and Advocacy	GLOBAL	France	Le Monde	News outlet	France
+OPP1113796	2014-11	The Conversation Media Group Limited	1671741	Global Policy and Advocacy	AFRICA|AMERICA	Australia	The Conversation (Australia)	News outlet	Australia
+OPP1119346	2014-11	International Center for Journalists, Inc.	6207491	Global Health|Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+OPP1127768	2015-02	Education Writers Association	17500	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPP1126920	2015-03	American Society of News Editors Foundation	250000	Global Policy and Advocacy	AMERICA	United States	American Society of News Editors Foundation	Journalism organisation	US
+OPP1134219	2015-06	Real Change Homeless Empowerment Project	5000	Executive	AMERICA	United States	Real Change	News outlet	US
+OPP1133045	2015-08	EdSurge	682518	U.S. Program	AMERICA	United States	EdSurge	News outlet	US
+OPP1135193	2015-08	Center for Investigative Reporting, Inc.	300612	Global Policy and Advocacy	GLOBAL	United States	Center for Investigative Reporting	News outlet	US
+OPP1119292	2015-09	Mail & Guardian	492974	Global Policy and Advocacy	AFRICA	South Africa	Mail & Guardian	News outlet	South Africa
+OPP1134160	2015-09	WETA	320000	Global Policy and Advocacy	AMERICA	United States	WETA (producer of PBS NewsHour)	News outlet	US
+OPP1136398	2015-09	Education Writers Association	600000	Global Policy and Advocacy	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPP1137702	2015-09	Solutions Journalism Network Inc	400000	Global Policy and Advocacy	AMERICA	United States	Solutions Journalism Network	Journalism organisation	US
+OPP1132672	2015-10	International Center for Journalists, Inc.	863274	Global Development|Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+OPP1132830	2015-10	British Broadcasting Corporation	432492	Gender Equality	AFRICA	United Kingdom	BBC	News outlet	UK
+OPP1134744	2015-10	The Texas Tribune	249763	Global Policy and Advocacy	AMERICA	United States	The Texas Tribune	News outlet	US
+OPP1138911	2015-10	Education Week	2998240	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Education Week	News outlet	US
+OPP1141368	2015-10	Media Impact Funders	93150	Global Policy and Advocacy	AMERICA|ASIA|EUROPE|OCEANIA	United States	Media Impact Funders	Journalism organisation	US
+OPP1134848	2015-11	Financial Times Ltd	503341	Global Policy and Advocacy	AFRICA|EUROPE	United Kingdom	Financial Times	News outlet	UK
+OPP1138320	2015-11	The Poynter Institute for Media Studies, Inc.	382997	Global Policy and Advocacy	AFRICA|AMERICA|GLOBAL	United States	Poynter Institute	Journalism organisation	US
+OPP1138686	2015-11	EdSurge	3878886	U.S. Program	AMERICA	United States	EdSurge	News outlet	US
+OPP1140915	2015-11	The Atlantic	307505	U.S. Program	AMERICA	United States	The Atlantic	News outlet	US
+OPP1141577	2015-11	Education Week	750000	Global Policy and Advocacy	AMERICA	United States	Education Week	News outlet	US
+OPP1141691	2015-12	Le Monde	438083	Global Policy and Advocacy	AFRICA|EUROPE	France	Le Monde	News outlet	France
+OPP1149672	2016-03	The Washington Monthly	350795	U.S. Program	AMERICA	United States	Washington Monthly	News outlet	US
+OPP1147861	2016-04	Fondation EurActiv Politech	350000	Global Policy and Advocacy	EUROPE	Belgium	Euractiv (Fondation EurActiv Politech)	News outlet	Belgium
+OPP1153175	2016-04	Education Writers Association	25000	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPP1153230	2016-06	National Public Radio, Inc.	2000000	Global Policy and Advocacy	GLOBAL	United States	NPR	News outlet	US
+OPP1154170	2016-06	Public Radio International	1484552	Global Policy and Advocacy	GLOBAL	United States	Public Radio International	News outlet	US
+OPP1155968	2016-06	EdSource Inc.	1362606	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-008264	2016-07	BusinessDay Media Ltd	416900	Global Growth & Opportunity	AFRICA	Nigeria	BusinessDay	News outlet	Nigeria
+OPP1154244	2016-07	Solutions Journalism Network Inc	850000	Global Policy and Advocacy	AMERICA	United States	Solutions Journalism Network	Journalism organisation	US
+OPP1155757	2016-07	Stichting European Journalism Centre	804138	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+OPP1156708	2016-08	The 74 Media, Inc.	26000	U.S. Program	AMERICA	United States	The 74	News outlet	US
+OPP1156928	2016-08	Univision Communications Inc.	1600000	Global Policy and Advocacy	AMERICA	United States	Univision	News outlet	US
+OPP1157690	2016-08	Center for Investigative Reporting, Inc.	300000	Global Policy and Advocacy	GLOBAL	United States	Center for Investigative Reporting	News outlet	US
+OPP1155086	2016-09	Nation Media Group	1230099	Global Policy and Advocacy	AFRICA	Kenya	Nation Media Group	News outlet	Kenya
+OPP1157475	2016-09	EdSurge	600000	U.S. Program	AMERICA	United States	EdSurge	News outlet	US
+OPP1157555	2016-09	Solutions Journalism Network Inc	800000	Global Policy and Advocacy	AMERICA	United States	Solutions Journalism Network	Journalism organisation	US
+OPP1159613	2016-09	Premium Times Centre for Investigative Journalism	499997	Global Policy and Advocacy	AFRICA	Nigeria	CJID (ex-Premium Times Centre)	Journalism organisation	Nigeria
+OPP1159950	2016-09	Stichting European Journalism Centre	249409	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+OPP1160299	2016-09	International Center for Journalists, Inc.	15000	Global Policy and Advocacy	GLOBAL	United States	International Center for Journalists	Journalism organisation	US
+INV-009467	2016-10	Ediciones El País, S.L.	2000000	Global Policy and Advocacy	EUROPE	Spain	El País	News outlet	Spain
+INV-009801	2016-10	The Project Syndicate, o.p.s.	1653105	Global Policy and Advocacy	GLOBAL	Czechia	Project Syndicate	News outlet	Czechia
+OPP1156923	2016-10	Guardian News & Media LLC	550000	Global Policy and Advocacy	AMERICA	United States	The Guardian	News outlet	UK
+OPP1158524	2016-10	The Conversation Africa	1575128	Global Policy and Advocacy	AFRICA	South Africa	The Conversation Africa	News outlet	South Africa
+OPP1159098	2016-10	Civic News Company	525042	Global Policy and Advocacy	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+OPP1159865	2016-10	The Texas Tribune	701386	Global Policy and Advocacy	AMERICA	United States	The Texas Tribune	News outlet	US
+OPP1159884	2016-10	Stichting European Journalism Centre	799453	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+OPP1161243	2016-10	Stichting European Journalism Centre	2718082	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+INV-010170	2016-11	Adey Tensae Media & Entertainment Plc.	354600	Africa & India Offices	AFRICA	Ethiopia	Sheger FM (Adey Tensae Media)	News outlet	Ethiopia
+INV-010370	2016-11	International Center for Journalists, Inc.	2323934	Africa & India Offices|Global Policy and Advocacy	ASIA	United States	International Center for Journalists	Journalism organisation	US
+INV-010548	2016-11	National Newspaper Publishers Association, Inc.	1699176	Global Policy and Advocacy	AMERICA	United States	National Newspaper Publishers Association	Journalism organisation	US
+OPP1159794	2016-11	Oath, Inc.	510000	Global Policy and Advocacy	AFRICA|AMERICA	United States	AOL (Oath)	News outlet	US
+OPP1159845	2016-11	Le Monde	516601	Global Policy and Advocacy	GLOBAL	France	Le Monde	News outlet	France
+OPP1160753	2016-11	Caixin Media Company Limited	150000	Global Policy and Advocacy	ASIA	China	Caixin	News outlet	China
+OPP1160885	2016-11	News Deeply	1612122	Global Policy and Advocacy	AFRICA|AMERICA|ASIA	United States	News Deeply	News outlet	US
+OPP1161256	2016-11	Financial Times Ltd	1344444	Global Health|Global Policy and Advocacy	GLOBAL	United Kingdom	Financial Times	News outlet	UK
+OPP1161829	2016-11	British Broadcasting Corporation	1485909	Global Policy and Advocacy	AFRICA|ASIA	United Kingdom	BBC	News outlet	UK
+INV-010554	2016-12	The 74 Media, Inc.	1499349	Global Policy and Advocacy|U.S. Program	AMERICA	United States	The 74	News outlet	US
+OPP1169573	2017-01	Evening Standard Ltd	20000	Global Policy and Advocacy	EUROPE	United Kingdom	Evening Standard	News outlet	UK
+OPP1170339	2017-03	Fondation EurActiv Politech	529771	Global Policy and Advocacy	EUROPE	Belgium	Euractiv (Fondation EurActiv Politech)	News outlet	Belgium
+OPP1170866	2017-03	Education Writers Association	550000	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+OPP1173008	2017-03	International Center for Journalists, Inc.	100000	Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+OPP1173121	2017-06	The Atlantic	750000	U.S. Program	AMERICA	United States	The Atlantic	News outlet	US
+OPP1177447	2017-06	KUOW - Puget Sound Public Radio	5310	Communications	AMERICA	United States	KUOW	News outlet	US
+OPP1180797	2017-08	The Seattle Globalist	100000	Executive	AMERICA	United States	The Seattle Globalist	News outlet	US
+INV-009439	2017-09	Cascade Public Media	450000	Executive	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+OPP1176188	2017-09	Africa Check C.I.C.	445760	Global Policy and Advocacy	AFRICA	United Kingdom	Africa Check	Journalism organisation	South Africa
+OPP1183090	2017-10	Solutions Journalism Network Inc	697360	Global Policy and Advocacy	AFRICA|EUROPE	United States	Solutions Journalism Network	Journalism organisation	US
+OPP1183117	2017-10	Media Impact Funders	74986	Global Policy and Advocacy	AFRICA|AMERICA|ASIA|EUROPE	United States	Media Impact Funders	Journalism organisation	US
+INV-008087	2017-11	Guardian News & Media Ltd	2893865	Global Policy and Advocacy	GLOBAL	United Kingdom	The Guardian	News outlet	UK
+INV-008731	2017-11	The Daily Telegraph	3446801	Global Policy and Advocacy	EUROPE	United Kingdom	The Telegraph	News outlet	UK
+INV-009391	2017-11	The New Humanitarian	412138	Global Development	GLOBAL	Switzerland	The New Humanitarian (ex-IRIN)	News outlet	Switzerland
+OPP1173634	2017-11	Stichting European Journalism Centre	299625	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+OPP1182339	2017-11	Center for Investigative Reporting, Inc.	253300	Global Policy and Advocacy	GLOBAL	United States	Center for Investigative Reporting	News outlet	US
+OPP1183947	2017-11	Le Monde	633929	Global Policy and Advocacy	AFRICA	France	Le Monde	News outlet	France
+OPP1184480	2017-11	WhereBy.Us Enterprises Inc.	100000	Executive	AMERICA	United States	WhereBy.Us (The Evergrey)	News outlet	US
+INV-009097	2018-02	Bhekisisa Development Media NPC	1295442	Global Policy and Advocacy	AFRICA	South Africa	Bhekisisa	News outlet	South Africa
+OPP1192405	2018-04	Inside Higher Ed, Inc	210910	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-007478	2018-06	The Washington Monthly	474338	U.S. Program	AMERICA	United States	Washington Monthly	News outlet	US
+INV-008573	2018-07	EdSource Inc.	1500000	Global Policy and Advocacy|U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-009376	2018-08	Civic News Company	850005	Global Policy and Advocacy	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+INV-008542	2018-09	Solutions Journalism Network Inc	1100000	U.S. Program	AMERICA	United States	Solutions Journalism Network	Journalism organisation	US
+INV-009385	2018-09	Guardian News & Media Ltd	150000	Communications	AMERICA	United Kingdom	The Guardian	News outlet	UK
+INV-010491	2018-09	The Texas Tribune	809521	Global Policy and Advocacy	AMERICA	United States	The Texas Tribune	News outlet	US
+OPP1198283	2018-09	Stichting European Journalism Centre	95962	Global Health|Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+INV-007819	2018-10	Caixin Media Company Limited	100000	Global Policy and Advocacy	ASIA	China	Caixin	News outlet	China
+INV-008918	2018-10	National Public Radio, Inc.	3000000	Global Policy and Advocacy	AMERICA	United States	NPR	News outlet	US
+INV-009664	2018-10	EducationNC	300000	U.S. Program	AMERICA	United States	EducationNC	News outlet	US
+INV-009908	2018-10	Gannett Co., Inc.	499651	Global Policy and Advocacy	AMERICA	United States	Gannett	News outlet	US
+OPP1202977	2018-10	The 74 Media, Inc.	50000	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-006492	2018-11	Premium Times Centre for Investigative Journalism	1500000	Global Growth & Opportunity|Global Policy and Advocacy	AFRICA	Nigeria	CJID (ex-Premium Times Centre)	Journalism organisation	Nigeria
+INV-010234	2018-11	The New Humanitarian	334319	Global Development	GLOBAL	Switzerland	The New Humanitarian (ex-IRIN)	News outlet	Switzerland
+INV-007136	2018-12	DER SPIEGEL GmbH & Co. KG	2537294	Global Policy and Advocacy	GLOBAL	Germany	Der Spiegel	News outlet	Germany
+INV-007318	2019-02	Nation Media Group	2843095	Gender Equality|Global Policy and Advocacy	AFRICA	Kenya	Nation Media Group	News outlet	Kenya
+INV-008294	2019-02	The Conversation Africa	3417402	Global Policy and Advocacy	AFRICA	South Africa	The Conversation Africa	News outlet	South Africa
+INV-008322	2019-03	Le Monde	2126790	Global Policy and Advocacy	AFRICA	France	Le Monde	News outlet	France
+INV-000815	2019-04	New York Public Radio	77290	U.S. Program	AMERICA	United States	New York Public Radio	News outlet	US
+INV-000891	2019-04	The Atlantic	500222	Global Policy and Advocacy|U.S. Program	AMERICA	United States	The Atlantic	News outlet	US
+INV-000893	2019-04	Education Week	1150000	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-001080	2019-05	Education Writers Association	725000	Global Policy and Advocacy|U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+INV-009213	2019-05	The Aftermath Project	15435	Communications	AMERICA	United States	The Aftermath Project	Journalism organisation	US
+INV-001422	2019-06	The Texas Tribune	50000	Global Policy and Advocacy	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-008398	2019-06	Stichting European Journalism Centre	5571747	Global Development|Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+INV-002504	2019-08	Center for Rural Strategies Inc.	249944	Global Policy and Advocacy	AMERICA	United States	Center for Rural Strategies (The Daily Yonder)	News outlet	US
+INV-009706	2019-08	Africa Check	2571918	Global Policy and Advocacy	AFRICA	South Africa	Africa Check	Journalism organisation	South Africa
+INV-009753	2019-08	Center for Investigative Reporting, Inc.	592727	Global Policy and Advocacy	GLOBAL	United States	Center for Investigative Reporting	News outlet	US
+INV-002581	2019-09	The Chronicle of Higher Education Inc	149994	Global Policy and Advocacy	AMERICA	United States	The Chronicle of Higher Education	News outlet	US
+INV-003402	2019-09	Real Change Homeless Empowerment Project	50000	Executive	AMERICA	United States	Real Change	News outlet	US
+INV-003403	2019-10	Grist Magazine, Inc.	500000	Executive	AMERICA	United States	Grist	News outlet	US
+INV-009836	2019-10	Adey Tensae Media & Entertainment Plc.	650000	Africa & India Offices	AFRICA	Ethiopia	Sheger FM (Adey Tensae Media)	News outlet	Ethiopia
+INV-010022	2019-10	The Project Syndicate, o.p.s.	1619861	Global Policy and Advocacy	GLOBAL	Czechia	Project Syndicate	News outlet	Czechia
+INV-002310	2019-11	Solutions Journalism Network Inc	1143145	U.S. Program	AMERICA	United States	Solutions Journalism Network	Journalism organisation	US
+INV-009712	2019-11	PUNCH Nigeria Limited	2168570	Global Policy and Advocacy	AFRICA	Nigeria	The Punch	News outlet	Nigeria
+INV-009954	2019-11	The Bureau of Investigative Journalism	1068169	Global Policy and Advocacy	EUROPE	United Kingdom	The Bureau of Investigative Journalism	News outlet	UK
+INV-004479	2020-02	theguardian.org	175000	Global Policy and Advocacy	GLOBAL	United States	The Guardian	News outlet	UK
+INV-004819	2020-03	Inside Higher Ed, Inc	229000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-016566	2020-04	EducationNC	100000	Global Policy and Advocacy	AMERICA	United States	EducationNC	News outlet	US
+INV-004587	2020-05	Media Impact Funders	493362	Global Policy and Advocacy	AMERICA	United States	Media Impact Funders	Journalism organisation	US
+INV-003744	2020-06	National Newspaper Publishers Association, Inc.	750000	U.S. Program	AMERICA	United States	National Newspaper Publishers Association	Journalism organisation	US
+INV-004477	2020-07	The Fuller Project	4729448	Global Policy and Advocacy	AFRICA|AMERICA|ASIA|EUROPE|GLOBAL	United States	The Fuller Project	News outlet	US
+INV-006309	2020-07	The 74 Media, Inc.	699995	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-018422	2020-07	The Washington Monthly	300254	U.S. Program	AMERICA	United States	Washington Monthly	News outlet	US
+INV-004537	2020-08	Solutions Journalism Network Inc	3084250	Global Policy and Advocacy	AFRICA|AMERICA|GLOBAL	United States	Solutions Journalism Network	Journalism organisation	US
+INV-018834	2020-08	The Texas Tribune	506493	U.S. Program	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-021722	2020-08	Institute for Nonprofit News	300021	Global Policy and Advocacy	AMERICA	United States	Institute for Nonprofit News	Journalism organisation	US
+INV-004478	2020-09	CNN.com	4600000	Global Policy and Advocacy	AFRICA|AMERICA|ASIA|EUROPE|GLOBAL	United States	CNN	News outlet	US
+INV-005897	2020-09	British Broadcasting Corporation	1750256	Global Growth & Opportunity	AFRICA	United Kingdom	BBC	News outlet	UK
+INV-017377	2020-09	Guardian News & Media Ltd	3499032	Global Policy and Advocacy	EUROPE|GLOBAL	United Kingdom	The Guardian	News outlet	UK
+INV-018390	2020-09	Civic News Company	500000	U.S. Program	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+INV-018894	2020-10	EdSource Inc.	800000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-019471	2020-10	Financial Times Ltd	462060	Global Growth & Opportunity	GLOBAL	United Kingdom	Financial Times	News outlet	UK
+INV-024123	2020-10	YR Media	250000	Global Policy and Advocacy	AMERICA	United States	YR Media (Youth Radio)	News outlet	US
+INV-018662	2020-11	National Public Radio, Inc.	4000000	Global Policy and Advocacy	AMERICA	United States	NPR	News outlet	US
+INV-023739	2020-11	Mississippi Center for Investigative Reporting Inc	100000	U.S. Program	AMERICA	United States	Mississippi Center for Investigative Reporting	News outlet	US
+INV-024505	2021-03	Bhekisisa Development Media NPC	2694740	Global Policy and Advocacy	AFRICA	South Africa	Bhekisisa	News outlet	South Africa
+INV-029897	2021-04	The Slate Group LLC	721432	Gender Equality	AFRICA|ASIA|GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-030653	2021-05	WETA	400000	U.S. Program	AMERICA	United States	WETA (producer of PBS NewsHour)	News outlet	US
+INV-031345	2021-05	The New Humanitarian	300000	Global Development	GLOBAL	Switzerland	The New Humanitarian (ex-IRIN)	News outlet	Switzerland
+INV-033630	2021-06	Grist Magazine, Inc.	250000	Executive	AMERICA	United States	Grist	News outlet	US
+INV-030651	2021-07	Education Writers Association	1011000	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+INV-031491	2021-07	Cascade Public Media	10000	Executive	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+INV-034172	2021-07	Institute for Nonprofit News	350000	U.S. Program	AMERICA	United States	Institute for Nonprofit News	Journalism organisation	US
+INV-029929	2021-08	The 19th News	350000	U.S. Program	AMERICA	United States	The 19th	News outlet	US
+INV-034584	2021-08	Center for Rural Strategies Inc.	500001	Global Policy and Advocacy	AMERICA	United States	Center for Rural Strategies (The Daily Yonder)	News outlet	US
+INV-032638	2021-09	National Newspaper Publishers Association, Inc.	800000	U.S. Program	AMERICA	United States	National Newspaper Publishers Association	Journalism organisation	US
+INV-034033	2021-09	YR Media	425000	U.S. Program	AMERICA	United States	YR Media (Youth Radio)	News outlet	US
+INV-030520	2021-10	Premium Times Centre for Investigative Journalism	1800360	Global Policy and Advocacy	AFRICA	Nigeria	CJID (ex-Premium Times Centre)	Journalism organisation	Nigeria
+INV-030759	2021-10	Wole Soyinka Centre For Investigative Journalism	360211	Gender Equality|Global Policy and Advocacy	AFRICA	Nigeria	Wole Soyinka Centre for Investigative Journalism	Journalism organisation	Nigeria
+INV-031631	2021-10	Stichting European Journalism Centre	4627240	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+INV-032089	2021-10	DER SPIEGEL GmbH & Co. KG	2900000	Global Policy and Advocacy	EUROPE	Germany	Der Spiegel	News outlet	Germany
+INV-034174	2021-10	The Atlantic	153231	U.S. Program	AMERICA	United States	The Atlantic	News outlet	US
+INV-034441	2021-10	YR Media	450000	U.S. Program	AMERICA	United States	YR Media (Youth Radio)	News outlet	US
+INV-032541	2022-01	The Economist Group Limited	1500000	Gender Equality	AFRICA|AMERICA|ASIA|GLOBAL	United Kingdom	The Economist Group	News outlet	UK
+INV-034136	2022-01	The 74 Media, Inc.	840000	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-042014	2022-02	Inside Higher Ed, Inc	175000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-042465	2022-02	The Texas Tribune	504123	U.S. Program	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-032088	2022-03	Telegraph Media Group Holdings Limited	2386378	Global Policy and Advocacy	AFRICA|ASIA|EUROPE	United Kingdom	The Telegraph	News outlet	UK
+INV-043606	2022-03	The Washington Monthly	501157	U.S. Program	AMERICA	United States	Washington Monthly	News outlet	US
+INV-044460	2022-04	Education Week	1150000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-038783	2022-05	The Spectator	96600	Global Policy and Advocacy	EUROPE	United Kingdom	The Spectator	News outlet	UK
+INV-043148	2022-05	Civic News Company	350000	U.S. Program	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+INV-045404	2022-05	Cascade Public Media	25000	U.S. Program	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+INV-046674	2022-05	Real Change Homeless Empowerment Project	150000	Executive	AMERICA	United States	Real Change	News outlet	US
+INV-032090	2022-08	Le Monde	2123071	Global Policy and Advocacy	EUROPE	France	Le Monde	News outlet	France
+INV-044529	2022-08	Sparknews S.A.S	1540500	Gender Equality|Global Policy and Advocacy	GLOBAL	France	Sparknews	Journalism organisation	France
+INV-048392	2022-08	Financial Times Ltd	50500	Global Growth & Opportunity	GLOBAL	United Kingdom	Financial Times	News outlet	UK
+INV-042234	2022-10	Ediciones El País, S.L.	1205016	Global Policy and Advocacy	EUROPE	Spain	El País	News outlet	Spain
+INV-042972	2022-10	Nation Media Group	3668302	Gender Equality|Global Growth & Opportunity|Global Policy and Advocacy	AFRICA|AMERICA	Kenya	Nation Media Group	News outlet	Kenya
+INV-043135	2022-10	The Conversation Africa	2390874	Global Policy and Advocacy	AFRICA	South Africa	The Conversation Africa	News outlet	South Africa
+INV-051029	2022-10	The Washington Association of Black Journalists Inc	10000	U.S. Program	AMERICA	United States	Washington Association of Black Journalists	Journalism organisation	US
+INV-031971	2022-11	The Asahi Shimbun	2799600	Global Policy and Advocacy	ASIA	Japan	The Asahi Shimbun	News outlet	Japan
+INV-042978	2022-11	PUNCH Nigeria Limited	2501767	Global Policy and Advocacy	AFRICA	Nigeria	The Punch	News outlet	Nigeria
+INV-043280	2022-11	The Project Syndicate, o.p.s.	1649415	Global Policy and Advocacy	AFRICA|GLOBAL	Czechia	Project Syndicate	News outlet	Czechia
+INV-044527	2022-11	The Slate Group LLC	1865457	Gender Equality|Global Policy and Advocacy	GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-046883	2022-11	EdSource Inc.	800000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-051541	2022-11	The New Humanitarian	250000	Global Development	GLOBAL	Switzerland	The New Humanitarian (ex-IRIN)	News outlet	Switzerland
+INV-052456	2022-11	theguardian.org	100000	Global Policy and Advocacy	GLOBAL	United States	The Guardian	News outlet	UK
+INV-052476	2022-11	International Center for Journalists, Inc.	100000	Global Policy and Advocacy	GLOBAL	United States	International Center for Journalists	Journalism organisation	US
+INV-052529	2022-11	Education Week	100000	Global Policy and Advocacy	AMERICA	United States	Education Week	News outlet	US
+INV-043408	2023-01	The Bureau of Investigative Journalism	1416724	Global Policy and Advocacy	EUROPE	United Kingdom	The Bureau of Investigative Journalism	News outlet	UK
+INV-052594	2023-03	Inside Higher Ed, Inc	185000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-057675	2023-03	Education Week	75000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-057610	2023-04	Cascade Public Media	30000	U.S. Program	AMERICA	United States	Cascade PBS (Crosscut)	News outlet	US
+INV-043888	2023-05	Shega LLC	1392385	Global Growth & Opportunity	AFRICA	United States	Shega	News outlet	Ethiopia
+INV-057487	2023-05	WETA	250000	U.S. Program	AMERICA	United States	WETA (producer of PBS NewsHour)	News outlet	US
+INV-058745	2023-07	Education Writers Association	1500000	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+INV-055778	2023-08	theguardian.org	4300000	Global Policy and Advocacy	GLOBAL	United States	The Guardian	News outlet	UK
+INV-059380	2023-08	The 74 Media, Inc.	1099999	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-059523	2023-08	Open Campus Media Inc.	350000	U.S. Program	AMERICA	United States	Open Campus	News outlet	US
+INV-061376	2023-08	International Center for Journalists, Inc.	250000	Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+INV-044022	2023-09	Norbert Zongo Cell for Investigative Journalism in West Africa	100000	Africa & India Offices	AFRICA	Burkina Faso	CENOZO	Journalism organisation	Burkina Faso
+INV-044305	2023-09	Media Hack Collective Pty Ltd	249985	Africa & India Offices	AFRICA	South Africa	The Outlier (Media Hack Collective)	News outlet	South Africa
+INV-059290	2023-09	The Texas Tribune	668602	U.S. Program	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-059291	2023-09	Civic News Company	350000	U.S. Program	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+INV-059724	2023-09	Center for Rural Strategies Inc.	750000	Global Policy and Advocacy	AMERICA	United States	Center for Rural Strategies (The Daily Yonder)	News outlet	US
+INV-057477	2023-10	Education Week	862500	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-004589	2023-11	Pulitzer Center on Crisis Reporting	2000000	Global Policy and Advocacy	AMERICA	United States	Pulitzer Center	Journalism organisation	US
+INV-055779	2023-11	National Public Radio, Inc.	4571428	Global Policy and Advocacy	AMERICA	United States	NPR	News outlet	US
+INV-061960	2023-11	Africa No Filter Foundation	4862160	Gender Equality	AFRICA	Mauritius	Africa No Filter	Journalism organisation	Mauritius
+INV-004582	2023-12	The Associated Press	2152723	Global Policy and Advocacy	AFRICA|AMERICA	United States	Associated Press	News outlet	US
+INV-071218	2024-04	The Washington Monthly	500020	U.S. Program	AMERICA	United States	Washington Monthly	News outlet	US
+INV-071217	2024-05	Inside Higher Ed, Inc	185000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-075543	2024-06	The New Humanitarian	250000	Global Development	GLOBAL	Switzerland	The New Humanitarian (ex-IRIN)	News outlet	Switzerland
+INV-063126	2024-07	Willow Health Media	2750000	Global Health|Global Policy and Advocacy	AFRICA|ASIA	Kenya	Willow Health Media	News outlet	Kenya
+INV-071155	2024-07	New York Public Radio	126595	U.S. Program	AMERICA	United States	New York Public Radio	News outlet	US
+INV-073280	2024-08	Wole Soyinka Centre For Investigative Journalism	200000	Gender Equality|Global Policy and Advocacy	AFRICA	Nigeria	Wole Soyinka Centre for Investigative Journalism	Journalism organisation	Nigeria
+INV-078073	2024-09	Education Week	95000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-073201	2024-10	Africa No Filter Foundation	1200000	Gender Equality|Global Policy and Advocacy	AFRICA	Mauritius	Africa No Filter	Journalism organisation	Mauritius
+INV-073790	2024-10	Quote This Woman +	228615	Africa & India Offices	AFRICA	South Africa	Quote This Woman+	Journalism organisation	South Africa
+INV-075292	2024-10	Big Cabal Media	1493763	Gender Equality	AFRICA	Nigeria	Big Cabal Media	News outlet	Nigeria
+INV-077032	2024-10	Gloria Media	349990	Global Policy and Advocacy	EUROPE	France	Les Glorieuses	News outlet	France
+INV-044447	2024-11	Association Des journalistes en Santé Population et Développement	176340	Africa & India Offices	AFRICA	Senegal	Association des journalistes en santé, population et développement	Journalism organisation	Senegal
+INV-070139	2024-11	International Center for Journalists, Inc.	1006250	Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+INV-070389	2024-11	The Independent	724451	Global Policy and Advocacy	GLOBAL	United Kingdom	The Independent	News outlet	UK
+INV-071726	2024-11	EdSource Inc.	400000	Global Policy and Advocacy|U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-073548	2024-11	International Center for Journalists, Inc.	172432	Global Policy and Advocacy	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+INV-075228	2024-11	Africa No Filter Foundation	1500000	Gender Equality	AFRICA	Mauritius	Africa No Filter	Journalism organisation	Mauritius
+INV-061412	2024-12	fraycollege	220865	Africa & India Offices	AFRICA	South Africa	fraycollege	Journalism organisation	South Africa
+INV-075660	2024-12	Norbert Zongo Cell for Investigative Journalism in West Africa	144639	Africa & India Offices	AFRICA	Burkina Faso	CENOZO	Journalism organisation	Burkina Faso
+INV-085721	2025-02	Civic News Company	120000	U.S. Program	AMERICA	United States	Civic News Company (Chalkbeat)	News outlet	US
+INV-086504	2025-02	Alliance Magazine	10000	Global Policy and Advocacy	AMERICA	United Kingdom	Alliance magazine	News outlet	UK
+INV-085652	2025-03	Telegraph Media Group Holdings Limited	2450000	Global Policy and Advocacy	AFRICA|ASIA|EUROPE	United Kingdom	The Telegraph	News outlet	UK
+INV-087530	2025-07	Inside Higher Ed, Inc	300000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-091764	2025-07	International Examiner	50000	Executive	AMERICA	United States	International Examiner	News outlet	US
+INV-071897	2025-08	Education Week	680000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-076513	2025-08	Stichting European Journalism Centre	600000	Global Policy and Advocacy	EUROPE	Netherlands	European Journalism Centre	Journalism organisation	Netherlands
+INV-087707	2025-08	The 74 Media, Inc.	589976	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-088346	2025-08	Semafor	4700000	Global Growth & Opportunity|Global Policy and Advocacy	AFRICA|ASIA	United States	Semafor	News outlet	US
+INV-089047	2025-08	BRUT	2228586	Global Policy and Advocacy	AFRICA|EUROPE	France	Brut	News outlet	France
+INV-093396	2025-08	Open Campus Media Inc.	100000	U.S. Program	AMERICA	United States	Open Campus	News outlet	US
+INV-081681	2025-09	DeFrontera Media Organization	1400000	Global Policy and Advocacy	AFRICA	Kenya	DeFrontera Media	News outlet	Kenya
+INV-086741	2025-09	Nation Media Group	1050000	Gender Equality|Global Growth & Opportunity|Global Policy and Advocacy	AFRICA	Kenya	Nation Media Group	News outlet	Kenya
+INV-086751	2025-09	The Conversation Africa	500446	Global Policy and Advocacy	AFRICA	South Africa	The Conversation Africa	News outlet	South Africa
+INV-086897	2025-09	Le Monde	1200649	Global Policy and Advocacy	EUROPE	France	Le Monde	News outlet	France
+INV-087254	2025-09	Education Week	175000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-087888	2025-09	Education Writers Association	425000	U.S. Program	AMERICA	United States	Education Writers Association	Journalism organisation	US
+INV-087891	2025-09	The Texas Tribune	487018	U.S. Program	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-092648	2025-09	The Slate Group LLC	250000	Communications|Global Health|Global Policy and Advocacy	GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-093908	2025-09	Devex	1109029	Global Policy and Advocacy	AFRICA|AMERICA|EUROPE	United States	Devex	News outlet	US
+INV-094352	2025-09	The Slate Group LLC	244999	Africa & India Offices|Gender Equality|Global Development	GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-095299	2025-09	EdSource Inc.	400000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-086743	2025-10	Ediciones El País, S.L.	682266	Global Policy and Advocacy	EUROPE	Spain	El País	News outlet	Spain
+INV-086744	2025-10	Premium Times Centre for Investigative Journalism	755061	Global Policy and Advocacy	AFRICA	Nigeria	CJID (ex-Premium Times Centre)	Journalism organisation	Nigeria
+INV-086747	2025-10	PUNCH Nigeria Limited	708453	Global Policy and Advocacy	AFRICA	Nigeria	The Punch	News outlet	Nigeria
+INV-086748	2025-10	Bhekisisa Development Media NPC	1408000	Global Health|Global Policy and Advocacy	AFRICA	South Africa	Bhekisisa	News outlet	South Africa
+INV-086813	2025-10	The Project Syndicate, o.p.s.	723866	Global Policy and Advocacy	GLOBAL	Czechia	Project Syndicate	News outlet	Czechia
+INV-087159	2025-10	International Center for Journalists, Inc.	300000	Global Growth & Opportunity	AFRICA	United States	International Center for Journalists	Journalism organisation	US
+INV-088494	2025-10	Baraza Media Lab	300000	Gender Equality|Global Policy and Advocacy	AFRICA	Kenya	Baraza Media Lab	Journalism organisation	Kenya
+INV-101126	2026-01	African Media Network for the Promotion of Health and Environment	75349	Global Health	AFRICA	Côte d'Ivoire	REMAPSEN	Journalism organisation	Côte d'Ivoire
+INV-098890	2026-03	The Independent	954115	Global Policy and Advocacy	GLOBAL	United Kingdom	The Independent	News outlet	UK
+INV-105460	2026-04	The Washington Monthly	200000	U.S. Program	AMERICA	United States	Washington Monthly	News outlet	US
+INV-107181	2026-06	The Economist Group Limited	400000	Global Policy and Advocacy	GLOBAL	United Kingdom	The Economist Group	News outlet	UK
+INV-108455	2026-08	Sojourners	500000	Global Policy and Advocacy	AMERICA	United States	Sojourners	News outlet	US
+INV-104759	2026-09	Semafor	1375000	Global Growth & Opportunity	AFRICA	United States	Semafor	News outlet	US
+INV-106618	2026-09	Inside Higher Ed, Inc	200000	U.S. Program	AMERICA	United States	Inside Higher Ed	News outlet	US
+INV-106803	2026-09	EdSource Inc.	200000	U.S. Program	AMERICA	United States	EdSource	News outlet	US
+INV-106804	2026-09	The Texas Tribune	245000	U.S. Program	AMERICA	United States	The Texas Tribune	News outlet	US
+INV-106903	2026-09	The 74 Media, Inc.	589976	U.S. Program	AMERICA	United States	The 74	News outlet	US
+INV-108453	2026-09	Relevant Magazine	500005	Global Policy and Advocacy	AMERICA	United States	RELEVANT	News outlet	US
+INV-108637	2026-09	Deep South Today	50000	Global Policy and Advocacy	AMERICA	United States	Deep South Today	News outlet	US
+INV-106935	2026-10	Education Week	550000	U.S. Program	AMERICA	United States	Education Week	News outlet	US
+INV-109358	2026-10	Foreign Policy LLC	295000	Global Development	GLOBAL	United States	Foreign Policy (The Slate Group)	News outlet	US
+INV-112386	2026-10	Good Worldwide Inc	363000	Communications|Global Policy and Advocacy	AMERICA	United States	GOOD	News outlet	US
+INV-112608	2026-10	Devex	150000	Global Policy and Advocacy	AFRICA|AMERICA|ASIA|EUROPE	United States	Devex	News outlet	US
+INV-112720	2026-10	The Conversation Africa	424350	Global Growth & Opportunity|Global Policy and Advocacy	AFRICA	South Africa	The Conversation Africa	News outlet	South Africa
+INV-112744	2026-10	Africa Check	499984	Global Policy and Advocacy	AFRICA	South Africa	Africa Check	Journalism organisation	South Africa
+INV-113281	2026-10	Jeune Afrique	1901868	Africa & India Offices	AFRICA	France	Jeune Afrique	News outlet	France
+INV-103792	2026-11	Association Des journalistes en Santé Population et Développement	228420	Africa & India Offices	AFRICA	Senegal	Association des journalistes en santé, population et développement	Journalism organisation	Senegal
+INV-113305	2026-11	Shega Media and Technology PLC	1011447	Global Growth & Opportunity	AFRICA	Ethiopia	Shega	News outlet	Ethiopia

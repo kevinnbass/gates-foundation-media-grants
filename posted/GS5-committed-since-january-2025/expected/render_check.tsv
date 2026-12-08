@@ -1,0 +1,3 @@
+picture	renderer	byte_identical	pixels_that_differ	pixels	seen_side_by_side_by_the_builder_of_this_tree_a_model_not_a_person
+two_panels.png	Chromium 158.0.8127.88 through Playwright 1.62.0	no	659638	9000000	the same lines of text and the same layout as the posted picture; the text is drawn slightly wider
+list_panel.png	Chromium 158.0.8127.88 through Playwright 1.62.0	no	736216	7875000	the same lines of text and the same layout as the posted picture; the text is drawn slightly wider

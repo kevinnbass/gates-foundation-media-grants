@@ -1,0 +1,162 @@
+key	value	how
+media.first_year	1997	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year of the media grants
+media.last_year	2026	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: largest year of the media grants
+media.total_usd	574119441	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd of the media grants
+media.grants	524	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of the media grants
+year.1997.total_usd	600000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1997
+year.1997.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 1997
+year.1997.News outlet	0	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1997 and class = News outlet
+year.1997.Journalism organisation	0	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1997 and class = Journalism organisation
+year.1997.Other media producer	600000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1997 and class = Other media producer
+year.1998.total_usd	275000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1998
+year.1998.grants	2	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 1998
+year.1998.News outlet	250000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1998 and class = News outlet
+year.1998.Journalism organisation	25000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1998 and class = Journalism organisation
+year.1998.Other media producer	0	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1998 and class = Other media producer
+year.1999.total_usd	13110021	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1999
+year.1999.grants	5	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 1999
+year.1999.News outlet	9985021	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1999 and class = News outlet
+year.1999.Journalism organisation	225000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1999 and class = Journalism organisation
+year.1999.Other media producer	2900000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 1999 and class = Other media producer
+year.2000.total_usd	628000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2000
+year.2000.grants	3	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2000
+year.2000.News outlet	541000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2000 and class = News outlet
+year.2000.Journalism organisation	0	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2000 and class = Journalism organisation
+year.2000.Other media producer	87000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2000 and class = Other media producer
+year.2001.total_usd	2082470	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2001
+year.2001.grants	6	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2001
+year.2001.News outlet	45420	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2001 and class = News outlet
+year.2001.Journalism organisation	29550	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2001 and class = Journalism organisation
+year.2001.Other media producer	2007500	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2001 and class = Other media producer
+year.2002.total_usd	2491500	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2002
+year.2002.grants	5	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2002
+year.2002.News outlet	807800	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2002 and class = News outlet
+year.2002.Journalism organisation	1683700	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2002 and class = Journalism organisation
+year.2002.Other media producer	0	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2002 and class = Other media producer
+year.2003.total_usd	6569874	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2003
+year.2003.grants	5	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2003
+year.2003.News outlet	6021678	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2003 and class = News outlet
+year.2003.Journalism organisation	273196	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2003 and class = Journalism organisation
+year.2003.Other media producer	275000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2003 and class = Other media producer
+year.2004.total_usd	2111761	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2004
+year.2004.grants	8	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2004
+year.2004.News outlet	1492000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2004 and class = News outlet
+year.2004.Journalism organisation	229500	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2004 and class = Journalism organisation
+year.2004.Other media producer	390261	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2004 and class = Other media producer
+year.2005.total_usd	3178757	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2005
+year.2005.grants	9	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2005
+year.2005.News outlet	2659757	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2005 and class = News outlet
+year.2005.Journalism organisation	399000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2005 and class = Journalism organisation
+year.2005.Other media producer	120000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2005 and class = Other media producer
+year.2006.total_usd	9698591	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2006
+year.2006.grants	9	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2006
+year.2006.News outlet	2544932	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2006 and class = News outlet
+year.2006.Journalism organisation	366276	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2006 and class = Journalism organisation
+year.2006.Other media producer	6787383	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2006 and class = Other media producer
+year.2007.total_usd	10464696	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2007
+year.2007.grants	9	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2007
+year.2007.News outlet	6407622	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2007 and class = News outlet
+year.2007.Journalism organisation	4057074	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2007 and class = Journalism organisation
+year.2007.Other media producer	0	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2007 and class = Other media producer
+year.2008.total_usd	11779856	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2008
+year.2008.grants	12	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2008
+year.2008.News outlet	4845904	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2008 and class = News outlet
+year.2008.Journalism organisation	5595892	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2008 and class = Journalism organisation
+year.2008.Other media producer	1338060	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2008 and class = Other media producer
+year.2009.total_usd	9577834	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2009
+year.2009.grants	11	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2009
+year.2009.News outlet	7071406	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2009 and class = News outlet
+year.2009.Journalism organisation	1070126	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2009 and class = Journalism organisation
+year.2009.Other media producer	1436302	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2009 and class = Other media producer
+year.2010.total_usd	46863886	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2010
+year.2010.grants	19	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2010
+year.2010.News outlet	7398274	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2010 and class = News outlet
+year.2010.Journalism organisation	5482007	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2010 and class = Journalism organisation
+year.2010.Other media producer	33983605	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2010 and class = Other media producer
+year.2011.total_usd	14573145	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2011
+year.2011.grants	13	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2011
+year.2011.News outlet	9190232	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2011 and class = News outlet
+year.2011.Journalism organisation	955149	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2011 and class = Journalism organisation
+year.2011.Other media producer	4427764	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2011 and class = Other media producer
+year.2012.total_usd	29024841	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2012
+year.2012.grants	21	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2012
+year.2012.News outlet	13175195	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2012 and class = News outlet
+year.2012.Journalism organisation	10644439	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2012 and class = Journalism organisation
+year.2012.Other media producer	5205207	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2012 and class = Other media producer
+year.2013.total_usd	29133728	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2013
+year.2013.grants	16	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2013
+year.2013.News outlet	10877309	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2013 and class = News outlet
+year.2013.Journalism organisation	1932443	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2013 and class = Journalism organisation
+year.2013.Other media producer	16323976	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2013 and class = Other media producer
+year.2014.total_usd	18688017	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2014
+year.2014.grants	18	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2014
+year.2014.News outlet	9323616	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2014 and class = News outlet
+year.2014.Journalism organisation	6807491	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2014 and class = Journalism organisation
+year.2014.Other media producer	2556910	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2014 and class = Other media producer
+year.2015.total_usd	17995551	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2015
+year.2015.grants	30	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2015
+year.2015.News outlet	11359414	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2015 and class = News outlet
+year.2015.Journalism organisation	2606921	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2015 and class = Journalism organisation
+year.2015.Other media producer	4029216	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2015 and class = Other media producer
+year.2016.total_usd	47253780	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2016
+year.2016.grants	45	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2016
+year.2016.News outlet	24198638	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2016 and class = News outlet
+year.2016.Journalism organisation	10784189	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2016 and class = Journalism organisation
+year.2016.Other media producer	12270953	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2016 and class = Other media producer
+year.2017.total_usd	20594312	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2017
+year.2017.grants	24	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2017
+year.2017.News outlet	9595114	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2017 and class = News outlet
+year.2017.Journalism organisation	2167731	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2017 and class = Journalism organisation
+year.2017.Other media producer	8831467	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2017 and class = Other media producer
+year.2018.total_usd	21645933	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2018
+year.2018.grants	23	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2018
+year.2018.News outlet	12111480	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2018 and class = News outlet
+year.2018.Journalism organisation	2695962	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2018 and class = Journalism organisation
+year.2018.Other media producer	6838491	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2018 and class = Other media producer
+year.2019.total_usd	33846367	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2019
+year.2019.grants	25	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2019
+year.2019.News outlet	17214064	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2019 and class = News outlet
+year.2019.Journalism organisation	10027245	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2019 and class = Journalism organisation
+year.2019.Other media producer	6605058	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2019 and class = Other media producer
+year.2020.total_usd	34519527	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2020
+year.2020.grants	25	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2020
+year.2020.News outlet	22701538	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2020 and class = News outlet
+year.2020.Journalism organisation	4627633	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2020 and class = Journalism organisation
+year.2020.Other media producer	7190356	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2020 and class = Other media producer
+year.2021.total_usd	24719438	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2021
+year.2021.grants	24	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2021
+year.2021.News outlet	9154404	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2021 and class = News outlet
+year.2021.Journalism organisation	8948811	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2021 and class = Journalism organisation
+year.2021.Other media producer	6616223	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2021 and class = Other media producer
+year.2022.total_usd	42187442	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2022
+year.2022.grants	34	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2022
+year.2022.News outlet	27182260	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2022 and class = News outlet
+year.2022.Journalism organisation	1650500	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2022 and class = Journalism organisation
+year.2022.Other media producer	13354682	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2022 and class = Other media producer
+year.2023.total_usd	41725033	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2023
+year.2023.grants	31	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2023
+year.2023.News outlet	18704346	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2023 and class = News outlet
+year.2023.Journalism organisation	8712160	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2023 and class = Journalism organisation
+year.2023.Other media producer	14308527	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2023 and class = Other media producer
+year.2024.total_usd	20651061	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2024
+year.2024.grants	27	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2024
+year.2024.News outlet	6874819	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2024 and class = News outlet
+year.2024.Journalism organisation	4849141	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2024 and class = Journalism organisation
+year.2024.Other media producer	8927101	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2024 and class = Other media producer
+year.2025.total_usd	35252061	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025
+year.2025.grants	34	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025
+year.2025.News outlet	21568288	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and class = News outlet
+year.2025.Journalism organisation	2380061	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and class = Journalism organisation
+year.2025.Other media producer	11303712	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and class = Other media producer
+year.2026.total_usd	22876959	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026
+year.2026.grants	30	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026
+year.2026.News outlet	9909761	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and class = News outlet
+year.2026.Journalism organisation	803753	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and class = Journalism organisation
+year.2026.Other media producer	12163445	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and class = Other media producer
+largest.year	2016	the year with the largest sum
+largest.total_usd	47253780	year.2016.total_usd
+since2016.total_usd	345271913	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year >= 2016
+grant.OPP1017359.organisation	BBC Media Action	data/committed/grantee_classification.tsv grantee=BBC Media Action, column display_name
+grant.OPP1017359.amount_usd	27637483	data/committed/grants_committed.tsv grant_id=OPP1017359, column amount_usd
+grant.OPP1017359.year	2010	data/committed/grants_committed.tsv grant_id=OPP1017359, column year
+list.updated	Updated 1 December, 2026	data/committed/SOURCE.tsv column updated_line

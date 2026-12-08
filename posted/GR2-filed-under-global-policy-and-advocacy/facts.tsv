@@ -1,0 +1,149 @@
+key	value	how
+list.total_usd	105742498514	data/committed/grants_committed.tsv: sum of amount_usd of every grant on the list
+list.gpa_usd	4845065357	data/committed/grants_committed.tsv: amount_usd divided equally among the divisions of each grant, summed for Global Policy and Advocacy
+list.gpa_share	4.5819	list.gpa_usd / list.total_usd, percent (exact fractions)
+two.grants	396	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows whose class is news outlet or journalism organisation
+two.organisations	132	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: distinct display_name of those rows
+two.total_usd	383241242	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd of those rows
+division.0.name	Global Policy and Advocacy	division ranked 1 by dollars of the two classes
+division.0.usd	257979267	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Global Policy and Advocacy
+division.1.name	U.S. Program	division ranked 2 by dollars of the two classes
+division.1.usd	57651852	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for U.S. Program
+division.2.name	Gender Equality	division ranked 3 by dollars of the two classes
+division.2.usd	17191116	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Gender Equality
+division.3.name	Executive	division ranked 4 by dollars of the two classes
+division.3.usd	13948271	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Executive
+division.4.name	Global Health	division ranked 5 by dollars of the two classes
+division.4.usd	13707069	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Global Health
+division.5.name	Global Growth & Opportunity	division ranked 6 by dollars of the two classes
+division.5.usd	11643490	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Global Growth & Opportunity
+division.6.name	Africa & India Offices	division ranked 7 by dollars of the two classes
+division.6.usd	5498965	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Africa & India Offices
+division.7.name	Global Development	division ranked 8 by dollars of the two classes
+division.7.usd	5185634	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Global Development
+division.8.name	Communications	division ranked 9 by dollars of the two classes
+division.8.usd	435578	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: amount_usd of the two classes divided equally among each grant's divisions, summed for Communications
+gpa.share	67.3151	Global Policy and Advocacy / all dollars of the two classes, percent (exact fractions)
+n.total_usd	283211292	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where class = News outlet
+n.gpa_usd	187061320	as division sums, class = News outlet, division Global Policy and Advocacy
+n.gpa_share	66.0501	n.gpa_usd / n.total_usd, percent (exact fractions)
+n.gpa_organisations	67	count of organisations of class News outlet with dollars filed under Global Policy and Advocacy
+n.0.name	NPR	News outlet ranked 1 by dollars filed under Global Policy and Advocacy (display_name)
+n.0.usd	24794165	as n.gpa_usd, where display_name = NPR
+n.1.name	The Guardian	News outlet ranked 2 by dollars filed under Global Policy and Advocacy (display_name)
+n.1.usd	17204391	as n.gpa_usd, where display_name = The Guardian
+n.2.name	Public Radio International	News outlet ranked 3 by dollars filed under Global Policy and Advocacy (display_name)
+n.2.usd	10216674	as n.gpa_usd, where display_name = Public Radio International
+n.3.name	The Telegraph	News outlet ranked 4 by dollars filed under Global Policy and Advocacy (display_name)
+n.3.usd	8283179	as n.gpa_usd, where display_name = The Telegraph
+n.4.name	The Conversation Africa	News outlet ranked 5 by dollars filed under Global Policy and Advocacy (display_name)
+n.4.usd	8096025	as n.gpa_usd, where display_name = The Conversation Africa
+n.5.name	Project Syndicate	News outlet ranked 6 by dollars filed under Global Policy and Advocacy (display_name)
+n.5.usd	7653467	as n.gpa_usd, where display_name = Project Syndicate
+n.6.name	Le Monde	News outlet ranked 7 by dollars filed under Global Policy and Advocacy (display_name)
+n.6.usd	7338232	as n.gpa_usd, where display_name = Le Monde
+n.7.name	Univision	News outlet ranked 8 by dollars filed under Global Policy and Advocacy (display_name)
+n.7.usd	5924043	as n.gpa_usd, where display_name = Univision
+n.8.name	El País	News outlet ranked 9 by dollars filed under Global Policy and Advocacy (display_name)
+n.8.usd	5855466	as n.gpa_usd, where display_name = El País
+n.9.name	Der Spiegel	News outlet ranked 10 by dollars filed under Global Policy and Advocacy (display_name)
+n.9.usd	5437294	as n.gpa_usd, where display_name = Der Spiegel
+n.10.name	The Punch	News outlet ranked 11 by dollars filed under Global Policy and Advocacy (display_name)
+n.10.usd	5378790	as n.gpa_usd, where display_name = The Punch
+n.11.name	Education Week	News outlet ranked 12 by dollars filed under Global Policy and Advocacy (display_name)
+n.11.usd	4972760	as n.gpa_usd, where display_name = Education Week
+n.12.name	The Fuller Project	News outlet ranked 13 by dollars filed under Global Policy and Advocacy (display_name)
+n.12.usd	4729448	as n.gpa_usd, where display_name = The Fuller Project
+n.13.name	Bhekisisa	News outlet ranked 14 by dollars filed under Global Policy and Advocacy (display_name)
+n.13.usd	4694182	as n.gpa_usd, where display_name = Bhekisisa
+n.14.name	CNN	News outlet ranked 15 by dollars filed under Global Policy and Advocacy (display_name)
+n.14.usd	4600000	as n.gpa_usd, where display_name = CNN
+n.15.name	Nation Media Group	News outlet ranked 16 by dollars filed under Global Policy and Advocacy (display_name)
+n.15.usd	4224414	as n.gpa_usd, where display_name = Nation Media Group
+n.16.name	WETA (producer of PBS NewsHour)	News outlet ranked 17 by dollars filed under Global Policy and Advocacy (display_name)
+n.16.usd	3879400	as n.gpa_usd, where display_name = WETA (producer of PBS NewsHour)
+n.17.name	KCETLink	News outlet ranked 18 by dollars filed under Global Policy and Advocacy (display_name)
+n.17.usd	3520703	as n.gpa_usd, where display_name = KCETLink
+n.18.name	NBCUniversal (NBC News)	News outlet ranked 19 by dollars filed under Global Policy and Advocacy (display_name)
+n.18.usd	3356750	as n.gpa_usd, where display_name = NBCUniversal (NBC News)
+n.19.name	The Asahi Shimbun	News outlet ranked 20 by dollars filed under Global Policy and Advocacy (display_name)
+n.19.usd	2799600	as n.gpa_usd, where display_name = The Asahi Shimbun
+n.20.name	The Bureau of Investigative Journalism	News outlet ranked 21 by dollars filed under Global Policy and Advocacy (display_name)
+n.20.usd	2484893	as n.gpa_usd, where display_name = The Bureau of Investigative Journalism
+n.21.name	Euractiv (Fondation EurActiv Politech)	News outlet ranked 22 by dollars filed under Global Policy and Advocacy (display_name)
+n.21.usd	2368300	as n.gpa_usd, where display_name = Euractiv (Fondation EurActiv Politech)
+n.22.name	Semafor	News outlet ranked 23 by dollars filed under Global Policy and Advocacy (display_name)
+n.22.usd	2350000	as n.gpa_usd, where display_name = Semafor
+n.23.name	Brut	News outlet ranked 24 by dollars filed under Global Policy and Advocacy (display_name)
+n.23.usd	2228586	as n.gpa_usd, where display_name = Brut
+n.24.name	Civic News Company (Chalkbeat)	News outlet ranked 25 by dollars filed under Global Policy and Advocacy (display_name)
+n.24.usd	2172491	as n.gpa_usd, where display_name = Civic News Company (Chalkbeat)
+n.25.name	Associated Press	News outlet ranked 26 by dollars filed under Global Policy and Advocacy (display_name)
+n.25.usd	2152723	as n.gpa_usd, where display_name = Associated Press
+n.26.name	The Texas Tribune	News outlet ranked 27 by dollars filed under Global Policy and Advocacy (display_name)
+n.26.usd	1810670	as n.gpa_usd, where display_name = The Texas Tribune
+n.27.name	The Independent	News outlet ranked 28 by dollars filed under Global Policy and Advocacy (display_name)
+n.27.usd	1678566	as n.gpa_usd, where display_name = The Independent
+n.28.name	The Conversation (Australia)	News outlet ranked 29 by dollars filed under Global Policy and Advocacy (display_name)
+n.28.usd	1671741	as n.gpa_usd, where display_name = The Conversation (Australia)
+n.29.name	News Deeply	News outlet ranked 30 by dollars filed under Global Policy and Advocacy (display_name)
+n.29.usd	1612122	as n.gpa_usd, where display_name = News Deeply
+n.30.name	Black Enterprise (Graves Ventures)	News outlet ranked 31 by dollars filed under Global Policy and Advocacy (display_name)
+n.30.usd	1534668	as n.gpa_usd, where display_name = Black Enterprise (Graves Ventures)
+n.31.name	Center for Rural Strategies (The Daily Yonder)	News outlet ranked 32 by dollars filed under Global Policy and Advocacy (display_name)
+n.31.usd	1499945	as n.gpa_usd, where display_name = Center for Rural Strategies (The Daily Yonder)
+n.32.name	BBC	News outlet ranked 33 by dollars filed under Global Policy and Advocacy (display_name)
+n.32.usd	1485909	as n.gpa_usd, where display_name = BBC
+n.33.name	Center for Investigative Reporting	News outlet ranked 34 by dollars filed under Global Policy and Advocacy (display_name)
+n.33.usd	1446639	as n.gpa_usd, where display_name = Center for Investigative Reporting
+n.34.name	DeFrontera Media	News outlet ranked 35 by dollars filed under Global Policy and Advocacy (display_name)
+n.34.usd	1400000	as n.gpa_usd, where display_name = DeFrontera Media
+n.35.name	Willow Health Media	News outlet ranked 36 by dollars filed under Global Policy and Advocacy (display_name)
+n.35.usd	1375000	as n.gpa_usd, where display_name = Willow Health Media
+n.36.name	Devex	News outlet ranked 37 by dollars filed under Global Policy and Advocacy (display_name)
+n.36.usd	1259029	as n.gpa_usd, where display_name = Devex
+n.37.name	Financial Times	News outlet ranked 38 by dollars filed under Global Policy and Advocacy (display_name)
+n.37.usd	1175563	as n.gpa_usd, where display_name = Financial Times
+n.38.name	GOOD	News outlet ranked 39 by dollars filed under Global Policy and Advocacy (display_name)
+n.38.usd	1174277	as n.gpa_usd, where display_name = GOOD
+n.39.name	Foreign Policy (The Slate Group)	News outlet ranked 40 by dollars filed under Global Policy and Advocacy (display_name)
+n.39.usd	1016062	as n.gpa_usd, where display_name = Foreign Policy (The Slate Group)
+n.40.name	Al Jazeera	News outlet ranked 41 by dollars filed under Global Policy and Advocacy (display_name)
+n.40.usd	1000000	as n.gpa_usd, where display_name = Al Jazeera
+n.more.organisations	26	organisations of class News outlet under $1,000,000 filed under Global Policy and Advocacy
+n.more.usd	9205154	their dollars together
+j.total_usd	100029950	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where class = Journalism organisation
+j.gpa_usd	70917946	as division sums, class = Journalism organisation, division Global Policy and Advocacy
+j.gpa_share	70.8967	j.gpa_usd / j.total_usd, percent (exact fractions)
+j.gpa_organisations	24	count of organisations of class Journalism organisation with dollars filed under Global Policy and Advocacy
+j.0.name	European Journalism Centre	Journalism organisation ranked 1 by dollars filed under Global Policy and Advocacy (display_name)
+j.0.usd	17826192	as j.gpa_usd, where display_name = European Journalism Centre
+j.1.name	International Center for Journalists	Journalism organisation ranked 2 by dollars filed under Global Policy and Advocacy (display_name)
+j.1.usd	17257820	as j.gpa_usd, where display_name = International Center for Journalists
+j.2.name	Solutions Journalism Network	Journalism organisation ranked 3 by dollars filed under Global Policy and Advocacy (display_name)
+j.2.usd	6431610	as j.gpa_usd, where display_name = Solutions Journalism Network
+j.3.name	Pulitzer Center	Journalism organisation ranked 4 by dollars filed under Global Policy and Advocacy (display_name)
+j.3.usd	4432552	as j.gpa_usd, where display_name = Pulitzer Center
+j.4.name	Education Writers Association	Journalism organisation ranked 5 by dollars filed under Global Policy and Advocacy (display_name)
+j.4.usd	4060279	as j.gpa_usd, where display_name = Education Writers Association
+j.5.name	CJID (ex-Premium Times Centre)	Journalism organisation ranked 6 by dollars filed under Global Policy and Advocacy (display_name)
+j.5.usd	3805418	as j.gpa_usd, where display_name = CJID (ex-Premium Times Centre)
+j.6.name	Africa Check	Journalism organisation ranked 7 by dollars filed under Global Policy and Advocacy (display_name)
+j.6.usd	3517662	as j.gpa_usd, where display_name = Africa Check
+j.7.name	AllAfrica Foundation	Journalism organisation ranked 8 by dollars filed under Global Policy and Advocacy (display_name)
+j.7.usd	2311529	as j.gpa_usd, where display_name = AllAfrica Foundation
+j.8.name	Panos Institute West Africa	Journalism organisation ranked 9 by dollars filed under Global Policy and Advocacy (display_name)
+j.8.usd	1809850	as j.gpa_usd, where display_name = Panos Institute West Africa
+j.9.name	National Newspaper Publishers Association	Journalism organisation ranked 10 by dollars filed under Global Policy and Advocacy (display_name)
+j.9.usd	1699176	as j.gpa_usd, where display_name = National Newspaper Publishers Association
+j.10.name	International Women’s Media Foundation	Journalism organisation ranked 11 by dollars filed under Global Policy and Advocacy (display_name)
+j.10.usd	1500000	as j.gpa_usd, where display_name = International Women’s Media Foundation
+j.more.organisations	13	organisations of class Journalism organisation under $1,000,000 filed under Global Policy and Advocacy
+j.more.usd	6265858	their dollars together
+o.total_usd	190878199	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where class = Other media producer
+o.gpa_usd	52119734	as division sums, class = Other media producer, division Global Policy and Advocacy
+o.gpa_share	27.3052	o.gpa_usd / o.total_usd, percent (exact fractions)
+three.total_usd	574119441	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd of the three media classes
+three.gpa_usd	310099001	as division sums, all three classes, division Global Policy and Advocacy
+three.gpa_share	54.0130	three.gpa_usd / three.total_usd, percent (exact fractions)
+list.updated	Updated 1 December, 2026	data/committed/SOURCE.tsv column updated_line

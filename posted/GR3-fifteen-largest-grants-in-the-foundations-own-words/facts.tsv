@@ -1,0 +1,117 @@
+key	value	how
+media.grants	524	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of the media grants
+media.organisations	184	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of distinct display_name
+media.total_usd	574119441	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd
+media.first_year	1997	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: smallest year
+rank.1.place	1	place by amount_usd, largest first, ties by grant_id
+rank.1.grant_id	OPP1017359	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.1.grantee	BBC Media Action	data/committed/grants_committed.tsv grant_id=OPP1017359, column grantee
+rank.1.organisation	BBC Media Action	data/committed/grantee_classification.tsv grantee=BBC Media Action, column display_name
+rank.1.class	Other media producer	data/committed/grantee_classification.tsv grantee=BBC Media Action, column class
+rank.1.date	2010-12	data/committed/grants_committed.tsv grant_id=OPP1017359, column date
+rank.1.usd	27637483	data/committed/grants_committed.tsv grant_id=OPP1017359, column amount_usd
+rank.2.place	2	place by amount_usd, largest first, ties by grant_id
+rank.2.grant_id	OPP439	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.2.grantee	Cascade Public Media	data/committed/grants_committed.tsv grant_id=OPP439, column grantee
+rank.2.organisation	Cascade PBS (Crosscut)	data/committed/grantee_classification.tsv grantee=Cascade Public Media, column display_name
+rank.2.class	News outlet	data/committed/grantee_classification.tsv grantee=Cascade Public Media, column class
+rank.2.date	1999-12	data/committed/grants_committed.tsv grant_id=OPP439, column date
+rank.2.usd	9985021	data/committed/grants_committed.tsv grant_id=OPP439, column amount_usd
+rank.3.place	3	place by amount_usd, largest first, ties by grant_id
+rank.3.grant_id	OPP1089212	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.3.grantee	Well Told Story Limited	data/committed/grants_committed.tsv grant_id=OPP1089212, column grantee
+rank.3.organisation	Shujaaz (Well Told Story)	data/committed/grantee_classification.tsv grantee=Well Told Story Limited, column display_name
+rank.3.class	Other media producer	data/committed/grantee_classification.tsv grantee=Well Told Story Limited, column class
+rank.3.date	2013-11	data/committed/grants_committed.tsv grant_id=OPP1089212, column date
+rank.3.usd	7870569	data/committed/grants_committed.tsv grant_id=OPP1089212, column amount_usd
+rank.4.place	4	place by amount_usd, largest first, ties by grant_id
+rank.4.grant_id	INV-072698	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.4.grantee	BBC Media Action	data/committed/grants_committed.tsv grant_id=INV-072698, column grantee
+rank.4.organisation	BBC Media Action	data/committed/grantee_classification.tsv grantee=BBC Media Action, column display_name
+rank.4.class	Other media producer	data/committed/grantee_classification.tsv grantee=BBC Media Action, column class
+rank.4.date	2025-11	data/committed/grants_committed.tsv grant_id=INV-072698, column date
+rank.4.usd	7499998	data/committed/grants_committed.tsv grant_id=INV-072698, column amount_usd
+rank.5.place	5	place by amount_usd, largest first, ties by grant_id
+rank.5.grant_id	OPP42572	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.5.grantee	BBC Media Action	data/committed/grants_committed.tsv grant_id=OPP42572, column grantee
+rank.5.organisation	BBC Media Action	data/committed/grantee_classification.tsv grantee=BBC Media Action, column display_name
+rank.5.class	Other media producer	data/committed/grantee_classification.tsv grantee=BBC Media Action, column class
+rank.5.date	2006-11	data/committed/grants_committed.tsv grant_id=OPP42572, column date
+rank.5.usd	6392782	data/committed/grants_committed.tsv grant_id=OPP42572, column amount_usd
+rank.6.place	6	place by amount_usd, largest first, ties by grant_id
+rank.6.grant_id	OPP1119346	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.6.grantee	International Center for Journalists, Inc.	data/committed/grants_committed.tsv grant_id=OPP1119346, column grantee
+rank.6.organisation	International Center for Journalists	data/committed/grantee_classification.tsv grantee=International Center for Journalists, Inc., column display_name
+rank.6.class	Journalism organisation	data/committed/grantee_classification.tsv grantee=International Center for Journalists, Inc., column class
+rank.6.date	2014-11	data/committed/grants_committed.tsv grant_id=OPP1119346, column date
+rank.6.usd	6207491	data/committed/grants_committed.tsv grant_id=OPP1119346, column amount_usd
+rank.7.place	7	place by amount_usd, largest first, ties by grant_id
+rank.7.grant_id	INV-061966	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.7.grantee	Staying Alive South Africa	data/committed/grants_committed.tsv grant_id=INV-061966, column grantee
+rank.7.organisation	MTV Staying Alive Foundation	data/committed/grantee_classification.tsv grantee=Staying Alive South Africa, column display_name
+rank.7.class	Other media producer	data/committed/grantee_classification.tsv grantee=Staying Alive South Africa, column class
+rank.7.date	2023-10	data/committed/grants_committed.tsv grant_id=INV-061966, column date
+rank.7.usd	6044969	data/committed/grants_committed.tsv grant_id=INV-061966, column amount_usd
+rank.8.place	8	place by amount_usd, largest first, ties by grant_id
+rank.8.grant_id	OPP20237	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.8.grantee	WGBH Educational Foundation	data/committed/grants_committed.tsv grant_id=OPP20237, column grantee
+rank.8.organisation	GBH (WGBH)	data/committed/grantee_classification.tsv grantee=WGBH Educational Foundation, column display_name
+rank.8.class	News outlet	data/committed/grantee_classification.tsv grantee=WGBH Educational Foundation, column class
+rank.8.date	2003-04	data/committed/grants_committed.tsv grant_id=OPP20237, column date
+rank.8.usd	6000000	data/committed/grants_committed.tsv grant_id=OPP20237, column amount_usd
+rank.9.place	9	place by amount_usd, largest first, ties by grant_id
+rank.9.grant_id	OPP1034962	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.9.grantee	Guardian News & Media Ltd	data/committed/grants_committed.tsv grant_id=OPP1034962, column grantee
+rank.9.organisation	The Guardian	data/committed/grantee_classification.tsv grantee=Guardian News & Media Ltd, column display_name
+rank.9.class	News outlet	data/committed/grantee_classification.tsv grantee=Guardian News & Media Ltd, column class
+rank.9.date	2011-08	data/committed/grants_committed.tsv grant_id=OPP1034962, column date
+rank.9.usd	5686494	data/committed/grants_committed.tsv grant_id=OPP1034962, column amount_usd
+rank.10.place	10	place by amount_usd, largest first, ties by grant_id
+rank.10.grant_id	INV-008398	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.10.grantee	Stichting European Journalism Centre	data/committed/grants_committed.tsv grant_id=INV-008398, column grantee
+rank.10.organisation	European Journalism Centre	data/committed/grantee_classification.tsv grantee=Stichting European Journalism Centre, column display_name
+rank.10.class	Journalism organisation	data/committed/grantee_classification.tsv grantee=Stichting European Journalism Centre, column class
+rank.10.date	2019-06	data/committed/grants_committed.tsv grant_id=INV-008398, column date
+rank.10.usd	5571747	data/committed/grants_committed.tsv grant_id=INV-008398, column amount_usd
+rank.11.place	11	place by amount_usd, largest first, ties by grant_id
+rank.11.grant_id	INV-005235	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.11.grantee	TED Foundation, Inc.	data/committed/grants_committed.tsv grant_id=INV-005235, column grantee
+rank.11.organisation	TED	data/committed/grantee_classification.tsv grantee=TED Foundation, Inc., column display_name
+rank.11.class	Other media producer	data/committed/grantee_classification.tsv grantee=TED Foundation, Inc., column class
+rank.11.date	2020-10	data/committed/grants_committed.tsv grant_id=INV-005235, column date
+rank.11.usd	5000000	data/committed/grants_committed.tsv grant_id=INV-005235, column amount_usd
+rank.12.place	12	place by amount_usd, largest first, ties by grant_id
+rank.12.grant_id	INV-103573	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.12.grantee	Girl Effect	data/committed/grants_committed.tsv grant_id=INV-103573, column grantee
+rank.12.organisation	Girl Effect	data/committed/grantee_classification.tsv grantee=Girl Effect, column display_name
+rank.12.class	Other media producer	data/committed/grantee_classification.tsv grantee=Girl Effect, column class
+rank.12.date	2026-09	data/committed/grants_committed.tsv grant_id=INV-103573, column date
+rank.12.usd	4999900	data/committed/grants_committed.tsv grant_id=INV-103573, column amount_usd
+rank.13.place	13	place by amount_usd, largest first, ties by grant_id
+rank.13.grant_id	INV-009926	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.13.grantee	Well Told Story Limited	data/committed/grants_committed.tsv grant_id=INV-009926, column grantee
+rank.13.organisation	Shujaaz (Well Told Story)	data/committed/grantee_classification.tsv grantee=Well Told Story Limited, column display_name
+rank.13.class	Other media producer	data/committed/grantee_classification.tsv grantee=Well Told Story Limited, column class
+rank.13.date	2018-11	data/committed/grants_committed.tsv grant_id=INV-009926, column date
+rank.13.usd	4999559	data/committed/grants_committed.tsv grant_id=INV-009926, column amount_usd
+rank.14.place	14	place by amount_usd, largest first, ties by grant_id
+rank.14.grant_id	INV-009671	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.14.grantee	MTV Staying Alive Foundation (MTV-SAF)	data/committed/grants_committed.tsv grant_id=INV-009671, column grantee
+rank.14.organisation	MTV Staying Alive Foundation	data/committed/grantee_classification.tsv grantee=MTV Staying Alive Foundation (MTV-SAF), column display_name
+rank.14.class	Other media producer	data/committed/grantee_classification.tsv grantee=MTV Staying Alive Foundation (MTV-SAF), column class
+rank.14.date	2016-11	data/committed/grants_committed.tsv grant_id=INV-009671, column date
+rank.14.usd	4989573	data/committed/grants_committed.tsv grant_id=INV-009671, column amount_usd
+rank.15.place	15	place by amount_usd, largest first, ties by grant_id
+rank.15.grant_id	OPP1066334	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: column grant_id
+rank.15.grantee	Stichting European Journalism Centre	data/committed/grants_committed.tsv grant_id=OPP1066334, column grantee
+rank.15.organisation	European Journalism Centre	data/committed/grantee_classification.tsv grantee=Stichting European Journalism Centre, column display_name
+rank.15.class	Journalism organisation	data/committed/grantee_classification.tsv grantee=Stichting European Journalism Centre, column class
+rank.15.date	2012-11	data/committed/grants_committed.tsv grant_id=OPP1066334, column date
+rank.15.usd	4894391	data/committed/grants_committed.tsv grant_id=OPP1066334, column amount_usd
+rank.16.usd	4862160	the sixteenth: grant_id INV-061960 (shows the fifteenth is not tied)
+fifteen.total_usd	113779977	sum of the fifteen amounts
+fifteen.share	19.8182	fifteen.total_usd / media.total_usd, percent
+fifteen.class.News outlet	3	of the fifteen, class News outlet
+fifteen.class.Journalism organisation	3	of the fifteen, class Journalism organisation
+fifteen.class.Other media producer	9	of the fifteen, class Other media producer
+list.updated	Updated 1 December, 2026	data/committed/SOURCE.tsv column updated_line

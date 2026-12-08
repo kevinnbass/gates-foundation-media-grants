@@ -177,3 +177,35 @@ the grants and dollars for each direction of change, and reports agreement
 with the original readers. Expect some differences where grantee names
 are hard to identify or the rulings applied a narrower rule. The builder
 tested the comparison with the published classes and a planted change.
+
+## 6. The figures as posted
+
+The figures under `posted/` have their own command and the same kind of verdict.
+
+```sh
+python3 -I reproduce_posted.py --verify-files --figure all
+python3 -I reproduce_posted.py --figure all
+python3 -I reproduce_posted.py --figure GO1 --self-test
+```
+
+The first checks every file of each figure's folder against its `MANIFEST.tsv` and its pictures against `SHA256SUMS`. The
+second, for each figure, runs its `derive.py`, which recounts every number from `data/committed/` and must write `facts.tsv`,
+`rows.tsv` and any builder values byte for byte as published; then runs `build/build.py --page-only`, which writes the page
+without a browser, and compares its SHA-256 with `expected/page.sha256`; then reads the text of every element of the page and
+compares it with `record.tsv` and `expected/elements.tsv`, and binds every number in `record.tsv` to `facts.tsv`
+(`posted/common/record_check.py`). The last line is `REPRODUCED` on exit 0 or `NOT REPRODUCED` on exit 1. The self-test adds a
+dollar to one counted grant in a copy of `data/committed/`; expect `NOT REPRODUCED`. GQ1 needs Pillow to draw the underlines on
+its crops; the others need the standard library only.
+
+To render the pictures, use a Python with Playwright for Python, its Chromium and Pillow, and add `--render`. The variable
+`POSTED_CHROMIUM` names another Chromium executable. The pictures were rendered with Playwright for Python
+1.62.0 and its Chrome Headless Shell
+151.0.7922.34; this repository was rendered with Google Chrome
+158.0.8127.88. Each folder's `expected/render_check.tsv` and
+`REPRODUCE.md` say what that render produced. The pages decide the verdict; the render reports.
+
+To compare the quoted purposes with the foundation's list, obtain its download from the address in
+`data/committed/SOURCE.tsv` and run `python3 -I -B posted/common/check_quotes.py <the download> posted/*/quotes.tsv`.
+The last line is `QUOTES MATCH` or `QUOTES DIFFER`. A later download can differ from the copy the figures used.
+
+`POSTED.md` is written by `python3 -I -B posted/common/render_posted_page.py` from `posted.tsv`; add `--check` to compare.

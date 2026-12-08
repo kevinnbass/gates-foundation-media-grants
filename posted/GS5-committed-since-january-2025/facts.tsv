@@ -1,0 +1,263 @@
+key	value	how
+first_year	2025	the first year counted: grants dated January of this year or later
+last_year	2026	the last year counted (the list runs to its update date)
+since2025.total_usd	58129020	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year is 2025 or 2026
+since2025.grants	64	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year is 2025 or 2026
+since2025.organisations	51	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of distinct display_name where year is 2025 or 2026
+since2025.dated_2026	30	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year is 2026
+since2025.latest_month	2026-11	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: the latest date (YYYY-MM) of the media grants
+since2025.organisations.News outlet	31	of the organisations dated 2025 or 2026, class News outlet
+since2025.organisations.Journalism organisation	8	of the organisations dated 2025 or 2026, class Journalism organisation
+since2025.organisations.Other media producer	12	of the organisations dated 2025 or 2026, class Other media producer
+year.2025.total_usd	35252061	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025
+year.2025.grants	34	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025
+year.2025.organisations	32	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of distinct display_name where year = 2025
+year.2025.line.1.organisation	BBC Media Action	line 1 of 2025, largest sum first: display_name
+year.2025.line.1.usd	7499998	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = BBC Media Action
+year.2025.line.1.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = BBC Media Action
+year.2025.line.1.class	Other media producer	data/committed/grantee_classification.tsv class of BBC Media Action
+year.2025.line.2.organisation	Semafor	line 2 of 2025, largest sum first: display_name
+year.2025.line.2.usd	4700000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Semafor
+year.2025.line.2.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Semafor
+year.2025.line.2.class	News outlet	data/committed/grantee_classification.tsv class of Semafor
+year.2025.line.3.organisation	Kurzgesagt – In a Nutshell	line 3 of 2025, largest sum first: display_name
+year.2025.line.3.usd	2509557	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Kurzgesagt – In a Nutshell
+year.2025.line.3.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Kurzgesagt – In a Nutshell
+year.2025.line.3.class	Other media producer	data/committed/grantee_classification.tsv class of Kurzgesagt – In a Nutshell
+year.2025.line.4.organisation	The Telegraph	line 4 of 2025, largest sum first: display_name
+year.2025.line.4.usd	2450000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = The Telegraph
+year.2025.line.4.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = The Telegraph
+year.2025.line.4.class	News outlet	data/committed/grantee_classification.tsv class of The Telegraph
+year.2025.line.5.organisation	Brut	line 5 of 2025, largest sum first: display_name
+year.2025.line.5.usd	2228586	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Brut
+year.2025.line.5.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Brut
+year.2025.line.5.class	News outlet	data/committed/grantee_classification.tsv class of Brut
+year.2025.line.6.organisation	Bhekisisa	line 6 of 2025, largest sum first: display_name
+year.2025.line.6.usd	1408000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Bhekisisa
+year.2025.line.6.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Bhekisisa
+year.2025.line.6.class	News outlet	data/committed/grantee_classification.tsv class of Bhekisisa
+year.2025.line.7.organisation	DeFrontera Media	line 7 of 2025, largest sum first: display_name
+year.2025.line.7.usd	1400000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = DeFrontera Media
+year.2025.line.7.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = DeFrontera Media
+year.2025.line.7.class	News outlet	data/committed/grantee_classification.tsv class of DeFrontera Media
+year.2025.line.8.organisation	Le Monde	line 8 of 2025, largest sum first: display_name
+year.2025.line.8.usd	1200649	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Le Monde
+year.2025.line.8.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Le Monde
+year.2025.line.8.class	News outlet	data/committed/grantee_classification.tsv class of Le Monde
+year.2025.line.9.organisation	Devex	line 9 of 2025, largest sum first: display_name
+year.2025.line.9.usd	1109029	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Devex
+year.2025.line.9.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Devex
+year.2025.line.9.class	News outlet	data/committed/grantee_classification.tsv class of Devex
+year.2025.line.10.organisation	Nation Media Group	line 10 of 2025, largest sum first: display_name
+year.2025.line.10.usd	1050000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Nation Media Group
+year.2025.line.10.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Nation Media Group
+year.2025.line.10.class	News outlet	data/committed/grantee_classification.tsv class of Nation Media Group
+year.2025.line.11.organisation	Education Week	line 11 of 2025, largest sum first: display_name
+year.2025.line.11.usd	855000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Education Week
+year.2025.line.11.grants	2	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Education Week
+year.2025.line.11.class	News outlet	data/committed/grantee_classification.tsv class of Education Week
+year.2025.line.12.organisation	CJID (ex-Premium Times Centre)	line 12 of 2025, largest sum first: display_name
+year.2025.line.12.usd	755061	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = CJID (ex-Premium Times Centre)
+year.2025.line.12.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = CJID (ex-Premium Times Centre)
+year.2025.line.12.class	Journalism organisation	data/committed/grantee_classification.tsv class of CJID (ex-Premium Times Centre)
+year.2025.line.13.organisation	Project Syndicate	line 13 of 2025, largest sum first: display_name
+year.2025.line.13.usd	723866	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Project Syndicate
+year.2025.line.13.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Project Syndicate
+year.2025.line.13.class	News outlet	data/committed/grantee_classification.tsv class of Project Syndicate
+year.2025.line.14.organisation	The Punch	line 14 of 2025, largest sum first: display_name
+year.2025.line.14.usd	708453	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = The Punch
+year.2025.line.14.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = The Punch
+year.2025.line.14.class	News outlet	data/committed/grantee_classification.tsv class of The Punch
+year.2025.line.15.organisation	El País	line 15 of 2025, largest sum first: display_name
+year.2025.line.15.usd	682266	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = El País
+year.2025.line.15.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = El País
+year.2025.line.15.class	News outlet	data/committed/grantee_classification.tsv class of El País
+year.2025.line.16.organisation	Sesame Workshop	line 16 of 2025, largest sum first: display_name
+year.2025.line.16.usd	615000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Sesame Workshop
+year.2025.line.16.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Sesame Workshop
+year.2025.line.16.class	Other media producer	data/committed/grantee_classification.tsv class of Sesame Workshop
+year.2025.line.17.organisation	European Journalism Centre	line 17 of 2025, largest sum first: display_name
+year.2025.line.17.usd	600000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = European Journalism Centre
+year.2025.line.17.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = European Journalism Centre
+year.2025.line.17.class	Journalism organisation	data/committed/grantee_classification.tsv class of European Journalism Centre
+year.2025.line.18.organisation	The 74	line 18 of 2025, largest sum first: display_name
+year.2025.line.18.usd	589976	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = The 74
+year.2025.line.18.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = The 74
+year.2025.line.18.class	News outlet	data/committed/grantee_classification.tsv class of The 74
+year.2025.line.19.organisation	The Conversation Africa	line 19 of 2025, largest sum first: display_name
+year.2025.line.19.usd	500446	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = The Conversation Africa
+year.2025.line.19.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = The Conversation Africa
+year.2025.line.19.class	News outlet	data/committed/grantee_classification.tsv class of The Conversation Africa
+year.2025.line.20.organisation	Information Is Beautiful	line 20 of 2025, largest sum first: display_name
+year.2025.line.20.usd	500000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Information Is Beautiful
+year.2025.line.20.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Information Is Beautiful
+year.2025.line.20.class	Other media producer	data/committed/grantee_classification.tsv class of Information Is Beautiful
+year.2025.line.21.organisation	Foreign Policy (The Slate Group)	line 21 of 2025, largest sum first: display_name
+year.2025.line.21.usd	494999	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Foreign Policy (The Slate Group)
+year.2025.line.21.grants	2	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Foreign Policy (The Slate Group)
+year.2025.line.21.class	News outlet	data/committed/grantee_classification.tsv class of Foreign Policy (The Slate Group)
+year.2025.line.22.organisation	The Texas Tribune	line 22 of 2025, largest sum first: display_name
+year.2025.line.22.usd	487018	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = The Texas Tribune
+year.2025.line.22.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = The Texas Tribune
+year.2025.line.22.class	News outlet	data/committed/grantee_classification.tsv class of The Texas Tribune
+year.2025.line.23.organisation	Education Writers Association	line 23 of 2025, largest sum first: display_name
+year.2025.line.23.usd	425000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Education Writers Association
+year.2025.line.23.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Education Writers Association
+year.2025.line.23.class	Journalism organisation	data/committed/grantee_classification.tsv class of Education Writers Association
+year.2025.line.24.organisation	EdSource	line 24 of 2025, largest sum first: display_name
+year.2025.line.24.usd	400000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = EdSource
+year.2025.line.24.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = EdSource
+year.2025.line.24.class	News outlet	data/committed/grantee_classification.tsv class of EdSource
+year.2025.line.25.organisation	Baraza Media Lab	line 25 of 2025, largest sum first: display_name
+year.2025.line.25.usd	300000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Baraza Media Lab
+year.2025.line.25.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Baraza Media Lab
+year.2025.line.25.class	Journalism organisation	data/committed/grantee_classification.tsv class of Baraza Media Lab
+year.2025.line.26.organisation	Inside Higher Ed	line 26 of 2025, largest sum first: display_name
+year.2025.line.26.usd	300000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Inside Higher Ed
+year.2025.line.26.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Inside Higher Ed
+year.2025.line.26.class	News outlet	data/committed/grantee_classification.tsv class of Inside Higher Ed
+year.2025.line.27.organisation	International Center for Journalists	line 27 of 2025, largest sum first: display_name
+year.2025.line.27.usd	300000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = International Center for Journalists
+year.2025.line.27.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = International Center for Journalists
+year.2025.line.27.class	Journalism organisation	data/committed/grantee_classification.tsv class of International Center for Journalists
+year.2025.line.28.organisation	Babel Doc	line 28 of 2025, largest sum first: display_name
+year.2025.line.28.usd	179157	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Babel Doc
+year.2025.line.28.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Babel Doc
+year.2025.line.28.class	Other media producer	data/committed/grantee_classification.tsv class of Babel Doc
+year.2025.line.29.organisation	Civic News Company (Chalkbeat)	line 29 of 2025, largest sum first: display_name
+year.2025.line.29.usd	120000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Civic News Company (Chalkbeat)
+year.2025.line.29.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Civic News Company (Chalkbeat)
+year.2025.line.29.class	News outlet	data/committed/grantee_classification.tsv class of Civic News Company (Chalkbeat)
+year.2025.line.30.organisation	Open Campus	line 30 of 2025, largest sum first: display_name
+year.2025.line.30.usd	100000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Open Campus
+year.2025.line.30.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Open Campus
+year.2025.line.30.class	News outlet	data/committed/grantee_classification.tsv class of Open Campus
+year.2025.line.31.organisation	International Examiner	line 31 of 2025, largest sum first: display_name
+year.2025.line.31.usd	50000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = International Examiner
+year.2025.line.31.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = International Examiner
+year.2025.line.31.class	News outlet	data/committed/grantee_classification.tsv class of International Examiner
+year.2025.line.32.organisation	Alliance magazine	line 32 of 2025, largest sum first: display_name
+year.2025.line.32.usd	10000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2025 and display_name = Alliance magazine
+year.2025.line.32.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2025 and display_name = Alliance magazine
+year.2025.line.32.class	News outlet	data/committed/grantee_classification.tsv class of Alliance magazine
+year.2026.total_usd	22876959	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026
+year.2026.grants	30	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026
+year.2026.organisations	29	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of distinct display_name where year = 2026
+year.2026.line.1.organisation	Girl Effect	line 1 of 2026, largest sum first: display_name
+year.2026.line.1.usd	4999900	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Girl Effect
+year.2026.line.1.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Girl Effect
+year.2026.line.1.class	Other media producer	data/committed/grantee_classification.tsv class of Girl Effect
+year.2026.line.2.organisation	The Moth	line 2 of 2026, largest sum first: display_name
+year.2026.line.2.usd	2310000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = The Moth
+year.2026.line.2.grants	2	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = The Moth
+year.2026.line.2.class	Other media producer	data/committed/grantee_classification.tsv class of The Moth
+year.2026.line.3.organisation	TED	line 3 of 2026, largest sum first: display_name
+year.2026.line.3.usd	2000000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = TED
+year.2026.line.3.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = TED
+year.2026.line.3.class	Other media producer	data/committed/grantee_classification.tsv class of TED
+year.2026.line.4.organisation	Jeune Afrique	line 4 of 2026, largest sum first: display_name
+year.2026.line.4.usd	1901868	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Jeune Afrique
+year.2026.line.4.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Jeune Afrique
+year.2026.line.4.class	News outlet	data/committed/grantee_classification.tsv class of Jeune Afrique
+year.2026.line.5.organisation	Semafor	line 5 of 2026, largest sum first: display_name
+year.2026.line.5.usd	1375000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Semafor
+year.2026.line.5.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Semafor
+year.2026.line.5.class	News outlet	data/committed/grantee_classification.tsv class of Semafor
+year.2026.line.6.organisation	MTV Staying Alive Foundation	line 6 of 2026, largest sum first: display_name
+year.2026.line.6.usd	1149983	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = MTV Staying Alive Foundation
+year.2026.line.6.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = MTV Staying Alive Foundation
+year.2026.line.6.class	Other media producer	data/committed/grantee_classification.tsv class of MTV Staying Alive Foundation
+year.2026.line.7.organisation	Shega	line 7 of 2026, largest sum first: display_name
+year.2026.line.7.usd	1011447	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Shega
+year.2026.line.7.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Shega
+year.2026.line.7.class	News outlet	data/committed/grantee_classification.tsv class of Shega
+year.2026.line.8.organisation	The Independent	line 8 of 2026, largest sum first: display_name
+year.2026.line.8.usd	954115	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = The Independent
+year.2026.line.8.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = The Independent
+year.2026.line.8.class	News outlet	data/committed/grantee_classification.tsv class of The Independent
+year.2026.line.9.organisation	Three Frame Media	line 9 of 2026, largest sum first: display_name
+year.2026.line.9.usd	754600	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Three Frame Media
+year.2026.line.9.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Three Frame Media
+year.2026.line.9.class	Other media producer	data/committed/grantee_classification.tsv class of Three Frame Media
+year.2026.line.10.organisation	FLOW media company	line 10 of 2026, largest sum first: display_name
+year.2026.line.10.usd	688962	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = FLOW media company
+year.2026.line.10.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = FLOW media company
+year.2026.line.10.class	Other media producer	data/committed/grantee_classification.tsv class of FLOW media company
+year.2026.line.11.organisation	The 74	line 11 of 2026, largest sum first: display_name
+year.2026.line.11.usd	589976	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = The 74
+year.2026.line.11.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = The 74
+year.2026.line.11.class	News outlet	data/committed/grantee_classification.tsv class of The 74
+year.2026.line.12.organisation	Education Week	line 12 of 2026, largest sum first: display_name
+year.2026.line.12.usd	550000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Education Week
+year.2026.line.12.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Education Week
+year.2026.line.12.class	News outlet	data/committed/grantee_classification.tsv class of Education Week
+year.2026.line.13.organisation	RELEVANT	line 13 of 2026, largest sum first: display_name
+year.2026.line.13.usd	500005	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = RELEVANT
+year.2026.line.13.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = RELEVANT
+year.2026.line.13.class	News outlet	data/committed/grantee_classification.tsv class of RELEVANT
+year.2026.line.14.organisation	Sojourners	line 14 of 2026, largest sum first: display_name
+year.2026.line.14.usd	500000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Sojourners
+year.2026.line.14.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Sojourners
+year.2026.line.14.class	News outlet	data/committed/grantee_classification.tsv class of Sojourners
+year.2026.line.15.organisation	Africa Check	line 15 of 2026, largest sum first: display_name
+year.2026.line.15.usd	499984	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Africa Check
+year.2026.line.15.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Africa Check
+year.2026.line.15.class	Journalism organisation	data/committed/grantee_classification.tsv class of Africa Check
+year.2026.line.16.organisation	The Conversation Africa	line 16 of 2026, largest sum first: display_name
+year.2026.line.16.usd	424350	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = The Conversation Africa
+year.2026.line.16.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = The Conversation Africa
+year.2026.line.16.class	News outlet	data/committed/grantee_classification.tsv class of The Conversation Africa
+year.2026.line.17.organisation	The Economist Group	line 17 of 2026, largest sum first: display_name
+year.2026.line.17.usd	400000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = The Economist Group
+year.2026.line.17.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = The Economist Group
+year.2026.line.17.class	News outlet	data/committed/grantee_classification.tsv class of The Economist Group
+year.2026.line.18.organisation	GOOD	line 18 of 2026, largest sum first: display_name
+year.2026.line.18.usd	363000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = GOOD
+year.2026.line.18.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = GOOD
+year.2026.line.18.class	News outlet	data/committed/grantee_classification.tsv class of GOOD
+year.2026.line.19.organisation	Foreign Policy (The Slate Group)	line 19 of 2026, largest sum first: display_name
+year.2026.line.19.usd	295000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Foreign Policy (The Slate Group)
+year.2026.line.19.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Foreign Policy (The Slate Group)
+year.2026.line.19.class	News outlet	data/committed/grantee_classification.tsv class of Foreign Policy (The Slate Group)
+year.2026.line.20.organisation	The Texas Tribune	line 20 of 2026, largest sum first: display_name
+year.2026.line.20.usd	245000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = The Texas Tribune
+year.2026.line.20.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = The Texas Tribune
+year.2026.line.20.class	News outlet	data/committed/grantee_classification.tsv class of The Texas Tribune
+year.2026.line.21.organisation	Association des journalistes en santé, population et développement	line 21 of 2026, largest sum first: display_name
+year.2026.line.21.usd	228420	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Association des journalistes en santé, population et développement
+year.2026.line.21.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Association des journalistes en santé, population et développement
+year.2026.line.21.class	Journalism organisation	data/committed/grantee_classification.tsv class of Association des journalistes en santé, population et développement
+year.2026.line.22.organisation	BBC Media Action	line 22 of 2026, largest sum first: display_name
+year.2026.line.22.usd	200000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = BBC Media Action
+year.2026.line.22.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = BBC Media Action
+year.2026.line.22.class	Other media producer	data/committed/grantee_classification.tsv class of BBC Media Action
+year.2026.line.23.organisation	EdSource	line 23 of 2026, largest sum first: display_name
+year.2026.line.23.usd	200000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = EdSource
+year.2026.line.23.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = EdSource
+year.2026.line.23.class	News outlet	data/committed/grantee_classification.tsv class of EdSource
+year.2026.line.24.organisation	Inside Higher Ed	line 24 of 2026, largest sum first: display_name
+year.2026.line.24.usd	200000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Inside Higher Ed
+year.2026.line.24.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Inside Higher Ed
+year.2026.line.24.class	News outlet	data/committed/grantee_classification.tsv class of Inside Higher Ed
+year.2026.line.25.organisation	Washington Monthly	line 25 of 2026, largest sum first: display_name
+year.2026.line.25.usd	200000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Washington Monthly
+year.2026.line.25.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Washington Monthly
+year.2026.line.25.class	News outlet	data/committed/grantee_classification.tsv class of Washington Monthly
+year.2026.line.26.organisation	Devex	line 26 of 2026, largest sum first: display_name
+year.2026.line.26.usd	150000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Devex
+year.2026.line.26.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Devex
+year.2026.line.26.class	News outlet	data/committed/grantee_classification.tsv class of Devex
+year.2026.line.27.organisation	REMAPSEN	line 27 of 2026, largest sum first: display_name
+year.2026.line.27.usd	75349	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = REMAPSEN
+year.2026.line.27.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = REMAPSEN
+year.2026.line.27.class	Journalism organisation	data/committed/grantee_classification.tsv class of REMAPSEN
+year.2026.line.28.organisation	Mesdames Productions	line 28 of 2026, largest sum first: display_name
+year.2026.line.28.usd	60000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Mesdames Productions
+year.2026.line.28.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Mesdames Productions
+year.2026.line.28.class	Other media producer	data/committed/grantee_classification.tsv class of Mesdames Productions
+year.2026.line.29.organisation	Deep South Today	line 29 of 2026, largest sum first: display_name
+year.2026.line.29.usd	50000	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: sum of amount_usd where year = 2026 and display_name = Deep South Today
+year.2026.line.29.grants	1	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: count of rows where year = 2026 and display_name = Deep South Today
+year.2026.line.29.class	News outlet	data/committed/grantee_classification.tsv class of Deep South Today
+both_years.organisations	10	organisations with lines in both years: BBC Media Action, Devex, EdSource, Education Week, Foreign Policy (The Slate Group), Inside Higher Ed, Semafor, The 74, The Conversation Africa, The Texas Tribune
+list.updated	Updated 1 December, 2026	data/committed/SOURCE.tsv column updated_line

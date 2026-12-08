@@ -1,0 +1,70 @@
+element	text
+kicker	Gates Foundation grants committed to media organisations, 1997 to 2026
+title	Most of it is recent: $345,271,913 of $574,119,441 is in grants dated 2016 or later
+subtitle	Committed by the Gates Foundation to media organisations, from the foundation's own list of committed grants; classes by my count. Each bar is one year of the grant date, 1997 to 2026; 2026 runs to 1 December, the date of the list.
+legend0	News outlets
+legend1	Journalism organisations
+legend2	Other media producers
+bar0_label	1997
+bar0_value	$600,000
+bar1_label	1998
+bar1_value	$275,000
+bar2_label	1999
+bar2_value	$13,110,021
+bar3_label	2000
+bar3_value	$628,000
+bar4_label	2001
+bar4_value	$2,082,470
+bar5_label	2002
+bar5_value	$2,491,500
+bar6_label	2003
+bar6_value	$6,569,874
+bar7_label	2004
+bar7_value	$2,111,761
+bar8_label	2005
+bar8_value	$3,178,757
+bar9_label	2006
+bar9_value	$9,698,591
+bar10_label	2007
+bar10_value	$10,464,696
+bar11_label	2008
+bar11_value	$11,779,856
+bar12_label	2009
+bar12_value	$9,577,834
+bar13_label	2010
+bar13_value	$46,863,886
+bar14_label	2011
+bar14_value	$14,573,145
+bar15_label	2012
+bar15_value	$29,024,841
+bar16_label	2013
+bar16_value	$29,133,728
+bar17_label	2014
+bar17_value	$18,688,017
+bar18_label	2015
+bar18_value	$17,995,551
+bar19_label	2016
+bar19_value	$47,253,780
+bar20_label	2017
+bar20_value	$20,594,312
+bar21_label	2018
+bar21_value	$21,645,933
+bar22_label	2019
+bar22_value	$33,846,367
+bar23_label	2020
+bar23_value	$34,519,527
+bar24_label	2021
+bar24_value	$24,719,438
+bar25_label	2022
+bar25_value	$42,187,442
+bar26_label	2023
+bar26_value	$41,725,033
+bar27_label	2024
+bar27_value	$20,651,061
+bar28_label	2025
+bar28_value	$35,252,061
+bar29_label	2026 (to Dec. 1)
+bar29_value	$22,876,959
+note0	The largest year is 2016: $47,253,780. Most of 2010 is one grant of $27,637,483 to BBC Media Action, the BBC's international development charity, a separate body from the broadcaster.
+foot0	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+foot1	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.
