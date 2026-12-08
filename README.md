@@ -1,5 +1,3 @@
-Draft. A third model reader re-read the list in both directions; not checked by a person, and not independently audited.
-
 # Gates Foundation grants to media organisations
 
 The author posted the committed figure shown first below.
@@ -148,6 +146,16 @@ The model readers' findings describe earlier tables. The changes that followed
 were not re-read by another reader.
 
 A grant record shows money and its stated purpose, not what an outlet published.
+
+## How the tables were read and checked
+
+The readers and checkers were language models. Two model readers, working apart, classed every name: each grantee on the
+foundation's list and each payee on the tax returns. Their disagreements, and the names a reader put in a media class, were ruled
+on one by one; the classification tables give each ruling and its reason. A third model reader then re-read each table in both
+directions: the names counted and, among the names left out, selected groups including a random sample. Its findings and what was
+done with each are under [method/](method/). The changes made after the third reading were not read again. The counts were made by
+script. No person checked the figures in this repository or their data, and no independent party audited them.
+[METHOD.md](METHOD.md) gives the counts at each step.
 
 ## Reproduce
 
