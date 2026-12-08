@@ -8,6 +8,12 @@ This repository holds three figures from two sources: one of what the foundation
 show as paid (2015 to 2024, and the earlier figure for 2017 to 2024). It also holds the figures drawn from the same list and posted on X
 since, each with its tables and build script (see "Figures as posted" below).
 
+## For a chatbot or an agent
+
+[llms.txt](llms.txt) says what each table holds and gives its raw address. Two small tables can be read whole: the
+[524 media grants on the foundation's list](expected/committed/media_grants.tsv) and the [184 media organisations with their totals](expected/committed/organisations.tsv).
+The whole list of 42,796 grants is [one 7.6 MB table](data/committed/grants_committed.tsv). The committed tables hold no purpose text.
+
 ## Grants committed to media organisations, 1997 to 2026
 
 [Open the committed figure](figure/gates-media-1997-2026-committed.png)

@@ -48,7 +48,8 @@ def page():
         'and not a sample. Only the quoted purposes are in this repository.',
         '',
         'A grant on the list is a commitment: the list does not show what was paid, and a grant record shows money and its stated purpose,',
-        'not what an organisation published. These figures are a draft: the counts were made by script and were not checked by a person.',
+        'not what an organisation published. The counts were made by script from those two tables. The readers and checkers were language',
+        'models: see [How the tables were read and checked](README.md#how-the-tables-were-read-and-checked).',
         '',
         'This page is written by `posted/common/render_posted_page.py` from posted.tsv.',
     ]
