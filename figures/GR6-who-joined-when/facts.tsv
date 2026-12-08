@@ -1,0 +1,209 @@
+key	value	how
+media.grants	524	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee: rows whose class is news_outlet, journalism_org or media_content
+media.usd	574119441	the same rows: sum of amount_usd, each rounded to the dollar
+media.organisations	184	the same rows: count of distinct display_name (brand where display_name is empty)
+organisations	184	input/tables/org_timeline.tsv: number of rows (one per media organisation)
+first_by_year/1997/0	"[""PCI Media"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/1998/0	"[""WETA (producer of PBS NewsHour)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/1998/1	"[""Washington News Council"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/1999/0	"[""Cascade PBS (Crosscut)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/1999/1	"[""Worldwide Documentaries"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2000/0	"[""NPR"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2000/1	"[""Little Voice Productions"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2000/2	"[""FilmAid"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2001/0	"[""Moxie Firecracker Films"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2001/1	"[""Real Change"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2001/2	"[""Reporters Committee for Freedom of the Press"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2002/0	"[""National Press Foundation"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2002/1	"[""International Women’s Media Foundation"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2003/0	"[""Education Writers Association"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2003/1	"[""EdSource"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2003/2	"[""GBH (WGBH)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2004/0	"[""Public Radio International"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2004/1	"[""Learning Matters"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2004/2	"[""Films of Record"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2004/3	"[""National Conference of Editorial Writers Foundation"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2005/0	"[""International Center for Journalists"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2005/1	"[""Education Week"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2005/2	"[""Internews"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2005/3	"[""ITVS"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2005/4	"[""Jack Straw Cultural Center"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2006/0	"[""BBC Media Action"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2006/1	"[""Radio KDNA (Northwest Communities Education Center)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2006/2	"[""TVW"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2007/0	"[""Nonprofit Quarterly"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2008/0	"[""MTV Staying Alive Foundation"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2008/1	"[""The WNET Group"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2008/2	"[""Youth Today"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2008/3	"[""Institute for Advanced Journalism Studies"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2008/4	"[""UNITY Journalists of Color"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2009/0	"[""KCETLink"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2009/1	"[""Minnesota Public Radio"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2009/2	"[""DCTV"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/0	"[""NBCUniversal (NBC News)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/1	"[""Participant"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/2	"[""AllAfrica Foundation"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/3	"[""Steps International"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/4	"[""Panos Institute West Africa"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/5	"[""Lincoln Square Productions (ABC)"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/6	"[""ProPublica"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/7	"[""Corporation for Public Broadcasting"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/8	"[""Thomson Foundation"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/9	"[""Classical KING FM"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/10	"[""PBS"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/11	"[""National Journal"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/12	"[""Georgia Public Broadcasting"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2010/13	"[""Global Voices"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2011/0	"[""The Guardian"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2011/1	"[""TED"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2011/2	"[""EdSurge"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2011/3	"[""Pulitzer Center"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2011/4	"[""Rockhopper TV"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2011/5	"[""NDTV"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2011/6	"[""PBS North Carolina"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/0	"[""European Journalism Centre"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/1	"[""Project Syndicate"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/2	"[""Univision"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/3	"[""Sesame Workshop"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/4	"[""Euractiv (Fondation EurActiv Politech)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/5	"[""GOOD"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/6	"[""Al Jazeera"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2012/7	"[""Helianthus Media"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2013/0	"[""Shujaaz (Well Told Story)"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2013/1	"[""El País"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2013/2	"[""New America Media"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2013/3	"[""Lapham’s Quarterly"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2013/4	"[""Wisdom of the Elders"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/0	"[""The Moth"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/1	"[""Solutions Journalism Network"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/2	"[""Le Monde"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/3	"[""Civic News Company (Chalkbeat)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/4	"[""Upworthy (Cloud Tiger Media)"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/5	"[""The Conversation (Australia)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/6	"[""Black Enterprise (Graves Ventures)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/7	"[""StoryCorps"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/8	"[""e.Republic"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/9	"[""Development Media International"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2014/10	"[""KEXP"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/0	"[""The Texas Tribune"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/1	"[""BBC"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/2	"[""Kurzgesagt – In a Nutshell"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/3	"[""Financial Times"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/4	"[""The Atlantic"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/5	"[""Center for Investigative Reporting"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/6	"[""Media Impact Funders"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/7	"[""Mail & Guardian"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/8	"[""Poynter Institute"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/9	"[""Nutopia"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/10	"[""American Society of News Editors Foundation"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/11	"[""Kindling Group"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2015/12	"[""Falkland Road"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/0	"[""Nation Media Group"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/1	"[""The Conversation Africa"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/2	"[""The 74"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/3	"[""CJID (ex-Premium Times Centre)"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/4	"[""National Newspaper Publishers Association"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/5	"[""Washington Monthly"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/6	"[""News Deeply"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/7	"[""Urban One (Radio One)"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/8	"[""Sheger FM (Adey Tensae Media)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/9	"[""Endemol Shine"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/10	"[""AOL (Oath)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/11	"[""BusinessDay"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/12	"[""Caixin"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2016/13	"[""Video Veracity"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/0	"[""Girl Effect"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/1	"[""The Telegraph"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/2	"[""RAES"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/3	"[""Africa Check"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/4	"[""The New Humanitarian (ex-IRIN)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/5	"[""Guokr"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/6	"[""Medical History Pictures"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/7	"[""WhereBy.Us (The Evergrey)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/8	"[""The Seattle Globalist"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/9	"[""Evening Standard"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2017/10	"[""KUOW"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2018/0	"[""Der Spiegel"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2018/1	"[""Bhekisisa"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2018/2	"[""Gram Vaani"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2018/3	"[""Inside Higher Ed"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2018/4	"[""Gannett"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2018/5	"[""EducationNC"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2019/0	"[""The Punch"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2019/1	"[""The Bureau of Investigative Journalism"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2019/2	"[""Center for Rural Strategies (The Daily Yonder)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2019/3	"[""Grist"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2019/4	"[""New York Public Radio"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2019/5	"[""The Chronicle of Higher Education"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2019/6	"[""The Aftermath Project"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2020/0	"[""The Fuller Project"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2020/1	"[""CNN"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2020/2	"[""Roadtrip Nation"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2020/3	"[""YR Media (Youth Radio)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2020/4	"[""Institute for Nonprofit News"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2020/5	"[""Mississippi Center for Investigative Reporting"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2021/0	"[""Foreign Policy (The Slate Group)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2021/1	"[""SMART (Radio Mewat)"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2021/2	"[""Wole Soyinka Centre for Investigative Journalism"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2021/3	"[""The 19th"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2021/4	"[""Epox Productions"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2022/0	"[""The Asahi Shimbun"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2022/1	"[""The Economist Group"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2022/2	"[""Sparknews"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2022/3	"[""The Spectator"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2022/4	"[""Washington Association of Black Journalists"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/0	"[""Africa No Filter"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/1	"[""Shega"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/2	"[""Associated Press"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/3	"[""Open Campus"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/4	"[""Soledad O'Brien Productions (Starfish Media Group)"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/5	"[""The Outlier (Media Hack Collective)"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/6	"[""CENOZO"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2023/7	"[""The Class (Senior Class Project)"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/0	"[""Willow Health Media"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/1	"[""Polio 25"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/2	"[""The Independent"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/3	"[""Big Cabal Media"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/4	"[""Togethxr"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/5	"[""Association des journalistes en santé, population et développement"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/6	"[""Les Glorieuses"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/7	"[""Quote This Woman+"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/8	"[""fraycollege"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2024/9	"[""The Root of the Science Podcast"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/0	"[""Semafor"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/1	"[""Brut"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/2	"[""DeFrontera Media"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/3	"[""Devex"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/4	"[""Information Is Beautiful"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/5	"[""Baraza Media Lab"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/6	"[""Babel Doc"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/7	"[""International Examiner"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2025/8	"[""Alliance magazine"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/0	"[""Jeune Afrique"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/1	"[""Three Frame Media"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/2	"[""FLOW media company"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/3	"[""RELEVANT"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/4	"[""Sojourners"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/5	"[""REMAPSEN"", ""Journalism organisation""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/6	"[""Mesdames Productions"", ""Other media producer""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_by_year/2026/7	"[""Deep South Today"", ""News outlet""]"	input/tables/first_grant_by_year.tsv: organisations (name, class) by the year of their first grant, in the table order
+first_years	"[""1997"", ""1998"", ""1999"", ""2000"", ""2001"", ""2002"", ""2003"", ""2004"", ""2005"", ""2006"", ""2007"", ""2008"", ""2009"", ""2010"", ""2011"", ""2012"", ""2013"", ""2014"", ""2015"", ""2016"", ""2017"", ""2018"", ""2019"", ""2020"", ""2021"", ""2022"", ""2023"", ""2024"", ""2025"", ""2026""]"	input/tables/first_grant_by_year.tsv: the years with a first grant
+n_first_before_2016	95	input/tables/first_grant_by_year.tsv: rows with first_grant_year before 2016
+n_first_2016_on	89	input/tables/first_grant_by_year.tsv: rows with first_grant_year 2016 or later
+n_first_2020_on	51	input/tables/first_grant_by_year.tsv: rows with first_grant_year 2020 or later
+n_first_2025_26	17	input/tables/first_grant_by_year.tsv: rows with first_grant_year 2025 or 2026
+first_2025_26	"[""Semafor"", ""Brut"", ""DeFrontera Media"", ""Devex"", ""Information Is Beautiful"", ""Baraza Media Lab"", ""Babel Doc"", ""International Examiner"", ""Alliance magazine"", ""Jeune Afrique"", ""Three Frame Media"", ""FLOW media company"", ""RELEVANT"", ""Sojourners"", ""REMAPSEN"", ""Mesdames Productions"", ""Deep South Today""]"	the same rows: organisations
+most_new_in_a_year	14	input/tables/first_grant_by_year.tsv: the largest number of rows of one year
+years_with_most_new	"[""2010"", ""2016""]"	the years with that number
+latest_grant_month	2026-11	input/tables/grant_spans.tsv: the latest first_month
+claims/news_outlets_first_2016_on	53	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/news_outlets_first_before_2016	44	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/first_2025_26_by_class/News outlet	10	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/first_2025_26_by_class/Journalism organisation	2	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/first_2025_26_by_class/Other media producer	5	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/largest_first_2025_26	"[""Semafor"", 6075000, 2]"	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/one_grant_only_first_2016_on	48	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/usd_first_2016_on	163664320	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/usd_all	574119441	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/pct_usd_first_2016_on	28.5	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)
+claims/every_year_has_a_new_name	[1997, 2026, true]	a fact a sentence of claims.tsv states, from the same tables (see figfacts.derive): from first_grant_by_year.tsv (class, usd_committed_in_all, grants_in_all)

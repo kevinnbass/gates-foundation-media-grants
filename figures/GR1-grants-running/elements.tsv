@@ -1,0 +1,562 @@
+element	kind	text	record_id	source_cell
+R_kicker	kicker	Gates Foundation grants committed to media organisations, by listed duration	R_kicker	WORDING.md
+R_title	title	In 2025, 73 media organisations had a Gates grant running, the most of any year. 51 have one listed to run into 2027 or later.	R_title	input/tables/running_by_year.tsv: the row with the largest organisations_with_a_running_grant; input/tables/org_timeline.tsv: rows with last_listed_month >= 2027-01
+R_subtitle	subtitle	Every grant on the Bill & Melinda Gates Foundation's list of committed grants to the 184 media organisations, drawn from the month of its date for its listed duration. Each row is one of the 36 organisations with a grant running in ten or more calendar years, longest first; the count at the top covers all 184.	R_subtitle	input/tables/org_timeline.tsv: 184 rows; rows with years_with_a_grant_running >= 10
+R_leg_red	legend	a grant listed to run into 2027 or later	R_leg_red	input/tables/grant_spans.tsv column last_month >= 2027-01
+R_leg_gray	legend	a grant listed to end by December 2026	R_leg_gray	WORDING.md; drawn where input/tables/grant_spans.tsv column last_month <= 2026-12
+R_leg_news	legend	news outlet	R_leg_news	input/tables/org_timeline.tsv column class = News outlet
+R_leg_jo	legend	journalism organisation	R_leg_jo	input/tables/org_timeline.tsv column class = Journalism organisation
+R_leg_omp	legend	other media producer	R_leg_omp	input/tables/org_timeline.tsv column class = Other media producer
+R_leg_cls	legend	classes by my count	R_leg_cls	WORDING.md
+R_peak	strip note	2025: 73, the most of any year (42 of them news outlets)	R_peak	input/tables/running_by_year.tsv year=2025 columns organisations_with_a_running_grant, news_outlets
+R_strip_head	strip head	Media organisations with a grant running, each year (all 184)	R_strip_head	input/tables/running_by_year.tsv column organisations_with_a_running_grant
+R_strip_1997	strip count	1	R_strip_1997	input/tables/running_by_year.tsv year=1997 column organisations_with_a_running_grant
+R_strip_1998	strip count	3	R_strip_1998	input/tables/running_by_year.tsv year=1998 column organisations_with_a_running_grant
+R_strip_1999	strip count	5	R_strip_1999	input/tables/running_by_year.tsv year=1999 column organisations_with_a_running_grant
+R_strip_2000	strip count	7	R_strip_2000	input/tables/running_by_year.tsv year=2000 column organisations_with_a_running_grant
+R_strip_2001	strip count	9	R_strip_2001	input/tables/running_by_year.tsv year=2001 column organisations_with_a_running_grant
+R_strip_2002	strip count	10	R_strip_2002	input/tables/running_by_year.tsv year=2002 column organisations_with_a_running_grant
+R_strip_2003	strip count	9	R_strip_2003	input/tables/running_by_year.tsv year=2003 column organisations_with_a_running_grant
+R_strip_2004	strip count	14	R_strip_2004	input/tables/running_by_year.tsv year=2004 column organisations_with_a_running_grant
+R_strip_2005	strip count	17	R_strip_2005	input/tables/running_by_year.tsv year=2005 column organisations_with_a_running_grant
+R_strip_2006	strip count	15	R_strip_2006	input/tables/running_by_year.tsv year=2006 column organisations_with_a_running_grant
+R_strip_2007	strip count	15	R_strip_2007	input/tables/running_by_year.tsv year=2007 column organisations_with_a_running_grant
+R_strip_2008	strip count	22	R_strip_2008	input/tables/running_by_year.tsv year=2008 column organisations_with_a_running_grant
+R_strip_2009	strip count	21	R_strip_2009	input/tables/running_by_year.tsv year=2009 column organisations_with_a_running_grant
+R_strip_2010	strip count	33	R_strip_2010	input/tables/running_by_year.tsv year=2010 column organisations_with_a_running_grant
+R_strip_2011	strip count	38	R_strip_2011	input/tables/running_by_year.tsv year=2011 column organisations_with_a_running_grant
+R_strip_2012	strip count	38	R_strip_2012	input/tables/running_by_year.tsv year=2012 column organisations_with_a_running_grant
+R_strip_2013	strip count	37	R_strip_2013	input/tables/running_by_year.tsv year=2013 column organisations_with_a_running_grant
+R_strip_2014	strip count	44	R_strip_2014	input/tables/running_by_year.tsv year=2014 column organisations_with_a_running_grant
+R_strip_2015	strip count	52	R_strip_2015	input/tables/running_by_year.tsv year=2015 column organisations_with_a_running_grant
+R_strip_2016	strip count	56	R_strip_2016	input/tables/running_by_year.tsv year=2016 column organisations_with_a_running_grant
+R_strip_2017	strip count	60	R_strip_2017	input/tables/running_by_year.tsv year=2017 column organisations_with_a_running_grant
+R_strip_2018	strip count	58	R_strip_2018	input/tables/running_by_year.tsv year=2018 column organisations_with_a_running_grant
+R_strip_2019	strip count	55	R_strip_2019	input/tables/running_by_year.tsv year=2019 column organisations_with_a_running_grant
+R_strip_2020	strip count	57	R_strip_2020	input/tables/running_by_year.tsv year=2020 column organisations_with_a_running_grant
+R_strip_2021	strip count	59	R_strip_2021	input/tables/running_by_year.tsv year=2021 column organisations_with_a_running_grant
+R_strip_2022	strip count	61	R_strip_2022	input/tables/running_by_year.tsv year=2022 column organisations_with_a_running_grant
+R_strip_2023	strip count	65	R_strip_2023	input/tables/running_by_year.tsv year=2023 column organisations_with_a_running_grant
+R_strip_2024	strip count	68	R_strip_2024	input/tables/running_by_year.tsv year=2024 column organisations_with_a_running_grant
+R_strip_2025	strip count	73	R_strip_2025	input/tables/running_by_year.tsv year=2025 column organisations_with_a_running_grant
+R_strip_2026	strip count	66	R_strip_2026	input/tables/running_by_year.tsv year=2026 column organisations_with_a_running_grant
+R_strip_2027	strip count	51	R_strip_2027	input/tables/running_by_year.tsv year=2027 column organisations_with_a_running_grant
+R_strip_2028	strip count	16	R_strip_2028	input/tables/running_by_year.tsv year=2028 column organisations_with_a_running_grant
+R_strip_2029	strip count	3	R_strip_2029	input/tables/running_by_year.tsv year=2029 column organisations_with_a_running_grant
+R_future	strip note	2027 to 2029: as listed so far	R_future	input/tables/running_by_year.tsv years 2027 to 2029 (grants already on the list, dated to 1 December 2026)
+R_axist_1997	axis year	1997	R_axist_1997	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axist_2000	axis year	2000	R_axist_2000	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axist_2005	axis year	2005	R_axist_2005	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axist_2010	axis year	2010	R_axist_2010	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axist_2015	axis year	2015	R_axist_2015	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axist_2020	axis year	2020	R_axist_2020	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axist_2025	axis year	2025	R_axist_2025	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axist_2029	axis year	2029	R_axist_2029	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_rows_head	rows head	The 36 with a grant running in ten or more calendar years	R_rows_head	input/tables/org_timeline.tsv rows with years_with_a_grant_running >= 10
+R_years_head	rows head	years	R_years_head	input/tables/org_timeline.tsv column years_with_a_grant_running
+R_row0_name	organisation	NPR	R_row0_name	input/tables/org_timeline.tsv row 1 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row0_years	years running	28	R_row0_years	input/tables/org_timeline.tsv organisation=NPR column years_with_a_grant_running
+R_bar_OPP377	bar	OPP377 2000-02 to 2002-01	R_bar_OPP377	input/tables/grant_spans.tsv grant_id=OPP377 columns first_month, last_month (organisation=NPR)
+R_bar_OPP22017	bar	OPP22017 2002-10 to 2005-09	R_bar_OPP22017	input/tables/grant_spans.tsv grant_id=OPP22017 columns first_month, last_month (organisation=NPR)
+R_bar_OPP39990	bar	OPP39990 2006-04 to 2009-03	R_bar_OPP39990	input/tables/grant_spans.tsv grant_id=OPP39990 columns first_month, last_month (organisation=NPR)
+R_bar_OPP46718	bar	OPP46718 2006-12 to 2009-11	R_bar_OPP46718	input/tables/grant_spans.tsv grant_id=OPP46718 columns first_month, last_month (organisation=NPR)
+R_bar_OPPAD17	bar	OPPAD17 2009-11 to 2012-10	R_bar_OPPAD17	input/tables/grant_spans.tsv grant_id=OPPAD17 columns first_month, last_month (organisation=NPR)
+R_bar_OPPGD1461	bar	OPPGD1461 2010-07 to 2013-06	R_bar_OPPGD1461	input/tables/grant_spans.tsv grant_id=OPPGD1461 columns first_month, last_month (organisation=NPR)
+R_bar_OPP1098729	bar	OPP1098729 2013-10 to 2016-03	R_bar_OPP1098729	input/tables/grant_spans.tsv grant_id=OPP1098729 columns first_month, last_month (organisation=NPR)
+R_bar_OPP1099979	bar	OPP1099979 2013-11 to 2016-03	R_bar_OPP1099979	input/tables/grant_spans.tsv grant_id=OPP1099979 columns first_month, last_month (organisation=NPR)
+R_bar_OPP1153230	bar	OPP1153230 2016-06 to 2017-05	R_bar_OPP1153230	input/tables/grant_spans.tsv grant_id=OPP1153230 columns first_month, last_month (organisation=NPR)
+R_bar_INV-008918	bar	INV-008918 2018-10 to 2020-12	R_bar_INV-008918	input/tables/grant_spans.tsv grant_id=INV-008918 columns first_month, last_month (organisation=NPR)
+R_bar_INV-018662	bar	INV-018662 2020-11 to 2023-09	R_bar_INV-018662	input/tables/grant_spans.tsv grant_id=INV-018662 columns first_month, last_month (organisation=NPR)
+R_bar_INV-055779	bar	INV-055779 2023-11 to 2027-02	R_bar_INV-055779	input/tables/grant_spans.tsv grant_id=INV-055779 columns first_month, last_month (organisation=NPR)
+R_row1_name	organisation	BBC Media Action	R_row1_name	input/tables/org_timeline.tsv row 2 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row1_note	name mark	(not the BBC)	R_row1_note	WORDING.md
+R_row1_years	years running	24	R_row1_years	input/tables/org_timeline.tsv organisation=BBC Media Action column years_with_a_grant_running
+R_bar_OPP41173	bar	OPP41173 2006-08 to 2008-06	R_bar_OPP41173	input/tables/grant_spans.tsv grant_id=OPP41173 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP42572	bar	OPP42572 2006-11 to 2010-07	R_bar_OPP42572	input/tables/grant_spans.tsv grant_id=OPP42572 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP52972	bar	OPP52972 2009-03 to 2010-12	R_bar_OPP52972	input/tables/grant_spans.tsv grant_id=OPP52972 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP1017359	bar	OPP1017359 2010-12 to 2018-05	R_bar_OPP1017359	input/tables/grant_spans.tsv grant_id=OPP1017359 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP1091366	bar	OPP1091366 2013-11 to 2016-10	R_bar_OPP1091366	input/tables/grant_spans.tsv grant_id=OPP1091366 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP1120841	bar	OPP1120841 2014-11 to 2016-01	R_bar_OPP1120841	input/tables/grant_spans.tsv grant_id=OPP1120841 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-009014	bar	INV-009014 2015-01 to 2020-02	R_bar_INV-009014	input/tables/grant_spans.tsv grant_id=INV-009014 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP1141428	bar	OPP1141428 2015-11 to 2016-12	R_bar_OPP1141428	input/tables/grant_spans.tsv grant_id=OPP1141428 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP1159094	bar	OPP1159094 2016-10 to 2018-12	R_bar_OPP1159094	input/tables/grant_spans.tsv grant_id=OPP1159094 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-008678	bar	INV-008678 2017-11 to 2020-06	R_bar_INV-008678	input/tables/grant_spans.tsv grant_id=INV-008678 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_OPP1190938	bar	OPP1190938 2018-05 to 2019-05	R_bar_OPP1190938	input/tables/grant_spans.tsv grant_id=OPP1190938 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-007869	bar	INV-007869 2019-03 to 2022-07	R_bar_INV-007869	input/tables/grant_spans.tsv grant_id=INV-007869 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-002951	bar	INV-002951 2019-08 to 2022-11	R_bar_INV-002951	input/tables/grant_spans.tsv grant_id=INV-002951 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-006038	bar	INV-006038 2020-11 to 2022-12	R_bar_INV-006038	input/tables/grant_spans.tsv grant_id=INV-006038 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-036270	bar	INV-036270 2021-11 to 2023-01	R_bar_INV-036270	input/tables/grant_spans.tsv grant_id=INV-036270 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-051846	bar	INV-051846 2022-11 to 2024-05	R_bar_INV-051846	input/tables/grant_spans.tsv grant_id=INV-051846 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-075434	bar	INV-075434 2024-09 to 2025-10	R_bar_INV-075434	input/tables/grant_spans.tsv grant_id=INV-075434 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-073372	bar	INV-073372 2024-10 to 2026-07	R_bar_INV-073372	input/tables/grant_spans.tsv grant_id=INV-073372 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-072698	bar	INV-072698 2025-11 to 2029-02	R_bar_INV-072698	input/tables/grant_spans.tsv grant_id=INV-072698 columns first_month, last_month (organisation=BBC Media Action)
+R_bar_INV-102206	bar	INV-102206 2026-10 to 2027-05	R_bar_INV-102206	input/tables/grant_spans.tsv grant_id=INV-102206 columns first_month, last_month (organisation=BBC Media Action)
+R_row2_name	organisation	International Center for Journalists	R_row2_name	input/tables/org_timeline.tsv row 3 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row2_years	years running	24	R_row2_years	input/tables/org_timeline.tsv organisation=International Center for Journalists column years_with_a_grant_running
+R_bar_OPP40407	bar	OPP40407 2005-09 to 2006-08	R_bar_OPP40407	input/tables/grant_spans.tsv grant_id=OPP40407 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_OPP48731	bar	OPP48731 2007-10 to 2015-02	R_bar_OPP48731	input/tables/grant_spans.tsv grant_id=OPP48731 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_OPP51938	bar	OPP51938 2008-10 to 2012-10	R_bar_OPP51938	input/tables/grant_spans.tsv grant_id=OPP51938 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_OPP1034975	bar	OPP1034975 2012-11 to 2015-05	R_bar_OPP1034975	input/tables/grant_spans.tsv grant_id=OPP1034975 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_OPP1119346	bar	OPP1119346 2014-11 to 2019-05	R_bar_OPP1119346	input/tables/grant_spans.tsv grant_id=OPP1119346 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_OPP1132672	bar	OPP1132672 2015-10 to 2017-11	R_bar_OPP1132672	input/tables/grant_spans.tsv grant_id=OPP1132672 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_OPP1160299	bar	OPP1160299 2016-09 to 2016-10	R_bar_OPP1160299	input/tables/grant_spans.tsv grant_id=OPP1160299 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_INV-010370	bar	INV-010370 2016-11 to 2024-11	R_bar_INV-010370	input/tables/grant_spans.tsv grant_id=INV-010370 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_OPP1173008	bar	OPP1173008 2017-03 to 2018-10	R_bar_OPP1173008	input/tables/grant_spans.tsv grant_id=OPP1173008 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_INV-052476	bar	INV-052476 2022-11 to 2024-11	R_bar_INV-052476	input/tables/grant_spans.tsv grant_id=INV-052476 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_INV-061376	bar	INV-061376 2023-08 to 2024-07	R_bar_INV-061376	input/tables/grant_spans.tsv grant_id=INV-061376 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_INV-070139	bar	INV-070139 2024-11 to 2025-09	R_bar_INV-070139	input/tables/grant_spans.tsv grant_id=INV-070139 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_INV-073548	bar	INV-073548 2024-11 to 2025-11	R_bar_INV-073548	input/tables/grant_spans.tsv grant_id=INV-073548 columns first_month, last_month (organisation=International Center for Journalists)
+R_bar_INV-087159	bar	INV-087159 2025-10 to 2028-08	R_bar_INV-087159	input/tables/grant_spans.tsv grant_id=INV-087159 columns first_month, last_month (organisation=International Center for Journalists)
+R_row3_name	organisation	Cascade PBS (Crosscut)	R_row3_name	input/tables/org_timeline.tsv row 4 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row3_years	years running	24	R_row3_years	input/tables/org_timeline.tsv organisation=Cascade PBS (Crosscut) column years_with_a_grant_running
+R_bar_OPP439	bar	OPP439 1999-12 to 2008-06	R_bar_OPP439	input/tables/grant_spans.tsv grant_id=OPP439 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_OPP1016563	bar	OPP1016563 2010-04 to 2014-12	R_bar_OPP1016563	input/tables/grant_spans.tsv grant_id=OPP1016563 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_OPP1035362	bar	OPP1035362 2011-08 to 2012-07	R_bar_OPP1035362	input/tables/grant_spans.tsv grant_id=OPP1035362 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_OPP1068681	bar	OPP1068681 2012-10 to 2012-10	R_bar_OPP1068681	input/tables/grant_spans.tsv grant_id=OPP1068681 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_OPP1096218	bar	OPP1096218 2013-10 to 2016-11	R_bar_OPP1096218	input/tables/grant_spans.tsv grant_id=OPP1096218 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_INV-009439	bar	INV-009439 2017-09 to 2020-08	R_bar_INV-009439	input/tables/grant_spans.tsv grant_id=INV-009439 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_INV-031491	bar	INV-031491 2021-07 to 2021-07	R_bar_INV-031491	input/tables/grant_spans.tsv grant_id=INV-031491 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_INV-045404	bar	INV-045404 2022-05 to 2022-05	R_bar_INV-045404	input/tables/grant_spans.tsv grant_id=INV-045404 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_bar_INV-057610	bar	INV-057610 2023-04 to 2023-07	R_bar_INV-057610	input/tables/grant_spans.tsv grant_id=INV-057610 columns first_month, last_month (organisation=Cascade PBS (Crosscut))
+R_row4_name	organisation	Education Writers Association	R_row4_name	input/tables/org_timeline.tsv row 5 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row4_years	years running	24	R_row4_years	input/tables/org_timeline.tsv organisation=Education Writers Association column years_with_a_grant_running
+R_bar_OPP29914	bar	OPP29914 2003-09 to 2005-08	R_bar_OPP29914	input/tables/grant_spans.tsv grant_id=OPP29914 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP39454	bar	OPP39454 2005-09 to 2008-07	R_bar_OPP39454	input/tables/grant_spans.tsv grant_id=OPP39454 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP50562	bar	OPP50562 2008-07 to 2012-06	R_bar_OPP50562	input/tables/grant_spans.tsv grant_id=OPP50562 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP1003588	bar	OPP1003588 2009-07 to 2011-07	R_bar_OPP1003588	input/tables/grant_spans.tsv grant_id=OPP1003588 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP1068747	bar	OPP1068747 2012-10 to 2015-08	R_bar_OPP1068747	input/tables/grant_spans.tsv grant_id=OPP1068747 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP1127768	bar	OPP1127768 2015-02 to 2015-04	R_bar_OPP1127768	input/tables/grant_spans.tsv grant_id=OPP1127768 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP1136398	bar	OPP1136398 2015-09 to 2017-04	R_bar_OPP1136398	input/tables/grant_spans.tsv grant_id=OPP1136398 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP1153175	bar	OPP1153175 2016-04 to 2016-07	R_bar_OPP1153175	input/tables/grant_spans.tsv grant_id=OPP1153175 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_OPP1170866	bar	OPP1170866 2017-03 to 2019-02	R_bar_OPP1170866	input/tables/grant_spans.tsv grant_id=OPP1170866 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_INV-001080	bar	INV-001080 2019-05 to 2021-04	R_bar_INV-001080	input/tables/grant_spans.tsv grant_id=INV-001080 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_INV-030651	bar	INV-030651 2021-07 to 2023-06	R_bar_INV-030651	input/tables/grant_spans.tsv grant_id=INV-030651 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_INV-058745	bar	INV-058745 2023-07 to 2025-07	R_bar_INV-058745	input/tables/grant_spans.tsv grant_id=INV-058745 columns first_month, last_month (organisation=Education Writers Association)
+R_bar_INV-087888	bar	INV-087888 2025-09 to 2026-01	R_bar_INV-087888	input/tables/grant_spans.tsv grant_id=INV-087888 columns first_month, last_month (organisation=Education Writers Association)
+R_row5_name	organisation	Education Week	R_row5_name	input/tables/org_timeline.tsv row 6 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row5_years	years running	23	R_row5_years	input/tables/org_timeline.tsv organisation=Education Week column years_with_a_grant_running
+R_bar_OPP39232	bar	OPP39232 2005-07 to 2005-07	R_bar_OPP39232	input/tables/grant_spans.tsv grant_id=OPP39232 columns first_month, last_month (organisation=Education Week)
+R_bar_OPP40121	bar	OPP40121 2005-11 to 2009-10	R_bar_OPP40121	input/tables/grant_spans.tsv grant_id=OPP40121 columns first_month, last_month (organisation=Education Week)
+R_bar_OPP53250	bar	OPP53250 2009-05 to 2012-08	R_bar_OPP53250	input/tables/grant_spans.tsv grant_id=OPP53250 columns first_month, last_month (organisation=Education Week)
+R_bar_OPP1049802	bar	OPP1049802 2011-11 to 2013-11	R_bar_OPP1049802	input/tables/grant_spans.tsv grant_id=OPP1049802 columns first_month, last_month (organisation=Education Week)
+R_bar_OPP1110962	bar	OPP1110962 2014-07 to 2015-07	R_bar_OPP1110962	input/tables/grant_spans.tsv grant_id=OPP1110962 columns first_month, last_month (organisation=Education Week)
+R_bar_OPP1138911	bar	OPP1138911 2015-10 to 2018-09	R_bar_OPP1138911	input/tables/grant_spans.tsv grant_id=OPP1138911 columns first_month, last_month (organisation=Education Week)
+R_bar_OPP1141577	bar	OPP1141577 2015-11 to 2016-10	R_bar_OPP1141577	input/tables/grant_spans.tsv grant_id=OPP1141577 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-000893	bar	INV-000893 2019-04 to 2022-03	R_bar_INV-000893	input/tables/grant_spans.tsv grant_id=INV-000893 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-044460	bar	INV-044460 2022-04 to 2025-02	R_bar_INV-044460	input/tables/grant_spans.tsv grant_id=INV-044460 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-052529	bar	INV-052529 2022-11 to 2023-10	R_bar_INV-052529	input/tables/grant_spans.tsv grant_id=INV-052529 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-057675	bar	INV-057675 2023-03 to 2023-08	R_bar_INV-057675	input/tables/grant_spans.tsv grant_id=INV-057675 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-057477	bar	INV-057477 2023-10 to 2026-11	R_bar_INV-057477	input/tables/grant_spans.tsv grant_id=INV-057477 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-078073	bar	INV-078073 2024-09 to 2025-03	R_bar_INV-078073	input/tables/grant_spans.tsv grant_id=INV-078073 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-071897	bar	INV-071897 2025-08 to 2026-07	R_bar_INV-071897	input/tables/grant_spans.tsv grant_id=INV-071897 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-087254	bar	INV-087254 2025-09 to 2026-12	R_bar_INV-087254	input/tables/grant_spans.tsv grant_id=INV-087254 columns first_month, last_month (organisation=Education Week)
+R_bar_INV-106935	bar	INV-106935 2026-10 to 2027-06	R_bar_INV-106935	input/tables/grant_spans.tsv grant_id=INV-106935 columns first_month, last_month (organisation=Education Week)
+R_row6_name	organisation	EdSource	R_row6_name	input/tables/org_timeline.tsv row 7 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row6_years	years running	22	R_row6_years	input/tables/org_timeline.tsv organisation=EdSource column years_with_a_grant_running
+R_bar_OPP27353	bar	OPP27353 2003-03 to 2003-08	R_bar_OPP27353	input/tables/grant_spans.tsv grant_id=OPP27353 columns first_month, last_month (organisation=EdSource)
+R_bar_OPP33913	bar	OPP33913 2004-07 to 2007-06	R_bar_OPP33913	input/tables/grant_spans.tsv grant_id=OPP33913 columns first_month, last_month (organisation=EdSource)
+R_bar_OPP37627	bar	OPP37627 2005-01 to 2005-11	R_bar_OPP37627	input/tables/grant_spans.tsv grant_id=OPP37627 columns first_month, last_month (organisation=EdSource)
+R_bar_OPP41472	bar	OPP41472 2006-01 to 2006-06	R_bar_OPP41472	input/tables/grant_spans.tsv grant_id=OPP41472 columns first_month, last_month (organisation=EdSource)
+R_bar_OPP48525	bar	OPP48525 2007-07 to 2010-06	R_bar_OPP48525	input/tables/grant_spans.tsv grant_id=OPP48525 columns first_month, last_month (organisation=EdSource)
+R_bar_OPP1113244	bar	OPP1113244 2014-07 to 2016-01	R_bar_OPP1113244	input/tables/grant_spans.tsv grant_id=OPP1113244 columns first_month, last_month (organisation=EdSource)
+R_bar_OPP1155968	bar	OPP1155968 2016-06 to 2018-06	R_bar_OPP1155968	input/tables/grant_spans.tsv grant_id=OPP1155968 columns first_month, last_month (organisation=EdSource)
+R_bar_INV-008573	bar	INV-008573 2018-07 to 2020-06	R_bar_INV-008573	input/tables/grant_spans.tsv grant_id=INV-008573 columns first_month, last_month (organisation=EdSource)
+R_bar_INV-018894	bar	INV-018894 2020-10 to 2022-08	R_bar_INV-018894	input/tables/grant_spans.tsv grant_id=INV-018894 columns first_month, last_month (organisation=EdSource)
+R_bar_INV-046883	bar	INV-046883 2022-11 to 2024-10	R_bar_INV-046883	input/tables/grant_spans.tsv grant_id=INV-046883 columns first_month, last_month (organisation=EdSource)
+R_bar_INV-071726	bar	INV-071726 2024-11 to 2025-10	R_bar_INV-071726	input/tables/grant_spans.tsv grant_id=INV-071726 columns first_month, last_month (organisation=EdSource)
+R_bar_INV-095299	bar	INV-095299 2025-09 to 2026-08	R_bar_INV-095299	input/tables/grant_spans.tsv grant_id=INV-095299 columns first_month, last_month (organisation=EdSource)
+R_bar_INV-106803	bar	INV-106803 2026-09 to 2027-03	R_bar_INV-106803	input/tables/grant_spans.tsv grant_id=INV-106803 columns first_month, last_month (organisation=EdSource)
+R_row7_name	organisation	MTV Staying Alive Foundation	R_row7_name	input/tables/org_timeline.tsv row 8 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row7_years	years running	18	R_row7_years	input/tables/org_timeline.tsv organisation=MTV Staying Alive Foundation column years_with_a_grant_running
+R_bar_OPP51039	bar	OPP51039 2008-10 to 2009-12	R_bar_OPP51039	input/tables/grant_spans.tsv grant_id=OPP51039 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_OPP1068837	bar	OPP1068837 2012-11 to 2015-05	R_bar_OPP1068837	input/tables/grant_spans.tsv grant_id=OPP1068837 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_OPP1137355	bar	OPP1137355 2015-10 to 2016-03	R_bar_OPP1137355	input/tables/grant_spans.tsv grant_id=OPP1137355 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_INV-009671	bar	INV-009671 2016-11 to 2021-03	R_bar_INV-009671	input/tables/grant_spans.tsv grant_id=INV-009671 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_INV-050411	bar	INV-050411 2022-11 to 2024-05	R_bar_INV-050411	input/tables/grant_spans.tsv grant_id=INV-050411 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_INV-039764	bar	INV-039764 2022-11 to 2025-03	R_bar_INV-039764	input/tables/grant_spans.tsv grant_id=INV-039764 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_INV-061966	bar	INV-061966 2023-10 to 2026-02	R_bar_INV-061966	input/tables/grant_spans.tsv grant_id=INV-061966 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_INV-075379	bar	INV-075379 2024-10 to 2026-02	R_bar_INV-075379	input/tables/grant_spans.tsv grant_id=INV-075379 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_bar_INV-103316	bar	INV-103316 2026-05 to 2027-01	R_bar_INV-103316	input/tables/grant_spans.tsv grant_id=INV-103316 columns first_month, last_month (organisation=MTV Staying Alive Foundation)
+R_row8_name	organisation	The Guardian	R_row8_name	input/tables/org_timeline.tsv row 9 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row8_years	years running	17	R_row8_years	input/tables/org_timeline.tsv organisation=The Guardian column years_with_a_grant_running
+R_bar_OPP1034962	bar	OPP1034962 2011-08 to 2017-08	R_bar_OPP1034962	input/tables/grant_spans.tsv grant_id=OPP1034962 columns first_month, last_month (organisation=The Guardian)
+R_bar_OPP1156923	bar	OPP1156923 2016-10 to 2018-03	R_bar_OPP1156923	input/tables/grant_spans.tsv grant_id=OPP1156923 columns first_month, last_month (organisation=The Guardian)
+R_bar_INV-008087	bar	INV-008087 2017-11 to 2020-07	R_bar_INV-008087	input/tables/grant_spans.tsv grant_id=INV-008087 columns first_month, last_month (organisation=The Guardian)
+R_bar_INV-009385	bar	INV-009385 2018-09 to 2018-10	R_bar_INV-009385	input/tables/grant_spans.tsv grant_id=INV-009385 columns first_month, last_month (organisation=The Guardian)
+R_bar_INV-004479	bar	INV-004479 2020-02 to 2022-04	R_bar_INV-004479	input/tables/grant_spans.tsv grant_id=INV-004479 columns first_month, last_month (organisation=The Guardian)
+R_bar_INV-017377	bar	INV-017377 2020-09 to 2023-08	R_bar_INV-017377	input/tables/grant_spans.tsv grant_id=INV-017377 columns first_month, last_month (organisation=The Guardian)
+R_bar_INV-052456	bar	INV-052456 2022-11 to 2023-10	R_bar_INV-052456	input/tables/grant_spans.tsv grant_id=INV-052456 columns first_month, last_month (organisation=The Guardian)
+R_bar_INV-055778	bar	INV-055778 2023-08 to 2027-03	R_bar_INV-055778	input/tables/grant_spans.tsv grant_id=INV-055778 columns first_month, last_month (organisation=The Guardian)
+R_row9_name	organisation	European Journalism Centre	R_row9_name	input/tables/org_timeline.tsv row 10 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row9_years	years running	16	R_row9_years	input/tables/org_timeline.tsv organisation=European Journalism Centre column years_with_a_grant_running
+R_bar_OPP1066334	bar	OPP1066334 2012-11 to 2016-12	R_bar_OPP1066334	input/tables/grant_spans.tsv grant_id=OPP1066334 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_OPP1155757	bar	OPP1155757 2016-07 to 2019-04	R_bar_OPP1155757	input/tables/grant_spans.tsv grant_id=OPP1155757 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_OPP1159950	bar	OPP1159950 2016-09 to 2017-12	R_bar_OPP1159950	input/tables/grant_spans.tsv grant_id=OPP1159950 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_OPP1159884	bar	OPP1159884 2016-10 to 2018-06	R_bar_OPP1159884	input/tables/grant_spans.tsv grant_id=OPP1159884 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_OPP1161243	bar	OPP1161243 2016-10 to 2018-12	R_bar_OPP1161243	input/tables/grant_spans.tsv grant_id=OPP1161243 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_OPP1173634	bar	OPP1173634 2017-11 to 2018-11	R_bar_OPP1173634	input/tables/grant_spans.tsv grant_id=OPP1173634 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_OPP1198283	bar	OPP1198283 2018-09 to 2018-12	R_bar_OPP1198283	input/tables/grant_spans.tsv grant_id=OPP1198283 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_INV-008398	bar	INV-008398 2019-06 to 2023-05	R_bar_INV-008398	input/tables/grant_spans.tsv grant_id=INV-008398 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_INV-031631	bar	INV-031631 2021-10 to 2024-10	R_bar_INV-031631	input/tables/grant_spans.tsv grant_id=INV-031631 columns first_month, last_month (organisation=European Journalism Centre)
+R_bar_INV-076513	bar	INV-076513 2025-08 to 2027-07	R_bar_INV-076513	input/tables/grant_spans.tsv grant_id=INV-076513 columns first_month, last_month (organisation=European Journalism Centre)
+R_row10_name	organisation	TED	R_row10_name	input/tables/org_timeline.tsv row 11 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row10_years	years running	16	R_row10_years	input/tables/org_timeline.tsv organisation=TED column years_with_a_grant_running
+R_bar_OPP1030599	bar	OPP1030599 2011-05 to 2013-12	R_bar_OPP1030599	input/tables/grant_spans.tsv grant_id=OPP1030599 columns first_month, last_month (organisation=TED)
+R_bar_OPP1095070	bar	OPP1095070 2013-11 to 2017-09	R_bar_OPP1095070	input/tables/grant_spans.tsv grant_id=OPP1095070 columns first_month, last_month (organisation=TED)
+R_bar_INV-005235	bar	INV-005235 2020-10 to 2023-09	R_bar_INV-005235	input/tables/grant_spans.tsv grant_id=INV-005235 columns first_month, last_month (organisation=TED)
+R_bar_INV-035915	bar	INV-035915 2021-11 to 2023-01	R_bar_INV-035915	input/tables/grant_spans.tsv grant_id=INV-035915 columns first_month, last_month (organisation=TED)
+R_bar_INV-055569	bar	INV-055569 2023-08 to 2024-12	R_bar_INV-055569	input/tables/grant_spans.tsv grant_id=INV-055569 columns first_month, last_month (organisation=TED)
+R_bar_INV-104500	bar	INV-104500 2026-09 to 2029-11	R_bar_INV-104500	input/tables/grant_spans.tsv grant_id=INV-104500 columns first_month, last_month (organisation=TED)
+R_row11_name	organisation	Project Syndicate	R_row11_name	input/tables/org_timeline.tsv row 12 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row11_years	years running	16	R_row11_years	input/tables/org_timeline.tsv organisation=Project Syndicate column years_with_a_grant_running
+R_bar_OPP1064857	bar	OPP1064857 2012-11 to 2016-12	R_bar_OPP1064857	input/tables/grant_spans.tsv grant_id=OPP1064857 columns first_month, last_month (organisation=Project Syndicate)
+R_bar_INV-009801	bar	INV-009801 2016-10 to 2019-11	R_bar_INV-009801	input/tables/grant_spans.tsv grant_id=INV-009801 columns first_month, last_month (organisation=Project Syndicate)
+R_bar_INV-010022	bar	INV-010022 2019-10 to 2022-12	R_bar_INV-010022	input/tables/grant_spans.tsv grant_id=INV-010022 columns first_month, last_month (organisation=Project Syndicate)
+R_bar_INV-043280	bar	INV-043280 2022-11 to 2025-10	R_bar_INV-043280	input/tables/grant_spans.tsv grant_id=INV-043280 columns first_month, last_month (organisation=Project Syndicate)
+R_bar_INV-086813	bar	INV-086813 2025-10 to 2027-03	R_bar_INV-086813	input/tables/grant_spans.tsv grant_id=INV-086813 columns first_month, last_month (organisation=Project Syndicate)
+R_row12_name	organisation	The Moth	R_row12_name	input/tables/org_timeline.tsv row 13 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row12_years	years running	15	R_row12_years	input/tables/org_timeline.tsv organisation=The Moth column years_with_a_grant_running
+R_bar_OPP1117697	bar	OPP1117697 2014-11 to 2016-04	R_bar_OPP1117697	input/tables/grant_spans.tsv grant_id=OPP1117697 columns first_month, last_month (organisation=The Moth)
+R_bar_OPP1145618	bar	OPP1145618 2015-10 to 2015-10	R_bar_OPP1145618	input/tables/grant_spans.tsv grant_id=OPP1145618 columns first_month, last_month (organisation=The Moth)
+R_bar_OPP1151199	bar	OPP1151199 2016-06 to 2018-02	R_bar_OPP1151199	input/tables/grant_spans.tsv grant_id=OPP1151199 columns first_month, last_month (organisation=The Moth)
+R_bar_INV-009539	bar	INV-009539 2017-11 to 2021-03	R_bar_INV-009539	input/tables/grant_spans.tsv grant_id=INV-009539 columns first_month, last_month (organisation=The Moth)
+R_bar_INV-004803	bar	INV-004803 2021-03 to 2024-05	R_bar_INV-004803	input/tables/grant_spans.tsv grant_id=INV-004803 columns first_month, last_month (organisation=The Moth)
+R_bar_INV-069777	bar	INV-069777 2024-04 to 2026-03	R_bar_INV-069777	input/tables/grant_spans.tsv grant_id=INV-069777 columns first_month, last_month (organisation=The Moth)
+R_bar_INV-103436	bar	INV-103436 2026-04 to 2026-11	R_bar_INV-103436	input/tables/grant_spans.tsv grant_id=INV-103436 columns first_month, last_month (organisation=The Moth)
+R_bar_INV-106274	bar	INV-106274 2026-10 to 2028-09	R_bar_INV-106274	input/tables/grant_spans.tsv grant_id=INV-106274 columns first_month, last_month (organisation=The Moth)
+R_row13_name	organisation	El País	R_row13_name	input/tables/org_timeline.tsv row 14 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row13_years	years running	15	R_row13_years	input/tables/org_timeline.tsv organisation=El País column years_with_a_grant_running
+R_bar_OPP1090828	bar	OPP1090828 2013-10 to 2016-11	R_bar_OPP1090828	input/tables/grant_spans.tsv grant_id=OPP1090828 columns first_month, last_month (organisation=El País)
+R_bar_INV-009467	bar	INV-009467 2016-10 to 2022-05	R_bar_INV-009467	input/tables/grant_spans.tsv grant_id=INV-009467 columns first_month, last_month (organisation=El País)
+R_bar_INV-042234	bar	INV-042234 2022-10 to 2025-08	R_bar_INV-042234	input/tables/grant_spans.tsv grant_id=INV-042234 columns first_month, last_month (organisation=El País)
+R_bar_INV-086743	bar	INV-086743 2025-10 to 2027-03	R_bar_INV-086743	input/tables/grant_spans.tsv grant_id=INV-086743 columns first_month, last_month (organisation=El País)
+R_row14_name	organisation	Washington News Council	R_row14_name	input/tables/org_timeline.tsv row 15 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row14_years	years running	15	R_row14_years	input/tables/org_timeline.tsv organisation=Washington News Council column years_with_a_grant_running
+R_bar_OPP294	bar	OPP294 1998-12 to 1999-11	R_bar_OPP294	input/tables/grant_spans.tsv grant_id=OPP294 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP12	bar	OPP12 1999-09 to 2002-08	R_bar_OPP12	input/tables/grant_spans.tsv grant_id=OPP12 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP17009	bar	OPP17009 2001-11 to 2002-10	R_bar_OPP17009	input/tables/grant_spans.tsv grant_id=OPP17009 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP24876	bar	OPP24876 2002-10 to 2003-09	R_bar_OPP24876	input/tables/grant_spans.tsv grant_id=OPP24876 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP19447	bar	OPP19447 2002-10 to 2005-09	R_bar_OPP19447	input/tables/grant_spans.tsv grant_id=OPP19447 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP31493	bar	OPP31493 2003-11 to 2004-10	R_bar_OPP31493	input/tables/grant_spans.tsv grant_id=OPP31493 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP36673	bar	OPP36673 2004-10 to 2005-09	R_bar_OPP36673	input/tables/grant_spans.tsv grant_id=OPP36673 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP40390	bar	OPP40390 2005-09 to 2006-08	R_bar_OPP40390	input/tables/grant_spans.tsv grant_id=OPP40390 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP47059	bar	OPP47059 2006-10 to 2007-09	R_bar_OPP47059	input/tables/grant_spans.tsv grant_id=OPP47059 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP48928	bar	OPP48928 2007-07 to 2008-06	R_bar_OPP48928	input/tables/grant_spans.tsv grant_id=OPP48928 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP51426	bar	OPP51426 2008-06 to 2010-10	R_bar_OPP51426	input/tables/grant_spans.tsv grant_id=OPP51426 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP1013497	bar	OPP1013497 2009-11 to 2012-12	R_bar_OPP1013497	input/tables/grant_spans.tsv grant_id=OPP1013497 columns first_month, last_month (organisation=Washington News Council)
+R_bar_OPP1048246	bar	OPP1048246 2011-09 to 2011-12	R_bar_OPP1048246	input/tables/grant_spans.tsv grant_id=OPP1048246 columns first_month, last_month (organisation=Washington News Council)
+R_row15_name	organisation	Shujaaz (Well Told Story)	R_row15_name	input/tables/org_timeline.tsv row 16 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row15_years	years running	14	R_row15_years	input/tables/org_timeline.tsv organisation=Shujaaz (Well Told Story) column years_with_a_grant_running
+R_bar_OPP1089212	bar	OPP1089212 2013-11 to 2017-08	R_bar_OPP1089212	input/tables/grant_spans.tsv grant_id=OPP1089212 columns first_month, last_month (organisation=Shujaaz (Well Told Story))
+R_bar_INV-009998	bar	INV-009998 2015-11 to 2018-11	R_bar_INV-009998	input/tables/grant_spans.tsv grant_id=INV-009998 columns first_month, last_month (organisation=Shujaaz (Well Told Story))
+R_bar_OPP1160156	bar	OPP1160156 2016-10 to 2018-12	R_bar_OPP1160156	input/tables/grant_spans.tsv grant_id=OPP1160156 columns first_month, last_month (organisation=Shujaaz (Well Told Story))
+R_bar_INV-009926	bar	INV-009926 2018-11 to 2022-02	R_bar_INV-009926	input/tables/grant_spans.tsv grant_id=INV-009926 columns first_month, last_month (organisation=Shujaaz (Well Told Story))
+R_bar_INV-044734	bar	INV-044734 2022-08 to 2026-11	R_bar_INV-044734	input/tables/grant_spans.tsv grant_id=INV-044734 columns first_month, last_month (organisation=Shujaaz (Well Told Story))
+R_row16_name	organisation	Public Radio International	R_row16_name	input/tables/org_timeline.tsv row 17 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row16_years	years running	14	R_row16_years	input/tables/org_timeline.tsv organisation=Public Radio International column years_with_a_grant_running
+R_bar_OPP29990	bar	OPP29990 2004-07 to 2007-06	R_bar_OPP29990	input/tables/grant_spans.tsv grant_id=OPP29990 columns first_month, last_month (organisation=Public Radio International)
+R_bar_OPP47921	bar	OPP47921 2007-10 to 2010-12	R_bar_OPP47921	input/tables/grant_spans.tsv grant_id=OPP47921 columns first_month, last_month (organisation=Public Radio International)
+R_bar_OPP47921_01	bar	OPP47921_01 2007-10 to 2010-12	R_bar_OPP47921_01	input/tables/grant_spans.tsv grant_id=OPP47921_01 columns first_month, last_month (organisation=Public Radio International)
+R_bar_OPP1044208	bar	OPP1044208 2012-05 to 2014-04	R_bar_OPP1044208	input/tables/grant_spans.tsv grant_id=OPP1044208 columns first_month, last_month (organisation=Public Radio International)
+R_bar_OPP1113219	bar	OPP1113219 2014-08 to 2016-02	R_bar_OPP1113219	input/tables/grant_spans.tsv grant_id=OPP1113219 columns first_month, last_month (organisation=Public Radio International)
+R_bar_OPP1154170	bar	OPP1154170 2016-06 to 2018-08	R_bar_OPP1154170	input/tables/grant_spans.tsv grant_id=OPP1154170 columns first_month, last_month (organisation=Public Radio International)
+R_row17_name	organisation	Le Monde	R_row17_name	input/tables/org_timeline.tsv row 18 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row17_years	years running	14	R_row17_years	input/tables/org_timeline.tsv organisation=Le Monde column years_with_a_grant_running
+R_bar_OPP1113772	bar	OPP1113772 2014-11 to 2015-10	R_bar_OPP1113772	input/tables/grant_spans.tsv grant_id=OPP1113772 columns first_month, last_month (organisation=Le Monde)
+R_bar_OPP1141691	bar	OPP1141691 2015-12 to 2016-11	R_bar_OPP1141691	input/tables/grant_spans.tsv grant_id=OPP1141691 columns first_month, last_month (organisation=Le Monde)
+R_bar_OPP1159845	bar	OPP1159845 2016-11 to 2017-10	R_bar_OPP1159845	input/tables/grant_spans.tsv grant_id=OPP1159845 columns first_month, last_month (organisation=Le Monde)
+R_bar_OPP1183947	bar	OPP1183947 2017-11 to 2018-11	R_bar_OPP1183947	input/tables/grant_spans.tsv grant_id=OPP1183947 columns first_month, last_month (organisation=Le Monde)
+R_bar_INV-008322	bar	INV-008322 2019-03 to 2022-05	R_bar_INV-008322	input/tables/grant_spans.tsv grant_id=INV-008322 columns first_month, last_month (organisation=Le Monde)
+R_bar_INV-032090	bar	INV-032090 2022-08 to 2025-07	R_bar_INV-032090	input/tables/grant_spans.tsv grant_id=INV-032090 columns first_month, last_month (organisation=Le Monde)
+R_bar_INV-086897	bar	INV-086897 2025-09 to 2027-02	R_bar_INV-086897	input/tables/grant_spans.tsv grant_id=INV-086897 columns first_month, last_month (organisation=Le Monde)
+R_row18_name	organisation	The Texas Tribune	R_row18_name	input/tables/org_timeline.tsv row 19 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row18_years	years running	13	R_row18_years	input/tables/org_timeline.tsv organisation=The Texas Tribune column years_with_a_grant_running
+R_bar_OPP1134744	bar	OPP1134744 2015-10 to 2016-10	R_bar_OPP1134744	input/tables/grant_spans.tsv grant_id=OPP1134744 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_OPP1159865	bar	OPP1159865 2016-10 to 2018-09	R_bar_OPP1159865	input/tables/grant_spans.tsv grant_id=OPP1159865 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_INV-010491	bar	INV-010491 2018-09 to 2020-08	R_bar_INV-010491	input/tables/grant_spans.tsv grant_id=INV-010491 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_INV-001422	bar	INV-001422 2019-06 to 2020-07	R_bar_INV-001422	input/tables/grant_spans.tsv grant_id=INV-001422 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_INV-018834	bar	INV-018834 2020-08 to 2022-01	R_bar_INV-018834	input/tables/grant_spans.tsv grant_id=INV-018834 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_INV-042465	bar	INV-042465 2022-02 to 2023-07	R_bar_INV-042465	input/tables/grant_spans.tsv grant_id=INV-042465 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_INV-059290	bar	INV-059290 2023-09 to 2025-07	R_bar_INV-059290	input/tables/grant_spans.tsv grant_id=INV-059290 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_INV-087891	bar	INV-087891 2025-09 to 2026-08	R_bar_INV-087891	input/tables/grant_spans.tsv grant_id=INV-087891 columns first_month, last_month (organisation=The Texas Tribune)
+R_bar_INV-106804	bar	INV-106804 2026-09 to 2027-02	R_bar_INV-106804	input/tables/grant_spans.tsv grant_id=INV-106804 columns first_month, last_month (organisation=The Texas Tribune)
+R_row19_name	organisation	Nation Media Group	R_row19_name	input/tables/org_timeline.tsv row 20 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row19_years	years running	12	R_row19_years	input/tables/org_timeline.tsv organisation=Nation Media Group column years_with_a_grant_running
+R_bar_OPP1155086	bar	OPP1155086 2016-09 to 2019-03	R_bar_OPP1155086	input/tables/grant_spans.tsv grant_id=OPP1155086 columns first_month, last_month (organisation=Nation Media Group)
+R_bar_INV-007318	bar	INV-007318 2019-02 to 2022-04	R_bar_INV-007318	input/tables/grant_spans.tsv grant_id=INV-007318 columns first_month, last_month (organisation=Nation Media Group)
+R_bar_INV-042972	bar	INV-042972 2022-10 to 2025-06	R_bar_INV-042972	input/tables/grant_spans.tsv grant_id=INV-042972 columns first_month, last_month (organisation=Nation Media Group)
+R_bar_INV-086741	bar	INV-086741 2025-09 to 2027-02	R_bar_INV-086741	input/tables/grant_spans.tsv grant_id=INV-086741 columns first_month, last_month (organisation=Nation Media Group)
+R_row20_name	organisation	Solutions Journalism Network	R_row20_name	input/tables/org_timeline.tsv row 21 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row20_years	years running	12	R_row20_years	input/tables/org_timeline.tsv organisation=Solutions Journalism Network column years_with_a_grant_running
+R_bar_OPP1117438	bar	OPP1117438 2014-10 to 2016-06	R_bar_OPP1117438	input/tables/grant_spans.tsv grant_id=OPP1117438 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_bar_OPP1137702	bar	OPP1137702 2015-09 to 2016-09	R_bar_OPP1137702	input/tables/grant_spans.tsv grant_id=OPP1137702 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_bar_OPP1154244	bar	OPP1154244 2016-07 to 2018-04	R_bar_OPP1154244	input/tables/grant_spans.tsv grant_id=OPP1154244 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_bar_OPP1157555	bar	OPP1157555 2016-09 to 2019-04	R_bar_OPP1157555	input/tables/grant_spans.tsv grant_id=OPP1157555 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_bar_OPP1183090	bar	OPP1183090 2017-10 to 2019-11	R_bar_OPP1183090	input/tables/grant_spans.tsv grant_id=OPP1183090 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_bar_INV-008542	bar	INV-008542 2018-09 to 2020-08	R_bar_INV-008542	input/tables/grant_spans.tsv grant_id=INV-008542 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_bar_INV-002310	bar	INV-002310 2019-11 to 2021-10	R_bar_INV-002310	input/tables/grant_spans.tsv grant_id=INV-002310 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_bar_INV-004537	bar	INV-004537 2020-08 to 2025-12	R_bar_INV-004537	input/tables/grant_spans.tsv grant_id=INV-004537 columns first_month, last_month (organisation=Solutions Journalism Network)
+R_row21_name	organisation	The Conversation Africa	R_row21_name	input/tables/org_timeline.tsv row 22 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row21_years	years running	12	R_row21_years	input/tables/org_timeline.tsv organisation=The Conversation Africa column years_with_a_grant_running
+R_bar_OPP1158524	bar	OPP1158524 2016-10 to 2019-01	R_bar_OPP1158524	input/tables/grant_spans.tsv grant_id=OPP1158524 columns first_month, last_month (organisation=The Conversation Africa)
+R_bar_INV-008294	bar	INV-008294 2019-02 to 2022-11	R_bar_INV-008294	input/tables/grant_spans.tsv grant_id=INV-008294 columns first_month, last_month (organisation=The Conversation Africa)
+R_bar_INV-043135	bar	INV-043135 2022-10 to 2025-11	R_bar_INV-043135	input/tables/grant_spans.tsv grant_id=INV-043135 columns first_month, last_month (organisation=The Conversation Africa)
+R_bar_INV-086751	bar	INV-086751 2025-09 to 2026-11	R_bar_INV-086751	input/tables/grant_spans.tsv grant_id=INV-086751 columns first_month, last_month (organisation=The Conversation Africa)
+R_bar_INV-112720	bar	INV-112720 2026-10 to 2027-12	R_bar_INV-112720	input/tables/grant_spans.tsv grant_id=INV-112720 columns first_month, last_month (organisation=The Conversation Africa)
+R_row22_name	organisation	The Telegraph	R_row22_name	input/tables/org_timeline.tsv row 23 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row22_years	years running	12	R_row22_years	input/tables/org_timeline.tsv organisation=The Telegraph column years_with_a_grant_running
+R_bar_INV-008731	bar	INV-008731 2017-11 to 2022-01	R_bar_INV-008731	input/tables/grant_spans.tsv grant_id=INV-008731 columns first_month, last_month (organisation=The Telegraph)
+R_bar_INV-032088	bar	INV-032088 2022-03 to 2025-11	R_bar_INV-032088	input/tables/grant_spans.tsv grant_id=INV-032088 columns first_month, last_month (organisation=The Telegraph)
+R_bar_INV-085652	bar	INV-085652 2025-03 to 2028-02	R_bar_INV-085652	input/tables/grant_spans.tsv grant_id=INV-085652 columns first_month, last_month (organisation=The Telegraph)
+R_row23_name	organisation	The 74	R_row23_name	input/tables/org_timeline.tsv row 24 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row23_years	years running	12	R_row23_years	input/tables/org_timeline.tsv organisation=The 74 column years_with_a_grant_running
+R_bar_OPP1156708	bar	OPP1156708 2016-08 to 2017-12	R_bar_OPP1156708	input/tables/grant_spans.tsv grant_id=OPP1156708 columns first_month, last_month (organisation=The 74)
+R_bar_INV-010554	bar	INV-010554 2016-12 to 2019-11	R_bar_INV-010554	input/tables/grant_spans.tsv grant_id=INV-010554 columns first_month, last_month (organisation=The 74)
+R_bar_OPP1202977	bar	OPP1202977 2018-10 to 2019-11	R_bar_OPP1202977	input/tables/grant_spans.tsv grant_id=OPP1202977 columns first_month, last_month (organisation=The 74)
+R_bar_INV-006309	bar	INV-006309 2020-07 to 2021-10	R_bar_INV-006309	input/tables/grant_spans.tsv grant_id=INV-006309 columns first_month, last_month (organisation=The 74)
+R_bar_INV-034136	bar	INV-034136 2022-01 to 2023-07	R_bar_INV-034136	input/tables/grant_spans.tsv grant_id=INV-034136 columns first_month, last_month (organisation=The 74)
+R_bar_INV-059380	bar	INV-059380 2023-08 to 2025-06	R_bar_INV-059380	input/tables/grant_spans.tsv grant_id=INV-059380 columns first_month, last_month (organisation=The 74)
+R_bar_INV-087707	bar	INV-087707 2025-08 to 2026-07	R_bar_INV-087707	input/tables/grant_spans.tsv grant_id=INV-087707 columns first_month, last_month (organisation=The 74)
+R_bar_INV-106903	bar	INV-106903 2026-09 to 2027-10	R_bar_INV-106903	input/tables/grant_spans.tsv grant_id=INV-106903 columns first_month, last_month (organisation=The 74)
+R_row24_name	organisation	WETA (producer of PBS NewsHour)	R_row24_name	input/tables/org_timeline.tsv row 25 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row24_years	years running	12	R_row24_years	input/tables/org_timeline.tsv organisation=WETA (producer of PBS NewsHour) column years_with_a_grant_running
+R_bar_OPP295	bar	OPP295 1998-02 to 1999-01	R_bar_OPP295	input/tables/grant_spans.tsv grant_id=OPP295 columns first_month, last_month (organisation=WETA (producer of PBS NewsHour))
+R_bar_OPP49287	bar	OPP49287 2008-10 to 2011-11	R_bar_OPP49287	input/tables/grant_spans.tsv grant_id=OPP49287 columns first_month, last_month (organisation=WETA (producer of PBS NewsHour))
+R_bar_OPP1134160	bar	OPP1134160 2015-09 to 2016-08	R_bar_OPP1134160	input/tables/grant_spans.tsv grant_id=OPP1134160 columns first_month, last_month (organisation=WETA (producer of PBS NewsHour))
+R_bar_INV-030653	bar	INV-030653 2021-05 to 2023-04	R_bar_INV-030653	input/tables/grant_spans.tsv grant_id=INV-030653 columns first_month, last_month (organisation=WETA (producer of PBS NewsHour))
+R_bar_INV-057487	bar	INV-057487 2023-05 to 2024-04	R_bar_INV-057487	input/tables/grant_spans.tsv grant_id=INV-057487 columns first_month, last_month (organisation=WETA (producer of PBS NewsHour))
+R_row25_name	organisation	CJID (ex-Premium Times Centre)	R_row25_name	input/tables/org_timeline.tsv row 26 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row25_years	years running	12	R_row25_years	input/tables/org_timeline.tsv organisation=CJID (ex-Premium Times Centre) column years_with_a_grant_running
+R_bar_OPP1159613	bar	OPP1159613 2016-09 to 2018-08	R_bar_OPP1159613	input/tables/grant_spans.tsv grant_id=OPP1159613 columns first_month, last_month (organisation=CJID (ex-Premium Times Centre))
+R_bar_INV-006492	bar	INV-006492 2018-11 to 2022-08	R_bar_INV-006492	input/tables/grant_spans.tsv grant_id=INV-006492 columns first_month, last_month (organisation=CJID (ex-Premium Times Centre))
+R_bar_INV-030520	bar	INV-030520 2021-10 to 2025-10	R_bar_INV-030520	input/tables/grant_spans.tsv grant_id=INV-030520 columns first_month, last_month (organisation=CJID (ex-Premium Times Centre))
+R_bar_INV-086744	bar	INV-086744 2025-10 to 2027-03	R_bar_INV-086744	input/tables/grant_spans.tsv grant_id=INV-086744 columns first_month, last_month (organisation=CJID (ex-Premium Times Centre))
+R_row26_name	organisation	Africa Check	R_row26_name	input/tables/org_timeline.tsv row 27 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row26_years	years running	12	R_row26_years	input/tables/org_timeline.tsv organisation=Africa Check column years_with_a_grant_running
+R_bar_OPP1176188	bar	OPP1176188 2017-09 to 2019-05	R_bar_OPP1176188	input/tables/grant_spans.tsv grant_id=OPP1176188 columns first_month, last_month (organisation=Africa Check)
+R_bar_INV-009706	bar	INV-009706 2019-08 to 2026-04	R_bar_INV-009706	input/tables/grant_spans.tsv grant_id=INV-009706 columns first_month, last_month (organisation=Africa Check)
+R_bar_INV-112744	bar	INV-112744 2026-10 to 2028-09	R_bar_INV-112744	input/tables/grant_spans.tsv grant_id=INV-112744 columns first_month, last_month (organisation=Africa Check)
+R_row27_name	organisation	Civic News Company (Chalkbeat)	R_row27_name	input/tables/org_timeline.tsv row 28 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row27_years	years running	12	R_row27_years	input/tables/org_timeline.tsv organisation=Civic News Company (Chalkbeat) column years_with_a_grant_running
+R_bar_OPP1099534	bar	OPP1099534 2014-03 to 2016-01	R_bar_OPP1099534	input/tables/grant_spans.tsv grant_id=OPP1099534 columns first_month, last_month (organisation=Civic News Company (Chalkbeat))
+R_bar_OPP1159098	bar	OPP1159098 2016-10 to 2018-03	R_bar_OPP1159098	input/tables/grant_spans.tsv grant_id=OPP1159098 columns first_month, last_month (organisation=Civic News Company (Chalkbeat))
+R_bar_INV-009376	bar	INV-009376 2018-08 to 2020-08	R_bar_INV-009376	input/tables/grant_spans.tsv grant_id=INV-009376 columns first_month, last_month (organisation=Civic News Company (Chalkbeat))
+R_bar_INV-018390	bar	INV-018390 2020-09 to 2022-02	R_bar_INV-018390	input/tables/grant_spans.tsv grant_id=INV-018390 columns first_month, last_month (organisation=Civic News Company (Chalkbeat))
+R_bar_INV-043148	bar	INV-043148 2022-05 to 2023-09	R_bar_INV-043148	input/tables/grant_spans.tsv grant_id=INV-043148 columns first_month, last_month (organisation=Civic News Company (Chalkbeat))
+R_bar_INV-059291	bar	INV-059291 2023-09 to 2025-01	R_bar_INV-059291	input/tables/grant_spans.tsv grant_id=INV-059291 columns first_month, last_month (organisation=Civic News Company (Chalkbeat))
+R_bar_INV-085721	bar	INV-085721 2025-02 to 2025-07	R_bar_INV-085721	input/tables/grant_spans.tsv grant_id=INV-085721 columns first_month, last_month (organisation=Civic News Company (Chalkbeat))
+R_row28_name	organisation	Girl Effect	R_row28_name	input/tables/org_timeline.tsv row 29 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row28_years	years running	11	R_row28_years	input/tables/org_timeline.tsv organisation=Girl Effect column years_with_a_grant_running
+R_bar_INV-006858	bar	INV-006858 2017-05 to 2019-04	R_bar_INV-006858	input/tables/grant_spans.tsv grant_id=INV-006858 columns first_month, last_month (organisation=Girl Effect)
+R_bar_INV-046036	bar	INV-046036 2022-11 to 2023-06	R_bar_INV-046036	input/tables/grant_spans.tsv grant_id=INV-046036 columns first_month, last_month (organisation=Girl Effect)
+R_bar_INV-044555	bar	INV-044555 2023-07 to 2024-06	R_bar_INV-044555	input/tables/grant_spans.tsv grant_id=INV-044555 columns first_month, last_month (organisation=Girl Effect)
+R_bar_INV-062992	bar	INV-062992 2023-10 to 2025-04	R_bar_INV-062992	input/tables/grant_spans.tsv grant_id=INV-062992 columns first_month, last_month (organisation=Girl Effect)
+R_bar_INV-061987	bar	INV-061987 2023-11 to 2026-01	R_bar_INV-061987	input/tables/grant_spans.tsv grant_id=INV-061987 columns first_month, last_month (organisation=Girl Effect)
+R_bar_INV-103573	bar	INV-103573 2026-09 to 2029-07	R_bar_INV-103573	input/tables/grant_spans.tsv grant_id=INV-103573 columns first_month, last_month (organisation=Girl Effect)
+R_row29_name	organisation	Washington Monthly	R_row29_name	input/tables/org_timeline.tsv row 30 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row29_years	years running	11	R_row29_years	input/tables/org_timeline.tsv organisation=Washington Monthly column years_with_a_grant_running
+R_bar_OPP1149672	bar	OPP1149672 2016-03 to 2018-03	R_bar_OPP1149672	input/tables/grant_spans.tsv grant_id=OPP1149672 columns first_month, last_month (organisation=Washington Monthly)
+R_bar_INV-007478	bar	INV-007478 2018-06 to 2020-05	R_bar_INV-007478	input/tables/grant_spans.tsv grant_id=INV-007478 columns first_month, last_month (organisation=Washington Monthly)
+R_bar_INV-018422	bar	INV-018422 2020-07 to 2022-02	R_bar_INV-018422	input/tables/grant_spans.tsv grant_id=INV-018422 columns first_month, last_month (organisation=Washington Monthly)
+R_bar_INV-043606	bar	INV-043606 2022-03 to 2024-03	R_bar_INV-043606	input/tables/grant_spans.tsv grant_id=INV-043606 columns first_month, last_month (organisation=Washington Monthly)
+R_bar_INV-071218	bar	INV-071218 2024-04 to 2026-04	R_bar_INV-071218	input/tables/grant_spans.tsv grant_id=INV-071218 columns first_month, last_month (organisation=Washington Monthly)
+R_bar_INV-105460	bar	INV-105460 2026-04 to 2026-10	R_bar_INV-105460	input/tables/grant_spans.tsv grant_id=INV-105460 columns first_month, last_month (organisation=Washington Monthly)
+R_row30_name	organisation	RAES	R_row30_name	input/tables/org_timeline.tsv row 31 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row30_years	years running	10	R_row30_years	input/tables/org_timeline.tsv organisation=RAES column years_with_a_grant_running
+R_bar_INV-009152	bar	INV-009152 2017-11 to 2021-11	R_bar_INV-009152	input/tables/grant_spans.tsv grant_id=INV-009152 columns first_month, last_month (organisation=RAES)
+R_bar_INV-037914	bar	INV-037914 2022-07 to 2026-11	R_bar_INV-037914	input/tables/grant_spans.tsv grant_id=INV-037914 columns first_month, last_month (organisation=RAES)
+R_row31_name	organisation	Bhekisisa	R_row31_name	input/tables/org_timeline.tsv row 32 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row31_years	years running	10	R_row31_years	input/tables/org_timeline.tsv organisation=Bhekisisa column years_with_a_grant_running
+R_bar_INV-009097	bar	INV-009097 2018-02 to 2021-02	R_bar_INV-009097	input/tables/grant_spans.tsv grant_id=INV-009097 columns first_month, last_month (organisation=Bhekisisa)
+R_bar_INV-024505	bar	INV-024505 2021-03 to 2025-12	R_bar_INV-024505	input/tables/grant_spans.tsv grant_id=INV-024505 columns first_month, last_month (organisation=Bhekisisa)
+R_bar_INV-086748	bar	INV-086748 2025-10 to 2027-11	R_bar_INV-086748	input/tables/grant_spans.tsv grant_id=INV-086748 columns first_month, last_month (organisation=Bhekisisa)
+R_row32_name	organisation	Pulitzer Center	R_row32_name	input/tables/org_timeline.tsv row 33 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row32_years	years running	10	R_row32_years	input/tables/org_timeline.tsv organisation=Pulitzer Center column years_with_a_grant_running
+R_bar_OPP1044847	bar	OPP1044847 2011-10 to 2013-05	R_bar_OPP1044847	input/tables/grant_spans.tsv grant_id=OPP1044847 columns first_month, last_month (organisation=Pulitzer Center)
+R_bar_OPP1088892	bar	OPP1088892 2013-05 to 2015-12	R_bar_OPP1088892	input/tables/grant_spans.tsv grant_id=OPP1088892 columns first_month, last_month (organisation=Pulitzer Center)
+R_bar_INV-004589	bar	INV-004589 2023-11 to 2027-03	R_bar_INV-004589	input/tables/grant_spans.tsv grant_id=INV-004589 columns first_month, last_month (organisation=Pulitzer Center)
+R_row33_name	organisation	BBC	R_row33_name	input/tables/org_timeline.tsv row 34 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row33_years	years running	10	R_row33_years	input/tables/org_timeline.tsv organisation=BBC column years_with_a_grant_running
+R_bar_OPP1132830	bar	OPP1132830 2015-10 to 2016-11	R_bar_OPP1132830	input/tables/grant_spans.tsv grant_id=OPP1132830 columns first_month, last_month (organisation=BBC)
+R_bar_OPP1161829	bar	OPP1161829 2016-11 to 2018-09	R_bar_OPP1161829	input/tables/grant_spans.tsv grant_id=OPP1161829 columns first_month, last_month (organisation=BBC)
+R_bar_INV-005897	bar	INV-005897 2020-09 to 2025-02	R_bar_INV-005897	input/tables/grant_spans.tsv grant_id=INV-005897 columns first_month, last_month (organisation=BBC)
+R_row34_name	organisation	Inside Higher Ed	R_row34_name	input/tables/org_timeline.tsv row 35 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row34_years	years running	10	R_row34_years	input/tables/org_timeline.tsv organisation=Inside Higher Ed column years_with_a_grant_running
+R_bar_OPP1192405	bar	OPP1192405 2018-04 to 2019-12	R_bar_OPP1192405	input/tables/grant_spans.tsv grant_id=OPP1192405 columns first_month, last_month (organisation=Inside Higher Ed)
+R_bar_INV-004819	bar	INV-004819 2020-03 to 2021-12	R_bar_INV-004819	input/tables/grant_spans.tsv grant_id=INV-004819 columns first_month, last_month (organisation=Inside Higher Ed)
+R_bar_INV-042014	bar	INV-042014 2022-02 to 2023-01	R_bar_INV-042014	input/tables/grant_spans.tsv grant_id=INV-042014 columns first_month, last_month (organisation=Inside Higher Ed)
+R_bar_INV-052594	bar	INV-052594 2023-03 to 2023-11	R_bar_INV-052594	input/tables/grant_spans.tsv grant_id=INV-052594 columns first_month, last_month (organisation=Inside Higher Ed)
+R_bar_INV-071217	bar	INV-071217 2024-05 to 2024-12	R_bar_INV-071217	input/tables/grant_spans.tsv grant_id=INV-071217 columns first_month, last_month (organisation=Inside Higher Ed)
+R_bar_INV-087530	bar	INV-087530 2025-07 to 2026-06	R_bar_INV-087530	input/tables/grant_spans.tsv grant_id=INV-087530 columns first_month, last_month (organisation=Inside Higher Ed)
+R_bar_INV-106618	bar	INV-106618 2026-09 to 2027-09	R_bar_INV-106618	input/tables/grant_spans.tsv grant_id=INV-106618 columns first_month, last_month (organisation=Inside Higher Ed)
+R_row35_name	organisation	Real Change	R_row35_name	input/tables/org_timeline.tsv row 36 column organisation (the table's order: years_with_a_grant_running, then usd_committed, both descending)
+R_row35_years	years running	10	R_row35_years	input/tables/org_timeline.tsv organisation=Real Change column years_with_a_grant_running
+R_bar_OPP12356	bar	OPP12356 2001-12 to 2002-11	R_bar_OPP12356	input/tables/grant_spans.tsv grant_id=OPP12356 columns first_month, last_month (organisation=Real Change)
+R_bar_OPP1134219	bar	OPP1134219 2015-06 to 2015-06	R_bar_OPP1134219	input/tables/grant_spans.tsv grant_id=OPP1134219 columns first_month, last_month (organisation=Real Change)
+R_bar_INV-003402	bar	INV-003402 2019-09 to 2021-10	R_bar_INV-003402	input/tables/grant_spans.tsv grant_id=INV-003402 columns first_month, last_month (organisation=Real Change)
+R_bar_INV-046674	bar	INV-046674 2022-05 to 2025-03	R_bar_INV-046674	input/tables/grant_spans.tsv grant_id=INV-046674 columns first_month, last_month (organisation=Real Change)
+R_axisb_1997	axis year	1997	R_axisb_1997	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axisb_2000	axis year	2000	R_axisb_2000	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axisb_2005	axis year	2005	R_axisb_2005	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axisb_2010	axis year	2010	R_axisb_2010	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axisb_2015	axis year	2015	R_axisb_2015	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axisb_2020	axis year	2020	R_axisb_2020	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axisb_2025	axis year	2025	R_axisb_2025	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_axisb_2029	axis year	2029	R_axisb_2029	time axis, January 1997 to December 2029 (input/tables/grant_spans.tsv first_month 1997-12 to last_month 2029-11)
+R_line_end2026	line at the end of 2026	End of 2026	R_line_end2026	drawn at the end of December 2026 (red: listed to run into 2027 or later); the list is dated 1 December 2026; label: the end of 2026
+R_more_head	list head	And 148 more, each with a grant running in fewer than ten calendar years:	R_more_head	input/tables/org_timeline.tsv rows with years_with_a_grant_running < 10
+R_grpA_head	list head	27 with a grant listed to run into 2027 or later:	R_grpA_head	input/tables/org_timeline.tsv rows with years_with_a_grant_running < 10 and last_listed_month >= 2027-01
+R_grpA_0	organisation	Associated Press	R_grpA_0	input/tables/org_timeline.tsv organisation=Associated Press (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_1	organisation	Association des journalistes en santé, population et développement	R_grpA_1	input/tables/org_timeline.tsv organisation=Association des journalistes en santé, population et développement (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_2	organisation	Babel Doc	R_grpA_2	input/tables/org_timeline.tsv organisation=Babel Doc (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_3	organisation	Baraza Media Lab	R_grpA_3	input/tables/org_timeline.tsv organisation=Baraza Media Lab (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_4	organisation	Brut	R_grpA_4	input/tables/org_timeline.tsv organisation=Brut (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_5	organisation	Deep South Today	R_grpA_5	input/tables/org_timeline.tsv organisation=Deep South Today (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_6	organisation	DeFrontera Media	R_grpA_6	input/tables/org_timeline.tsv organisation=DeFrontera Media (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_7	organisation	Devex	R_grpA_7	input/tables/org_timeline.tsv organisation=Devex (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_8	organisation	FLOW media company	R_grpA_8	input/tables/org_timeline.tsv organisation=FLOW media company (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_9	organisation	Foreign Policy (The Slate Group)	R_grpA_9	input/tables/org_timeline.tsv organisation=Foreign Policy (The Slate Group) (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_10	organisation	GOOD	R_grpA_10	input/tables/org_timeline.tsv organisation=GOOD (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_11	organisation	Information Is Beautiful	R_grpA_11	input/tables/org_timeline.tsv organisation=Information Is Beautiful (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_12	organisation	International Examiner	R_grpA_12	input/tables/org_timeline.tsv organisation=International Examiner (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_13	organisation	Jeune Afrique	R_grpA_13	input/tables/org_timeline.tsv organisation=Jeune Afrique (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_14	organisation	Kurzgesagt – In a Nutshell	R_grpA_14	input/tables/org_timeline.tsv organisation=Kurzgesagt – In a Nutshell (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_15	organisation	Polio 25	R_grpA_15	input/tables/org_timeline.tsv organisation=Polio 25 (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_16	organisation	RELEVANT	R_grpA_16	input/tables/org_timeline.tsv organisation=RELEVANT (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_17	organisation	Semafor	R_grpA_17	input/tables/org_timeline.tsv organisation=Semafor (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_18	organisation	Shega	R_grpA_18	input/tables/org_timeline.tsv organisation=Shega (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_19	organisation	SMART (Radio Mewat)	R_grpA_19	input/tables/org_timeline.tsv organisation=SMART (Radio Mewat) (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_20	organisation	Sojourners	R_grpA_20	input/tables/org_timeline.tsv organisation=Sojourners (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_21	organisation	The Asahi Shimbun	R_grpA_21	input/tables/org_timeline.tsv organisation=The Asahi Shimbun (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_22	organisation	The Economist Group	R_grpA_22	input/tables/org_timeline.tsv organisation=The Economist Group (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_23	organisation	The Independent	R_grpA_23	input/tables/org_timeline.tsv organisation=The Independent (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_24	organisation	The Punch	R_grpA_24	input/tables/org_timeline.tsv organisation=The Punch (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_25	organisation	Three Frame Media	R_grpA_25	input/tables/org_timeline.tsv organisation=Three Frame Media (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpA_26	organisation	Willow Health Media	R_grpA_26	input/tables/org_timeline.tsv organisation=Willow Health Media (years < 10, last_listed_month >= 2027-01); A to Z
+R_grpB_head	list head	121 with no grant listed past 2026:	R_grpB_head	input/tables/org_timeline.tsv rows with years_with_a_grant_running < 10 and last_listed_month <= 2026-12
+R_grpB_0	organisation	Africa No Filter	R_grpB_0	input/tables/org_timeline.tsv organisation=Africa No Filter (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_1	organisation	Al Jazeera	R_grpB_1	input/tables/org_timeline.tsv organisation=Al Jazeera (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_2	organisation	AllAfrica Foundation	R_grpB_2	input/tables/org_timeline.tsv organisation=AllAfrica Foundation (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_3	organisation	Alliance magazine	R_grpB_3	input/tables/org_timeline.tsv organisation=Alliance magazine (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_4	organisation	American Society of News Editors Foundation	R_grpB_4	input/tables/org_timeline.tsv organisation=American Society of News Editors Foundation (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_5	organisation	AOL (Oath)	R_grpB_5	input/tables/org_timeline.tsv organisation=AOL (Oath) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_6	organisation	Big Cabal Media	R_grpB_6	input/tables/org_timeline.tsv organisation=Big Cabal Media (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_7	organisation	Black Enterprise (Graves Ventures)	R_grpB_7	input/tables/org_timeline.tsv organisation=Black Enterprise (Graves Ventures) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_8	organisation	BusinessDay	R_grpB_8	input/tables/org_timeline.tsv organisation=BusinessDay (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_9	organisation	Caixin	R_grpB_9	input/tables/org_timeline.tsv organisation=Caixin (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_10	organisation	CENOZO	R_grpB_10	input/tables/org_timeline.tsv organisation=CENOZO (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_11	organisation	Center for Investigative Reporting	R_grpB_11	input/tables/org_timeline.tsv organisation=Center for Investigative Reporting (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_12	organisation	Center for Rural Strategies (The Daily Yonder)	R_grpB_12	input/tables/org_timeline.tsv organisation=Center for Rural Strategies (The Daily Yonder) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_13	organisation	Classical KING FM	R_grpB_13	input/tables/org_timeline.tsv organisation=Classical KING FM (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_14	organisation	CNN	R_grpB_14	input/tables/org_timeline.tsv organisation=CNN (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_15	organisation	Corporation for Public Broadcasting	R_grpB_15	input/tables/org_timeline.tsv organisation=Corporation for Public Broadcasting (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_16	organisation	DCTV	R_grpB_16	input/tables/org_timeline.tsv organisation=DCTV (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_17	organisation	Der Spiegel	R_grpB_17	input/tables/org_timeline.tsv organisation=Der Spiegel (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_18	organisation	Development Media International	R_grpB_18	input/tables/org_timeline.tsv organisation=Development Media International (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_19	organisation	e.Republic	R_grpB_19	input/tables/org_timeline.tsv organisation=e.Republic (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_20	organisation	EdSurge	R_grpB_20	input/tables/org_timeline.tsv organisation=EdSurge (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_21	organisation	EducationNC	R_grpB_21	input/tables/org_timeline.tsv organisation=EducationNC (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_22	organisation	Endemol Shine	R_grpB_22	input/tables/org_timeline.tsv organisation=Endemol Shine (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_23	organisation	Epox Productions	R_grpB_23	input/tables/org_timeline.tsv organisation=Epox Productions (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_24	organisation	Euractiv (Fondation EurActiv Politech)	R_grpB_24	input/tables/org_timeline.tsv organisation=Euractiv (Fondation EurActiv Politech) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_25	organisation	Evening Standard	R_grpB_25	input/tables/org_timeline.tsv organisation=Evening Standard (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_26	organisation	Falkland Road	R_grpB_26	input/tables/org_timeline.tsv organisation=Falkland Road (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_27	organisation	FilmAid	R_grpB_27	input/tables/org_timeline.tsv organisation=FilmAid (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_28	organisation	Films of Record	R_grpB_28	input/tables/org_timeline.tsv organisation=Films of Record (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_29	organisation	Financial Times	R_grpB_29	input/tables/org_timeline.tsv organisation=Financial Times (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_30	organisation	fraycollege	R_grpB_30	input/tables/org_timeline.tsv organisation=fraycollege (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_31	organisation	Gannett	R_grpB_31	input/tables/org_timeline.tsv organisation=Gannett (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_32	organisation	GBH (WGBH)	R_grpB_32	input/tables/org_timeline.tsv organisation=GBH (WGBH) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_33	organisation	Georgia Public Broadcasting	R_grpB_33	input/tables/org_timeline.tsv organisation=Georgia Public Broadcasting (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_34	organisation	Global Voices	R_grpB_34	input/tables/org_timeline.tsv organisation=Global Voices (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_35	organisation	Gram Vaani	R_grpB_35	input/tables/org_timeline.tsv organisation=Gram Vaani (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_36	organisation	Grist	R_grpB_36	input/tables/org_timeline.tsv organisation=Grist (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_37	organisation	Guokr	R_grpB_37	input/tables/org_timeline.tsv organisation=Guokr (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_38	organisation	Helianthus Media	R_grpB_38	input/tables/org_timeline.tsv organisation=Helianthus Media (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_39	organisation	Institute for Advanced Journalism Studies	R_grpB_39	input/tables/org_timeline.tsv organisation=Institute for Advanced Journalism Studies (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_40	organisation	Institute for Nonprofit News	R_grpB_40	input/tables/org_timeline.tsv organisation=Institute for Nonprofit News (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_41	organisation	International Women's Media Foundation	R_grpB_41	input/tables/org_timeline.tsv organisation=International Women’s Media Foundation (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_42	organisation	Internews	R_grpB_42	input/tables/org_timeline.tsv organisation=Internews (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_43	organisation	ITVS	R_grpB_43	input/tables/org_timeline.tsv organisation=ITVS (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_44	organisation	Jack Straw Cultural Center	R_grpB_44	input/tables/org_timeline.tsv organisation=Jack Straw Cultural Center (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_45	organisation	KCETLink	R_grpB_45	input/tables/org_timeline.tsv organisation=KCETLink (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_46	organisation	KEXP	R_grpB_46	input/tables/org_timeline.tsv organisation=KEXP (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_47	organisation	Kindling Group	R_grpB_47	input/tables/org_timeline.tsv organisation=Kindling Group (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_48	organisation	KUOW	R_grpB_48	input/tables/org_timeline.tsv organisation=KUOW (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_49	organisation	Lapham's Quarterly	R_grpB_49	input/tables/org_timeline.tsv organisation=Lapham’s Quarterly (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_50	organisation	Learning Matters	R_grpB_50	input/tables/org_timeline.tsv organisation=Learning Matters (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_51	organisation	Les Glorieuses	R_grpB_51	input/tables/org_timeline.tsv organisation=Les Glorieuses (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_52	organisation	Lincoln Square Productions (ABC)	R_grpB_52	input/tables/org_timeline.tsv organisation=Lincoln Square Productions (ABC) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_53	organisation	Little Voice Productions	R_grpB_53	input/tables/org_timeline.tsv organisation=Little Voice Productions (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_54	organisation	Mail & Guardian	R_grpB_54	input/tables/org_timeline.tsv organisation=Mail & Guardian (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_55	organisation	Media Impact Funders	R_grpB_55	input/tables/org_timeline.tsv organisation=Media Impact Funders (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_56	organisation	Medical History Pictures	R_grpB_56	input/tables/org_timeline.tsv organisation=Medical History Pictures (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_57	organisation	Mesdames Productions	R_grpB_57	input/tables/org_timeline.tsv organisation=Mesdames Productions (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_58	organisation	Minnesota Public Radio	R_grpB_58	input/tables/org_timeline.tsv organisation=Minnesota Public Radio (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_59	organisation	Mississippi Center for Investigative Reporting	R_grpB_59	input/tables/org_timeline.tsv organisation=Mississippi Center for Investigative Reporting (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_60	organisation	Moxie Firecracker Films	R_grpB_60	input/tables/org_timeline.tsv organisation=Moxie Firecracker Films (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_61	organisation	National Conference of Editorial Writers Foundation	R_grpB_61	input/tables/org_timeline.tsv organisation=National Conference of Editorial Writers Foundation (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_62	organisation	National Journal	R_grpB_62	input/tables/org_timeline.tsv organisation=National Journal (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_63	organisation	National Newspaper Publishers Association	R_grpB_63	input/tables/org_timeline.tsv organisation=National Newspaper Publishers Association (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_64	organisation	National Press Foundation	R_grpB_64	input/tables/org_timeline.tsv organisation=National Press Foundation (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_65	organisation	NBCUniversal (NBC News)	R_grpB_65	input/tables/org_timeline.tsv organisation=NBCUniversal (NBC News) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_66	organisation	NDTV	R_grpB_66	input/tables/org_timeline.tsv organisation=NDTV (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_67	organisation	New America Media	R_grpB_67	input/tables/org_timeline.tsv organisation=New America Media (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_68	organisation	New York Public Radio	R_grpB_68	input/tables/org_timeline.tsv organisation=New York Public Radio (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_69	organisation	News Deeply	R_grpB_69	input/tables/org_timeline.tsv organisation=News Deeply (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_70	organisation	Nonprofit Quarterly	R_grpB_70	input/tables/org_timeline.tsv organisation=Nonprofit Quarterly (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_71	organisation	Nutopia	R_grpB_71	input/tables/org_timeline.tsv organisation=Nutopia (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_72	organisation	Open Campus	R_grpB_72	input/tables/org_timeline.tsv organisation=Open Campus (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_73	organisation	Panos Institute West Africa	R_grpB_73	input/tables/org_timeline.tsv organisation=Panos Institute West Africa (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_74	organisation	Participant	R_grpB_74	input/tables/org_timeline.tsv organisation=Participant (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_75	organisation	PBS	R_grpB_75	input/tables/org_timeline.tsv organisation=PBS (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_76	organisation	PBS North Carolina	R_grpB_76	input/tables/org_timeline.tsv organisation=PBS North Carolina (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_77	organisation	PCI Media	R_grpB_77	input/tables/org_timeline.tsv organisation=PCI Media (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_78	organisation	Poynter Institute	R_grpB_78	input/tables/org_timeline.tsv organisation=Poynter Institute (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_79	organisation	ProPublica	R_grpB_79	input/tables/org_timeline.tsv organisation=ProPublica (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_80	organisation	Quote This Woman+	R_grpB_80	input/tables/org_timeline.tsv organisation=Quote This Woman+ (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_81	organisation	Radio KDNA (Northwest Communities Education Center)	R_grpB_81	input/tables/org_timeline.tsv organisation=Radio KDNA (Northwest Communities Education Center) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_82	organisation	REMAPSEN	R_grpB_82	input/tables/org_timeline.tsv organisation=REMAPSEN (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_83	organisation	Reporters Committee for Freedom of the Press	R_grpB_83	input/tables/org_timeline.tsv organisation=Reporters Committee for Freedom of the Press (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_84	organisation	Roadtrip Nation	R_grpB_84	input/tables/org_timeline.tsv organisation=Roadtrip Nation (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_85	organisation	Rockhopper TV	R_grpB_85	input/tables/org_timeline.tsv organisation=Rockhopper TV (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_86	organisation	Sesame Workshop	R_grpB_86	input/tables/org_timeline.tsv organisation=Sesame Workshop (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_87	organisation	Sheger FM (Adey Tensae Media)	R_grpB_87	input/tables/org_timeline.tsv organisation=Sheger FM (Adey Tensae Media) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_88	organisation	Soledad O'Brien Productions (Starfish Media Group)	R_grpB_88	input/tables/org_timeline.tsv organisation=Soledad O'Brien Productions (Starfish Media Group) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_89	organisation	Sparknews	R_grpB_89	input/tables/org_timeline.tsv organisation=Sparknews (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_90	organisation	Steps International	R_grpB_90	input/tables/org_timeline.tsv organisation=Steps International (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_91	organisation	StoryCorps	R_grpB_91	input/tables/org_timeline.tsv organisation=StoryCorps (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_92	organisation	The 19th	R_grpB_92	input/tables/org_timeline.tsv organisation=The 19th (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_93	organisation	The Aftermath Project	R_grpB_93	input/tables/org_timeline.tsv organisation=The Aftermath Project (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_94	organisation	The Atlantic	R_grpB_94	input/tables/org_timeline.tsv organisation=The Atlantic (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_95	organisation	The Bureau of Investigative Journalism	R_grpB_95	input/tables/org_timeline.tsv organisation=The Bureau of Investigative Journalism (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_96	organisation	The Chronicle of Higher Education	R_grpB_96	input/tables/org_timeline.tsv organisation=The Chronicle of Higher Education (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_97	organisation	The Class (Senior Class Project)	R_grpB_97	input/tables/org_timeline.tsv organisation=The Class (Senior Class Project) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_98	organisation	The Conversation (Australia)	R_grpB_98	input/tables/org_timeline.tsv organisation=The Conversation (Australia) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_99	organisation	The Fuller Project	R_grpB_99	input/tables/org_timeline.tsv organisation=The Fuller Project (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_100	organisation	The New Humanitarian (ex-IRIN)	R_grpB_100	input/tables/org_timeline.tsv organisation=The New Humanitarian (ex-IRIN) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_101	organisation	The Outlier (Media Hack Collective)	R_grpB_101	input/tables/org_timeline.tsv organisation=The Outlier (Media Hack Collective) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_102	organisation	The Root of the Science Podcast	R_grpB_102	input/tables/org_timeline.tsv organisation=The Root of the Science Podcast (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_103	organisation	The Seattle Globalist	R_grpB_103	input/tables/org_timeline.tsv organisation=The Seattle Globalist (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_104	organisation	The Spectator	R_grpB_104	input/tables/org_timeline.tsv organisation=The Spectator (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_105	organisation	The WNET Group	R_grpB_105	input/tables/org_timeline.tsv organisation=The WNET Group (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_106	organisation	Thomson Foundation	R_grpB_106	input/tables/org_timeline.tsv organisation=Thomson Foundation (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_107	organisation	Togethxr	R_grpB_107	input/tables/org_timeline.tsv organisation=Togethxr (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_108	organisation	TVW	R_grpB_108	input/tables/org_timeline.tsv organisation=TVW (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_109	organisation	UNITY Journalists of Color	R_grpB_109	input/tables/org_timeline.tsv organisation=UNITY Journalists of Color (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_110	organisation	Univision	R_grpB_110	input/tables/org_timeline.tsv organisation=Univision (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_111	organisation	Upworthy (Cloud Tiger Media)	R_grpB_111	input/tables/org_timeline.tsv organisation=Upworthy (Cloud Tiger Media) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_112	organisation	Urban One (Radio One)	R_grpB_112	input/tables/org_timeline.tsv organisation=Urban One (Radio One) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_113	organisation	Video Veracity	R_grpB_113	input/tables/org_timeline.tsv organisation=Video Veracity (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_114	organisation	Washington Association of Black Journalists	R_grpB_114	input/tables/org_timeline.tsv organisation=Washington Association of Black Journalists (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_115	organisation	WhereBy.Us (The Evergrey)	R_grpB_115	input/tables/org_timeline.tsv organisation=WhereBy.Us (The Evergrey) (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_116	organisation	Wisdom of the Elders	R_grpB_116	input/tables/org_timeline.tsv organisation=Wisdom of the Elders (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_117	organisation	Wole Soyinka Centre for Investigative Journalism	R_grpB_117	input/tables/org_timeline.tsv organisation=Wole Soyinka Centre for Investigative Journalism (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_118	organisation	Worldwide Documentaries	R_grpB_118	input/tables/org_timeline.tsv organisation=Worldwide Documentaries (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_119	organisation	Youth Today	R_grpB_119	input/tables/org_timeline.tsv organisation=Youth Today (years < 10, last_listed_month <= 2026-12); A to Z
+R_grpB_120	organisation	YR Media (Youth Radio)	R_grpB_120	input/tables/org_timeline.tsv organisation=YR Media (Youth Radio) (years < 10, last_listed_month <= 2026-12); A to Z
+R_note0	note	A grant is drawn from the month of its date for its listed duration. A running grant is a commitment's term, not proof of payment in that year.	R_note0	WORDING.md
+R_note1	note	Of the 184, 51 have a grant listed to run into 2027 or later: 24 of the rows above and the 27 in the first group below. The last listed month of any grant is November 2029.	R_note1	input/tables/org_timeline.tsv last_listed_month; input/tables/grant_spans.tsv largest last_month
+R_note2	note	BBC Media Action is the BBC's international development charity, a separate body from the broadcaster.	R_note2	WORDING.md
+R_foot0	foot	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.	R_foot0	WORDING.md
+R_foot1	foot	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.	R_foot1	WORDING.md

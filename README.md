@@ -158,6 +158,15 @@ done with each are under [method/](method/). The changes made after the third re
 script. No person checked the figures in this repository or their data, and no independent party audited them.
 [METHOD.md](METHOD.md) gives the counts at each step.
 
+## Figures made for posts
+
+Each folder under `figures/` holds one figure as built, the table of every string and mark drawn on it, the tables behind it, the build scripts and directions to rebuild it. A figure keeps its folder when it is posted. Counted and compared by script; not checked by a person.
+
+| Figure | Folder |
+|---|---|
+| In 2025, 73 media organisations had a Gates grant running, the most of any year. 51 have one listed to run into 2027 or later. | [figures/GR1-grants-running/](figures/GR1-grants-running/) |
+| 89 of the 184 media organisations first appear on the Gates list in 2016 or later; 17 in 2025 or 2026 | [figures/GR6-who-joined-when/](figures/GR6-who-joined-when/) |
+
 ## Reproduce
 
 ```sh

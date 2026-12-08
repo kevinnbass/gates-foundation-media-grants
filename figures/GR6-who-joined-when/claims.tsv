@@ -1,0 +1,23 @@
+claim	from	sentence	rests_on_facts	fixed
+1	short text	On the Gates Foundation's own list of committed grants, 89 of the 184 media organisations have their earliest grant dated 2016 or later, 51 in 2020 or later, and 17 in 2025 or 2026.	n_first_2016_on;organisations;n_first_2020_on;n_first_2025_26	
+2	long text	The list is dated 1 December 2026; the latest media grant is dated November 2026.	latest_grant_month;record:J_foot1	
+3	long text	95 media organisations first appear from 1997 to 2015.	n_first_before_2016;first_years	
+4	long text	The figure's list opens in 1997 with 1: PCI Media.	first_by_year/1997	
+5	long text	NPR first appears in 2000, BBC Media Action in 2006.	first_by_year/2000;first_by_year/2006	
+6	long text	2010 has 14 new names, tied with 2016 for the most in any year; among them NBCUniversal (NBC News), ProPublica, PBS and the Corporation for Public Broadcasting.	first_by_year/2010;most_new_in_a_year;years_with_most_new	
+7	long text	The Guardian first appears in 2011, Al Jazeera and Univision in 2012, El País in 2013 and Le Monde in 2014.	first_by_year/2011;first_by_year/2012;first_by_year/2013;first_by_year/2014	
+8	long text	2015 adds 13, among them the BBC, the Financial Times and The Atlantic.	first_by_year/2015	
+9	long text	BBC Media Action is the BBC's international development charity, a separate body from the broadcaster.	first_by_year/2006	
+10	long text	By the author's classification, 53 of the 89 that first appear in 2016 or later are news outlets, against 44 of the 95 before 2016.	claims/news_outlets_first_2016_on;n_first_2016_on;claims/news_outlets_first_before_2016;n_first_before_2016	
+11	long text	2016 has 14 new names, among them Nation Media Group, The Conversation Africa, The 74, AOL (Oath) and Caixin.	first_by_year/2016	
+12	long text	The Telegraph and the Evening Standard first appear in 2017, Der Spiegel and Gannett in 2018, Grist and The Bureau of Investigative Journalism in 2019.	first_by_year/2017;first_by_year/2018;first_by_year/2019	
+13	long text	CNN first appears in 2020; Foreign Policy (The Slate Group) and The 19th in 2021; The Asahi Shimbun, The Economist Group and The Spectator in 2022; the Associated Press in 2023; The Independent in 2024.	first_by_year/2020;first_by_year/2021;first_by_year/2022;first_by_year/2023;first_by_year/2024	
+14	long text	9 first appear in 2025: Semafor, Brut, DeFrontera Media, Devex, Information Is Beautiful, Baraza Media Lab, Babel Doc, International Examiner, Alliance magazine.	first_by_year/2025	
+15	long text	8 first appear in 2026, to the list's date of 1 December: Jeune Afrique, Three Frame Media, FLOW media company, RELEVANT, Sojourners, REMAPSEN, Mesdames Productions, Deep South Today.	first_by_year/2026;record:J_foot1	
+16	long text	By the author's classification, 10 of the 17 are news outlets, 2 are journalism organisations and 5 are other media producers.	claims/first_2025_26_by_class;n_first_2025_26	
+17	long text	The largest of them by total committed is Semafor, $6,075,000 in 2 grants.	claims/largest_first_2025_26	
+18	long text	The most new names in one year were 14, in 2010 and 2016; 2025 has 9 and 2026 has 8.	most_new_in_a_year;years_with_most_new;first_by_year/2025;first_by_year/2026	
+19	long text	48 of the 89 that first appear in 2016 or later have one grant only.	claims/one_grant_only_first_2016_on;n_first_2016_on	
+20	long text	Those 89 account for $163,664,320 of the $574,119,441 committed to all 184, or 28.5%.	n_first_2016_on;claims/usd_first_2016_on;claims/usd_all;organisations;claims/pct_usd_first_2016_on	
+21	long text	Every year from 1997 to 2026 adds at least one new media organisation to the list; 17 in 2025 and 2026.	claims/every_year_has_a_new_name;n_first_2025_26	
+22	long text	89 of the list's 184 media organisations first appear in 2016 or later, nearly half.	n_first_2016_on;organisations	

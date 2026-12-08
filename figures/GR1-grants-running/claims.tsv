@@ -1,0 +1,13 @@
+claim	sentence	rests_on_facts	fixed
+1	By the Gates Foundation's own list of committed grants, 73 media organisations had a grant running in 2025, counted from the month of its date for its listed duration: the most of any year.	peak_year;peak_orgs;running/2025	
+2	51 media organisations have a grant listed to run into 2027 or later.	n_into27	
+3	The foundation's list of committed grants holds 184 media organisations, by the author's classification.	organisations	
+4	NPR's first grant starts in February 2000; its latest, dated November 2023, is listed to run to February 2027.	claims/npr_first_month;claims/npr_latest_dated_grant	
+5	NPR has had a grant running in 28 calendar years, every year from 2000 to 2027.	claims/npr_calendar_years_with_a_grant_running;claims/npr_first_to_last_year	
+6	BBC Media Action (24 years), the International Center for Journalists (24), Education Week (23) and EdSource (22) have each had a grant running in more than 20 calendar years.	long_rows/1;long_rows/2;long_rows/5;long_rows/6	20: the threshold the sentence states; each of the four values is above it
+7	BBC Media Action is the BBC's international development charity, a separate body from the broadcaster.	long_rows/1	
+8	The Guardian, El País, Le Monde, The Telegraph and the BBC have each had a grant running in 10 or more calendar years.	long_rows/8;long_rows/13;long_rows/17;long_rows/22;long_rows/33	
+9	36 media organisations have had a grant running in 10 or more calendar years.	n_long	
+10	Among the organisations with a grant running in fewer than ten calendar years, the Associated Press, Semafor, The Economist Group and The Independent each have a grant listed to run into 2027 or later.	rest_into27	
+11	24 of the 36 rows and 27 organisations in the small print have a grant listed to run into 2027 or later: 51 of the 184.	n_long_into27;n_long;n_rest_into27;n_into27;organisations	
+12	The last listed month of any grant is November 2029.	last_month_any	
