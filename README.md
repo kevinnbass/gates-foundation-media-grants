@@ -201,6 +201,11 @@ changes table](method/changes_in_corrected_paid_figure.tsv) lists no
 organisation with a changed amount. The PNGs are the
 delivered images. Their SHA-256 values are in [figure/SHA256SUMS](figure/SHA256SUMS).
 
+## Figures as posted
+
+[POSTED.md](POSTED.md) lists every figure of this repository that has been posted on X, with the post, its time and the
+file here. The figures posted on 7 December 2026 are under [posted/](posted/); their tables and build scripts follow.
+
 ## Licence
 
 The data, text and code are available under [CC BY 4.0](LICENSE). The
