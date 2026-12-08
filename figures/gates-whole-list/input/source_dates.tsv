@@ -1,0 +1,2 @@
+fact	value	how
+the_list_saved_on_utc	2026-12-06	the day the download named in data/committed/SOURCE.tsv was saved, in UTC (its file date)

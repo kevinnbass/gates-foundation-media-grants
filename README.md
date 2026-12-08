@@ -166,6 +166,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 |---|---|
 | In 2025, 73 media organisations had a Gates grant running, the most of any year. 51 have one listed to run into 2027 or later. | [figures/GR1-grants-running/](figures/GR1-grants-running/) |
 | 89 of the 184 media organisations first appear on the Gates list in 2016 or later; 17 in 2025 or 2026 | [figures/GR6-who-joined-when/](figures/GR6-who-joined-when/) |
+| 40 of the 13,730 names on the Gates Foundation's list of committed grants account for 43.0% of its $105.7 billion | [figures/gates-whole-list/](figures/gates-whole-list/) |
 
 ## Reproduce
 

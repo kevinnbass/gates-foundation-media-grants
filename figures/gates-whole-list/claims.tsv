@@ -1,0 +1,16 @@
+n	claim	elements	names
+1	the list marked "Updated 1 December, 2026" has 42,796 grants, $105,742,498,514 committed and 13,730 printed names	tile_upd_v; tile_grants_v; tile_usd_v; tile_names_v	
+2	the 40 largest names account for $45,428,597,186 in 4,567 grants, 43.0% of the list	whole_l40sum	
+3	the 11 names with $1 billion or more account for $31,080,276,083, 29.4% of the list	whole_l11; lg_red	
+4	place 1 is GAVI Alliance with 12 grants dated 2009 to 2026	r1_place; r1_name; r1_grants	GAVI Alliance
+5	place 2 is The Global Fund to Fight AIDS, Tuberculosis and Malaria	r2_place; r2_name	The Global Fund to Fight AIDS, Tuberculosis and Malaria
+6	place 3, under the name the list prints, is World Health Organization	r3_place; r3_name	World Health Organization
+7	the list prints some of the World Health Organization's country and regional offices under names of their own; three of them are among the forty, at places 21, 37 and 38	r3_name; r3_note; r21_name; r37_name; r38_name	World Health Organization
+8	The GAVI Campaign is a name of its own on the list, at place 11, printed apart from GAVI Alliance	r11_place; r11_name; r11_note	The GAVI Campaign; GAVI Alliance
+9	74 grants of $100 million or more account for 24.8% of the dollars on the list	t2; z4_gl; z4_dl	
+10	the 11,707 grants under $100,000 account for 0.3% of the dollars on the list	t2; z0_gl; z0_dl	
+11	the three largest grants on the list are all to GAVI Alliance	g1_name; g2_name; g3_name	GAVI Alliance
+12	The Global Fund to Fight AIDS, Tuberculosis and Malaria is the name at places 7, 8, 10, 12, 16 and 17 of the 25 largest grants	b_head; g7_place; g7_name; g8_place; g8_name; g10_place; g10_name; g12_place; g12_name; g16_place; g16_name; g17_place; g17_name	The Global Fund to Fight AIDS, Tuberculosis and Malaria
+13	the median grant is $400,000	tile2_med_v	
+14	8,909 of 13,730 names have one grant	tile2_one_v	
+15	the forty largest names account for a large share of the list, and the other names, with the grants with no name printed, for the larger part	whole_l40sum; whole_lrest	

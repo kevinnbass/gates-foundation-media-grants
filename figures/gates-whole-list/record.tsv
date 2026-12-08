@@ -1,0 +1,543 @@
+id	image	kind	text	value	facts
+k1	1	kicker	The Gates Foundation's list of committed grants, 1994 to 2026 · 1 of 2		list.first_date; list.last_date
+t1	1	title	40 of the 13,730 names on the Gates Foundation's list of committed grants account for 43.0% of its $105.7 billion		list.names; top40.pct; list.committed_usd
+s1	1	subtitle	Every grant on the foundation's own list, marked "Updated 1 December, 2026". Each bar is the total committed to one name as the list prints it, largest first; red marks the 11 names with $1 billion or more.		billion.names
+tile_grants_v	1	tile	42,796		list.grants
+tile_grants_l	1	tile_label	grants		
+tile_usd_v	1	tile	$105,742,498,514		list.committed_usd
+tile_usd_l	1	tile_label	committed		
+tile_names_v	1	tile	13,730		list.names
+tile_names_l	1	tile_label	printed names		
+tile_dates_v	1	tile	1994-03 to 2026-12		list.first_date; list.last_date
+tile_dates_l	1	tile_label	dates committed		
+tile_upd_v	1	tile	"Updated 1 December, 2026"		SOURCE.tsv updated_line
+tile_upd_l	1	tile_label	printed at the head of the list		
+whole_h	1	label	The whole list as one bar		
+whole_m11	1	mark		31080276083	billion.committed_usd
+whole_m40	1	mark		14348321103	places12to40.committed_usd
+whole_mrest	1	mark		60313901328	rest.committed_usd
+whole_l11	1	label	11 names: $31,080,276,083, 29.4%		billion.names; billion.committed_usd; billion.pct
+whole_l40	1	label	places 12 to 40: $14,348,321,103, 13.6%		places12to40.committed_usd
+whole_lrest	1	label	the other 13,690 names, and 3 grants with no name printed: $60,313,901,328, 57.0%		list.names; list.grants_with_no_name; rest.committed_usd
+whole_l40sum	1	label	The 40 largest names: $45,428,597,186 in 4,567 grants, 43.0% of the list		top40.committed_usd; top40.grants; top40.pct
+lg_red	1	legend	$1 billion or more		
+lg_gray	1	legend	under $1 billion		
+lg_apart	1	legend	◆ the list prints other names apart for it (offices, schools, or names that carry part of its name, its initials or its website); none is in its total		input/names_printed_apart.tsv
+h_place	1	column_head	Place		
+h_name	1	column_head	Name as the list prints it		
+h_bar	1	column_head	Committed, total of the name		
+h_grants	1	column_head	Grants, years dated		
+h_pct	1	column_head	Share		
+h_run	1	column_head	Running share		
+r1_place	1	place	1		top40.1
+r1_name	1	name	GAVI Alliance ◆		top40.1; input/names_printed_apart.tsv
+r1_bar	1	mark		6455053084	top40.1.committed_usd
+r1_usd	1	amount	$6,455,053,084		top40.1.committed_usd
+r1_grants	1	grants_years	12 grants, 2009-2026		rows.tsv place 1: grants, first_year, last_year
+r1_pct	1	share	6.10%		top40.1.committed_usd / list.committed_usd, two decimals
+r1_run	1	running_share	6.1%		rows.tsv: sum over places 1 to 1 / list.committed_usd, one decimal
+r1_note	1	note	Printed apart: The GAVI Campaign $1,137,924,662 (place 11). None is in this total.		rows.tsv: place 11; input/names_printed_apart.tsv (place 1)
+r2_place	1	place	2		top40.2
+r2_name	1	name	The Global Fund to Fight AIDS, Tuberculosis and Malaria ◆		top40.2; input/names_printed_apart.tsv
+r2_bar	1	mark		4871233624	top40.2.committed_usd
+r2_usd	1	amount	$4,871,233,624		top40.2.committed_usd
+r2_grants	1	grants_years	50 grants, 2001-2026		rows.tsv place 2: grants, first_year, last_year
+r2_pct	1	share	4.61%		top40.2.committed_usd / list.committed_usd, two decimals
+r2_run	1	running_share	10.7%		rows.tsv: sum over places 1 to 2 / list.committed_usd, one decimal
+r2_note	1	note	Printed apart: Fund for the Global Fund $28,491,533. None is in this total.		rows.tsv: place 516; input/names_printed_apart.tsv (place 2)
+r3_place	1	place	3		top40.3
+r3_name	1	name	World Health Organization ◆		top40.3; input/names_printed_apart.tsv
+r3_bar	1	mark		4637576406	top40.3.committed_usd
+r3_usd	1	amount	$4,637,576,406		top40.3.committed_usd
+r3_grants	1	grants_years	580 grants, 1998-2026		rows.tsv place 3: grants, first_year, last_year
+r3_pct	1	share	4.39%		top40.3.committed_usd / list.committed_usd, two decimals
+r3_run	1	running_share	15.1%		rows.tsv: sum over places 1 to 3 / list.committed_usd, one decimal
+r3_note	1	note	Printed apart: 15 other names, 13 of them its country and regional offices ($1,413,880,646 together; three of them at places 21, 37 and 38). None is in this total.		apart.3.offices_together; input/names_printed_apart.tsv (place 3)
+r4_place	1	place	4		top40.4
+r4_name	1	name	PATH ◆		top40.4; input/names_printed_apart.tsv
+r4_bar	1	mark		3303363724	top40.4.committed_usd
+r4_usd	1	amount	$3,303,363,724		top40.4.committed_usd
+r4_grants	1	grants_years	464 grants, 1995-2026		rows.tsv place 4: grants, first_year, last_year
+r4_pct	1	share	3.12%		top40.4.committed_usd / list.committed_usd, two decimals
+r4_run	1	running_share	18.2%		rows.tsv: sum over places 1 to 4 / list.committed_usd, one decimal
+r4_note	1	note	Printed apart: PATH Vaccine Solutions $342,816,548; PATH Drug Solutions $174,744,084; PATH Shanghai Representative Office $7,975,090. None is in this total.		rows.tsv: place 41; place 83; place 1356; input/names_printed_apart.tsv (place 4)
+r5_place	1	place	5		top40.5
+r5_name	1	name	University of Washington Foundation ◆		top40.5; input/names_printed_apart.tsv
+r5_bar	1	mark		2164412038	top40.5.committed_usd
+r5_usd	1	amount	$2,164,412,038		top40.5.committed_usd
+r5_grants	1	grants_years	409 grants, 1995-2026		rows.tsv place 5: grants, first_year, last_year
+r5_pct	1	share	2.05%		top40.5.committed_usd / list.committed_usd, two decimals
+r5_run	1	running_share	20.3%		rows.tsv: sum over places 1 to 5 / list.committed_usd, one decimal
+r5_note	1	note	Printed apart: University of Washington $293,001,617; University of Washington School of Nursing $4,890. None is in this total.		rows.tsv: place 52; place 13306; input/names_printed_apart.tsv (place 5)
+r6_place	1	place	6		top40.6
+r6_name	1	name	United States Fund for UNICEF ◆		top40.6; input/names_printed_apart.tsv
+r6_bar	1	mark		2142825783	top40.6.committed_usd
+r6_usd	1	amount	$2,142,825,783		top40.6.committed_usd
+r6_grants	1	grants_years	294 grants, 1999-2026		rows.tsv place 6: grants, first_year, last_year
+r6_pct	1	share	2.03%		top40.6.committed_usd / list.committed_usd, two decimals
+r6_run	1	running_share	22.3%		rows.tsv: sum over places 1 to 6 / list.committed_usd, one decimal
+r6_note	1	note	Printed apart: UNICEF Headquarters $319,176,587. None is in this total.		rows.tsv: place 46; input/names_printed_apart.tsv (place 6)
+r7_place	1	place	7		top40.7
+r7_name	1	name	The Rotary Foundation of Rotary International ◆		top40.7; input/names_printed_apart.tsv
+r7_bar	1	mark		1898746700	top40.7.committed_usd
+r7_usd	1	amount	$1,898,746,700		top40.7.committed_usd
+r7_grants	1	grants_years	10 grants, 2007-2026		rows.tsv place 7: grants, first_year, last_year
+r7_pct	1	share	1.80%		top40.7.committed_usd / list.committed_usd, two decimals
+r7_run	1	running_share	24.1%		rows.tsv: sum over places 1 to 7 / list.committed_usd, one decimal
+r7_note	1	note	Printed apart: 5 other names, the largest of them $3,641,602. None is in this total.		apart.7.largest; input/names_printed_apart.tsv (place 7)
+r8_place	1	place	8		top40.8
+r8_name	1	name	International Bank for Reconstruction and Development ◆		top40.8; input/names_printed_apart.tsv
+r8_bar	1	mark		1827856781	top40.8.committed_usd
+r8_usd	1	amount	$1,827,856,781		top40.8.committed_usd
+r8_grants	1	grants_years	257 grants, 2000-2026		rows.tsv place 8: grants, first_year, last_year
+r8_pct	1	share	1.73%		top40.8.committed_usd / list.committed_usd, two decimals
+r8_run	1	running_share	25.8%		rows.tsv: sum over places 1 to 8 / list.committed_usd, one decimal
+r8_note	1	note	Printed apart: International Development Association $216,744,358. None is in this total.		rows.tsv: place 70; input/names_printed_apart.tsv (place 8)
+r9_place	1	place	9		top40.9
+r9_name	1	name	Gates Medical Research Institute		top40.9; input/names_printed_apart.tsv
+r9_bar	1	mark		1322971140	top40.9.committed_usd
+r9_usd	1	amount	$1,322,971,140		top40.9.committed_usd
+r9_grants	1	grants_years	3 grants, 2017-2023		rows.tsv place 9: grants, first_year, last_year
+r9_pct	1	share	1.25%		top40.9.committed_usd / list.committed_usd, two decimals
+r9_run	1	running_share	27.1%		rows.tsv: sum over places 1 to 9 / list.committed_usd, one decimal
+r9_note	1	note	Its last grant on the list is dated 2023-06.		rows.tsv place 9: last_date
+r10_place	1	place	10		top40.10
+r10_name	1	name	United Negro College Fund, Inc.		top40.10; input/names_printed_apart.tsv
+r10_bar	1	mark		1318312141	top40.10.committed_usd
+r10_usd	1	amount	$1,318,312,141		top40.10.committed_usd
+r10_grants	1	grants_years	41 grants, 1998-2026		rows.tsv place 10: grants, first_year, last_year
+r10_pct	1	share	1.25%		top40.10.committed_usd / list.committed_usd, two decimals
+r10_run	1	running_share	28.3%		rows.tsv: sum over places 1 to 10 / list.committed_usd, one decimal
+r11_place	1	place	11		top40.11
+r11_name	1	name	The GAVI Campaign		top40.11; input/names_printed_apart.tsv
+r11_bar	1	mark		1137924662	top40.11.committed_usd
+r11_usd	1	amount	$1,137,924,662		top40.11.committed_usd
+r11_grants	1	grants_years	6 grants, 1999-2011		rows.tsv place 11: grants, first_year, last_year
+r11_pct	1	share	1.08%		top40.11.committed_usd / list.committed_usd, two decimals
+r11_run	1	running_share	29.4%		rows.tsv: sum over places 1 to 11 / list.committed_usd, one decimal
+r11_note	1	note	A name of its own on the list, printed apart from GAVI Alliance (place 1). Its last grant on the list is dated 2011-11.		rows.tsv: place 1; rows.tsv place 11: last_date; input/names_printed_apart.tsv (place 11)
+r12_place	1	place	12		top40.12
+r12_name	1	name	MMV Medicines for Malaria Venture		top40.12; input/names_printed_apart.tsv
+r12_bar	1	mark		949879272	top40.12.committed_usd
+r12_usd	1	amount	$949,879,272		top40.12.committed_usd
+r12_grants	1	grants_years	34 grants, 2000-2026		rows.tsv place 12: grants, first_year, last_year
+r12_pct	1	share	0.90%		top40.12.committed_usd / list.committed_usd, two decimals
+r12_run	1	running_share	30.3%		rows.tsv: sum over places 1 to 12 / list.committed_usd, one decimal
+r13_place	1	place	13		top40.13
+r13_name	1	name	AGRA		top40.13; input/names_printed_apart.tsv
+r13_bar	1	mark		886339673	top40.13.committed_usd
+r13_usd	1	amount	$886,339,673		top40.13.committed_usd
+r13_grants	1	grants_years	34 grants, 2006-2026		rows.tsv place 13: grants, first_year, last_year
+r13_pct	1	share	0.84%		top40.13.committed_usd / list.committed_usd, two decimals
+r13_run	1	running_share	31.1%		rows.tsv: sum over places 1 to 13 / list.committed_usd, one decimal
+r14_place	1	place	14		top40.14
+r14_name	1	name	Johns Hopkins University ◆		top40.14; input/names_printed_apart.tsv
+r14_bar	1	mark		866071696	top40.14.committed_usd
+r14_usd	1	amount	$866,071,696		top40.14.committed_usd
+r14_grants	1	grants_years	205 grants, 1997-2026		rows.tsv place 14: grants, first_year, last_year
+r14_pct	1	share	0.82%		top40.14.committed_usd / list.committed_usd, two decimals
+r14_run	1	running_share	31.9%		rows.tsv: sum over places 1 to 14 / list.committed_usd, one decimal
+r14_note	1	note	Printed apart: Johns Hopkins University Bloomberg School of Public Health $246,682,218; Johns Hopkins Center for Communication Programs $43,991,555; Johns Hopkins University School of Medicine $1,616,081. None is in this total.		rows.tsv: place 61; place 341; place 3469; input/names_printed_apart.tsv (place 14)
+r15_place	1	place	15		top40.15
+r15_name	1	name	Clinton Health Access Initiative Inc ◆		top40.15; input/names_printed_apart.tsv
+r15_bar	1	mark		855004055	top40.15.committed_usd
+r15_usd	1	amount	$855,004,055		top40.15.committed_usd
+r15_grants	1	grants_years	211 grants, 2009-2026		rows.tsv place 15: grants, first_year, last_year
+r15_pct	1	share	0.81%		top40.15.committed_usd / list.committed_usd, two decimals
+r15_run	1	running_share	32.8%		rows.tsv: sum over places 1 to 15 / list.committed_usd, one decimal
+r15_note	1	note	Printed apart: 4 other names, the largest of them $35,821,586. None is in this total.		apart.15.largest; input/names_printed_apart.tsv (place 15)
+r16_place	1	place	16		top40.16
+r16_name	1	name	TB Alliance		top40.16; input/names_printed_apart.tsv
+r16_bar	1	mark		549745731	top40.16.committed_usd
+r16_usd	1	amount	$549,745,731		top40.16.committed_usd
+r16_grants	1	grants_years	22 grants, 2000-2026		rows.tsv place 16: grants, first_year, last_year
+r16_pct	1	share	0.52%		top40.16.committed_usd / list.committed_usd, two decimals
+r16_run	1	running_share	33.3%		rows.tsv: sum over places 1 to 16 / list.committed_usd, one decimal
+r17_place	1	place	17		top40.17
+r17_name	1	name	Foundation for the National Institutes of Health (FNIH) ◆		top40.17; input/names_printed_apart.tsv
+r17_bar	1	mark		541780579	top40.17.committed_usd
+r17_usd	1	amount	$541,780,579		top40.17.committed_usd
+r17_grants	1	grants_years	40 grants, 2002-2025		rows.tsv place 17: grants, first_year, last_year
+r17_pct	1	share	0.51%		top40.17.committed_usd / list.committed_usd, two decimals
+r17_run	1	running_share	33.8%		rows.tsv: sum over places 1 to 17 / list.committed_usd, one decimal
+r17_note	1	note	Printed apart: National Institutes of Health $6,132,256. None is in this total.		rows.tsv: place 1605; input/names_printed_apart.tsv (place 17)
+r18_place	1	place	18		top40.18
+r18_name	1	name	International AIDS Vaccine Initiative		top40.18; input/names_printed_apart.tsv
+r18_bar	1	mark		537870766	top40.18.committed_usd
+r18_usd	1	amount	$537,870,766		top40.18.committed_usd
+r18_grants	1	grants_years	55 grants, 1998-2026		rows.tsv place 18: grants, first_year, last_year
+r18_pct	1	share	0.51%		top40.18.committed_usd / list.committed_usd, two decimals
+r18_run	1	running_share	34.3%		rows.tsv: sum over places 1 to 18 / list.committed_usd, one decimal
+r19_place	1	place	19		top40.19
+r19_name	1	name	Centro Internacional de Mejoramiento de Maiz y Trigo		top40.19; input/names_printed_apart.tsv
+r19_bar	1	mark		517826592	top40.19.committed_usd
+r19_usd	1	amount	$517,826,592		top40.19.committed_usd
+r19_grants	1	grants_years	50 grants, 2006-2026		rows.tsv place 19: grants, first_year, last_year
+r19_pct	1	share	0.49%		top40.19.committed_usd / list.committed_usd, two decimals
+r19_run	1	running_share	34.8%		rows.tsv: sum over places 1 to 19 / list.committed_usd, one decimal
+r20_place	1	place	20		top40.20
+r20_name	1	name	Aeras ◆		top40.20; input/names_printed_apart.tsv
+r20_bar	1	mark		511180406	top40.20.committed_usd
+r20_usd	1	amount	$511,180,406		top40.20.committed_usd
+r20_grants	1	grants_years	16 grants, 1999-2018		rows.tsv place 20: grants, first_year, last_year
+r20_pct	1	share	0.48%		top40.20.committed_usd / list.committed_usd, two decimals
+r20_run	1	running_share	35.3%		rows.tsv: sum over places 1 to 20 / list.committed_usd, one decimal
+r20_note	1	note	Printed apart: Aeras Hong Kong Limited $8,450. None is in this total. Its last grant on the list is dated 2018-05.		rows.tsv: place 11849; rows.tsv place 20: last_date; input/names_printed_apart.tsv (place 20)
+r21_place	1	place	21		top40.21
+r21_name	1	name	World Health Organization Pakistan Country Office		top40.21; input/names_printed_apart.tsv
+r21_bar	1	mark		501847647	top40.21.committed_usd
+r21_usd	1	amount	$501,847,647		top40.21.committed_usd
+r21_grants	1	grants_years	17 grants, 2014-2026		rows.tsv place 21: grants, first_year, last_year
+r21_pct	1	share	0.47%		top40.21.committed_usd / list.committed_usd, two decimals
+r21_run	1	running_share	35.7%		rows.tsv: sum over places 1 to 21 / list.committed_usd, one decimal
+r21_note	1	note	A name of its own on the list, printed apart from World Health Organization (place 3).		rows.tsv: place 3; input/names_printed_apart.tsv (place 21)
+r22_place	1	place	22		top40.22
+r22_name	1	name	CARE ◆		top40.22; input/names_printed_apart.tsv
+r22_bar	1	mark		470836753	top40.22.committed_usd
+r22_usd	1	amount	$470,836,753		top40.22.committed_usd
+r22_grants	1	grants_years	140 grants, 1998-2026		rows.tsv place 22: grants, first_year, last_year
+r22_pct	1	share	0.45%		top40.22.committed_usd / list.committed_usd, two decimals
+r22_run	1	running_share	36.2%		rows.tsv: sum over places 1 to 22 / list.committed_usd, one decimal
+r22_note	1	note	Printed apart: CARE India Solutions For Sustainable Development $5,511,691. None is in this total.		rows.tsv: place 1722; input/names_printed_apart.tsv (place 22)
+r23_place	1	place	23		top40.23
+r23_name	1	name	Population Services International ◆		top40.23; input/names_printed_apart.tsv
+r23_bar	1	mark		458733399	top40.23.committed_usd
+r23_usd	1	amount	$458,733,399		top40.23.committed_usd
+r23_grants	1	grants_years	73 grants, 1999-2026		rows.tsv place 23: grants, first_year, last_year
+r23_pct	1	share	0.43%		top40.23.committed_usd / list.committed_usd, two decimals
+r23_run	1	running_share	36.6%		rows.tsv: sum over places 1 to 23 / list.committed_usd, one decimal
+r23_note	1	note	Printed apart: Population Services International India $6,684,996. None is in this total.		rows.tsv: place 1522; input/names_printed_apart.tsv (place 23)
+r24_place	1	place	24		top40.24
+r24_name	1	name	Family Health International ◆		top40.24; input/names_printed_apart.tsv
+r24_bar	1	mark		455936598	top40.24.committed_usd
+r24_usd	1	amount	$455,936,598		top40.24.committed_usd
+r24_grants	1	grants_years	67 grants, 2002-2026		rows.tsv place 24: grants, first_year, last_year
+r24_pct	1	share	0.43%		top40.24.committed_usd / list.committed_usd, two decimals
+r24_run	1	running_share	37.1%		rows.tsv: sum over places 1 to 24 / list.committed_usd, one decimal
+r24_note	1	note	Printed apart: FHI Solutions LLC $155,181,446; FHI Partners LLC $2,278,800. None is in this total.		rows.tsv: place 93; place 2935; input/names_printed_apart.tsv (place 24)
+r25_place	1	place	25		top40.25
+r25_name	1	name	Imperial College London		top40.25; input/names_printed_apart.tsv
+r25_bar	1	mark		439987322	top40.25.committed_usd
+r25_usd	1	amount	$439,987,322		top40.25.committed_usd
+r25_grants	1	grants_years	103 grants, 2002-2026		rows.tsv place 25: grants, first_year, last_year
+r25_pct	1	share	0.42%		top40.25.committed_usd / list.committed_usd, two decimals
+r25_run	1	running_share	37.5%		rows.tsv: sum over places 1 to 25 / list.committed_usd, one decimal
+r26_place	1	place	26		top40.26
+r26_name	1	name	United Nations Foundation		top40.26; input/names_printed_apart.tsv
+r26_bar	1	mark		433215374	top40.26.committed_usd
+r26_usd	1	amount	$433,215,374		top40.26.committed_usd
+r26_grants	1	grants_years	98 grants, 1999-2026		rows.tsv place 26: grants, first_year, last_year
+r26_pct	1	share	0.41%		top40.26.committed_usd / list.committed_usd, two decimals
+r26_run	1	running_share	37.9%		rows.tsv: sum over places 1 to 26 / list.committed_usd, one decimal
+r27_place	1	place	27		top40.27
+r27_name	1	name	Hispanic Scholarship Fund		top40.27; input/names_printed_apart.tsv
+r27_bar	1	mark		419110327	top40.27.committed_usd
+r27_usd	1	amount	$419,110,327		top40.27.committed_usd
+r27_grants	1	grants_years	5 grants, 2000-2015		rows.tsv place 27: grants, first_year, last_year
+r27_pct	1	share	0.40%		top40.27.committed_usd / list.committed_usd, two decimals
+r27_run	1	running_share	38.3%		rows.tsv: sum over places 1 to 27 / list.committed_usd, one decimal
+r27_note	1	note	Its last grant on the list is dated 2015-10.		rows.tsv place 27: last_date
+r28_place	1	place	28		top40.28
+r28_name	1	name	University of Manitoba		top40.28; input/names_printed_apart.tsv
+r28_bar	1	mark		415511426	top40.28.committed_usd
+r28_usd	1	amount	$415,511,426		top40.28.committed_usd
+r28_grants	1	grants_years	61 grants, 2002-2026		rows.tsv place 28: grants, first_year, last_year
+r28_pct	1	share	0.39%		top40.28.committed_usd / list.committed_usd, two decimals
+r28_run	1	running_share	38.7%		rows.tsv: sum over places 1 to 28 / list.committed_usd, one decimal
+r29_place	1	place	29		top40.29
+r29_name	1	name	University of Oxford ◆		top40.29; input/names_printed_apart.tsv
+r29_bar	1	mark		414583679	top40.29.committed_usd
+r29_usd	1	amount	$414,583,679		top40.29.committed_usd
+r29_grants	1	grants_years	205 grants, 2000-2026		rows.tsv place 29: grants, first_year, last_year
+r29_pct	1	share	0.39%		top40.29.committed_usd / list.committed_usd, two decimals
+r29_run	1	running_share	39.1%		rows.tsv: sum over places 1 to 29 / list.committed_usd, one decimal
+r29_note	1	note	Printed apart: Oxford University Press $154,297. None is in this total.		rows.tsv: place 6869; input/names_printed_apart.tsv (place 29)
+r30_place	1	place	30		top40.30
+r30_name	1	name	Emory University		top40.30; input/names_printed_apart.tsv
+r30_bar	1	mark		402422698	top40.30.committed_usd
+r30_usd	1	amount	$402,422,698		top40.30.committed_usd
+r30_grants	1	grants_years	96 grants, 2001-2026		rows.tsv place 30: grants, first_year, last_year
+r30_pct	1	share	0.38%		top40.30.committed_usd / list.committed_usd, two decimals
+r30_run	1	running_share	39.4%		rows.tsv: sum over places 1 to 30 / list.committed_usd, one decimal
+r31_place	1	place	31		top40.31
+r31_name	1	name	Islamic Development Bank		top40.31; input/names_printed_apart.tsv
+r31_bar	1	mark		401044283	top40.31.committed_usd
+r31_usd	1	amount	$401,044,283		top40.31.committed_usd
+r31_grants	1	grants_years	13 grants, 2013-2026		rows.tsv place 31: grants, first_year, last_year
+r31_pct	1	share	0.38%		top40.31.committed_usd / list.committed_usd, two decimals
+r31_run	1	running_share	39.8%		rows.tsv: sum over places 1 to 31 / list.committed_usd, one decimal
+r32_place	1	place	32		top40.32
+r32_name	1	name	New Venture Fund		top40.32; input/names_printed_apart.tsv
+r32_bar	1	mark		392767249	top40.32.committed_usd
+r32_usd	1	amount	$392,767,249		top40.32.committed_usd
+r32_grants	1	grants_years	109 grants, 2008-2024		rows.tsv place 32: grants, first_year, last_year
+r32_pct	1	share	0.37%		top40.32.committed_usd / list.committed_usd, two decimals
+r32_run	1	running_share	40.2%		rows.tsv: sum over places 1 to 32 / list.committed_usd, one decimal
+r33_place	1	place	33		top40.33
+r33_name	1	name	Duke University ◆		top40.33; input/names_printed_apart.tsv
+r33_bar	1	mark		388398807	top40.33.committed_usd
+r33_usd	1	amount	$388,398,807		top40.33.committed_usd
+r33_grants	1	grants_years	98 grants, 1997-2026		rows.tsv place 33: grants, first_year, last_year
+r33_pct	1	share	0.37%		top40.33.committed_usd / list.committed_usd, two decimals
+r33_run	1	running_share	40.6%		rows.tsv: sum over places 1 to 33 / list.committed_usd, one decimal
+r33_note	1	note	Printed apart: Duke Kunshan University $6,625,746. None is in this total.		rows.tsv: place 1530; input/names_printed_apart.tsv (place 33)
+r34_place	1	place	34		top40.34
+r34_name	1	name	Harvard University ◆		top40.34; input/names_printed_apart.tsv
+r34_bar	1	mark		371479677	top40.34.committed_usd
+r34_usd	1	amount	$371,479,677		top40.34.committed_usd
+r34_grants	1	grants_years	187 grants, 1996-2026		rows.tsv place 34: grants, first_year, last_year
+r34_pct	1	share	0.35%		top40.34.committed_usd / list.committed_usd, two decimals
+r34_run	1	running_share	40.9%		rows.tsv: sum over places 1 to 34 / list.committed_usd, one decimal
+r34_note	1	note	Printed apart: Harvard T.H. Chan School of Public Health $167,836,307; Harvard Graduate School of Education $4,277,955; The Botswana Harvard Health Partnership $3,544,266. None is in this total.		rows.tsv: place 87; place 2102; place 2325; input/names_printed_apart.tsv (place 34)
+r35_place	1	place	35		top40.35
+r35_name	1	name	University of California San Francisco ◆		top40.35; input/names_printed_apart.tsv
+r35_bar	1	mark		370171334	top40.35.committed_usd
+r35_usd	1	amount	$370,171,334		top40.35.committed_usd
+r35_grants	1	grants_years	130 grants, 2007-2026		rows.tsv place 35: grants, first_year, last_year
+r35_pct	1	share	0.35%		top40.35.committed_usd / list.committed_usd, two decimals
+r35_run	1	running_share	41.3%		rows.tsv: sum over places 1 to 35 / list.committed_usd, one decimal
+r35_note	1	note	Printed apart: University of California San Francisco Foundation $30,000. None is in this total.		rows.tsv: place 9171; input/names_printed_apart.tsv (place 35)
+r36_place	1	place	36		top40.36
+r36_name	1	name	London School of Hygiene and Tropical Medicine		top40.36; input/names_printed_apart.tsv
+r36_bar	1	mark		369348471	top40.36.committed_usd
+r36_usd	1	amount	$369,348,471		top40.36.committed_usd
+r36_grants	1	grants_years	177 grants, 2000-2026		rows.tsv place 36: grants, first_year, last_year
+r36_pct	1	share	0.35%		top40.36.committed_usd / list.committed_usd, two decimals
+r36_run	1	running_share	41.6%		rows.tsv: sum over places 1 to 36 / list.committed_usd, one decimal
+r37_place	1	place	37		top40.37
+r37_name	1	name	World Health Organization Nigeria Country Office		top40.37; input/names_printed_apart.tsv
+r37_bar	1	mark		365668767	top40.37.committed_usd
+r37_usd	1	amount	$365,668,767		top40.37.committed_usd
+r37_grants	1	grants_years	13 grants, 2012-2024		rows.tsv place 37: grants, first_year, last_year
+r37_pct	1	share	0.35%		top40.37.committed_usd / list.committed_usd, two decimals
+r37_run	1	running_share	42.0%		rows.tsv: sum over places 1 to 37 / list.committed_usd, one decimal
+r37_note	1	note	A name of its own on the list, printed apart from World Health Organization (place 3).		rows.tsv: place 3; input/names_printed_apart.tsv (place 37)
+r38_place	1	place	38		top40.38
+r38_name	1	name	World Health Organization Regional Office for Africa		top40.38; input/names_printed_apart.tsv
+r38_bar	1	mark		364905552	top40.38.committed_usd
+r38_usd	1	amount	$364,905,552		top40.38.committed_usd
+r38_grants	1	grants_years	76 grants, 2013-2026		rows.tsv place 38: grants, first_year, last_year
+r38_pct	1	share	0.35%		top40.38.committed_usd / list.committed_usd, two decimals
+r38_run	1	running_share	42.3%		rows.tsv: sum over places 1 to 38 / list.committed_usd, one decimal
+r38_note	1	note	A name of its own on the list, printed apart from World Health Organization (place 3).		rows.tsv: place 3; input/names_printed_apart.tsv (place 38)
+r39_place	1	place	39		top40.39
+r39_name	1	name	JSI Research & Training Institute, Inc.		top40.39; input/names_printed_apart.tsv
+r39_bar	1	mark		351650341	top40.39.committed_usd
+r39_usd	1	amount	$351,650,341		top40.39.committed_usd
+r39_grants	1	grants_years	69 grants, 1999-2026		rows.tsv place 39: grants, first_year, last_year
+r39_pct	1	share	0.33%		top40.39.committed_usd / list.committed_usd, two decimals
+r39_run	1	running_share	42.6%		rows.tsv: sum over places 1 to 39 / list.committed_usd, one decimal
+r40_place	1	place	40		top40.40
+r40_name	1	name	The Task Force for Global Health, Inc.		top40.40; input/names_printed_apart.tsv
+r40_bar	1	mark		345002629	top40.40.committed_usd
+r40_usd	1	amount	$345,002,629		top40.40.committed_usd
+r40_grants	1	grants_years	37 grants, 1998-2026		rows.tsv place 40: grants, first_year, last_year
+r40_pct	1	share	0.33%		top40.40.committed_usd / list.committed_usd, two decimals
+r40_run	1	running_share	43.0%		rows.tsv: sum over places 1 to 40 / list.committed_usd, one decimal
+f1_a	1	foot	Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices.		
+f1_b	1	foot	Names as the list prints them: a name's total and its place are those of that printed name; names the list prints apart are never added to it. GAVI Alliance and The GAVI Campaign are two names on the list. Places are by committed total; years are the years of the date committed.		
+f1_c	1	foot	Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.		
+f1_src	1	source	Counted by script from the list. Source: Bill & Melinda Gates Foundation, Committed Grants, gatesfoundation.org/about/committed-grants, marked "Updated 1 December, 2026", saved 2026-12-06. Tables: github.com/kevinnbass/gates-foundation-media-grants.		data/committed/SOURCE.tsv; input/source_dates.tsv
+k2	2	kicker	The Gates Foundation's list of committed grants, 1994 to 2026 · 2 of 2		list.first_date; list.last_date
+t2	2	title	74 grants of $100 million or more account for 24.8% of the dollars on the list. The 11,707 grants under $100,000 account for 0.3%.		band.4; band.0
+s2	2	subtitle	All 42,796 grants on the foundation's own list ($105,742,498,514 committed, marked "Updated 1 December, 2026"), grouped by the size of the single grant; then the 25 largest single grants.		list.grants; list.committed_usd
+tile2_med_v	2	tile	$400,000		median_grant_usd
+tile2_med_l	2	tile_label	the median grant: half are at or under it		
+tile2_one_v	2	tile	8,909 of 13,730		names.with_one_grant; list.names
+tile2_one_l	2	tile_label	names with one grant (64.9%)		names.with_one_grant / list.names
+tile2_big_v	2	tile	$1,600,000,000		largest_grant.usd
+tile2_big_l	2	tile_label	the largest grant: GAVI Alliance, 2021-07		largest_grant.usd
+a_head	2	panel_head	Every grant on the list, by its size		
+lg2_g	2	legend	share of the grants		
+lg2_d	2	legend	share of the dollars committed		
+z0_band	2	band	under $100,000		band.0
+z0_gbar	2	mark		27.4	band.0.grants / list.grants
+z0_dbar	2	mark		0.3	band.0.committed_usd / list.committed_usd
+z0_gl	2	band_grants	11,707 grants, 27.4%		band.0.grants
+z0_dl	2	band_usd	$345,205,586, 0.3%		band.0.committed_usd
+z0_nl	2	band_names	7,703 names		band.0.names
+z1_band	2	band	$100,000 to under $1 million		band.1
+z1_gbar	2	mark		39.6	band.1.grants / list.grants
+z1_dbar	2	mark		6.3	band.1.committed_usd / list.committed_usd
+z1_gl	2	band_grants	16,963 grants, 39.6%		band.1.grants
+z1_dl	2	band_usd	$6,668,707,281, 6.3%		band.1.committed_usd
+z1_nl	2	band_names	6,024 names		band.1.names
+z2_band	2	band	$1 million to under $10 million		band.2
+z2_gbar	2	mark		29.1	band.2.grants / list.grants
+z2_dbar	2	mark		35.4	band.2.committed_usd / list.committed_usd
+z2_gl	2	band_grants	12,454 grants, 29.1%		band.2.grants
+z2_dl	2	band_usd	$37,439,682,352, 35.4%		band.2.committed_usd
+z2_nl	2	band_names	3,726 names		band.2.names
+z3_band	2	band	$10 million to under $100 million		band.3
+z3_gbar	2	mark		3.7	band.3.grants / list.grants
+z3_dbar	2	mark		33.1	band.3.committed_usd / list.committed_usd
+z3_gl	2	band_grants	1,598 grants, 3.7%		band.3.grants
+z3_dl	2	band_usd	$35,051,641,154, 33.1%		band.3.committed_usd
+z3_nl	2	band_names	612 names		band.3.names
+z4_band	2	band	$100 million or more		band.4
+z4_gbar	2	mark		0.2	band.4.grants / list.grants
+z4_dbar	2	mark		24.8	band.4.committed_usd / list.committed_usd
+z4_gl	2	band_grants	74 grants, 0.2%		band.4.grants
+z4_dl	2	band_usd	$26,237,262,141, 24.8%		band.4.committed_usd
+z4_nl	2	band_names	35 names		band.4.names
+b_head	2	panel_head	The 25 largest single grants, under the names the list prints		
+bh_place	2	column_head	Place		
+bh_name	2	column_head	Name as the list prints it		
+bh_date	2	column_head	Date committed		
+bh_usd	2	column_head	Committed		
+bh_pct	2	column_head	Share of the dollars		
+g1_place	2	place	1		largest.1
+g1_name	2	name	GAVI Alliance		largest.1 (INV-015714)
+g1_date	2	date	2021-07		largest.1 (INV-015714)
+g1_bar	2	mark		1600000000	largest.1.committed_usd
+g1_usd	2	amount	$1,600,000,000		largest.1.committed_usd
+g1_pct	2	share	1.51%		largest.1.committed_usd / list.committed_usd
+g2_place	2	place	2		largest.2
+g2_name	2	name	GAVI Alliance		largest.2 (INV-009594)
+g2_date	2	date	2016-01		largest.2 (INV-009594)
+g2_bar	2	mark		1543757800	largest.2.committed_usd
+g2_usd	2	amount	$1,543,757,800		largest.2.committed_usd
+g2_pct	2	share	1.46%		largest.2.committed_usd / list.committed_usd
+g3_place	2	place	3		largest.3
+g3_name	2	name	GAVI Alliance		largest.3 (INV-075345)
+g3_date	2	date	2026-06		largest.3 (INV-075345)
+g3_bar	2	mark		1500000000	largest.3.committed_usd
+g3_usd	2	amount	$1,500,000,000		largest.3.committed_usd
+g3_pct	2	share	1.42%		largest.3.committed_usd / list.committed_usd
+g4_place	2	place	4		largest.4
+g4_name	2	name	The Rotary Foundation of Rotary International		largest.4 (INV-010387)
+g4_date	2	date	2007-10		largest.4 (INV-010387)
+g4_bar	2	mark		1285210000	largest.4.committed_usd
+g4_usd	2	amount	$1,285,210,000		largest.4.committed_usd
+g4_pct	2	share	1.22%		largest.4.committed_usd / list.committed_usd
+g5_place	2	place	5		largest.5
+g5_name	2	name	United Negro College Fund, Inc.		largest.5 (INV-010347)
+g5_date	2	date	1999-08		largest.5 (INV-010347)
+g5_bar	2	mark		1222052610	largest.5.committed_usd
+g5_usd	2	amount	$1,222,052,610		largest.5.committed_usd
+g5_pct	2	share	1.16%		largest.5.committed_usd / list.committed_usd
+g6_place	2	place	6		largest.6
+g6_name	2	name	GAVI Alliance		largest.6 (OPP1045310)
+g6_date	2	date	2011-11		largest.6 (OPP1045310)
+g6_bar	2	mark		953600000	largest.6.committed_usd
+g6_usd	2	amount	$953,600,000		largest.6.committed_usd
+g6_pct	2	share	0.90%		largest.6.committed_usd / list.committed_usd
+g7_place	2	place	7		largest.7
+g7_name	2	name	The Global Fund to Fight AIDS, Tuberculosis and Malaria		largest.7 (INV-079756)
+g7_date	2	date	2026-11		largest.7 (INV-079756)
+g7_bar	2	mark		912000000	largest.7.committed_usd
+g7_usd	2	amount	$912,000,000		largest.7.committed_usd
+g7_pct	2	share	0.86%		largest.7.committed_usd / list.committed_usd
+g8_place	2	place	8		largest.8
+g8_name	2	name	The Global Fund to Fight AIDS, Tuberculosis and Malaria		largest.8 (INV-053554)
+g8_date	2	date	2023-11		largest.8 (INV-053554)
+g8_bar	2	mark		846400000	largest.8.committed_usd
+g8_usd	2	amount	$846,400,000		largest.8.committed_usd
+g8_pct	2	share	0.80%		largest.8.committed_usd / list.committed_usd
+g9_place	2	place	9		largest.9
+g9_name	2	name	Gates Medical Research Institute		largest.9 (INV-057216)
+g9_date	2	date	2023-06		largest.9 (INV-057216)
+g9_bar	2	mark		844002778	largest.9.committed_usd
+g9_usd	2	amount	$844,002,778		largest.9.committed_usd
+g9_pct	2	share	0.80%		largest.9.committed_usd / list.committed_usd
+g10_place	2	place	10		largest.10
+g10_name	2	name	The Global Fund to Fight AIDS, Tuberculosis and Malaria		largest.10 (INV-029469)
+g10_date	2	date	2011-12		largest.10 (INV-029469)
+g10_bar	2	mark		750000000	largest.10.committed_usd
+g10_usd	2	amount	$750,000,000		largest.10.committed_usd
+g10_pct	2	share	0.71%		largest.10.committed_usd / list.committed_usd
+g11_place	2	place	11		largest.11
+g11_name	2	name	The GAVI Campaign		largest.11 (OPP421)
+g11_date	2	date	1999-12		largest.11 (OPP421)
+g11_bar	2	mark		750000000	largest.11.committed_usd
+g11_usd	2	amount	$750,000,000		largest.11.committed_usd
+g11_pct	2	share	0.71%		largest.11.committed_usd / list.committed_usd
+g12_place	2	place	12		largest.12
+g12_name	2	name	The Global Fund to Fight AIDS, Tuberculosis and Malaria		largest.12 (INV-017760)
+g12_date	2	date	2020-12		largest.12 (INV-017760)
+g12_bar	2	mark		731783690	largest.12.committed_usd
+g12_usd	2	amount	$731,783,690		largest.12.committed_usd
+g12_pct	2	share	0.69%		largest.12.committed_usd / list.committed_usd
+g13_place	2	place	13		largest.13
+g13_name	2	name	World Health Organization		largest.13 (OPP50278)
+g13_date	2	date	2008-07		largest.13 (OPP50278)
+g13_bar	2	mark		676345891	largest.13.committed_usd
+g13_usd	2	amount	$676,345,891		largest.13.committed_usd
+g13_pct	2	share	0.64%		largest.13.committed_usd / list.committed_usd
+g14_place	2	place	14		largest.14
+g14_name	2	name	The Rotary Foundation of Rotary International		largest.14 (INV-047997)
+g14_date	2	date	2022-09		largest.14 (INV-047997)
+g14_bar	2	mark		600000000	largest.14.committed_usd
+g14_usd	2	amount	$600,000,000		largest.14.committed_usd
+g14_pct	2	share	0.57%		largest.14.committed_usd / list.committed_usd
+g15_place	2	place	15		largest.15
+g15_name	2	name	University of Washington Foundation		largest.15 (INV-100191)
+g15_date	2	date	2026-07		largest.15 (INV-100191)
+g15_bar	2	mark		540274821	largest.15.committed_usd
+g15_usd	2	amount	$540,274,821		largest.15.committed_usd
+g15_pct	2	share	0.51%		largest.15.committed_usd / list.committed_usd
+g16_place	2	place	16		largest.16
+g16_name	2	name	The Global Fund to Fight AIDS, Tuberculosis and Malaria		largest.16 (INV-008821)
+g16_date	2	date	2017-09		largest.16 (INV-008821)
+g16_bar	2	mark		508322250	largest.16.committed_usd
+g16_usd	2	amount	$508,322,250		largest.16.committed_usd
+g16_pct	2	share	0.48%		largest.16.committed_usd / list.committed_usd
+g17_place	2	place	17		largest.17
+g17_name	2	name	The Global Fund to Fight AIDS, Tuberculosis and Malaria		largest.17 (OPP13027_02)
+g17_date	2	date	2006-07		largest.17 (OPP13027_02)
+g17_bar	2	mark		500000000	largest.17.committed_usd
+g17_usd	2	amount	$500,000,000		largest.17.committed_usd
+g17_pct	2	share	0.47%		largest.17.committed_usd / list.committed_usd
+g18_place	2	place	18		largest.18
+g18_name	2	name	Gates Medical Research Institute		largest.18 (INV-008522)
+g18_date	2	date	2017-08		largest.18 (INV-008522)
+g18_bar	2	mark		474996958	largest.18.committed_usd
+g18_usd	2	amount	$474,996,958		largest.18.committed_usd
+g18_pct	2	share	0.45%		largest.18.committed_usd / list.committed_usd
+g19_place	2	place	19		largest.19
+g19_name	2	name	International Bank for Reconstruction and Development		largest.19 (INV-006720)
+g19_date	2	date	2015-11		largest.19 (INV-006720)
+g19_bar	2	mark		417857933	largest.19.committed_usd
+g19_usd	2	amount	$417,857,933		largest.19.committed_usd
+g19_pct	2	share	0.40%		largest.19.committed_usd / list.committed_usd
+g20_place	2	place	20		largest.20
+g20_name	2	name	Hispanic Scholarship Fund		largest.20 (INV-006827)
+g20_date	2	date	2015-10		largest.20 (INV-006827)
+g20_bar	2	mark		417215300	largest.20.committed_usd
+g20_usd	2	amount	$417,215,300		largest.20.committed_usd
+g20_pct	2	share	0.39%		largest.20.committed_usd / list.committed_usd
+g21_place	2	place	21		largest.21
+g21_name	2	name	GAVI Alliance		largest.21 (OPP1012081)
+g21_date	2	date	2009-12		largest.21 (OPP1012081)
+g21_bar	2	mark		375000000	largest.21.committed_usd
+g21_usd	2	amount	$375,000,000		largest.21.committed_usd
+g21_pct	2	share	0.35%		largest.21.committed_usd / list.committed_usd
+g22_place	2	place	22		largest.22
+g22_name	2	name	The GAVI Campaign		largest.22 (OPP421_01)
+g22_date	2	date	2005-01		largest.22 (OPP421_01)
+g22_bar	2	mark		375000000	largest.22.committed_usd
+g22_usd	2	amount	$375,000,000		largest.22.committed_usd
+g22_pct	2	share	0.35%		largest.22.committed_usd / list.committed_usd
+g23_place	2	place	23		largest.23
+g23_name	2	name	European Investment Bank		largest.23 (INV-060607)
+g23_date	2	date	2023-10		largest.23 (INV-060607)
+g23_bar	2	mark		330000000	largest.23.committed_usd
+g23_usd	2	amount	$330,000,000		largest.23.committed_usd
+g23_pct	2	share	0.31%		largest.23.committed_usd / list.committed_usd
+g24_place	2	place	24		largest.24
+g24_name	2	name	University of Washington Foundation		largest.24 (INV-008166)
+g24_date	2	date	2016-11		largest.24 (INV-008166)
+g24_bar	2	mark		311630758	largest.24.committed_usd
+g24_usd	2	amount	$311,630,758		largest.24.committed_usd
+g24_pct	2	share	0.29%		largest.24.committed_usd / list.committed_usd
+g25_place	2	place	25		largest.25
+g25_name	2	name	World Health Organization		largest.25 (INV-007972)
+g25_date	2	date	2014-09		largest.25 (INV-007972)
+g25_bar	2	mark		307014937	largest.25.committed_usd
+g25_usd	2	amount	$307,014,937		largest.25.committed_usd
+g25_pct	2	share	0.29%		largest.25.committed_usd / list.committed_usd
+b_sum	2	label	The 25 together: $18,772,465,726, 17.8% of the list.		largest25.committed_usd
+f2_a	2	foot	Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices; a 1999 grant and a 2026 grant are set side by side in the dollars of each year.		
+f2_b	2	foot	Names as the list prints them; GAVI Alliance and The GAVI Campaign are two names on the list. Bands are of the single grant's committed amount. Grants dated 2026 on the list run to 2026-12; the list is marked updated on 1 December.		
+f2_c	2	foot	Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.		
+f2_src	2	source	Counted by script from the list. Source: Bill & Melinda Gates Foundation, Committed Grants, gatesfoundation.org/about/committed-grants, marked "Updated 1 December, 2026", saved 2026-12-06. Tables: github.com/kevinnbass/gates-foundation-media-grants.		data/committed/SOURCE.tsv; input/source_dates.tsv

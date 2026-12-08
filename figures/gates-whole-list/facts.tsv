@@ -1,0 +1,103 @@
+key	value	how
+list.names	13730	data/committed/grants_committed.tsv: distinct non-empty grantee
+list.grants	42796	data/committed/grants_committed.tsv: rows
+list.committed_usd	105742498514	data/committed/grants_committed.tsv: sum of amount_usd
+list.first_date	1994-03	data/committed/grants_committed.tsv: smallest date
+list.last_date	2026-12	data/committed/grants_committed.tsv: largest date
+list.grants_with_no_name	3	data/committed/grants_committed.tsv: rows with an empty grantee
+top40.committed_usd	45428597186	rows.tsv: sum of committed_usd over places 1 to 40
+top40.grants	4567	rows.tsv: sum of grants over places 1 to 40
+top40.pct	43.0	top40.committed_usd / list.committed_usd, one decimal, half up
+billion.names	11	rows.tsv: names with committed_usd >= 1000000000
+billion.committed_usd	31080276083	rows.tsv: their sum
+billion.pct	29.4	billion.committed_usd / list.committed_usd
+places12to40.committed_usd	14348321103	top40.committed_usd - billion.committed_usd (the 11 are places 1 to 11)
+rest.committed_usd	60313901328	list.committed_usd - top40.committed_usd (includes the grants with no name)
+names.with_one_grant	8909	rows.tsv: grants == 1
+names.sharing_a_total	5785	rows.tsv: names whose committed_usd equals that of at least one other name (their places are by name order)
+median_grant_usd	400000	data/committed/grants_committed.tsv: median of amount_usd
+largest_grant.usd	1600000000	data/committed/grants_committed.tsv: largest amount_usd (INV-015714)
+top40.1.committed_usd	6455053084	rows.tsv place 1
+top40.2.committed_usd	4871233624	rows.tsv place 2
+top40.3.committed_usd	4637576406	rows.tsv place 3
+apart.3.offices_together	1413880646	rows.tsv: sum of committed_usd of the 13 names printed apart for place 3 whose kind in input/names_printed_apart.tsv begins 'named as an office' (places 21, 37, 38, 139, 395, 719, 1345, 1456, 2825, 4077, 4576, 5167, 5636); in no name's total
+top40.4.committed_usd	3303363724	rows.tsv place 4
+top40.5.committed_usd	2164412038	rows.tsv place 5
+top40.6.committed_usd	2142825783	rows.tsv place 6
+top40.7.committed_usd	1898746700	rows.tsv place 7
+apart.7.largest	3641602	rows.tsv place 2296: the largest committed_usd among the 5 names printed apart for place 7 in input/names_printed_apart.tsv
+top40.8.committed_usd	1827856781	rows.tsv place 8
+top40.9.committed_usd	1322971140	rows.tsv place 9
+top40.10.committed_usd	1318312141	rows.tsv place 10
+top40.11.committed_usd	1137924662	rows.tsv place 11
+top40.12.committed_usd	949879272	rows.tsv place 12
+top40.13.committed_usd	886339673	rows.tsv place 13
+top40.14.committed_usd	866071696	rows.tsv place 14
+top40.15.committed_usd	855004055	rows.tsv place 15
+apart.15.largest	35821586	rows.tsv place 413: the largest committed_usd among the 4 names printed apart for place 15 in input/names_printed_apart.tsv
+top40.16.committed_usd	549745731	rows.tsv place 16
+top40.17.committed_usd	541780579	rows.tsv place 17
+top40.18.committed_usd	537870766	rows.tsv place 18
+top40.19.committed_usd	517826592	rows.tsv place 19
+top40.20.committed_usd	511180406	rows.tsv place 20
+top40.21.committed_usd	501847647	rows.tsv place 21
+top40.22.committed_usd	470836753	rows.tsv place 22
+top40.23.committed_usd	458733399	rows.tsv place 23
+top40.24.committed_usd	455936598	rows.tsv place 24
+top40.25.committed_usd	439987322	rows.tsv place 25
+top40.26.committed_usd	433215374	rows.tsv place 26
+top40.27.committed_usd	419110327	rows.tsv place 27
+top40.28.committed_usd	415511426	rows.tsv place 28
+top40.29.committed_usd	414583679	rows.tsv place 29
+top40.30.committed_usd	402422698	rows.tsv place 30
+top40.31.committed_usd	401044283	rows.tsv place 31
+top40.32.committed_usd	392767249	rows.tsv place 32
+top40.33.committed_usd	388398807	rows.tsv place 33
+top40.34.committed_usd	371479677	rows.tsv place 34
+top40.35.committed_usd	370171334	rows.tsv place 35
+top40.36.committed_usd	369348471	rows.tsv place 36
+top40.37.committed_usd	365668767	rows.tsv place 37
+top40.38.committed_usd	364905552	rows.tsv place 38
+top40.39.committed_usd	351650341	rows.tsv place 39
+top40.40.committed_usd	345002629	rows.tsv place 40
+band.0.grants	11707	data/committed/grants_committed.tsv: rows with amount_usd in under $100,000
+band.0.committed_usd	345205586	their sum
+band.0.names	7703	distinct non-empty grantee among them
+band.1.grants	16963	data/committed/grants_committed.tsv: rows with amount_usd in $100,000 to under $1 million
+band.1.committed_usd	6668707281	their sum
+band.1.names	6024	distinct non-empty grantee among them
+band.2.grants	12454	data/committed/grants_committed.tsv: rows with amount_usd in $1 million to under $10 million
+band.2.committed_usd	37439682352	their sum
+band.2.names	3726	distinct non-empty grantee among them
+band.3.grants	1598	data/committed/grants_committed.tsv: rows with amount_usd in $10 million to under $100 million
+band.3.committed_usd	35051641154	their sum
+band.3.names	612	distinct non-empty grantee among them
+band.4.grants	74	data/committed/grants_committed.tsv: rows with amount_usd in $100 million or more
+band.4.committed_usd	26237262141	their sum
+band.4.names	35	distinct non-empty grantee among them
+largest.1.committed_usd	1600000000	data/committed/grants_committed.tsv: grant INV-015714, place 1 by amount_usd (ties by grant_id)
+largest.2.committed_usd	1543757800	data/committed/grants_committed.tsv: grant INV-009594, place 2 by amount_usd (ties by grant_id)
+largest.3.committed_usd	1500000000	data/committed/grants_committed.tsv: grant INV-075345, place 3 by amount_usd (ties by grant_id)
+largest.4.committed_usd	1285210000	data/committed/grants_committed.tsv: grant INV-010387, place 4 by amount_usd (ties by grant_id)
+largest.5.committed_usd	1222052610	data/committed/grants_committed.tsv: grant INV-010347, place 5 by amount_usd (ties by grant_id)
+largest.6.committed_usd	953600000	data/committed/grants_committed.tsv: grant OPP1045310, place 6 by amount_usd (ties by grant_id)
+largest.7.committed_usd	912000000	data/committed/grants_committed.tsv: grant INV-079756, place 7 by amount_usd (ties by grant_id)
+largest.8.committed_usd	846400000	data/committed/grants_committed.tsv: grant INV-053554, place 8 by amount_usd (ties by grant_id)
+largest.9.committed_usd	844002778	data/committed/grants_committed.tsv: grant INV-057216, place 9 by amount_usd (ties by grant_id)
+largest.10.committed_usd	750000000	data/committed/grants_committed.tsv: grant INV-029469, place 10 by amount_usd (ties by grant_id)
+largest.11.committed_usd	750000000	data/committed/grants_committed.tsv: grant OPP421, place 11 by amount_usd (ties by grant_id)
+largest.12.committed_usd	731783690	data/committed/grants_committed.tsv: grant INV-017760, place 12 by amount_usd (ties by grant_id)
+largest.13.committed_usd	676345891	data/committed/grants_committed.tsv: grant OPP50278, place 13 by amount_usd (ties by grant_id)
+largest.14.committed_usd	600000000	data/committed/grants_committed.tsv: grant INV-047997, place 14 by amount_usd (ties by grant_id)
+largest.15.committed_usd	540274821	data/committed/grants_committed.tsv: grant INV-100191, place 15 by amount_usd (ties by grant_id)
+largest.16.committed_usd	508322250	data/committed/grants_committed.tsv: grant INV-008821, place 16 by amount_usd (ties by grant_id)
+largest.17.committed_usd	500000000	data/committed/grants_committed.tsv: grant OPP13027_02, place 17 by amount_usd (ties by grant_id)
+largest.18.committed_usd	474996958	data/committed/grants_committed.tsv: grant INV-008522, place 18 by amount_usd (ties by grant_id)
+largest.19.committed_usd	417857933	data/committed/grants_committed.tsv: grant INV-006720, place 19 by amount_usd (ties by grant_id)
+largest.20.committed_usd	417215300	data/committed/grants_committed.tsv: grant INV-006827, place 20 by amount_usd (ties by grant_id)
+largest.21.committed_usd	375000000	data/committed/grants_committed.tsv: grant OPP1012081, place 21 by amount_usd (ties by grant_id)
+largest.22.committed_usd	375000000	data/committed/grants_committed.tsv: grant OPP421_01, place 22 by amount_usd (ties by grant_id)
+largest.23.committed_usd	330000000	data/committed/grants_committed.tsv: grant INV-060607, place 23 by amount_usd (ties by grant_id)
+largest.24.committed_usd	311630758	data/committed/grants_committed.tsv: grant INV-008166, place 24 by amount_usd (ties by grant_id)
+largest.25.committed_usd	307014937	data/committed/grants_committed.tsv: grant INV-007972, place 25 by amount_usd (ties by grant_id)
+largest25.committed_usd	18772465726	sum over largest.1 to largest.25
