@@ -336,7 +336,7 @@ r40_pct	1	share	0.33%		top40.40.committed_usd / list.committed_usd, two decimals
 r40_run	1	running_share	43.0%		rows.tsv: sum over places 1 to 40 / list.committed_usd, one decimal
 f1_a	1	foot	Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices.		
 f1_b	1	foot	Names as the list prints them: a name's total and its place are those of that printed name; names the list prints apart are never added to it. GAVI Alliance and The GAVI Campaign are two names on the list. Places are by committed total; years are the years of the date committed.		
-f1_c	1	foot	Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.		
+f1_c	1	foot	Not drawn: the division, topic and region labels the list prints with its grants, and the country it prints for the grantee, which is where the grantee is, not where the money is used.		
 f1_src	1	source	Counted by script from the list. Source: Bill & Melinda Gates Foundation, Committed Grants, gatesfoundation.org/about/committed-grants, marked "Updated 1 December, 2026", saved 2026-12-06. Tables: github.com/kevinnbass/gates-foundation-media-grants.		data/committed/SOURCE.tsv; input/source_dates.tsv
 k2	2	kicker	The Gates Foundation's list of committed grants, 1994 to 2026 · 2 of 2		list.first_date; list.last_date
 t2	2	title	74 grants of $100 million or more account for 24.8% of the dollars on the list. The 11,707 grants under $100,000 account for 0.3%.		band.4; band.0
@@ -539,5 +539,5 @@ g25_pct	2	share	0.29%		largest.25.committed_usd / list.committed_usd
 b_sum	2	label	The 25 together: $18,772,465,726, 17.8% of the list.		largest25.committed_usd
 f2_a	2	foot	Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices; a 1999 grant and a 2026 grant are set side by side in the dollars of each year.		
 f2_b	2	foot	Names as the list prints them; GAVI Alliance and The GAVI Campaign are two names on the list. Bands are of the single grant's committed amount. Grants dated 2026 on the list run to 2026-12; the list is marked updated on 1 December.		
-f2_c	2	foot	Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.		
+f2_c	2	foot	Not drawn: the division, topic and region labels the list prints with its grants, and the country it prints for the grantee, which is where the grantee is, not where the money is used.		
 f2_src	2	source	Counted by script from the list. Source: Bill & Melinda Gates Foundation, Committed Grants, gatesfoundation.org/about/committed-grants, marked "Updated 1 December, 2026", saved 2026-12-06. Tables: github.com/kevinnbass/gates-foundation-media-grants.		data/committed/SOURCE.tsv; input/source_dates.tsv

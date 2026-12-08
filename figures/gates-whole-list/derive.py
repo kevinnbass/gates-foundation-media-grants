@@ -177,7 +177,7 @@ def derive(root):
             add(f'r{p}_note', 1, 'note', ' '.join(parts), '; '.join(pf) + (f'; input/names_printed_apart.tsv (place {p})' if lines or name in of_large else ''))
     add('f1_a', 1, 'foot', 'Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices.')
     add('f1_b', 1, 'foot', "Names as the list prints them: a name's total and its place are those of that printed name; names the list prints apart are never added to it. GAVI Alliance and The GAVI Campaign are two names on the list. Places are by committed total; years are the years of the date committed.")
-    add('f1_c', 1, 'foot', 'Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.')
+    add('f1_c', 1, 'foot', 'Not drawn: the division, topic and region labels the list prints with its grants, and the country it prints for the grantee, which is where the grantee is, not where the money is used.')
     src_line = f"Counted by script from the list. Source: Bill & Melinda Gates Foundation, Committed Grants, gatesfoundation.org/about/committed-grants, marked {upd}, saved {C['saved']}. Tables: github.com/kevinnbass/gates-foundation-media-grants."
     add('f1_src', 1, 'source', src_line, 'data/committed/SOURCE.tsv; input/source_dates.tsv')
     Bd = C['bands']
@@ -217,7 +217,7 @@ def derive(root):
     add('b_sum', 2, 'label', f'The 25 together: {usd(s25)}, {pct(s25, tot)}% of the list.', 'largest25.committed_usd')
     add('f2_a', 2, 'foot', 'Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices; a 1999 grant and a 2026 grant are set side by side in the dollars of each year.')
     add('f2_b', 2, 'foot', "Names as the list prints them; GAVI Alliance and The GAVI Campaign are two names on the list. Bands are of the single grant's committed amount. Grants dated 2026 on the list run to 2026-12; the list is marked updated on 1 December.")
-    add('f2_c', 2, 'foot', 'Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.')
+    add('f2_c', 2, 'foot', 'Not drawn: the division, topic and region labels the list prints with its grants, and the country it prints for the grantee, which is where the grantee is, not where the money is used.')
     add('f2_src', 2, 'source', src_line, 'data/committed/SOURCE.tsv; input/source_dates.tsv')
     rows = [(i + 1, n, v['usd'], v['n'], min(v['dates'])[:4], max(v['dates'])[:4], min(v['dates']), max(v['dates'])) for i, (n, v) in enumerate(ranked)]
     return F, R, rows

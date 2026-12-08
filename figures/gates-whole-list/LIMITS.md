@@ -4,10 +4,10 @@ The feet of the two pictures, word for word (elements f1_a, f1_b, f1_c of pictur
 
 - Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices.
 - Names as the list prints them: a name's total and its place are those of that printed name; names the list prints apart are never added to it. GAVI Alliance and The GAVI Campaign are two names on the list. Places are by committed total; years are the years of the date committed.
-- Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.
+- Not drawn: the division, topic and region labels the list prints with its grants, and the country it prints for the grantee, which is where the grantee is, not where the money is used.
 - Committed, not paid: each amount is the whole commitment, booked in the month it was committed, whatever the length of the grant. Dollars as printed, not adjusted for prices; a 1999 grant and a 2026 grant are set side by side in the dollars of each year.
 - Names as the list prints them; GAVI Alliance and The GAVI Campaign are two names on the list. Bands are of the single grant's committed amount. Grants dated 2026 on the list run to 2026-12; the list is marked updated on 1 December.
-- Not drawn: the division, topic and region labels the list puts on each grant, and the country it prints for each grantee, which is where the grantee is, not where the money is used.
+- Not drawn: the division, topic and region labels the list prints with its grants, and the country it prints for the grantee, which is where the grantee is, not where the money is used.
 
 The rules the tables were counted under:
 
