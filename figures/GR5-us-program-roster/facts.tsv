@@ -1,0 +1,20 @@
+key	value	how
+list.updated_line	Updated 1 December, 2026	data/committed/SOURCE.tsv: column updated_line (the heading line of the saved download)
+list.date	1 December 2026	the date in that heading line, as the figure prints it
+media.usd	574119441	data/committed/grants_committed.tsv joined to data/committed/grantee_classification.tsv on grantee, the rows whose class is news_outlet, journalism_org or media_content: sum of amount_usd
+media.organisations	184	the same rows: count of distinct organisations (display_name, or brand where it is empty)
+media.divisions	9	divisions.tsv: rows (divisions with media grants filed under them)
+usp.grants	144	grants.tsv: rows (media grants whose division cell lists "U.S. Program")
+usp.organisations	53	rows.tsv: rows
+usp.usd_exact	65446195.50	rows.tsv: sum of usd_filed_under_us_program (exact)
+usp.usd_drawn	65446196	usp.usd_exact rounded to the dollar, half up
+usp.usd_drawn_rows_added	65446196	rows.tsv: sum of usd_as_drawn
+usp.class.News outlet	29	rows.tsv: rows whose class is News outlet
+usp.class.Journalism organisation	7	rows.tsv: rows whose class is Journalism organisation
+usp.class.Other media producer	17	rows.tsv: rows whose class is Other media producer
+usp.grants_with_several_divisions	13	grants.tsv: rows with divisions_on_the_grant above 1
+usp.amounts_not_whole	The 74 4645620.50	rows.tsv: usd_filed_under_us_program not a whole dollar
+usp.organisations_wholly_under_it	27	rows.tsv: rows whose usd_filed_under_us_program equals usd_on_the_whole_list
+usp.names_drawn_with_a_straight_apostrophe	Lapham’s Quarterly	rows.tsv: organisation has a typographic apostrophe, name_as_drawn a straight one
+usp.place_among_divisions	3	divisions.tsv: place of "U.S. Program"
+usp.share_of_media_pct	11.4	usp.usd_exact / media.usd, as a percentage to one decimal

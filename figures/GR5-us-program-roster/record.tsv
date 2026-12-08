@@ -1,0 +1,224 @@
+id	kind	text	class	facts
+U.kicker	kicker	Gates Foundation grants committed to media organisations: the division "U.S. Program"		
+U.title	title	$65,446,196 in 144 grants to 53 media organisations is filed under "U.S. Program"		usp.usd_drawn; usp.grants; usp.organisations
+U.subtitle	subtitle	Every media organisation, by my count, with a grant that the Gates Foundation's own list of committed grants (updated 1 December 2026) files under its division "U.S. Program", largest first, with the dollars filed under that division and the number of such grants.		list.date; rows.tsv (every row, its order)
+U.legendhead	legend_head	By my count:		
+U.legend0	legend	news outlet (29)	News outlet	usp.class.News outlet
+U.legend1	legend	journalism organisation (7)	Journalism organisation	usp.class.Journalism organisation
+U.legend2	legend	other media producer (17)	Other media producer	usp.class.Other media producer
+U.0.place	place	1		rows.tsv place 1
+U.0.name	name	Education Week	News outlet	rows.tsv place 1
+U.0.grants	grants	13 grants		rows.tsv place 1
+U.0.usd	amount	$11,595,017		rows.tsv place 1
+U.1.place	place	2		rows.tsv place 2
+U.1.name	name	EdSource	News outlet	rows.tsv place 2
+U.1.grants	grants	13 grants		rows.tsv place 2
+U.1.usd	amount	$6,797,354		rows.tsv place 2
+U.2.place	place	3		rows.tsv place 3
+U.2.name	name	EdSurge	News outlet	rows.tsv place 3
+U.2.grants	grants	7 grants		rows.tsv place 3
+U.2.usd	amount	$6,022,358		rows.tsv place 3
+U.3.place	place	4		rows.tsv place 4
+U.3.name	name	The 74	News outlet	rows.tsv place 4
+U.3.grants	grants	8 grants		rows.tsv place 4
+U.3.usd	amount	$4,645,621		rows.tsv place 4
+U.4.place	place	5		rows.tsv place 5
+U.4.name	name	Education Writers Association	Journalism organisation	rows.tsv place 5
+U.4.grants	grants	10 grants		rows.tsv place 5
+U.4.usd	amount	$4,014,196		rows.tsv place 5
+U.5.place	place	6		rows.tsv place 6
+U.5.name	name	The Texas Tribune	News outlet	rows.tsv place 6
+U.5.grants	grants	5 grants		rows.tsv place 6
+U.5.usd	amount	$2,411,236		rows.tsv place 6
+U.6.place	place	7		rows.tsv place 7
+U.6.name	name	Washington Monthly	News outlet	rows.tsv place 7
+U.6.grants	grants	6 grants		rows.tsv place 7
+U.6.usd	amount	$2,326,564		rows.tsv place 7
+U.7.place	place	8		rows.tsv place 8
+U.7.name	name	Roadtrip Nation	Other media producer	rows.tsv place 8
+U.7.grants	grants	3 grants		rows.tsv place 8
+U.7.usd	amount	$2,245,000		rows.tsv place 8
+U.8.place	place	9		rows.tsv place 9
+U.8.name	name	Solutions Journalism Network	Journalism organisation	rows.tsv place 9
+U.8.grants	grants	2 grants		rows.tsv place 9
+U.8.usd	amount	$2,243,145		rows.tsv place 9
+U.9.place	place	10		rows.tsv place 10
+U.9.name	name	National Newspaper Publishers Association	Journalism organisation	rows.tsv place 10
+U.9.grants	grants	2 grants		rows.tsv place 10
+U.9.usd	amount	$1,550,000		rows.tsv place 10
+U.10.place	place	11		rows.tsv place 11
+U.10.name	name	Urban One (Radio One)	Other media producer	rows.tsv place 11
+U.10.grants	grants	1 grant		rows.tsv place 11
+U.10.usd	amount	$1,499,998		rows.tsv place 11
+U.11.place	place	12		rows.tsv place 12
+U.11.name	name	The Atlantic	News outlet	rows.tsv place 12
+U.11.grants	grants	4 grants		rows.tsv place 12
+U.11.usd	amount	$1,460,847		rows.tsv place 12
+U.12.place	place	13		rows.tsv place 13
+U.12.name	name	Inside Higher Ed	News outlet	rows.tsv place 13
+U.12.grants	grants	7 grants		rows.tsv place 13
+U.12.usd	amount	$1,379,455		rows.tsv place 13
+U.13.place	place	14		rows.tsv place 14
+U.13.name	name	Civic News Company (Chalkbeat)	News outlet	rows.tsv place 14
+U.13.grants	grants	4 grants		rows.tsv place 14
+U.13.usd	amount	$1,320,000		rows.tsv place 14
+U.14.place	place	15		rows.tsv place 15
+U.14.name	name	NPR	News outlet	rows.tsv place 15
+U.14.grants	grants	2 grants		rows.tsv place 15
+U.14.usd	amount	$1,291,000		rows.tsv place 15
+U.15.place	place	16		rows.tsv place 16
+U.15.name	name	NBCUniversal (NBC News)	News outlet	rows.tsv place 16
+U.15.grants	grants	1 grant		rows.tsv place 16
+U.15.usd	amount	$1,016,750		rows.tsv place 16
+U.16.place	place	17		rows.tsv place 17
+U.16.name	name	TED	Other media producer	rows.tsv place 17
+U.16.grants	grants	1 grant		rows.tsv place 17
+U.16.usd	amount	$948,346		rows.tsv place 17
+U.17.place	place	18		rows.tsv place 18
+U.17.name	name	Corporation for Public Broadcasting	Journalism organisation	rows.tsv place 18
+U.17.grants	grants	2 grants		rows.tsv place 18
+U.17.usd	amount	$945,040		rows.tsv place 18
+U.18.place	place	19		rows.tsv place 19
+U.18.name	name	WETA (producer of PBS NewsHour)	News outlet	rows.tsv place 19
+U.18.grants	grants	3 grants		rows.tsv place 19
+U.18.usd	amount	$900,000		rows.tsv place 19
+U.19.place	place	20		rows.tsv place 20
+U.19.name	name	YR Media (Youth Radio)	News outlet	rows.tsv place 20
+U.19.grants	grants	2 grants		rows.tsv place 20
+U.19.usd	amount	$875,000		rows.tsv place 20
+U.20.place	place	21		rows.tsv place 21
+U.20.name	name	The WNET Group	News outlet	rows.tsv place 21
+U.20.grants	grants	3 grants		rows.tsv place 21
+U.20.usd	amount	$806,504		rows.tsv place 21
+U.21.place	place	22		rows.tsv place 22
+U.21.name	name	Three Frame Media	Other media producer	rows.tsv place 22
+U.21.grants	grants	1 grant		rows.tsv place 22
+U.21.usd	amount	$754,600		rows.tsv place 22
+U.22.place	place	23		rows.tsv place 23
+U.22.name	name	Youth Today	News outlet	rows.tsv place 23
+U.22.grants	grants	1 grant		rows.tsv place 23
+U.22.usd	amount	$750,000		rows.tsv place 23
+U.23.place	place	24		rows.tsv place 24
+U.23.name	name	Upworthy (Cloud Tiger Media)	Other media producer	rows.tsv place 24
+U.23.grants	grants	1 grant		rows.tsv place 24
+U.23.usd	amount	$688,998		rows.tsv place 24
+U.24.place	place	25		rows.tsv place 25
+U.24.name	name	Radio KDNA (Northwest Communities Education Center)	News outlet	rows.tsv place 25
+U.24.grants	grants	1 grant		rows.tsv place 25
+U.24.usd	amount	$600,000		rows.tsv place 25
+U.25.place	place	26		rows.tsv place 26
+U.25.name	name	Learning Matters	News outlet	rows.tsv place 26
+U.25.grants	grants	4 grants		rows.tsv place 26
+U.25.usd	amount	$553,000		rows.tsv place 26
+U.26.place	place	27		rows.tsv place 27
+U.26.name	name	Cascade PBS (Crosscut)	News outlet	rows.tsv place 27
+U.26.grants	grants	5 grants		rows.tsv place 27
+U.26.usd	amount	$504,995		rows.tsv place 27
+U.27.place	place	28		rows.tsv place 28
+U.27.name	name	PBS	News outlet	rows.tsv place 28
+U.27.grants	grants	1 grant		rows.tsv place 28
+U.27.usd	amount	$499,997		rows.tsv place 28
+U.28.place	place	29		rows.tsv place 29
+U.28.name	name	Open Campus	News outlet	rows.tsv place 29
+U.28.grants	grants	2 grants		rows.tsv place 29
+U.28.usd	amount	$450,000		rows.tsv place 29
+U.29.place	place	30		rows.tsv place 30
+U.29.name	name	The 19th	News outlet	rows.tsv place 30
+U.29.grants	grants	1 grant		rows.tsv place 30
+U.29.usd	amount	$350,000		rows.tsv place 30
+U.30.place	place	31		rows.tsv place 31
+U.30.name	name	Institute for Nonprofit News	Journalism organisation	rows.tsv place 31
+U.30.grants	grants	1 grant		rows.tsv place 31
+U.30.usd	amount	$350,000		rows.tsv place 31
+U.31.place	place	32		rows.tsv place 32
+U.31.name	name	PBS North Carolina	News outlet	rows.tsv place 32
+U.31.grants	grants	1 grant		rows.tsv place 32
+U.31.usd	amount	$329,034		rows.tsv place 32
+U.32.place	place	33		rows.tsv place 33
+U.32.name	name	Minnesota Public Radio	News outlet	rows.tsv place 33
+U.32.grants	grants	1 grant		rows.tsv place 33
+U.32.usd	amount	$325,884		rows.tsv place 33
+U.33.place	place	34		rows.tsv place 34
+U.33.name	name	Sesame Workshop	Other media producer	rows.tsv place 34
+U.33.grants	grants	1 grant		rows.tsv place 34
+U.33.usd	amount	$312,500		rows.tsv place 34
+U.34.place	place	35		rows.tsv place 35
+U.34.name	name	EducationNC	News outlet	rows.tsv place 35
+U.34.grants	grants	1 grant		rows.tsv place 35
+U.34.usd	amount	$300,000		rows.tsv place 35
+U.35.place	place	36		rows.tsv place 36
+U.35.name	name	Washington News Council	Journalism organisation	rows.tsv place 36
+U.35.grants	grants	3 grants		rows.tsv place 36
+U.35.usd	amount	$254,550		rows.tsv place 36
+U.36.place	place	37		rows.tsv place 37
+U.36.name	name	Soledad O'Brien Productions (Starfish Media Group)	Other media producer	rows.tsv place 37
+U.36.grants	grants	1 grant		rows.tsv place 37
+U.36.usd	amount	$250,000		rows.tsv place 37
+U.37.place	place	38		rows.tsv place 38
+U.37.name	name	DCTV	Other media producer	rows.tsv place 38
+U.37.grants	grants	2 grants		rows.tsv place 38
+U.37.usd	amount	$243,000		rows.tsv place 38
+U.38.place	place	39		rows.tsv place 39
+U.38.name	name	New America Media	News outlet	rows.tsv place 39
+U.38.grants	grants	1 grant		rows.tsv place 39
+U.38.usd	amount	$225,000		rows.tsv place 39
+U.39.place	place	40		rows.tsv place 40
+U.39.name	name	StoryCorps	Other media producer	rows.tsv place 40
+U.39.grants	grants	1 grant		rows.tsv place 40
+U.39.usd	amount	$210,000		rows.tsv place 40
+U.40.place	place	41		rows.tsv place 41
+U.40.name	name	New York Public Radio	News outlet	rows.tsv place 41
+U.40.grants	grants	2 grants		rows.tsv place 41
+U.40.usd	amount	$203,885		rows.tsv place 41
+U.41.place	place	42		rows.tsv place 42
+U.41.name	name	TVW	News outlet	rows.tsv place 42
+U.41.grants	grants	1 grant		rows.tsv place 42
+U.41.usd	amount	$200,000		rows.tsv place 42
+U.42.place	place	43		rows.tsv place 43
+U.42.name	name	The Class (Senior Class Project)	Other media producer	rows.tsv place 43
+U.42.grants	grants	1 grant		rows.tsv place 43
+U.42.usd	amount	$150,000		rows.tsv place 43
+U.43.place	place	44		rows.tsv place 44
+U.43.name	name	Mississippi Center for Investigative Reporting	News outlet	rows.tsv place 44
+U.43.grants	grants	1 grant		rows.tsv place 44
+U.43.usd	amount	$100,000		rows.tsv place 44
+U.44.place	place	45		rows.tsv place 45
+U.44.name	name	Kindling Group	Other media producer	rows.tsv place 45
+U.44.grants	grants	1 grant		rows.tsv place 45
+U.44.usd	amount	$100,000		rows.tsv place 45
+U.45.place	place	46		rows.tsv place 46
+U.45.name	name	Lapham's Quarterly	Other media producer	rows.tsv place 46
+U.45.grants	grants	1 grant		rows.tsv place 46
+U.45.usd	amount	$100,000		rows.tsv place 46
+U.46.place	place	47		rows.tsv place 47
+U.46.name	name	Little Voice Productions	Other media producer	rows.tsv place 47
+U.46.grants	grants	1 grant		rows.tsv place 47
+U.46.usd	amount	$82,000		rows.tsv place 47
+U.47.place	place	48		rows.tsv place 48
+U.47.name	name	Falkland Road	Other media producer	rows.tsv place 48
+U.47.grants	grants	1 grant		rows.tsv place 48
+U.47.usd	amount	$77,402		rows.tsv place 48
+U.48.place	place	49		rows.tsv place 49
+U.48.name	name	Jack Straw Cultural Center	Other media producer	rows.tsv place 49
+U.48.grants	grants	1 grant		rows.tsv place 49
+U.48.usd	amount	$70,000		rows.tsv place 49
+U.49.place	place	50		rows.tsv place 50
+U.49.name	name	Wisdom of the Elders	Other media producer	rows.tsv place 50
+U.49.grants	grants	1 grant		rows.tsv place 50
+U.49.usd	amount	$50,000		rows.tsv place 50
+U.50.place	place	51		rows.tsv place 51
+U.50.name	name	Real Change	News outlet	rows.tsv place 51
+U.50.grants	grants	1 grant		rows.tsv place 51
+U.50.usd	amount	$45,420		rows.tsv place 51
+U.51.place	place	52		rows.tsv place 52
+U.51.name	name	FilmAid	Other media producer	rows.tsv place 52
+U.51.grants	grants	2 grants		rows.tsv place 52
+U.51.usd	amount	$12,500		rows.tsv place 52
+U.52.place	place	53		rows.tsv place 53
+U.52.name	name	Washington Association of Black Journalists	Journalism organisation	rows.tsv place 53
+U.52.grants	grants	1 grant		rows.tsv place 53
+U.52.usd	amount	$10,000		rows.tsv place 53
+U.note0	note	A division is where the foundation's list files a grant today; the list applies today's divisions to old grants as well. A grant filed under several divisions is divided equally among them; it is counted here once.		grants.tsv columns divisions_on_the_grant and usd_counted_under_us_program
+U.note1	note	Only the dollars filed under "U.S. Program" are shown; an organisation's grants filed under other divisions are not.		rows.tsv columns usd_filed_under_us_program and usd_on_the_whole_list
+U.foot0	foot	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.		
+U.foot1	foot	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.		list.date

@@ -1,0 +1,224 @@
+element_id	kind	text_as_drawn
+U.kicker	kicker	Gates Foundation grants committed to media organisations: the division "U.S. Program"
+U.title	title	$65,446,196 in 144 grants to 53 media organisations is filed under "U.S. Program"
+U.subtitle	subtitle	Every media organisation, by my count, with a grant that the Gates Foundation's own list of committed grants (updated 1 December 2026) files under its division "U.S. Program", largest first, with the dollars filed under that division and the number of such grants.
+U.legendhead	legend_head	By my count:
+U.legend0	legend	news outlet (29)
+U.legend1	legend	journalism organisation (7)
+U.legend2	legend	other media producer (17)
+U.0.place	place	1
+U.0.name	name	Education Week
+U.0.grants	grants	13 grants
+U.0.usd	amount	$11,595,017
+U.1.place	place	2
+U.1.name	name	EdSource
+U.1.grants	grants	13 grants
+U.1.usd	amount	$6,797,354
+U.2.place	place	3
+U.2.name	name	EdSurge
+U.2.grants	grants	7 grants
+U.2.usd	amount	$6,022,358
+U.3.place	place	4
+U.3.name	name	The 74
+U.3.grants	grants	8 grants
+U.3.usd	amount	$4,645,621
+U.4.place	place	5
+U.4.name	name	Education Writers Association
+U.4.grants	grants	10 grants
+U.4.usd	amount	$4,014,196
+U.5.place	place	6
+U.5.name	name	The Texas Tribune
+U.5.grants	grants	5 grants
+U.5.usd	amount	$2,411,236
+U.6.place	place	7
+U.6.name	name	Washington Monthly
+U.6.grants	grants	6 grants
+U.6.usd	amount	$2,326,564
+U.7.place	place	8
+U.7.name	name	Roadtrip Nation
+U.7.grants	grants	3 grants
+U.7.usd	amount	$2,245,000
+U.8.place	place	9
+U.8.name	name	Solutions Journalism Network
+U.8.grants	grants	2 grants
+U.8.usd	amount	$2,243,145
+U.9.place	place	10
+U.9.name	name	National Newspaper Publishers Association
+U.9.grants	grants	2 grants
+U.9.usd	amount	$1,550,000
+U.10.place	place	11
+U.10.name	name	Urban One (Radio One)
+U.10.grants	grants	1 grant
+U.10.usd	amount	$1,499,998
+U.11.place	place	12
+U.11.name	name	The Atlantic
+U.11.grants	grants	4 grants
+U.11.usd	amount	$1,460,847
+U.12.place	place	13
+U.12.name	name	Inside Higher Ed
+U.12.grants	grants	7 grants
+U.12.usd	amount	$1,379,455
+U.13.place	place	14
+U.13.name	name	Civic News Company (Chalkbeat)
+U.13.grants	grants	4 grants
+U.13.usd	amount	$1,320,000
+U.14.place	place	15
+U.14.name	name	NPR
+U.14.grants	grants	2 grants
+U.14.usd	amount	$1,291,000
+U.15.place	place	16
+U.15.name	name	NBCUniversal (NBC News)
+U.15.grants	grants	1 grant
+U.15.usd	amount	$1,016,750
+U.16.place	place	17
+U.16.name	name	TED
+U.16.grants	grants	1 grant
+U.16.usd	amount	$948,346
+U.17.place	place	18
+U.17.name	name	Corporation for Public Broadcasting
+U.17.grants	grants	2 grants
+U.17.usd	amount	$945,040
+U.18.place	place	19
+U.18.name	name	WETA (producer of PBS NewsHour)
+U.18.grants	grants	3 grants
+U.18.usd	amount	$900,000
+U.19.place	place	20
+U.19.name	name	YR Media (Youth Radio)
+U.19.grants	grants	2 grants
+U.19.usd	amount	$875,000
+U.20.place	place	21
+U.20.name	name	The WNET Group
+U.20.grants	grants	3 grants
+U.20.usd	amount	$806,504
+U.21.place	place	22
+U.21.name	name	Three Frame Media
+U.21.grants	grants	1 grant
+U.21.usd	amount	$754,600
+U.22.place	place	23
+U.22.name	name	Youth Today
+U.22.grants	grants	1 grant
+U.22.usd	amount	$750,000
+U.23.place	place	24
+U.23.name	name	Upworthy (Cloud Tiger Media)
+U.23.grants	grants	1 grant
+U.23.usd	amount	$688,998
+U.24.place	place	25
+U.24.name	name	Radio KDNA (Northwest Communities Education Center)
+U.24.grants	grants	1 grant
+U.24.usd	amount	$600,000
+U.25.place	place	26
+U.25.name	name	Learning Matters
+U.25.grants	grants	4 grants
+U.25.usd	amount	$553,000
+U.26.place	place	27
+U.26.name	name	Cascade PBS (Crosscut)
+U.26.grants	grants	5 grants
+U.26.usd	amount	$504,995
+U.27.place	place	28
+U.27.name	name	PBS
+U.27.grants	grants	1 grant
+U.27.usd	amount	$499,997
+U.28.place	place	29
+U.28.name	name	Open Campus
+U.28.grants	grants	2 grants
+U.28.usd	amount	$450,000
+U.29.place	place	30
+U.29.name	name	The 19th
+U.29.grants	grants	1 grant
+U.29.usd	amount	$350,000
+U.30.place	place	31
+U.30.name	name	Institute for Nonprofit News
+U.30.grants	grants	1 grant
+U.30.usd	amount	$350,000
+U.31.place	place	32
+U.31.name	name	PBS North Carolina
+U.31.grants	grants	1 grant
+U.31.usd	amount	$329,034
+U.32.place	place	33
+U.32.name	name	Minnesota Public Radio
+U.32.grants	grants	1 grant
+U.32.usd	amount	$325,884
+U.33.place	place	34
+U.33.name	name	Sesame Workshop
+U.33.grants	grants	1 grant
+U.33.usd	amount	$312,500
+U.34.place	place	35
+U.34.name	name	EducationNC
+U.34.grants	grants	1 grant
+U.34.usd	amount	$300,000
+U.35.place	place	36
+U.35.name	name	Washington News Council
+U.35.grants	grants	3 grants
+U.35.usd	amount	$254,550
+U.36.place	place	37
+U.36.name	name	Soledad O'Brien Productions (Starfish Media Group)
+U.36.grants	grants	1 grant
+U.36.usd	amount	$250,000
+U.37.place	place	38
+U.37.name	name	DCTV
+U.37.grants	grants	2 grants
+U.37.usd	amount	$243,000
+U.38.place	place	39
+U.38.name	name	New America Media
+U.38.grants	grants	1 grant
+U.38.usd	amount	$225,000
+U.39.place	place	40
+U.39.name	name	StoryCorps
+U.39.grants	grants	1 grant
+U.39.usd	amount	$210,000
+U.40.place	place	41
+U.40.name	name	New York Public Radio
+U.40.grants	grants	2 grants
+U.40.usd	amount	$203,885
+U.41.place	place	42
+U.41.name	name	TVW
+U.41.grants	grants	1 grant
+U.41.usd	amount	$200,000
+U.42.place	place	43
+U.42.name	name	The Class (Senior Class Project)
+U.42.grants	grants	1 grant
+U.42.usd	amount	$150,000
+U.43.place	place	44
+U.43.name	name	Mississippi Center for Investigative Reporting
+U.43.grants	grants	1 grant
+U.43.usd	amount	$100,000
+U.44.place	place	45
+U.44.name	name	Kindling Group
+U.44.grants	grants	1 grant
+U.44.usd	amount	$100,000
+U.45.place	place	46
+U.45.name	name	Lapham's Quarterly
+U.45.grants	grants	1 grant
+U.45.usd	amount	$100,000
+U.46.place	place	47
+U.46.name	name	Little Voice Productions
+U.46.grants	grants	1 grant
+U.46.usd	amount	$82,000
+U.47.place	place	48
+U.47.name	name	Falkland Road
+U.47.grants	grants	1 grant
+U.47.usd	amount	$77,402
+U.48.place	place	49
+U.48.name	name	Jack Straw Cultural Center
+U.48.grants	grants	1 grant
+U.48.usd	amount	$70,000
+U.49.place	place	50
+U.49.name	name	Wisdom of the Elders
+U.49.grants	grants	1 grant
+U.49.usd	amount	$50,000
+U.50.place	place	51
+U.50.name	name	Real Change
+U.50.grants	grants	1 grant
+U.50.usd	amount	$45,420
+U.51.place	place	52
+U.51.name	name	FilmAid
+U.51.grants	grants	2 grants
+U.51.usd	amount	$12,500
+U.52.place	place	53
+U.52.name	name	Washington Association of Black Journalists
+U.52.grants	grants	1 grant
+U.52.usd	amount	$10,000
+U.note0	note	A division is where the foundation's list files a grant today; the list applies today's divisions to old grants as well. A grant filed under several divisions is divided equally among them; it is counted here once.
+U.note1	note	Only the dollars filed under "U.S. Program" are shown; an organisation's grants filed under other divisions are not.
+U.foot0	foot	Commitments are promises that can be paid over years, not payments. A grant record shows money and its stated purpose, not what anyone published.
+U.foot1	foot	Source: Bill & Melinda Gates Foundation, Committed Grants (gatesfoundation.org/about/committed-grants), list updated 1 December 2026. Tables: github.com/kevinnbass/gates-foundation-media-grants; which grantees are news outlets is the author's classification; draft, not checked by a person.

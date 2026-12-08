@@ -1,0 +1,48 @@
+n	from	claim	kind	rests_on	sentence_as_posted
+1	short text	$65,446,196 in 144 grants to 53 media organisations, by my count, is filed under the Gates Foundation's division "U.S. Program".	fact	facts.tsv usp.usd_drawn, usp.grants and usp.organisations	By my count, of what the Gates Foundation committed to media organisations, $65,446,196 in 144 grants to 53 of them is filed under the division "U.S. Program": Education Week $11,595,017, EdSource $6,797,354, EdSurge $6,022,358, The 74 $4,645,621.
+2	short text	Under that division $11,595,017 is committed to Education Week, $6,797,354 to EdSource, $6,022,358 to EdSurge and $4,645,621 to The 74.	fact	rows.tsv places 1 to 4	By my count, of what the Gates Foundation committed to media organisations, $65,446,196 in 144 grants to 53 of them is filed under the division "U.S. Program": Education Week $11,595,017, EdSource $6,797,354, EdSurge $6,022,358, The 74 $4,645,621.
+3	long text	The Gates Foundation publishes its own list of committed grants; the copy read here is updated 1 December 2026.	fact	sources.tsv S1; facts.tsv list.date	The Gates Foundation has its own list of committed grants.
+4	long text	Each media grant on the foundation's list is filed under a division; 4 of the list's 42,796 grants print no division, none of them to a media organisation.	fact	data/committed/grants_committed.tsv, column division	Each media grant on it is filed under a division.
+5	long text	The roster is drawn from one division of the list, "U.S. Program".	fact	record.tsv U.title; grants.tsv column division_as_the_list_prints_it	I took one division, "U.S. Program", and went through it line by line.
+6	long text	By my count, every media organisation with a grant filed under "U.S. Program" is on the roster: 53 of them.	fact	rows.tsv: 53 rows	I pulled every media organization, by my count, with a grant filed there.
+7	long text	53 media organisations are on the roster.	fact	facts.tsv usp.organisations	53 organizations.
+8	long text	144 grants to them are filed under "U.S. Program".	fact	facts.tsv usp.grants	144 grants.
+9	long text	$65,446,196 is committed in those 144 grants, filed under "U.S. Program".	fact	facts.tsv usp.usd_drawn	$65,446,196 committed.
+10	long text	These are not a few scattered grants.	the author's reading	144 grants to 53 organisations, $65,446,196 (facts.tsv usp.grants, usp.organisations and usp.usd_drawn)	This isn't a grant here and there.
+11	long text	The organisations form a roster.	the author's reading	rows.tsv: 53 rows, ranked by dollars	It's a roster.
+12	long text	Ranked by the dollars filed under "U.S. Program", Education Week comes first, with $11,595,017 in 13 grants.	fact	rows.tsv place 1	Education Week leads, with $11,595,017 committed in 13 grants.
+13	long text	By dollars, EdSource comes second.	fact	rows.tsv place 2	Then EdSource.
+14	long text	By dollars, EdSurge comes third.	fact	rows.tsv place 3	Then EdSurge.
+15	long text	By dollars, The 74 comes fourth.	fact	rows.tsv place 4	Then The 74.
+16	long text	By dollars, Education Writers Association comes fifth.	fact	rows.tsv place 5	Next comes the Education Writers Association.
+17	long text	By dollars, The Texas Tribune comes sixth and Washington Monthly seventh.	fact	rows.tsv places 6 and 7	Then The Texas Tribune and Washington Monthly.
+18	long text	The top of the roster is a press list of its own.	the author's reading	rows.tsv places 1 to 7: 6 news outlets and 1 journalism organisation	The top of this roster is a press list of its own.
+19	long text	By dollars, The Atlantic comes 12th.	fact	rows.tsv place 12	The Atlantic.
+20	long text	By dollars, Civic News Company (Chalkbeat) comes 14th.	fact	rows.tsv place 14	Civic News Company (Chalkbeat).
+21	long text	By dollars, NPR comes 15th; $1,291,000 is committed to it under "U.S. Program".	fact	rows.tsv place 15	And then NPR, in 15th place, with $1,291,000.
+22	long text	By dollars, NBCUniversal (NBC News) comes 16th, next after NPR.	fact	rows.tsv places 15 and 16	Right behind it, NBCUniversal (NBC News).
+23	long text	By dollars, TED comes 17th, next after NBCUniversal (NBC News).	fact	rows.tsv places 16 and 17	Then TED.
+24	long text	By dollars, WETA (producer of PBS NewsHour) comes 19th, two places below TED.	fact	rows.tsv places 17 to 19	Two places below it, WETA (producer of PBS NewsHour).
+25	long text	By dollars, PBS comes 28th, Sesame Workshop 34th and StoryCorps 40th.	fact	rows.tsv places 28, 34 and 40	Lower still: PBS, Sesame Workshop, StoryCorps.
+26	long text	The household names are on the roster.	the author's reading	rows.tsv: The Atlantic 12th, NPR 15th, NBCUniversal (NBC News) 16th, TED 17th, WETA (producer of PBS NewsHour) 19th, PBS 28th, Sesame Workshop 34th, StoryCorps 40th	The household names are on this roster.
+27	long text	They are not at the top of it.	the author's reading	rows.tsv: the highest of them, The Atlantic, comes 12th	Just not at the top of it.
+28	long text	By my count, the roster is not only news outlets: 29 of the 53 are news outlets, 7 journalism organisations and 17 other media producers.	fact	facts.tsv usp.class; record.tsv U.legend0 to U.legend2	But it isn't only outlets.
+29	long text	On the figure, a blue square marks a journalism organisation.	fact	record.tsv U.legend1; build/build.py, the class colour and shape	Look at the blue squares.
+30	long text	Solutions Journalism Network is on the roster, in 9th place by dollars.	fact	rows.tsv place 9	Solutions Journalism Network.
+31	long text	National Newspaper Publishers Association is on the roster, in 10th place by dollars.	fact	rows.tsv place 10	National Newspaper Publishers Association.
+32	long text	Institute for Nonprofit News is on the roster, in 31st place by dollars.	fact	rows.tsv place 31	Institute for Nonprofit News.
+33	long text	By my count, each of Solutions Journalism Network, National Newspaper Publishers Association and Institute for Nonprofit News is a journalism organisation, and the figure marks each with a blue square.	fact	rows.tsv places 9, 10 and 31, column class	The chart marks each of them, by my count, as a journalism organization.
+34	long text	News outlets and journalism organisations are both on the roster, which counts one division.	fact	facts.tsv usp.class; record.tsv U.title	News outlets and journalism organizations, on one list, under one division.
+35	long text	Public broadcasting keeps turning up on the roster.	the author's reading	rows.tsv: Corporation for Public Broadcasting 18th, WETA (producer of PBS NewsHour) 19th, Cascade PBS (Crosscut) 27th, PBS 28th, PBS North Carolina 32nd, Minnesota Public Radio 33rd, New York Public Radio 41st	And public broadcasting keeps turning up.
+36	long text	Corporation for Public Broadcasting is on the roster, in 18th place by dollars.	fact	rows.tsv place 18	Corporation for Public Broadcasting.
+37	long text	Cascade PBS (Crosscut) is on the roster, in 27th place by dollars.	fact	rows.tsv place 27	Cascade PBS (Crosscut).
+38	long text	PBS North Carolina is on the roster, in 32nd place by dollars.	fact	rows.tsv place 32	PBS North Carolina.
+39	long text	Minnesota Public Radio is on the roster, in 33rd place by dollars.	fact	rows.tsv place 33	Minnesota Public Radio.
+40	long text	New York Public Radio is on the roster, in 41st place by dollars.	fact	rows.tsv place 41	New York Public Radio.
+41	long text	Public radio and public TV turn up again and again on the roster.	the author's reading	rows.tsv places 18, 27, 32, 33 and 41 (the five names above)	Public radio and public TV, again and again.
+42	long text	The figure draws all 53, from the first by dollars to the last.	fact	rows.tsv: 53 rows; record.tsv U.0.name to U.52.name	The list runs all the way down.
+43	long text	The last line is Washington Association of Black Journalists, with $10,000 in 1 grant.	fact	rows.tsv place 53	The last line is the Washington Association of Black Journalists, with $10,000 in a single grant.
+44	long text	The figure names all 53.	fact	record.tsv U.0.name to U.52.name	The chart does.
+45	long text	The 144 grants are on one foundation's list, the Gates Foundation's.	fact	sources.tsv S1 and S2	One foundation.
+46	long text	The roster counts one division, "U.S. Program".	fact	record.tsv U.title; 13 of the 144 grants list a second division, and half of the dollars of those 13 is counted here (LIMITS.md)	One division.
+47	long text	By dollars, 53 media organisations are on the roster, Education Week first and NPR 15th.	fact	rows.tsv places 1 and 15	53 media organizations, with Education Week first and NPR 15th.
