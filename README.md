@@ -174,6 +174,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | 89 of the 184 media organisations first appear on the Gates list in 2016 or later; 17 in 2025 or 2026 | [figures/GR6-who-joined-when/](figures/GR6-who-joined-when/) |
 | 40 of the 13,730 names on the Gates Foundation's list of committed grants account for 43.0% of its $105.7 billion | [figures/gates-whole-list/](figures/gates-whole-list/) |
 | $65,446,196 in 144 grants to 53 media organisations is filed under "U.S. Program" | [figures/GR5-us-program-roster/](figures/GR5-us-program-roster/) |
+| One card: what the Gates Foundation's own list of committed grants holds for 19 well-known news outlets of the United States and Western Europe, one row a name with its sum, grants and years ($119,953,806 in 73 grants, 1998 to 2026), and at the top purpose lines of those grants in the foundation's own words. A selection of names made for this figure, not a ranking; commitments, not payments; a grant record shows money and its stated purpose, not what anyone published. | [figures/GN1-well-known-western-news-names/](figures/GN1-well-known-western-news-names/) |
 
 ## Reproduce
 

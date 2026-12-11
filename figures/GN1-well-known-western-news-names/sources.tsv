@@ -1,0 +1,5 @@
+id	what	address	day	sha256	held
+S01	this repository's count of media organisations	expected/committed/organisations.tsv in this repository	2026-12-06	b2df91589a8edf63003a91fd634bc7e8257304eff4f2e3a7e72afee50fc116ee	held whole as record/organisations.tsv
+S02	the list of committed grants as this repository holds it	data/committed/grants_committed.tsv in this repository	2026-12-06	58bef8fc237911458e38b67f154ae2b5e72aa1aeca22cc32bcaa41a8ba182f6b	the 73 rows of the 19 names, in record/grants_of_the_19.tsv
+S03	the Gates Foundation's download of its committed grants, "Updated 1 December, 2026"	https://www.gatesfoundation.org/about/committed-grants/download	2026-12-06	e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c	not in this repository; its PURPOSE column for the 73 grants, in record/grants_of_the_19.tsv and quotes.tsv
+S04	Inter, the font	https://github.com/rsms/inter (release v4.1), copied from fonts/ of this repository	2026-12-08	see MANIFEST.tsv, build/fonts/	held
