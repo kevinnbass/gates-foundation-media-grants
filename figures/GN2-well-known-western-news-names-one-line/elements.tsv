@@ -1,0 +1,85 @@
+element_id	kind	text	rests_on	emphasis
+R01.label	row	NPR	R01.LABEL	-
+R01.bar	bar	26085165	R01.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R01.sum	sum	$26,085,165	R01.TOTAL	-
+R01.note	grants and years	12 grants, 2000 to 2023	R01.GRANTS;R01.FIRST;R01.LAST	-
+R02.label	row	The Guardian	R02.LABEL	-
+R02.bar	bar	17354391	R02.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R02.sum	sum	$17,354,391	R02.TOTAL	-
+R02.note	grants and years	8 grants, 2011 to 2023	R02.GRANTS;R02.FIRST;R02.LAST	-
+R03.label	row	The Telegraph	R03.LABEL	-
+R03.bar	bar	8283179	R03.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R03.sum	sum	$8,283,179	R03.TOTAL	-
+R03.note	grants and years	3 grants, 2017 to 2025	R03.GRANTS;R03.FIRST;R03.LAST	-
+R04.label	row	Le Monde	R04.LABEL	-
+R04.bar	bar	7338232	R04.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R04.sum	sum	$7,338,232	R04.TOTAL	-
+R04.note	grants and years	7 grants, 2014 to 2025	R04.GRANTS;R04.FIRST;R04.LAST	-
+R05.label	row	GBH (WGBH)	R05.LABEL	-
+R05.bar	bar	6999999	R05.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R05.sum	sum	$6,999,999	R05.TOTAL	-
+R05.note	grants and years	2 grants, 2003 to 2009	R05.GRANTS;R05.FIRST;R05.LAST	-
+R06.label	row	Semafor	R06.LABEL	-
+R06.bar	bar	6075000	R06.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R06.sum	sum	$6,075,000	R06.TOTAL	-
+R06.note	grants and years	2 grants, 2025 to 2026	R06.GRANTS;R06.FIRST;R06.LAST	-
+R07.label	row	Univision	R07.LABEL	-
+R07.bar	bar	5924043	R07.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R07.sum	sum	$5,924,043	R07.TOTAL	-
+R07.note	grants and years	3 grants, 2012 to 2016	R07.GRANTS;R07.FIRST;R07.LAST	-
+R08.label	row	El País	R08.LABEL	-
+R08.bar	bar	5855466	R08.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R08.sum	sum	$5,855,466	R08.TOTAL	-
+R08.note	grants and years	4 grants, 2013 to 2025	R08.GRANTS;R08.FIRST;R08.LAST	-
+R09.label	row	Der Spiegel	R09.LABEL	-
+R09.bar	bar	5437294	R09.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R09.sum	sum	$5,437,294	R09.TOTAL	-
+R09.note	grants and years	2 grants, 2018 to 2021	R09.GRANTS;R09.FIRST;R09.LAST	-
+R10.label	row	WETA (producer of PBS NewsHour)	R10.LABEL	-
+R10.bar	bar	4779400	R10.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R10.sum	sum	$4,779,400	R10.TOTAL	-
+R10.note	grants and years	5 grants, 1998 to 2023	R10.GRANTS;R10.FIRST;R10.LAST	-
+R11.label	row	CNN	R11.LABEL	-
+R11.bar	bar	4600000	R11.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R11.sum	sum	$4,600,000	R11.TOTAL	-
+R11.note	grants and years	1 grant, 2020	R11.GRANTS;R11.FIRST;R11.LAST	-
+R12.label	row	NBCUniversal (NBC News)	R12.LABEL	-
+R12.bar	bar	4373500	R12.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R12.sum	sum	$4,373,500	R12.TOTAL	-
+R12.note	grants and years	3 grants, 2010 to 2013	R12.GRANTS;R12.FIRST;R12.LAST	-
+R13.label	row	BBC	R13.LABEL	-
+R13.bar	bar	3668657	R13.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R13.sum	sum	$3,668,657	R13.TOTAL	-
+R13.note	grants and years	3 grants, 2015 to 2020	R13.GRANTS;R13.FIRST;R13.LAST	-
+R14.label	row	Foreign Policy (The Slate Group)	R14.LABEL	-
+R14.bar	bar	3376888	R14.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R14.sum	sum	$3,376,888	R14.TOTAL	-
+R14.note	grants and years	5 grants, 2021 to 2026	R14.GRANTS;R14.FIRST;R14.LAST	-
+R15.label	row	Financial Times	R15.LABEL	-
+R15.bar	bar	2360345	R15.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R15.sum	sum	$2,360,345	R15.TOTAL	-
+R15.note	grants and years	4 grants, 2015 to 2022	R15.GRANTS;R15.FIRST;R15.LAST	-
+R16.label	row	The Associated Press	R16.LABEL	-
+R16.bar	bar	2152723	R16.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R16.sum	sum	$2,152,723	R16.TOTAL	-
+R16.note	grants and years	1 grant, 2023	R16.GRANTS;R16.FIRST;R16.LAST	-
+R17.label	row	The Economist Group	R17.LABEL	-
+R17.bar	bar	1900000	R17.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R17.sum	sum	$1,900,000	R17.TOTAL	-
+R17.note	grants and years	2 grants, 2022 to 2026	R17.GRANTS;R17.FIRST;R17.LAST	-
+R18.label	row	The Atlantic	R18.LABEL	-
+R18.bar	bar	1710958	R18.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R18.sum	sum	$1,710,958	R18.TOTAL	-
+R18.note	grants and years	4 grants, 2015 to 2021	R18.GRANTS;R18.FIRST;R18.LAST	-
+R19.label	row	The Independent	R19.LABEL	-
+R19.bar	bar	1678566	R19.TOTAL;R01.TOTAL	length: the sum, one scale for every row
+R19.sum	sum	$1,678,566	R19.TOTAL	-
+R19.note	grants and years	2 grants, 2024 to 2026	R19.GRANTS;R19.FIRST;R19.LAST	-
+B1.quote	purpose line	"to continue operating The Guardian Global Development vertical and to continue its positive influence on priority audiences on key foundation strategic topics"	B1.TEXT;B1.ID	-
+B1.attr	under the line	The Guardian, listed as theguardian.org: $4,300,000 committed, August 2023	B1.LABEL;B1.LISTED;B1.AMOUNT;B1.MONTH	-
+S.headline	headline	What the Gates Foundation has committed to 19 well-known Western news outlets	ROWS	-
+S.sub	under the headline	$119,953,806 in 73 grants, 1998 to 2026, on the foundation's own list of committed grants. A selection of names, in order of the sum: not a ranking.	TOTAL_19;GRANTS_19;FIRST_19;LAST_19	-
+S.band_title	title of the top band	In the foundation's own words: what one of the 73 grants is for	N_LINES	-
+S.foot1	foot	Source: the Gates Foundation's list of committed grants (gatesfoundation.org), as updated 1 December 2026. Commitments are promises that can be paid over years, not payments.	-	-
+S.foot2	foot	The 19 names were selected for this figure as well-known news outlets of the United States and Western Europe with $1,500,000 or more on the list: a selection, not a ranking and not a sample. Which grantees are news outlets, and which listed names stand under one name, is this repository's count: 97 news outlets, $283,211,292 in 284 grants; the 19 shown account for $119,953,806 of it (42%).	NEWS_N;NEWS_TOTAL;NEWS_GRANTS;TOTAL_19;SHARE_PCT	-
+S.foot3	foot	A grant record shows money and its stated purpose, not what anyone published. The list prints BBC Media Action as a grantee of its own: its grants are not in the BBC row. Not checked by a person. github.com/kevinnbass/gates-foundation-media-grants	-	-

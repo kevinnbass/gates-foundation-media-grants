@@ -1,0 +1,12 @@
+key	string
+gn1_headline	What the Gates Foundation has committed to 19 well-known Western news outlets
+gn1_sub	$119,953,806 in 73 grants, 1998 to 2026, on the foundation's own list of committed grants. A selection of names, in order of the sum: not a ranking.
+gn1_band_title_three	In the foundation's own words: what three of the 73 grants are for
+gn1_band_title_one	In the foundation's own words: what one of the 73 grants is for
+gn1_row_form	<label>   <sum with its dollar sign and commas>   <n> grants, <first year> to <last year>   (one grant: '1 grant, <year>')
+gn1_foot1	Source: the Gates Foundation's list of committed grants (gatesfoundation.org), as updated 1 December 2026. Commitments are promises that can be paid over years, not payments.
+gn1_foot2	The 19 names were selected for this figure as well-known news outlets of the United States and Western Europe with $1,500,000 or more on the list: a selection, not a ranking and not a sample. Which grantees are news outlets, and which listed names stand under one name, is this repository's count: 97 news outlets, $283,211,292 in 284 grants; the 19 shown account for $119,953,806 of it (42%).
+gn1_foot3	A grant record shows money and its stated purpose, not what anyone published. The list prints BBC Media Action as a grantee of its own: its grants are not in the BBC row. Not checked by a person. github.com/kevinnbass/gates-foundation-media-grants
+gn1_claim_card	The Gates Foundation has committed $120.0 million to these 19 well-known Western news outlets since 1998.\n\nIts own grant list, on a $4,300,000 grant to The Guardian in 2023: "... and to continue its positive influence on priority audiences on key foundation strategic topics."
+gn1_claim_three_names	On the Gates Foundation's own list of committed grants: NPR $26,085,165 (12 grants, 2000 to 2023). CNN $4,600,000 (1 grant, 2020). The BBC $3,668,657 (3 grants, 2015 to 2020).\n\nThe list also says what each grant is for.
+gn1_note_bbc_media_action	BBC Media Action ($64,067,645 in 20 grants, 2006 to 2026) has the largest sum and the most grants of the 184 names in this repository's media count and is classed as another media producer, not a news outlet; the list prints it as a grantee of its own. Adding it to the BBC's row would be an error.

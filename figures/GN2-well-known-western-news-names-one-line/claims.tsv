@@ -1,0 +1,3 @@
+n	string_key	sentence	rests_on
+1	gn1_claim_card	The Gates Foundation has committed $120.0 million to these 19 well-known Western news outlets since 1998.\n\nIts own grant list, on a $4,300,000 grant to The Guardian in 2023: "... and to continue its positive influence on priority audiences on key foundation strategic topics."	TOTAL_19;ROWS;FIRST_19;B1.AMOUNT;B1.TEXT
+2	gn1_claim_three_names	On the Gates Foundation's own list of committed grants: NPR $26,085,165 (12 grants, 2000 to 2023). CNN $4,600,000 (1 grant, 2020). The BBC $3,668,657 (3 grants, 2015 to 2020).\n\nThe list also says what each grant is for.	R01.TOTAL;R11.TOTAL;R13.TOTAL
