@@ -1,0 +1,2 @@
+what	total_usd	grants	first_year	last_year	read_from	read_from_sha256
+the whole list of committed grants, every kind of grantee	105742498514	42796	1994	2026	data/committed/grants_committed.tsv in this repository (not in this folder)	58bef8fc237911458e38b67f154ae2b5e72aa1aeca22cc32bcaa41a8ba182f6b
