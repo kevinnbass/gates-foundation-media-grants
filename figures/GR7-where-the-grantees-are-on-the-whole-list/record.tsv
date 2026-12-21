@@ -1,0 +1,33 @@
+id	image	kind	text	value	facts
+source	1	label	GATES FOUNDATION		list.updated
+date	1	label	LIST UPDATED DEC. 1, 2026		list.updated
+head	1	title	Grants to serve Africa		equal_split.total.grants
+scope	1	sentence	9,042 of 42,796 grants list Africa as a region served.		equal_split.total.grants; list.grants
+split	1	sentence	I split each grant equally among its listed regions.		equal_split.total.usd_exact
+big	1	number	65.8%		equal_split.us_europe.share_exact; equal_split.us_europe.pct_1
+sum	1	label	of the $26.08 billion I counted for Africa		equal_split.total.usd_exact
+where1	1	label	was committed to grantees listed in		equal_split.us_europe.usd_exact
+where2	1	label	the United States or Europe.		equal_split.us_europe.usd_exact
+location	1	column	GRANTEE LOCATION		equal_split.total.grants
+zero	1	scale	0		equal_split.total.share_exact
+half	1	scale	50%		equal_split.total.share_exact
+dollars	1	column	BILLIONS		equal_split.total.usd_exact
+share	1	column	SHARE		equal_split.total.share_exact
+us_name	1	row	United States		equal_split.us.grants
+us_amount	1	value	$12.06		equal_split.us.usd_exact
+us_pct	1	value	46.2%		equal_split.us.share_exact; equal_split.us.pct_1
+us_bar	1	bar		723333370831/1564914872251	equal_split.us.share_exact
+africa_name	1	row	Africa		equal_split.africa.grants
+africa_amount	1	value	$7.33		equal_split.africa.usd_exact
+africa_pct	1	value	28.1%		equal_split.africa.share_exact; equal_split.africa.pct_1
+africa_bar	1	bar		439778240360/1564914872251	equal_split.africa.share_exact
+europe_name	1	row	Europe		equal_split.europe.grants
+europe_amount	1	value	$5.11		equal_split.europe.usd_exact
+europe_pct	1	value	19.6%		equal_split.europe.share_exact; equal_split.europe.pct_1
+europe_bar	1	bar		306778559051/1564914872251	equal_split.europe.share_exact
+other	1	sentence	Other listed countries account for 6.0%.		equal_split.other.share_exact
+unknown	1	sentence	4 of the 9,042 omit the country (0.1% of the dollars).		equal_split.unknown.grants; equal_split.total.grants; equal_split.unknown.share_exact
+all1	1	sentence	On the full list, grantees in the U.S. or Europe		whole_list.total.usd_exact
+all2	1	sentence	account for 83.2% of dollars, those in Africa 7.6%.		whole_list.us_europe.share_exact; whole_list.africa.share_exact
+limit	1	sentence	A grantee’s country does not tell us where the money was spent.		list.grants
+credit	1	source	Source  ·  Gates Foundation, Committed Grants  ·  My calculation		list.updated

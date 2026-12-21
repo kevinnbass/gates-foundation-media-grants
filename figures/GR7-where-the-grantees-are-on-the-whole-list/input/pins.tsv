@@ -1,0 +1,7 @@
+base	path	sha256	bytes	what	revision
+repo	data/committed/grants_committed.tsv	58bef8fc237911458e38b67f154ae2b5e72aa1aeca22cc32bcaa41a8ba182f6b	7608757	Complete table of committed grants	e73cf04a0826e79af14da6ac2cbaf2919e0272fe
+repo	data/committed/SOURCE.tsv	972dec35e0e5112c1e09d3243b4937f7be176d178657ed43dd9fe042ea289248	343	Source address, download hash and update line	e73cf04a0826e79af14da6ac2cbaf2919e0272fe
+repo	posted/GR4-region-served-four-regions/rows.tsv	8bbe0fd69d3750749183616d280a3668968440b39734dd0754b3353d6220f2f8	71038	GR4 control IDs and its display names	e73cf04a0826e79af14da6ac2cbaf2919e0272fe
+repo	posted/GR4-region-served-four-regions/facts.tsv	7ab972dd4a4bb53118a3f54efd116e5a5e93b48c252a1f06de0cb718a6b1e5bd	17749	GR4 control figures and original country map	e73cf04a0826e79af14da6ac2cbaf2919e0272fe
+repo	posted/GR4-region-served-four-regions/derive.py	a539e922f78f0562294860abba46ce5a8d5016f1d0fe08eea8390c240981e7b2	6848	GR4 reference for region definitions, read only	e73cf04a0826e79af14da6ac2cbaf2919e0272fe
+entry	input/country_region_map.tsv	9fb0aa33ac404ff909637aeb1c0b20b0fa8eda3658461d869d90d5ebbc24dfe9	2661	Extension of the GR4 country map to the whole list	GR7 2026-12-20

@@ -1,0 +1,8 @@
+source_id	what	address	saved_utc	sha256	how_to_obtain
+S1	Gates Foundation, Committed Grants. The heading reads Updated 1 December, 2026.	https://www.gatesfoundation.org/about/committed-grants/download	2026-12-06	e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c	The download changes. Use the dated table S2 for these calculations.
+S2	Grant list with one row per grant ID and the purpose column omitted	data/committed/grants_committed.tsv	from S1	58bef8fc237911458e38b67f154ae2b5e72aa1aeca22cc32bcaa41a8ba182f6b	Repository root
+S3	Download size, heading, URL and hash	data/committed/SOURCE.tsv	from S1	972dec35e0e5112c1e09d3243b4937f7be176d178657ed43dd9fe042ea289248	Repository root
+S4	Original selection of 524 media grants	posted/GR4-region-served-four-regions/rows.tsv	GR4	8bbe0fd69d3750749183616d280a3668968440b39734dd0754b3353d6220f2f8	Repository root
+S5	Original media grant results	posted/GR4-region-served-four-regions/facts.tsv	GR4	7ab972dd4a4bb53118a3f54efd116e5a5e93b48c252a1f06de0cb718a6b1e5bd	Repository root
+S6	GR4 calculation and original country groups	posted/GR4-region-served-four-regions/derive.py	GR4	a539e922f78f0562294860abba46ce5a8d5016f1d0fe08eea8390c240981e7b2	Repository root
+S7	Country and territory assignments for the full list	input/country_region_map.tsv	GR7	9fb0aa33ac404ff909637aeb1c0b20b0fa8eda3658461d869d90d5ebbc24dfe9	This directory

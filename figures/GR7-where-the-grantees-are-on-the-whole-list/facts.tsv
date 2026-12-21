@@ -1,0 +1,722 @@
+key	value	how
+list.updated	Updated 1 December, 2026	data/committed/SOURCE.tsv, heading of the saved download
+list.grants	42796	rows.tsv, all grants, count of grant IDs
+list.committed_usd	105742498514	rows.tsv, all grants, sum of the full commitments before splitting
+list.first_date	1994-03	rows.tsv, all grants, earliest commitment month
+list.last_date	2026-12	rows.tsv, all grants, latest commitment month
+list.names	13730	rows.tsv, all grants, distinct nonempty grantee names as printed
+list.countries	130	rows.tsv, all grants, distinct nonempty country labels
+list.blank_country	84	rows.tsv, all grants, count without a country
+list.blank_grantee	3	rows.tsv, all grants, count without a grantee name
+list.blank_country_usd	23412684	rows.tsv, all grants, full commitments without a country
+list.multiple_regions	3249	rows.tsv, all grants, count with several region labels
+africa.grants	9042	rows.tsv, grants listing AFRICA, count of grant IDs
+africa.committed_usd	37039370420	rows.tsv, grants listing AFRICA, sum of the full commitments before splitting
+africa.first_date	1997-11	rows.tsv, grants listing AFRICA, earliest commitment month
+africa.last_date	2026-12	rows.tsv, grants listing AFRICA, latest commitment month
+africa.names	2502	rows.tsv, grants listing AFRICA, distinct nonempty grantee names as printed
+africa.countries	96	rows.tsv, grants listing AFRICA, distinct nonempty country labels
+africa.blank_country	4	rows.tsv, grants listing AFRICA, count without a country
+africa.blank_grantee	1	rows.tsv, grants listing AFRICA, count without a grantee name
+africa.blank_country_usd	14134716	rows.tsv, grants listing AFRICA, full commitments without a country
+africa.multiple_regions	2843	rows.tsv, grants listing AFRICA, count with several region labels
+gr4.grants	524	rows.tsv, all GR4 media grants, count of grant IDs
+gr4.committed_usd	574119441	rows.tsv, all GR4 media grants, sum of the full commitments before splitting
+gr4.first_date	1997-12	rows.tsv, all GR4 media grants, earliest commitment month
+gr4.last_date	2026-11	rows.tsv, all GR4 media grants, latest commitment month
+gr4.names	197	rows.tsv, all GR4 media grants, distinct nonempty grantee names as printed
+gr4.countries	23	rows.tsv, all GR4 media grants, distinct nonempty country labels
+gr4.blank_country	0	rows.tsv, all GR4 media grants, count without a country
+gr4.blank_grantee	0	rows.tsv, all GR4 media grants, count without a grantee name
+gr4.blank_country_usd	0	rows.tsv, all GR4 media grants, full commitments without a country
+gr4.multiple_regions	56	rows.tsv, all GR4 media grants, count with several region labels
+equal_split.africa.grants	2903	by_group.tsv, equal_split, Africa, grants
+equal_split.africa.whole_commitments_usd	7634583187	by_group.tsv, equal_split, Africa, whole_commitments_usd
+equal_split.africa.usd_exact	21988912018/3	by_group.tsv, equal_split, Africa, usd_exact
+equal_split.africa.usd	7329637339.33	by_group.tsv, equal_split, Africa, usd
+equal_split.africa.share_exact	439778240360/1564914872251	by_group.tsv, equal_split, Africa, share_exact
+equal_split.africa.pct_4	28.1024	by_group.tsv, equal_split, Africa, pct_4
+equal_split.africa.pct_1	28.1	by_group.tsv, equal_split, Africa, pct_1
+equal_split.us.grants	3892	by_group.tsv, equal_split, United States, grants
+equal_split.us.whole_commitments_usd	18672558223	by_group.tsv, equal_split, United States, whole_commitments_usd
+equal_split.us.usd_exact	723333370831/60	by_group.tsv, equal_split, United States, usd_exact
+equal_split.us.usd	12055556180.52	by_group.tsv, equal_split, United States, usd
+equal_split.us.share_exact	723333370831/1564914872251	by_group.tsv, equal_split, United States, share_exact
+equal_split.us.pct_4	46.2219	by_group.tsv, equal_split, United States, pct_4
+equal_split.us.pct_1	46.2	by_group.tsv, equal_split, United States, pct_1
+equal_split.europe.grants	1648	by_group.tsv, equal_split, Europe, grants
+equal_split.europe.whole_commitments_usd	8412078972	by_group.tsv, equal_split, Europe, whole_commitments_usd
+equal_split.europe.usd_exact	306778559051/60	by_group.tsv, equal_split, Europe, usd_exact
+equal_split.europe.usd	5112975984.18	by_group.tsv, equal_split, Europe, usd
+equal_split.europe.share_exact	306778559051/1564914872251	by_group.tsv, equal_split, Europe, share_exact
+equal_split.europe.pct_4	19.6035	by_group.tsv, equal_split, Europe, pct_4
+equal_split.europe.pct_1	19.6	by_group.tsv, equal_split, Europe, pct_1
+equal_split.other.grants	595	by_group.tsv, equal_split, Other, grants
+equal_split.other.whole_commitments_usd	2306015322	by_group.tsv, equal_split, Other, whole_commitments_usd
+equal_split.other.usd_exact	94206548489/60	by_group.tsv, equal_split, Other, usd_exact
+equal_split.other.usd	1570109141.48	by_group.tsv, equal_split, Other, usd
+equal_split.other.share_exact	94206548489/1564914872251	by_group.tsv, equal_split, Other, share_exact
+equal_split.other.pct_4	6.0199	by_group.tsv, equal_split, Other, pct_4
+equal_split.other.pct_1	6.0	by_group.tsv, equal_split, Other, pct_1
+equal_split.unknown.grants	4	by_group.tsv, equal_split, Unknown, grants
+equal_split.unknown.whole_commitments_usd	14134716	by_group.tsv, equal_split, Unknown, whole_commitments_usd
+equal_split.unknown.usd_exact	13635892	by_group.tsv, equal_split, Unknown, usd_exact
+equal_split.unknown.usd	13635892.00	by_group.tsv, equal_split, Unknown, usd
+equal_split.unknown.share_exact	818153520/1564914872251	by_group.tsv, equal_split, Unknown, share_exact
+equal_split.unknown.pct_4	0.0523	by_group.tsv, equal_split, Unknown, pct_4
+equal_split.unknown.pct_1	0.1	by_group.tsv, equal_split, Unknown, pct_1
+africa_only.africa.grants	2736	by_group.tsv, africa_only, Africa, grants
+africa_only.africa.whole_commitments_usd	7087496232	by_group.tsv, africa_only, Africa, whole_commitments_usd
+africa_only.africa.usd_exact	7087496232	by_group.tsv, africa_only, Africa, usd_exact
+africa_only.africa.usd	7087496232.00	by_group.tsv, africa_only, Africa, usd
+africa_only.africa.share_exact	7087496232/19396305367	by_group.tsv, africa_only, Africa, share_exact
+africa_only.africa.pct_4	36.5404	by_group.tsv, africa_only, Africa, pct_4
+africa_only.africa.pct_1	36.5	by_group.tsv, africa_only, Africa, pct_1
+africa_only.us.grants	2267	by_group.tsv, africa_only, United States, grants
+africa_only.us.whole_commitments_usd	8138320855	by_group.tsv, africa_only, United States, whole_commitments_usd
+africa_only.us.usd_exact	8138320855	by_group.tsv, africa_only, United States, usd_exact
+africa_only.us.usd	8138320855.00	by_group.tsv, africa_only, United States, usd
+africa_only.us.share_exact	83900215/199961911	by_group.tsv, africa_only, United States, share_exact
+africa_only.us.pct_4	41.9581	by_group.tsv, africa_only, United States, pct_4
+africa_only.us.pct_1	42.0	by_group.tsv, africa_only, United States, pct_1
+africa_only.europe.grants	903	by_group.tsv, africa_only, Europe, grants
+africa_only.europe.whole_commitments_usd	3193008993	by_group.tsv, africa_only, Europe, whole_commitments_usd
+africa_only.europe.usd_exact	3193008993	by_group.tsv, africa_only, Europe, usd_exact
+africa_only.europe.usd	3193008993.00	by_group.tsv, africa_only, Europe, usd
+africa_only.europe.share_exact	3193008993/19396305367	by_group.tsv, africa_only, Europe, share_exact
+africa_only.europe.pct_4	16.4619	by_group.tsv, africa_only, Europe, pct_4
+africa_only.europe.pct_1	16.5	by_group.tsv, africa_only, Europe, pct_1
+africa_only.other.grants	290	by_group.tsv, africa_only, Other, grants
+africa_only.other.whole_commitments_usd	964342219	by_group.tsv, africa_only, Other, whole_commitments_usd
+africa_only.other.usd_exact	964342219	by_group.tsv, africa_only, Other, usd_exact
+africa_only.other.usd	964342219.00	by_group.tsv, africa_only, Other, usd
+africa_only.other.share_exact	964342219/19396305367	by_group.tsv, africa_only, Other, share_exact
+africa_only.other.pct_4	4.9718	by_group.tsv, africa_only, Other, pct_4
+africa_only.other.pct_1	5.0	by_group.tsv, africa_only, Other, pct_1
+africa_only.unknown.grants	3	by_group.tsv, africa_only, Unknown, grants
+africa_only.unknown.whole_commitments_usd	13137068	by_group.tsv, africa_only, Unknown, whole_commitments_usd
+africa_only.unknown.usd_exact	13137068	by_group.tsv, africa_only, Unknown, usd_exact
+africa_only.unknown.usd	13137068.00	by_group.tsv, africa_only, Unknown, usd
+africa_only.unknown.share_exact	13137068/19396305367	by_group.tsv, africa_only, Unknown, share_exact
+africa_only.unknown.pct_4	0.0677	by_group.tsv, africa_only, Unknown, pct_4
+africa_only.unknown.pct_1	0.1	by_group.tsv, africa_only, Unknown, pct_1
+multi_split.africa.grants	167	by_group.tsv, multi_split, Africa, grants
+multi_split.africa.whole_commitments_usd	547086955	by_group.tsv, multi_split, Africa, whole_commitments_usd
+multi_split.africa.usd_exact	726423322/3	by_group.tsv, multi_split, Africa, usd_exact
+multi_split.africa.usd	242141107.33	by_group.tsv, multi_split, Africa, usd
+multi_split.africa.share_exact	14528466440/401136550231	by_group.tsv, multi_split, Africa, share_exact
+multi_split.africa.pct_4	3.6218	by_group.tsv, multi_split, Africa, pct_4
+multi_split.africa.pct_1	3.6	by_group.tsv, multi_split, Africa, pct_1
+multi_split.us.grants	1625	by_group.tsv, multi_split, United States, grants
+multi_split.us.whole_commitments_usd	10534237368	by_group.tsv, multi_split, United States, whole_commitments_usd
+multi_split.us.usd_exact	235034119531/60	by_group.tsv, multi_split, United States, usd_exact
+multi_split.us.usd	3917235325.52	by_group.tsv, multi_split, United States, usd
+multi_split.us.share_exact	235034119531/401136550231	by_group.tsv, multi_split, United States, share_exact
+multi_split.us.pct_4	58.5920	by_group.tsv, multi_split, United States, pct_4
+multi_split.us.pct_1	58.6	by_group.tsv, multi_split, United States, pct_1
+multi_split.europe.grants	745	by_group.tsv, multi_split, Europe, grants
+multi_split.europe.whole_commitments_usd	5219069979	by_group.tsv, multi_split, Europe, whole_commitments_usd
+multi_split.europe.usd_exact	115198019471/60	by_group.tsv, multi_split, Europe, usd_exact
+multi_split.europe.usd	1919966991.18	by_group.tsv, multi_split, Europe, usd
+multi_split.europe.share_exact	115198019471/401136550231	by_group.tsv, multi_split, Europe, share_exact
+multi_split.europe.pct_4	28.7179	by_group.tsv, multi_split, Europe, pct_4
+multi_split.europe.pct_1	28.7	by_group.tsv, multi_split, Europe, pct_1
+multi_split.other.grants	305	by_group.tsv, multi_split, Other, grants
+multi_split.other.whole_commitments_usd	1341673103	by_group.tsv, multi_split, Other, whole_commitments_usd
+multi_split.other.usd_exact	36346015349/60	by_group.tsv, multi_split, Other, usd_exact
+multi_split.other.usd	605766922.48	by_group.tsv, multi_split, Other, usd
+multi_split.other.share_exact	36346015349/401136550231	by_group.tsv, multi_split, Other, share_exact
+multi_split.other.pct_4	9.0608	by_group.tsv, multi_split, Other, pct_4
+multi_split.other.pct_1	9.1	by_group.tsv, multi_split, Other, pct_1
+multi_split.unknown.grants	1	by_group.tsv, multi_split, Unknown, grants
+multi_split.unknown.whole_commitments_usd	997648	by_group.tsv, multi_split, Unknown, whole_commitments_usd
+multi_split.unknown.usd_exact	498824	by_group.tsv, multi_split, Unknown, usd_exact
+multi_split.unknown.usd	498824.00	by_group.tsv, multi_split, Unknown, usd
+multi_split.unknown.share_exact	29929440/401136550231	by_group.tsv, multi_split, Unknown, share_exact
+multi_split.unknown.pct_4	0.0075	by_group.tsv, multi_split, Unknown, pct_4
+multi_split.unknown.pct_1	0.0	by_group.tsv, multi_split, Unknown, pct_1
+full_grant.africa.grants	2903	by_group.tsv, full_grant, Africa, grants
+full_grant.africa.whole_commitments_usd	7634583187	by_group.tsv, full_grant, Africa, whole_commitments_usd
+full_grant.africa.usd_exact	7634583187	by_group.tsv, full_grant, Africa, usd_exact
+full_grant.africa.usd	7634583187.00	by_group.tsv, full_grant, Africa, usd
+full_grant.africa.share_exact	7634583187/37039370420	by_group.tsv, full_grant, Africa, share_exact
+full_grant.africa.pct_4	20.6121	by_group.tsv, full_grant, Africa, pct_4
+full_grant.africa.pct_1	20.6	by_group.tsv, full_grant, Africa, pct_1
+full_grant.us.grants	3892	by_group.tsv, full_grant, United States, grants
+full_grant.us.whole_commitments_usd	18672558223	by_group.tsv, full_grant, United States, whole_commitments_usd
+full_grant.us.usd_exact	18672558223	by_group.tsv, full_grant, United States, usd_exact
+full_grant.us.usd	18672558223.00	by_group.tsv, full_grant, United States, usd
+full_grant.us.share_exact	18672558223/37039370420	by_group.tsv, full_grant, United States, share_exact
+full_grant.us.pct_4	50.4127	by_group.tsv, full_grant, United States, pct_4
+full_grant.us.pct_1	50.4	by_group.tsv, full_grant, United States, pct_1
+full_grant.europe.grants	1648	by_group.tsv, full_grant, Europe, grants
+full_grant.europe.whole_commitments_usd	8412078972	by_group.tsv, full_grant, Europe, whole_commitments_usd
+full_grant.europe.usd_exact	8412078972	by_group.tsv, full_grant, Europe, usd_exact
+full_grant.europe.usd	8412078972.00	by_group.tsv, full_grant, Europe, usd
+full_grant.europe.share_exact	2103019743/9259842605	by_group.tsv, full_grant, Europe, share_exact
+full_grant.europe.pct_4	22.7112	by_group.tsv, full_grant, Europe, pct_4
+full_grant.europe.pct_1	22.7	by_group.tsv, full_grant, Europe, pct_1
+full_grant.other.grants	595	by_group.tsv, full_grant, Other, grants
+full_grant.other.whole_commitments_usd	2306015322	by_group.tsv, full_grant, Other, whole_commitments_usd
+full_grant.other.usd_exact	2306015322	by_group.tsv, full_grant, Other, usd_exact
+full_grant.other.usd	2306015322.00	by_group.tsv, full_grant, Other, usd
+full_grant.other.share_exact	88692897/1424591170	by_group.tsv, full_grant, Other, share_exact
+full_grant.other.pct_4	6.2258	by_group.tsv, full_grant, Other, pct_4
+full_grant.other.pct_1	6.2	by_group.tsv, full_grant, Other, pct_1
+full_grant.unknown.grants	4	by_group.tsv, full_grant, Unknown, grants
+full_grant.unknown.whole_commitments_usd	14134716	by_group.tsv, full_grant, Unknown, whole_commitments_usd
+full_grant.unknown.usd_exact	14134716	by_group.tsv, full_grant, Unknown, usd_exact
+full_grant.unknown.usd	14134716.00	by_group.tsv, full_grant, Unknown, usd
+full_grant.unknown.share_exact	3533679/9259842605	by_group.tsv, full_grant, Unknown, share_exact
+full_grant.unknown.pct_4	0.0382	by_group.tsv, full_grant, Unknown, pct_4
+full_grant.unknown.pct_1	0.0	by_group.tsv, full_grant, Unknown, pct_1
+whole_list.africa.grants	3312	by_group.tsv, whole_list, Africa, grants
+whole_list.africa.whole_commitments_usd	8056320818	by_group.tsv, whole_list, Africa, whole_commitments_usd
+whole_list.africa.usd_exact	8056320818	by_group.tsv, whole_list, Africa, usd_exact
+whole_list.africa.usd	8056320818.00	by_group.tsv, whole_list, Africa, usd
+whole_list.africa.share_exact	4028160409/52871249257	by_group.tsv, whole_list, Africa, share_exact
+whole_list.africa.pct_4	7.6188	by_group.tsv, whole_list, Africa, pct_4
+whole_list.africa.pct_1	7.6	by_group.tsv, whole_list, Africa, pct_1
+whole_list.us.grants	30890	by_group.tsv, whole_list, United States, grants
+whole_list.us.whole_commitments_usd	60426507655	by_group.tsv, whole_list, United States, whole_commitments_usd
+whole_list.us.usd_exact	60426507655	by_group.tsv, whole_list, United States, usd_exact
+whole_list.us.usd	60426507655.00	by_group.tsv, whole_list, United States, usd
+whole_list.us.share_exact	60426507655/105742498514	by_group.tsv, whole_list, United States, share_exact
+whole_list.us.pct_4	57.1450	by_group.tsv, whole_list, United States, pct_4
+whole_list.us.pct_1	57.1	by_group.tsv, whole_list, United States, pct_1
+whole_list.europe.grants	4628	by_group.tsv, whole_list, Europe, grants
+whole_list.europe.whole_commitments_usd	27570032113	by_group.tsv, whole_list, Europe, whole_commitments_usd
+whole_list.europe.usd_exact	27570032113	by_group.tsv, whole_list, Europe, usd_exact
+whole_list.europe.usd	27570032113.00	by_group.tsv, whole_list, Europe, usd
+whole_list.europe.share_exact	27570032113/105742498514	by_group.tsv, whole_list, Europe, share_exact
+whole_list.europe.pct_4	26.0728	by_group.tsv, whole_list, Europe, pct_4
+whole_list.europe.pct_1	26.1	by_group.tsv, whole_list, Europe, pct_1
+whole_list.other.grants	3882	by_group.tsv, whole_list, Other, grants
+whole_list.other.whole_commitments_usd	9666225244	by_group.tsv, whole_list, Other, whole_commitments_usd
+whole_list.other.usd_exact	9666225244	by_group.tsv, whole_list, Other, usd_exact
+whole_list.other.usd	9666225244.00	by_group.tsv, whole_list, Other, usd
+whole_list.other.share_exact	4833112622/52871249257	by_group.tsv, whole_list, Other, share_exact
+whole_list.other.pct_4	9.1413	by_group.tsv, whole_list, Other, pct_4
+whole_list.other.pct_1	9.1	by_group.tsv, whole_list, Other, pct_1
+whole_list.unknown.grants	84	by_group.tsv, whole_list, Unknown, grants
+whole_list.unknown.whole_commitments_usd	23412684	by_group.tsv, whole_list, Unknown, whole_commitments_usd
+whole_list.unknown.usd_exact	23412684	by_group.tsv, whole_list, Unknown, usd_exact
+whole_list.unknown.usd	23412684.00	by_group.tsv, whole_list, Unknown, usd
+whole_list.unknown.share_exact	11706342/52871249257	by_group.tsv, whole_list, Unknown, share_exact
+whole_list.unknown.pct_4	0.0221	by_group.tsv, whole_list, Unknown, pct_4
+whole_list.unknown.pct_1	0.0	by_group.tsv, whole_list, Unknown, pct_1
+gr4_split.africa.grants	54	by_group.tsv, gr4_split, Africa, grants
+gr4_split.africa.whole_commitments_usd	91336406	by_group.tsv, gr4_split, Africa, whole_commitments_usd
+gr4_split.africa.usd_exact	88127255	by_group.tsv, gr4_split, Africa, usd_exact
+gr4_split.africa.usd	88127255.00	by_group.tsv, gr4_split, Africa, usd
+gr4_split.africa.share_exact	881272550/1752250251	by_group.tsv, gr4_split, Africa, share_exact
+gr4_split.africa.pct_4	50.2938	by_group.tsv, gr4_split, Africa, pct_4
+gr4_split.africa.pct_1	50.3	by_group.tsv, gr4_split, Africa, pct_1
+gr4_split.us.grants	48	by_group.tsv, gr4_split, United States, grants
+gr4_split.us.whole_commitments_usd	73887589	by_group.tsv, gr4_split, United States, whole_commitments_usd
+gr4_split.us.usd_exact	2893247761/60	by_group.tsv, gr4_split, United States, usd_exact
+gr4_split.us.usd	48220796.02	by_group.tsv, gr4_split, United States, usd
+gr4_split.us.share_exact	2893247761/10513501506	by_group.tsv, gr4_split, United States, share_exact
+gr4_split.us.pct_4	27.5194	by_group.tsv, gr4_split, United States, pct_4
+gr4_split.us.pct_1	27.5	by_group.tsv, gr4_split, United States, pct_1
+gr4_split.europe.grants	28	by_group.tsv, gr4_split, Europe, grants
+gr4_split.europe.whole_commitments_usd	48980611	by_group.tsv, gr4_split, Europe, whole_commitments_usd
+gr4_split.europe.usd_exact	444493243/12	by_group.tsv, gr4_split, Europe, usd_exact
+gr4_split.europe.usd	37041103.58	by_group.tsv, gr4_split, Europe, usd
+gr4_split.europe.share_exact	2222466215/10513501506	by_group.tsv, gr4_split, Europe, share_exact
+gr4_split.europe.pct_4	21.1392	by_group.tsv, gr4_split, Europe, pct_4
+gr4_split.europe.pct_1	21.1	by_group.tsv, gr4_split, Europe, pct_1
+gr4_split.other.grants	2	by_group.tsv, gr4_split, Other, grants
+gr4_split.other.whole_commitments_usd	2671741	by_group.tsv, gr4_split, Other, whole_commitments_usd
+gr4_split.other.usd_exact	3671741/2	by_group.tsv, gr4_split, Other, usd_exact
+gr4_split.other.usd	1835870.50	by_group.tsv, gr4_split, Other, usd
+gr4_split.other.share_exact	18358705/1752250251	by_group.tsv, gr4_split, Other, share_exact
+gr4_split.other.pct_4	1.0477	by_group.tsv, gr4_split, Other, pct_4
+gr4_split.other.pct_1	1.0	by_group.tsv, gr4_split, Other, pct_1
+gr4_split.unknown.grants	0	by_group.tsv, gr4_split, Unknown, grants
+gr4_split.unknown.whole_commitments_usd	0	by_group.tsv, gr4_split, Unknown, whole_commitments_usd
+gr4_split.unknown.usd_exact	0	by_group.tsv, gr4_split, Unknown, usd_exact
+gr4_split.unknown.usd	0.00	by_group.tsv, gr4_split, Unknown, usd
+gr4_split.unknown.share_exact	0	by_group.tsv, gr4_split, Unknown, share_exact
+gr4_split.unknown.pct_4	0.0000	by_group.tsv, gr4_split, Unknown, pct_4
+gr4_split.unknown.pct_1	0.0	by_group.tsv, gr4_split, Unknown, pct_1
+equal_split.total.grants	9042	sensitivity.tsv, equal_split, total, grants
+equal_split.total.whole_commitments_usd	37039370420	sensitivity.tsv, equal_split, total, whole_commitments_usd
+equal_split.total.usd_exact	1564914872251/60	sensitivity.tsv, equal_split, total, usd_exact
+equal_split.total.usd	26081914537.52	sensitivity.tsv, equal_split, total, usd
+equal_split.total.share_exact	1	sensitivity.tsv, equal_split, total, share_exact
+equal_split.total.pct_4	100.0000	sensitivity.tsv, equal_split, total, pct_4
+equal_split.total.pct_1	100.0	sensitivity.tsv, equal_split, total, pct_1
+equal_split.us_europe.grants	5540	sensitivity.tsv, equal_split, us_europe, grants
+equal_split.us_europe.whole_commitments_usd	27084637195	sensitivity.tsv, equal_split, us_europe, whole_commitments_usd
+equal_split.us_europe.usd_exact	171685321647/10	sensitivity.tsv, equal_split, us_europe, usd_exact
+equal_split.us_europe.usd	17168532164.70	sensitivity.tsv, equal_split, us_europe, usd
+equal_split.us_europe.share_exact	1030111929882/1564914872251	sensitivity.tsv, equal_split, us_europe, share_exact
+equal_split.us_europe.pct_4	65.8254	sensitivity.tsv, equal_split, us_europe, pct_4
+equal_split.us_europe.pct_1	65.8	sensitivity.tsv, equal_split, us_europe, pct_1
+equal_split.switzerland.grants	416	sensitivity.tsv, equal_split, switzerland, grants
+equal_split.switzerland.whole_commitments_usd	3763888342	sensitivity.tsv, equal_split, switzerland, whole_commitments_usd
+equal_split.switzerland.usd_exact	20911909081/12	sensitivity.tsv, equal_split, switzerland, usd_exact
+equal_split.switzerland.usd	1742659090.08	sensitivity.tsv, equal_split, switzerland, usd
+equal_split.switzerland.share_exact	104559545405/1564914872251	sensitivity.tsv, equal_split, switzerland, share_exact
+equal_split.switzerland.pct_4	6.6815	sensitivity.tsv, equal_split, switzerland, pct_4
+equal_split.switzerland.pct_1	6.7	sensitivity.tsv, equal_split, switzerland, pct_1
+equal_split.us_europe_less_switzerland.grants	5124	sensitivity.tsv, equal_split, us_europe_less_switzerland, grants
+equal_split.us_europe_less_switzerland.whole_commitments_usd	23320748853	sensitivity.tsv, equal_split, us_europe_less_switzerland, whole_commitments_usd
+equal_split.us_europe_less_switzerland.usd_exact	925552384477/60	sensitivity.tsv, equal_split, us_europe_less_switzerland, usd_exact
+equal_split.us_europe_less_switzerland.usd	15425873074.62	sensitivity.tsv, equal_split, us_europe_less_switzerland, usd
+equal_split.us_europe_less_switzerland.share_exact	925552384477/1564914872251	sensitivity.tsv, equal_split, us_europe_less_switzerland, share_exact
+equal_split.us_europe_less_switzerland.pct_4	59.1439	sensitivity.tsv, equal_split, us_europe_less_switzerland, pct_4
+equal_split.us_europe_less_switzerland.pct_1	59.1	sensitivity.tsv, equal_split, us_europe_less_switzerland, pct_1
+equal_split.us_europe_exclude_swiss_rows.grants	5124	sensitivity.tsv, equal_split, us_europe_exclude_swiss_rows, grants
+equal_split.us_europe_exclude_swiss_rows.whole_commitments_usd	23320748853	sensitivity.tsv, equal_split, us_europe_exclude_swiss_rows, whole_commitments_usd
+equal_split.us_europe_exclude_swiss_rows.usd_exact	925552384477/60	sensitivity.tsv, equal_split, us_europe_exclude_swiss_rows, usd_exact
+equal_split.us_europe_exclude_swiss_rows.usd	15425873074.62	sensitivity.tsv, equal_split, us_europe_exclude_swiss_rows, usd
+equal_split.us_europe_exclude_swiss_rows.share_exact	925552384477/1460355326846	sensitivity.tsv, equal_split, us_europe_exclude_swiss_rows, share_exact
+equal_split.us_europe_exclude_swiss_rows.pct_4	63.3786	sensitivity.tsv, equal_split, us_europe_exclude_swiss_rows, pct_4
+equal_split.us_europe_exclude_swiss_rows.pct_1	63.4	sensitivity.tsv, equal_split, us_europe_exclude_swiss_rows, pct_1
+equal_split.country_missing.grants	4	sensitivity.tsv, equal_split, country_missing, grants
+equal_split.country_missing.whole_commitments_usd	14134716	sensitivity.tsv, equal_split, country_missing, whole_commitments_usd
+equal_split.country_missing.usd_exact	13635892	sensitivity.tsv, equal_split, country_missing, usd_exact
+equal_split.country_missing.usd	13635892.00	sensitivity.tsv, equal_split, country_missing, usd
+equal_split.country_missing.share_exact	818153520/1564914872251	sensitivity.tsv, equal_split, country_missing, share_exact
+equal_split.country_missing.pct_4	0.0523	sensitivity.tsv, equal_split, country_missing, pct_4
+equal_split.country_missing.pct_1	0.1	sensitivity.tsv, equal_split, country_missing, pct_1
+equal_split.other_plus_unknown.grants	599	sensitivity.tsv, equal_split, other_plus_unknown, grants
+equal_split.other_plus_unknown.whole_commitments_usd	2320150038	sensitivity.tsv, equal_split, other_plus_unknown, whole_commitments_usd
+equal_split.other_plus_unknown.usd_exact	95024702009/60	sensitivity.tsv, equal_split, other_plus_unknown, usd_exact
+equal_split.other_plus_unknown.usd	1583745033.48	sensitivity.tsv, equal_split, other_plus_unknown, usd
+equal_split.other_plus_unknown.share_exact	95024702009/1564914872251	sensitivity.tsv, equal_split, other_plus_unknown, share_exact
+equal_split.other_plus_unknown.pct_4	6.0722	sensitivity.tsv, equal_split, other_plus_unknown, pct_4
+equal_split.other_plus_unknown.pct_1	6.1	sensitivity.tsv, equal_split, other_plus_unknown, pct_1
+equal_split.africa_if_missing_all_african.grants	2907	sensitivity.tsv, equal_split, africa_if_missing_all_african, grants
+equal_split.africa_if_missing_all_african.whole_commitments_usd	7648717903	sensitivity.tsv, equal_split, africa_if_missing_all_african, whole_commitments_usd
+equal_split.africa_if_missing_all_african.usd_exact	22029819694/3	sensitivity.tsv, equal_split, africa_if_missing_all_african, usd_exact
+equal_split.africa_if_missing_all_african.usd	7343273231.33	sensitivity.tsv, equal_split, africa_if_missing_all_african, usd
+equal_split.africa_if_missing_all_african.share_exact	440596393880/1564914872251	sensitivity.tsv, equal_split, africa_if_missing_all_african, share_exact
+equal_split.africa_if_missing_all_african.pct_4	28.1547	sensitivity.tsv, equal_split, africa_if_missing_all_african, pct_4
+equal_split.africa_if_missing_all_african.pct_1	28.2	sensitivity.tsv, equal_split, africa_if_missing_all_african, pct_1
+equal_split.africa_known_countries_only.grants	2903	sensitivity.tsv, equal_split, africa_known_countries_only, grants
+equal_split.africa_known_countries_only.whole_commitments_usd	7634583187	sensitivity.tsv, equal_split, africa_known_countries_only, whole_commitments_usd
+equal_split.africa_known_countries_only.usd_exact	21988912018/3	sensitivity.tsv, equal_split, africa_known_countries_only, usd_exact
+equal_split.africa_known_countries_only.usd	7329637339.33	sensitivity.tsv, equal_split, africa_known_countries_only, usd
+equal_split.africa_known_countries_only.share_exact	439778240360/1564096718731	sensitivity.tsv, equal_split, africa_known_countries_only, share_exact
+equal_split.africa_known_countries_only.pct_4	28.1171	sensitivity.tsv, equal_split, africa_known_countries_only, pct_4
+equal_split.africa_known_countries_only.pct_1	28.1	sensitivity.tsv, equal_split, africa_known_countries_only, pct_1
+equal_split.us_europe_known_countries_only.grants	5540	sensitivity.tsv, equal_split, us_europe_known_countries_only, grants
+equal_split.us_europe_known_countries_only.whole_commitments_usd	27084637195	sensitivity.tsv, equal_split, us_europe_known_countries_only, whole_commitments_usd
+equal_split.us_europe_known_countries_only.usd_exact	171685321647/10	sensitivity.tsv, equal_split, us_europe_known_countries_only, usd_exact
+equal_split.us_europe_known_countries_only.usd	17168532164.70	sensitivity.tsv, equal_split, us_europe_known_countries_only, usd
+equal_split.us_europe_known_countries_only.share_exact	1030111929882/1564096718731	sensitivity.tsv, equal_split, us_europe_known_countries_only, share_exact
+equal_split.us_europe_known_countries_only.pct_4	65.8599	sensitivity.tsv, equal_split, us_europe_known_countries_only, pct_4
+equal_split.us_europe_known_countries_only.pct_1	65.9	sensitivity.tsv, equal_split, us_europe_known_countries_only, pct_1
+africa_only.total.grants	6199	sensitivity.tsv, africa_only, total, grants
+africa_only.total.whole_commitments_usd	19396305367	sensitivity.tsv, africa_only, total, whole_commitments_usd
+africa_only.total.usd_exact	19396305367	sensitivity.tsv, africa_only, total, usd_exact
+africa_only.total.usd	19396305367.00	sensitivity.tsv, africa_only, total, usd
+africa_only.total.share_exact	1	sensitivity.tsv, africa_only, total, share_exact
+africa_only.total.pct_4	100.0000	sensitivity.tsv, africa_only, total, pct_4
+africa_only.total.pct_1	100.0	sensitivity.tsv, africa_only, total, pct_1
+africa_only.us_europe.grants	3170	sensitivity.tsv, africa_only, us_europe, grants
+africa_only.us_europe.whole_commitments_usd	11331329848	sensitivity.tsv, africa_only, us_europe, whole_commitments_usd
+africa_only.us_europe.usd_exact	11331329848	sensitivity.tsv, africa_only, us_europe, usd_exact
+africa_only.us_europe.usd	11331329848.00	sensitivity.tsv, africa_only, us_europe, usd
+africa_only.us_europe.share_exact	11331329848/19396305367	sensitivity.tsv, africa_only, us_europe, share_exact
+africa_only.us_europe.pct_4	58.4200	sensitivity.tsv, africa_only, us_europe, pct_4
+africa_only.us_europe.pct_1	58.4	sensitivity.tsv, africa_only, us_europe, pct_1
+africa_only.switzerland.grants	187	sensitivity.tsv, africa_only, switzerland, grants
+africa_only.switzerland.whole_commitments_usd	701744223	sensitivity.tsv, africa_only, switzerland, whole_commitments_usd
+africa_only.switzerland.usd_exact	701744223	sensitivity.tsv, africa_only, switzerland, usd_exact
+africa_only.switzerland.usd	701744223.00	sensitivity.tsv, africa_only, switzerland, usd
+africa_only.switzerland.share_exact	701744223/19396305367	sensitivity.tsv, africa_only, switzerland, share_exact
+africa_only.switzerland.pct_4	3.6179	sensitivity.tsv, africa_only, switzerland, pct_4
+africa_only.switzerland.pct_1	3.6	sensitivity.tsv, africa_only, switzerland, pct_1
+africa_only.us_europe_less_switzerland.grants	2983	sensitivity.tsv, africa_only, us_europe_less_switzerland, grants
+africa_only.us_europe_less_switzerland.whole_commitments_usd	10629585625	sensitivity.tsv, africa_only, us_europe_less_switzerland, whole_commitments_usd
+africa_only.us_europe_less_switzerland.usd_exact	10629585625	sensitivity.tsv, africa_only, us_europe_less_switzerland, usd_exact
+africa_only.us_europe_less_switzerland.usd	10629585625.00	sensitivity.tsv, africa_only, us_europe_less_switzerland, usd
+africa_only.us_europe_less_switzerland.share_exact	10629585625/19396305367	sensitivity.tsv, africa_only, us_europe_less_switzerland, share_exact
+africa_only.us_europe_less_switzerland.pct_4	54.8021	sensitivity.tsv, africa_only, us_europe_less_switzerland, pct_4
+africa_only.us_europe_less_switzerland.pct_1	54.8	sensitivity.tsv, africa_only, us_europe_less_switzerland, pct_1
+africa_only.us_europe_exclude_swiss_rows.grants	2983	sensitivity.tsv, africa_only, us_europe_exclude_swiss_rows, grants
+africa_only.us_europe_exclude_swiss_rows.whole_commitments_usd	10629585625	sensitivity.tsv, africa_only, us_europe_exclude_swiss_rows, whole_commitments_usd
+africa_only.us_europe_exclude_swiss_rows.usd_exact	10629585625	sensitivity.tsv, africa_only, us_europe_exclude_swiss_rows, usd_exact
+africa_only.us_europe_exclude_swiss_rows.usd	10629585625.00	sensitivity.tsv, africa_only, us_europe_exclude_swiss_rows, usd
+africa_only.us_europe_exclude_swiss_rows.share_exact	10629585625/18694561144	sensitivity.tsv, africa_only, us_europe_exclude_swiss_rows, share_exact
+africa_only.us_europe_exclude_swiss_rows.pct_4	56.8592	sensitivity.tsv, africa_only, us_europe_exclude_swiss_rows, pct_4
+africa_only.us_europe_exclude_swiss_rows.pct_1	56.9	sensitivity.tsv, africa_only, us_europe_exclude_swiss_rows, pct_1
+africa_only.country_missing.grants	3	sensitivity.tsv, africa_only, country_missing, grants
+africa_only.country_missing.whole_commitments_usd	13137068	sensitivity.tsv, africa_only, country_missing, whole_commitments_usd
+africa_only.country_missing.usd_exact	13137068	sensitivity.tsv, africa_only, country_missing, usd_exact
+africa_only.country_missing.usd	13137068.00	sensitivity.tsv, africa_only, country_missing, usd
+africa_only.country_missing.share_exact	13137068/19396305367	sensitivity.tsv, africa_only, country_missing, share_exact
+africa_only.country_missing.pct_4	0.0677	sensitivity.tsv, africa_only, country_missing, pct_4
+africa_only.country_missing.pct_1	0.1	sensitivity.tsv, africa_only, country_missing, pct_1
+africa_only.other_plus_unknown.grants	293	sensitivity.tsv, africa_only, other_plus_unknown, grants
+africa_only.other_plus_unknown.whole_commitments_usd	977479287	sensitivity.tsv, africa_only, other_plus_unknown, whole_commitments_usd
+africa_only.other_plus_unknown.usd_exact	977479287	sensitivity.tsv, africa_only, other_plus_unknown, usd_exact
+africa_only.other_plus_unknown.usd	977479287.00	sensitivity.tsv, africa_only, other_plus_unknown, usd
+africa_only.other_plus_unknown.share_exact	977479287/19396305367	sensitivity.tsv, africa_only, other_plus_unknown, share_exact
+africa_only.other_plus_unknown.pct_4	5.0395	sensitivity.tsv, africa_only, other_plus_unknown, pct_4
+africa_only.other_plus_unknown.pct_1	5.0	sensitivity.tsv, africa_only, other_plus_unknown, pct_1
+africa_only.africa_if_missing_all_african.grants	2739	sensitivity.tsv, africa_only, africa_if_missing_all_african, grants
+africa_only.africa_if_missing_all_african.whole_commitments_usd	7100633300	sensitivity.tsv, africa_only, africa_if_missing_all_african, whole_commitments_usd
+africa_only.africa_if_missing_all_african.usd_exact	7100633300	sensitivity.tsv, africa_only, africa_if_missing_all_african, usd_exact
+africa_only.africa_if_missing_all_african.usd	7100633300.00	sensitivity.tsv, africa_only, africa_if_missing_all_african, usd
+africa_only.africa_if_missing_all_african.share_exact	7100633300/19396305367	sensitivity.tsv, africa_only, africa_if_missing_all_african, share_exact
+africa_only.africa_if_missing_all_african.pct_4	36.6082	sensitivity.tsv, africa_only, africa_if_missing_all_african, pct_4
+africa_only.africa_if_missing_all_african.pct_1	36.6	sensitivity.tsv, africa_only, africa_if_missing_all_african, pct_1
+africa_only.africa_known_countries_only.grants	2736	sensitivity.tsv, africa_only, africa_known_countries_only, grants
+africa_only.africa_known_countries_only.whole_commitments_usd	7087496232	sensitivity.tsv, africa_only, africa_known_countries_only, whole_commitments_usd
+africa_only.africa_known_countries_only.usd_exact	7087496232	sensitivity.tsv, africa_only, africa_known_countries_only, usd_exact
+africa_only.africa_known_countries_only.usd	7087496232.00	sensitivity.tsv, africa_only, africa_known_countries_only, usd
+africa_only.africa_known_countries_only.share_exact	7087496232/19383168299	sensitivity.tsv, africa_only, africa_known_countries_only, share_exact
+africa_only.africa_known_countries_only.pct_4	36.5652	sensitivity.tsv, africa_only, africa_known_countries_only, pct_4
+africa_only.africa_known_countries_only.pct_1	36.6	sensitivity.tsv, africa_only, africa_known_countries_only, pct_1
+africa_only.us_europe_known_countries_only.grants	3170	sensitivity.tsv, africa_only, us_europe_known_countries_only, grants
+africa_only.us_europe_known_countries_only.whole_commitments_usd	11331329848	sensitivity.tsv, africa_only, us_europe_known_countries_only, whole_commitments_usd
+africa_only.us_europe_known_countries_only.usd_exact	11331329848	sensitivity.tsv, africa_only, us_europe_known_countries_only, usd_exact
+africa_only.us_europe_known_countries_only.usd	11331329848.00	sensitivity.tsv, africa_only, us_europe_known_countries_only, usd
+africa_only.us_europe_known_countries_only.share_exact	11331329848/19383168299	sensitivity.tsv, africa_only, us_europe_known_countries_only, share_exact
+africa_only.us_europe_known_countries_only.pct_4	58.4596	sensitivity.tsv, africa_only, us_europe_known_countries_only, pct_4
+africa_only.us_europe_known_countries_only.pct_1	58.5	sensitivity.tsv, africa_only, us_europe_known_countries_only, pct_1
+multi_split.total.grants	2843	sensitivity.tsv, multi_split, total, grants
+multi_split.total.whole_commitments_usd	17643065053	sensitivity.tsv, multi_split, total, whole_commitments_usd
+multi_split.total.usd_exact	401136550231/60	sensitivity.tsv, multi_split, total, usd_exact
+multi_split.total.usd	6685609170.52	sensitivity.tsv, multi_split, total, usd
+multi_split.total.share_exact	1	sensitivity.tsv, multi_split, total, share_exact
+multi_split.total.pct_4	100.0000	sensitivity.tsv, multi_split, total, pct_4
+multi_split.total.pct_1	100.0	sensitivity.tsv, multi_split, total, pct_1
+multi_split.us_europe.grants	2370	sensitivity.tsv, multi_split, us_europe, grants
+multi_split.us_europe.whole_commitments_usd	15753307347	sensitivity.tsv, multi_split, us_europe, whole_commitments_usd
+multi_split.us_europe.usd_exact	58372023167/10	sensitivity.tsv, multi_split, us_europe, usd_exact
+multi_split.us_europe.usd	5837202316.70	sensitivity.tsv, multi_split, us_europe, usd
+multi_split.us_europe.share_exact	350232139002/401136550231	sensitivity.tsv, multi_split, us_europe, share_exact
+multi_split.us_europe.pct_4	87.3100	sensitivity.tsv, multi_split, us_europe, pct_4
+multi_split.us_europe.pct_1	87.3	sensitivity.tsv, multi_split, us_europe, pct_1
+multi_split.switzerland.grants	229	sensitivity.tsv, multi_split, switzerland, grants
+multi_split.switzerland.whole_commitments_usd	3062144119	sensitivity.tsv, multi_split, switzerland, whole_commitments_usd
+multi_split.switzerland.usd_exact	12490978405/12	sensitivity.tsv, multi_split, switzerland, usd_exact
+multi_split.switzerland.usd	1040914867.08	sensitivity.tsv, multi_split, switzerland, usd
+multi_split.switzerland.share_exact	62454892025/401136550231	sensitivity.tsv, multi_split, switzerland, share_exact
+multi_split.switzerland.pct_4	15.5695	sensitivity.tsv, multi_split, switzerland, pct_4
+multi_split.switzerland.pct_1	15.6	sensitivity.tsv, multi_split, switzerland, pct_1
+multi_split.us_europe_less_switzerland.grants	2141	sensitivity.tsv, multi_split, us_europe_less_switzerland, grants
+multi_split.us_europe_less_switzerland.whole_commitments_usd	12691163228	sensitivity.tsv, multi_split, us_europe_less_switzerland, whole_commitments_usd
+multi_split.us_europe_less_switzerland.usd_exact	287777246977/60	sensitivity.tsv, multi_split, us_europe_less_switzerland, usd_exact
+multi_split.us_europe_less_switzerland.usd	4796287449.62	sensitivity.tsv, multi_split, us_europe_less_switzerland, usd
+multi_split.us_europe_less_switzerland.share_exact	287777246977/401136550231	sensitivity.tsv, multi_split, us_europe_less_switzerland, share_exact
+multi_split.us_europe_less_switzerland.pct_4	71.7405	sensitivity.tsv, multi_split, us_europe_less_switzerland, pct_4
+multi_split.us_europe_less_switzerland.pct_1	71.7	sensitivity.tsv, multi_split, us_europe_less_switzerland, pct_1
+multi_split.us_europe_exclude_swiss_rows.grants	2141	sensitivity.tsv, multi_split, us_europe_exclude_swiss_rows, grants
+multi_split.us_europe_exclude_swiss_rows.whole_commitments_usd	12691163228	sensitivity.tsv, multi_split, us_europe_exclude_swiss_rows, whole_commitments_usd
+multi_split.us_europe_exclude_swiss_rows.usd_exact	287777246977/60	sensitivity.tsv, multi_split, us_europe_exclude_swiss_rows, usd_exact
+multi_split.us_europe_exclude_swiss_rows.usd	4796287449.62	sensitivity.tsv, multi_split, us_europe_exclude_swiss_rows, usd
+multi_split.us_europe_exclude_swiss_rows.share_exact	287777246977/338681658206	sensitivity.tsv, multi_split, us_europe_exclude_swiss_rows, share_exact
+multi_split.us_europe_exclude_swiss_rows.pct_4	84.9698	sensitivity.tsv, multi_split, us_europe_exclude_swiss_rows, pct_4
+multi_split.us_europe_exclude_swiss_rows.pct_1	85.0	sensitivity.tsv, multi_split, us_europe_exclude_swiss_rows, pct_1
+multi_split.country_missing.grants	1	sensitivity.tsv, multi_split, country_missing, grants
+multi_split.country_missing.whole_commitments_usd	997648	sensitivity.tsv, multi_split, country_missing, whole_commitments_usd
+multi_split.country_missing.usd_exact	498824	sensitivity.tsv, multi_split, country_missing, usd_exact
+multi_split.country_missing.usd	498824.00	sensitivity.tsv, multi_split, country_missing, usd
+multi_split.country_missing.share_exact	29929440/401136550231	sensitivity.tsv, multi_split, country_missing, share_exact
+multi_split.country_missing.pct_4	0.0075	sensitivity.tsv, multi_split, country_missing, pct_4
+multi_split.country_missing.pct_1	0.0	sensitivity.tsv, multi_split, country_missing, pct_1
+multi_split.other_plus_unknown.grants	306	sensitivity.tsv, multi_split, other_plus_unknown, grants
+multi_split.other_plus_unknown.whole_commitments_usd	1342670751	sensitivity.tsv, multi_split, other_plus_unknown, whole_commitments_usd
+multi_split.other_plus_unknown.usd_exact	36375944789/60	sensitivity.tsv, multi_split, other_plus_unknown, usd_exact
+multi_split.other_plus_unknown.usd	606265746.48	sensitivity.tsv, multi_split, other_plus_unknown, usd
+multi_split.other_plus_unknown.share_exact	36375944789/401136550231	sensitivity.tsv, multi_split, other_plus_unknown, share_exact
+multi_split.other_plus_unknown.pct_4	9.0682	sensitivity.tsv, multi_split, other_plus_unknown, pct_4
+multi_split.other_plus_unknown.pct_1	9.1	sensitivity.tsv, multi_split, other_plus_unknown, pct_1
+multi_split.africa_if_missing_all_african.grants	168	sensitivity.tsv, multi_split, africa_if_missing_all_african, grants
+multi_split.africa_if_missing_all_african.whole_commitments_usd	548084603	sensitivity.tsv, multi_split, africa_if_missing_all_african, whole_commitments_usd
+multi_split.africa_if_missing_all_african.usd_exact	727919794/3	sensitivity.tsv, multi_split, africa_if_missing_all_african, usd_exact
+multi_split.africa_if_missing_all_african.usd	242639931.33	sensitivity.tsv, multi_split, africa_if_missing_all_african, usd
+multi_split.africa_if_missing_all_african.share_exact	14558395880/401136550231	sensitivity.tsv, multi_split, africa_if_missing_all_african, share_exact
+multi_split.africa_if_missing_all_african.pct_4	3.6293	sensitivity.tsv, multi_split, africa_if_missing_all_african, pct_4
+multi_split.africa_if_missing_all_african.pct_1	3.6	sensitivity.tsv, multi_split, africa_if_missing_all_african, pct_1
+multi_split.africa_known_countries_only.grants	167	sensitivity.tsv, multi_split, africa_known_countries_only, grants
+multi_split.africa_known_countries_only.whole_commitments_usd	547086955	sensitivity.tsv, multi_split, africa_known_countries_only, whole_commitments_usd
+multi_split.africa_known_countries_only.usd_exact	726423322/3	sensitivity.tsv, multi_split, africa_known_countries_only, usd_exact
+multi_split.africa_known_countries_only.usd	242141107.33	sensitivity.tsv, multi_split, africa_known_countries_only, usd
+multi_split.africa_known_countries_only.share_exact	14528466440/401106620791	sensitivity.tsv, multi_split, africa_known_countries_only, share_exact
+multi_split.africa_known_countries_only.pct_4	3.6221	sensitivity.tsv, multi_split, africa_known_countries_only, pct_4
+multi_split.africa_known_countries_only.pct_1	3.6	sensitivity.tsv, multi_split, africa_known_countries_only, pct_1
+multi_split.us_europe_known_countries_only.grants	2370	sensitivity.tsv, multi_split, us_europe_known_countries_only, grants
+multi_split.us_europe_known_countries_only.whole_commitments_usd	15753307347	sensitivity.tsv, multi_split, us_europe_known_countries_only, whole_commitments_usd
+multi_split.us_europe_known_countries_only.usd_exact	58372023167/10	sensitivity.tsv, multi_split, us_europe_known_countries_only, usd_exact
+multi_split.us_europe_known_countries_only.usd	5837202316.70	sensitivity.tsv, multi_split, us_europe_known_countries_only, usd
+multi_split.us_europe_known_countries_only.share_exact	350232139002/401106620791	sensitivity.tsv, multi_split, us_europe_known_countries_only, share_exact
+multi_split.us_europe_known_countries_only.pct_4	87.3165	sensitivity.tsv, multi_split, us_europe_known_countries_only, pct_4
+multi_split.us_europe_known_countries_only.pct_1	87.3	sensitivity.tsv, multi_split, us_europe_known_countries_only, pct_1
+full_grant.total.grants	9042	sensitivity.tsv, full_grant, total, grants
+full_grant.total.whole_commitments_usd	37039370420	sensitivity.tsv, full_grant, total, whole_commitments_usd
+full_grant.total.usd_exact	37039370420	sensitivity.tsv, full_grant, total, usd_exact
+full_grant.total.usd	37039370420.00	sensitivity.tsv, full_grant, total, usd
+full_grant.total.share_exact	1	sensitivity.tsv, full_grant, total, share_exact
+full_grant.total.pct_4	100.0000	sensitivity.tsv, full_grant, total, pct_4
+full_grant.total.pct_1	100.0	sensitivity.tsv, full_grant, total, pct_1
+full_grant.us_europe.grants	5540	sensitivity.tsv, full_grant, us_europe, grants
+full_grant.us_europe.whole_commitments_usd	27084637195	sensitivity.tsv, full_grant, us_europe, whole_commitments_usd
+full_grant.us_europe.usd_exact	27084637195	sensitivity.tsv, full_grant, us_europe, usd_exact
+full_grant.us_europe.usd	27084637195.00	sensitivity.tsv, full_grant, us_europe, usd
+full_grant.us_europe.share_exact	5416927439/7407874084	sensitivity.tsv, full_grant, us_europe, share_exact
+full_grant.us_europe.pct_4	73.1239	sensitivity.tsv, full_grant, us_europe, pct_4
+full_grant.us_europe.pct_1	73.1	sensitivity.tsv, full_grant, us_europe, pct_1
+full_grant.switzerland.grants	416	sensitivity.tsv, full_grant, switzerland, grants
+full_grant.switzerland.whole_commitments_usd	3763888342	sensitivity.tsv, full_grant, switzerland, whole_commitments_usd
+full_grant.switzerland.usd_exact	3763888342	sensitivity.tsv, full_grant, switzerland, usd_exact
+full_grant.switzerland.usd	3763888342.00	sensitivity.tsv, full_grant, switzerland, usd
+full_grant.switzerland.share_exact	1881944171/18519685210	sensitivity.tsv, full_grant, switzerland, share_exact
+full_grant.switzerland.pct_4	10.1619	sensitivity.tsv, full_grant, switzerland, pct_4
+full_grant.switzerland.pct_1	10.2	sensitivity.tsv, full_grant, switzerland, pct_1
+full_grant.us_europe_less_switzerland.grants	5124	sensitivity.tsv, full_grant, us_europe_less_switzerland, grants
+full_grant.us_europe_less_switzerland.whole_commitments_usd	23320748853	sensitivity.tsv, full_grant, us_europe_less_switzerland, whole_commitments_usd
+full_grant.us_europe_less_switzerland.usd_exact	23320748853	sensitivity.tsv, full_grant, us_europe_less_switzerland, usd_exact
+full_grant.us_europe_less_switzerland.usd	23320748853.00	sensitivity.tsv, full_grant, us_europe_less_switzerland, usd
+full_grant.us_europe_less_switzerland.share_exact	23320748853/37039370420	sensitivity.tsv, full_grant, us_europe_less_switzerland, share_exact
+full_grant.us_europe_less_switzerland.pct_4	62.9621	sensitivity.tsv, full_grant, us_europe_less_switzerland, pct_4
+full_grant.us_europe_less_switzerland.pct_1	63.0	sensitivity.tsv, full_grant, us_europe_less_switzerland, pct_1
+full_grant.us_europe_exclude_swiss_rows.grants	5124	sensitivity.tsv, full_grant, us_europe_exclude_swiss_rows, grants
+full_grant.us_europe_exclude_swiss_rows.whole_commitments_usd	23320748853	sensitivity.tsv, full_grant, us_europe_exclude_swiss_rows, whole_commitments_usd
+full_grant.us_europe_exclude_swiss_rows.usd_exact	23320748853	sensitivity.tsv, full_grant, us_europe_exclude_swiss_rows, usd_exact
+full_grant.us_europe_exclude_swiss_rows.usd	23320748853.00	sensitivity.tsv, full_grant, us_europe_exclude_swiss_rows, usd
+full_grant.us_europe_exclude_swiss_rows.share_exact	23320748853/33275482078	sensitivity.tsv, full_grant, us_europe_exclude_swiss_rows, share_exact
+full_grant.us_europe_exclude_swiss_rows.pct_4	70.0839	sensitivity.tsv, full_grant, us_europe_exclude_swiss_rows, pct_4
+full_grant.us_europe_exclude_swiss_rows.pct_1	70.1	sensitivity.tsv, full_grant, us_europe_exclude_swiss_rows, pct_1
+full_grant.country_missing.grants	4	sensitivity.tsv, full_grant, country_missing, grants
+full_grant.country_missing.whole_commitments_usd	14134716	sensitivity.tsv, full_grant, country_missing, whole_commitments_usd
+full_grant.country_missing.usd_exact	14134716	sensitivity.tsv, full_grant, country_missing, usd_exact
+full_grant.country_missing.usd	14134716.00	sensitivity.tsv, full_grant, country_missing, usd
+full_grant.country_missing.share_exact	3533679/9259842605	sensitivity.tsv, full_grant, country_missing, share_exact
+full_grant.country_missing.pct_4	0.0382	sensitivity.tsv, full_grant, country_missing, pct_4
+full_grant.country_missing.pct_1	0.0	sensitivity.tsv, full_grant, country_missing, pct_1
+full_grant.other_plus_unknown.grants	599	sensitivity.tsv, full_grant, other_plus_unknown, grants
+full_grant.other_plus_unknown.whole_commitments_usd	2320150038	sensitivity.tsv, full_grant, other_plus_unknown, whole_commitments_usd
+full_grant.other_plus_unknown.usd_exact	2320150038	sensitivity.tsv, full_grant, other_plus_unknown, usd_exact
+full_grant.other_plus_unknown.usd	2320150038.00	sensitivity.tsv, full_grant, other_plus_unknown, usd
+full_grant.other_plus_unknown.share_exact	1160075019/18519685210	sensitivity.tsv, full_grant, other_plus_unknown, share_exact
+full_grant.other_plus_unknown.pct_4	6.2640	sensitivity.tsv, full_grant, other_plus_unknown, pct_4
+full_grant.other_plus_unknown.pct_1	6.3	sensitivity.tsv, full_grant, other_plus_unknown, pct_1
+full_grant.africa_if_missing_all_african.grants	2907	sensitivity.tsv, full_grant, africa_if_missing_all_african, grants
+full_grant.africa_if_missing_all_african.whole_commitments_usd	7648717903	sensitivity.tsv, full_grant, africa_if_missing_all_african, whole_commitments_usd
+full_grant.africa_if_missing_all_african.usd_exact	7648717903	sensitivity.tsv, full_grant, africa_if_missing_all_african, usd_exact
+full_grant.africa_if_missing_all_african.usd	7648717903.00	sensitivity.tsv, full_grant, africa_if_missing_all_african, usd
+full_grant.africa_if_missing_all_african.share_exact	7648717903/37039370420	sensitivity.tsv, full_grant, africa_if_missing_all_african, share_exact
+full_grant.africa_if_missing_all_african.pct_4	20.6502	sensitivity.tsv, full_grant, africa_if_missing_all_african, pct_4
+full_grant.africa_if_missing_all_african.pct_1	20.7	sensitivity.tsv, full_grant, africa_if_missing_all_african, pct_1
+full_grant.africa_known_countries_only.grants	2903	sensitivity.tsv, full_grant, africa_known_countries_only, grants
+full_grant.africa_known_countries_only.whole_commitments_usd	7634583187	sensitivity.tsv, full_grant, africa_known_countries_only, whole_commitments_usd
+full_grant.africa_known_countries_only.usd_exact	7634583187	sensitivity.tsv, full_grant, africa_known_countries_only, usd_exact
+full_grant.africa_known_countries_only.usd	7634583187.00	sensitivity.tsv, full_grant, africa_known_countries_only, usd
+full_grant.africa_known_countries_only.share_exact	7634583187/37025235704	sensitivity.tsv, full_grant, africa_known_countries_only, share_exact
+full_grant.africa_known_countries_only.pct_4	20.6199	sensitivity.tsv, full_grant, africa_known_countries_only, pct_4
+full_grant.africa_known_countries_only.pct_1	20.6	sensitivity.tsv, full_grant, africa_known_countries_only, pct_1
+full_grant.us_europe_known_countries_only.grants	5540	sensitivity.tsv, full_grant, us_europe_known_countries_only, grants
+full_grant.us_europe_known_countries_only.whole_commitments_usd	27084637195	sensitivity.tsv, full_grant, us_europe_known_countries_only, whole_commitments_usd
+full_grant.us_europe_known_countries_only.usd_exact	27084637195	sensitivity.tsv, full_grant, us_europe_known_countries_only, usd_exact
+full_grant.us_europe_known_countries_only.usd	27084637195.00	sensitivity.tsv, full_grant, us_europe_known_countries_only, usd
+full_grant.us_europe_known_countries_only.share_exact	27084637195/37025235704	sensitivity.tsv, full_grant, us_europe_known_countries_only, share_exact
+full_grant.us_europe_known_countries_only.pct_4	73.1518	sensitivity.tsv, full_grant, us_europe_known_countries_only, pct_4
+full_grant.us_europe_known_countries_only.pct_1	73.2	sensitivity.tsv, full_grant, us_europe_known_countries_only, pct_1
+whole_list.total.grants	42796	sensitivity.tsv, whole_list, total, grants
+whole_list.total.whole_commitments_usd	105742498514	sensitivity.tsv, whole_list, total, whole_commitments_usd
+whole_list.total.usd_exact	105742498514	sensitivity.tsv, whole_list, total, usd_exact
+whole_list.total.usd	105742498514.00	sensitivity.tsv, whole_list, total, usd
+whole_list.total.share_exact	1	sensitivity.tsv, whole_list, total, share_exact
+whole_list.total.pct_4	100.0000	sensitivity.tsv, whole_list, total, pct_4
+whole_list.total.pct_1	100.0	sensitivity.tsv, whole_list, total, pct_1
+whole_list.us_europe.grants	35518	sensitivity.tsv, whole_list, us_europe, grants
+whole_list.us_europe.whole_commitments_usd	87996539768	sensitivity.tsv, whole_list, us_europe, whole_commitments_usd
+whole_list.us_europe.usd_exact	87996539768	sensitivity.tsv, whole_list, us_europe, usd_exact
+whole_list.us_europe.usd	87996539768.00	sensitivity.tsv, whole_list, us_europe, usd
+whole_list.us_europe.share_exact	43998269884/52871249257	sensitivity.tsv, whole_list, us_europe, share_exact
+whole_list.us_europe.pct_4	83.2178	sensitivity.tsv, whole_list, us_europe, pct_4
+whole_list.us_europe.pct_1	83.2	sensitivity.tsv, whole_list, us_europe, pct_1
+whole_list.switzerland.grants	1171	sensitivity.tsv, whole_list, switzerland, grants
+whole_list.switzerland.whole_commitments_usd	18322749367	sensitivity.tsv, whole_list, switzerland, whole_commitments_usd
+whole_list.switzerland.usd_exact	18322749367	sensitivity.tsv, whole_list, switzerland, usd_exact
+whole_list.switzerland.usd	18322749367.00	sensitivity.tsv, whole_list, switzerland, usd
+whole_list.switzerland.share_exact	18322749367/105742498514	sensitivity.tsv, whole_list, switzerland, share_exact
+whole_list.switzerland.pct_4	17.3277	sensitivity.tsv, whole_list, switzerland, pct_4
+whole_list.switzerland.pct_1	17.3	sensitivity.tsv, whole_list, switzerland, pct_1
+whole_list.us_europe_less_switzerland.grants	34347	sensitivity.tsv, whole_list, us_europe_less_switzerland, grants
+whole_list.us_europe_less_switzerland.whole_commitments_usd	69673790401	sensitivity.tsv, whole_list, us_europe_less_switzerland, whole_commitments_usd
+whole_list.us_europe_less_switzerland.usd_exact	69673790401	sensitivity.tsv, whole_list, us_europe_less_switzerland, usd_exact
+whole_list.us_europe_less_switzerland.usd	69673790401.00	sensitivity.tsv, whole_list, us_europe_less_switzerland, usd
+whole_list.us_europe_less_switzerland.share_exact	69673790401/105742498514	sensitivity.tsv, whole_list, us_europe_less_switzerland, share_exact
+whole_list.us_europe_less_switzerland.pct_4	65.8901	sensitivity.tsv, whole_list, us_europe_less_switzerland, pct_4
+whole_list.us_europe_less_switzerland.pct_1	65.9	sensitivity.tsv, whole_list, us_europe_less_switzerland, pct_1
+whole_list.us_europe_exclude_swiss_rows.grants	34347	sensitivity.tsv, whole_list, us_europe_exclude_swiss_rows, grants
+whole_list.us_europe_exclude_swiss_rows.whole_commitments_usd	69673790401	sensitivity.tsv, whole_list, us_europe_exclude_swiss_rows, whole_commitments_usd
+whole_list.us_europe_exclude_swiss_rows.usd_exact	69673790401	sensitivity.tsv, whole_list, us_europe_exclude_swiss_rows, usd_exact
+whole_list.us_europe_exclude_swiss_rows.usd	69673790401.00	sensitivity.tsv, whole_list, us_europe_exclude_swiss_rows, usd
+whole_list.us_europe_exclude_swiss_rows.share_exact	69673790401/87419749147	sensitivity.tsv, whole_list, us_europe_exclude_swiss_rows, share_exact
+whole_list.us_europe_exclude_swiss_rows.pct_4	79.7003	sensitivity.tsv, whole_list, us_europe_exclude_swiss_rows, pct_4
+whole_list.us_europe_exclude_swiss_rows.pct_1	79.7	sensitivity.tsv, whole_list, us_europe_exclude_swiss_rows, pct_1
+whole_list.country_missing.grants	84	sensitivity.tsv, whole_list, country_missing, grants
+whole_list.country_missing.whole_commitments_usd	23412684	sensitivity.tsv, whole_list, country_missing, whole_commitments_usd
+whole_list.country_missing.usd_exact	23412684	sensitivity.tsv, whole_list, country_missing, usd_exact
+whole_list.country_missing.usd	23412684.00	sensitivity.tsv, whole_list, country_missing, usd
+whole_list.country_missing.share_exact	11706342/52871249257	sensitivity.tsv, whole_list, country_missing, share_exact
+whole_list.country_missing.pct_4	0.0221	sensitivity.tsv, whole_list, country_missing, pct_4
+whole_list.country_missing.pct_1	0.0	sensitivity.tsv, whole_list, country_missing, pct_1
+whole_list.other_plus_unknown.grants	3966	sensitivity.tsv, whole_list, other_plus_unknown, grants
+whole_list.other_plus_unknown.whole_commitments_usd	9689637928	sensitivity.tsv, whole_list, other_plus_unknown, whole_commitments_usd
+whole_list.other_plus_unknown.usd_exact	9689637928	sensitivity.tsv, whole_list, other_plus_unknown, usd_exact
+whole_list.other_plus_unknown.usd	9689637928.00	sensitivity.tsv, whole_list, other_plus_unknown, usd
+whole_list.other_plus_unknown.share_exact	4844818964/52871249257	sensitivity.tsv, whole_list, other_plus_unknown, share_exact
+whole_list.other_plus_unknown.pct_4	9.1634	sensitivity.tsv, whole_list, other_plus_unknown, pct_4
+whole_list.other_plus_unknown.pct_1	9.2	sensitivity.tsv, whole_list, other_plus_unknown, pct_1
+whole_list.africa_if_missing_all_african.grants	3396	sensitivity.tsv, whole_list, africa_if_missing_all_african, grants
+whole_list.africa_if_missing_all_african.whole_commitments_usd	8079733502	sensitivity.tsv, whole_list, africa_if_missing_all_african, whole_commitments_usd
+whole_list.africa_if_missing_all_african.usd_exact	8079733502	sensitivity.tsv, whole_list, africa_if_missing_all_african, usd_exact
+whole_list.africa_if_missing_all_african.usd	8079733502.00	sensitivity.tsv, whole_list, africa_if_missing_all_african, usd
+whole_list.africa_if_missing_all_african.share_exact	4039866751/52871249257	sensitivity.tsv, whole_list, africa_if_missing_all_african, share_exact
+whole_list.africa_if_missing_all_african.pct_4	7.6410	sensitivity.tsv, whole_list, africa_if_missing_all_african, pct_4
+whole_list.africa_if_missing_all_african.pct_1	7.6	sensitivity.tsv, whole_list, africa_if_missing_all_african, pct_1
+whole_list.africa_known_countries_only.grants	3312	sensitivity.tsv, whole_list, africa_known_countries_only, grants
+whole_list.africa_known_countries_only.whole_commitments_usd	8056320818	sensitivity.tsv, whole_list, africa_known_countries_only, whole_commitments_usd
+whole_list.africa_known_countries_only.usd_exact	8056320818	sensitivity.tsv, whole_list, africa_known_countries_only, usd_exact
+whole_list.africa_known_countries_only.usd	8056320818.00	sensitivity.tsv, whole_list, africa_known_countries_only, usd
+whole_list.africa_known_countries_only.share_exact	4028160409/52859542915	sensitivity.tsv, whole_list, africa_known_countries_only, share_exact
+whole_list.africa_known_countries_only.pct_4	7.6205	sensitivity.tsv, whole_list, africa_known_countries_only, pct_4
+whole_list.africa_known_countries_only.pct_1	7.6	sensitivity.tsv, whole_list, africa_known_countries_only, pct_1
+whole_list.us_europe_known_countries_only.grants	35518	sensitivity.tsv, whole_list, us_europe_known_countries_only, grants
+whole_list.us_europe_known_countries_only.whole_commitments_usd	87996539768	sensitivity.tsv, whole_list, us_europe_known_countries_only, whole_commitments_usd
+whole_list.us_europe_known_countries_only.usd_exact	87996539768	sensitivity.tsv, whole_list, us_europe_known_countries_only, usd_exact
+whole_list.us_europe_known_countries_only.usd	87996539768.00	sensitivity.tsv, whole_list, us_europe_known_countries_only, usd
+whole_list.us_europe_known_countries_only.share_exact	43998269884/52859542915	sensitivity.tsv, whole_list, us_europe_known_countries_only, share_exact
+whole_list.us_europe_known_countries_only.pct_4	83.2362	sensitivity.tsv, whole_list, us_europe_known_countries_only, pct_4
+whole_list.us_europe_known_countries_only.pct_1	83.2	sensitivity.tsv, whole_list, us_europe_known_countries_only, pct_1
+gr4_split.total.grants	132	sensitivity.tsv, gr4_split, total, grants
+gr4_split.total.whole_commitments_usd	216876347	sensitivity.tsv, gr4_split, total, whole_commitments_usd
+gr4_split.total.usd_exact	1752250251/10	sensitivity.tsv, gr4_split, total, usd_exact
+gr4_split.total.usd	175225025.10	sensitivity.tsv, gr4_split, total, usd
+gr4_split.total.share_exact	1	sensitivity.tsv, gr4_split, total, share_exact
+gr4_split.total.pct_4	100.0000	sensitivity.tsv, gr4_split, total, pct_4
+gr4_split.total.pct_1	100.0	sensitivity.tsv, gr4_split, total, pct_1
+gr4_split.us_europe.grants	76	sensitivity.tsv, gr4_split, us_europe, grants
+gr4_split.us_europe.whole_commitments_usd	122868200	sensitivity.tsv, gr4_split, us_europe, whole_commitments_usd
+gr4_split.us_europe.usd_exact	426309498/5	sensitivity.tsv, gr4_split, us_europe, usd_exact
+gr4_split.us_europe.usd	85261899.60	sensitivity.tsv, gr4_split, us_europe, usd
+gr4_split.us_europe.share_exact	284206332/584083417	sensitivity.tsv, gr4_split, us_europe, share_exact
+gr4_split.us_europe.pct_4	48.6585	sensitivity.tsv, gr4_split, us_europe, pct_4
+gr4_split.us_europe.pct_1	48.7	sensitivity.tsv, gr4_split, us_europe, pct_1
+gr4_split.switzerland.grants	0	sensitivity.tsv, gr4_split, switzerland, grants
+gr4_split.switzerland.whole_commitments_usd	0	sensitivity.tsv, gr4_split, switzerland, whole_commitments_usd
+gr4_split.switzerland.usd_exact	0	sensitivity.tsv, gr4_split, switzerland, usd_exact
+gr4_split.switzerland.usd	0.00	sensitivity.tsv, gr4_split, switzerland, usd
+gr4_split.switzerland.share_exact	0	sensitivity.tsv, gr4_split, switzerland, share_exact
+gr4_split.switzerland.pct_4	0.0000	sensitivity.tsv, gr4_split, switzerland, pct_4
+gr4_split.switzerland.pct_1	0.0	sensitivity.tsv, gr4_split, switzerland, pct_1
+gr4_split.us_europe_less_switzerland.grants	76	sensitivity.tsv, gr4_split, us_europe_less_switzerland, grants
+gr4_split.us_europe_less_switzerland.whole_commitments_usd	122868200	sensitivity.tsv, gr4_split, us_europe_less_switzerland, whole_commitments_usd
+gr4_split.us_europe_less_switzerland.usd_exact	426309498/5	sensitivity.tsv, gr4_split, us_europe_less_switzerland, usd_exact
+gr4_split.us_europe_less_switzerland.usd	85261899.60	sensitivity.tsv, gr4_split, us_europe_less_switzerland, usd
+gr4_split.us_europe_less_switzerland.share_exact	284206332/584083417	sensitivity.tsv, gr4_split, us_europe_less_switzerland, share_exact
+gr4_split.us_europe_less_switzerland.pct_4	48.6585	sensitivity.tsv, gr4_split, us_europe_less_switzerland, pct_4
+gr4_split.us_europe_less_switzerland.pct_1	48.7	sensitivity.tsv, gr4_split, us_europe_less_switzerland, pct_1
+gr4_split.us_europe_exclude_swiss_rows.grants	76	sensitivity.tsv, gr4_split, us_europe_exclude_swiss_rows, grants
+gr4_split.us_europe_exclude_swiss_rows.whole_commitments_usd	122868200	sensitivity.tsv, gr4_split, us_europe_exclude_swiss_rows, whole_commitments_usd
+gr4_split.us_europe_exclude_swiss_rows.usd_exact	426309498/5	sensitivity.tsv, gr4_split, us_europe_exclude_swiss_rows, usd_exact
+gr4_split.us_europe_exclude_swiss_rows.usd	85261899.60	sensitivity.tsv, gr4_split, us_europe_exclude_swiss_rows, usd
+gr4_split.us_europe_exclude_swiss_rows.share_exact	284206332/584083417	sensitivity.tsv, gr4_split, us_europe_exclude_swiss_rows, share_exact
+gr4_split.us_europe_exclude_swiss_rows.pct_4	48.6585	sensitivity.tsv, gr4_split, us_europe_exclude_swiss_rows, pct_4
+gr4_split.us_europe_exclude_swiss_rows.pct_1	48.7	sensitivity.tsv, gr4_split, us_europe_exclude_swiss_rows, pct_1
+gr4_split.country_missing.grants	0	sensitivity.tsv, gr4_split, country_missing, grants
+gr4_split.country_missing.whole_commitments_usd	0	sensitivity.tsv, gr4_split, country_missing, whole_commitments_usd
+gr4_split.country_missing.usd_exact	0	sensitivity.tsv, gr4_split, country_missing, usd_exact
+gr4_split.country_missing.usd	0.00	sensitivity.tsv, gr4_split, country_missing, usd
+gr4_split.country_missing.share_exact	0	sensitivity.tsv, gr4_split, country_missing, share_exact
+gr4_split.country_missing.pct_4	0.0000	sensitivity.tsv, gr4_split, country_missing, pct_4
+gr4_split.country_missing.pct_1	0.0	sensitivity.tsv, gr4_split, country_missing, pct_1
+gr4_split.other_plus_unknown.grants	2	sensitivity.tsv, gr4_split, other_plus_unknown, grants
+gr4_split.other_plus_unknown.whole_commitments_usd	2671741	sensitivity.tsv, gr4_split, other_plus_unknown, whole_commitments_usd
+gr4_split.other_plus_unknown.usd_exact	3671741/2	sensitivity.tsv, gr4_split, other_plus_unknown, usd_exact
+gr4_split.other_plus_unknown.usd	1835870.50	sensitivity.tsv, gr4_split, other_plus_unknown, usd
+gr4_split.other_plus_unknown.share_exact	18358705/1752250251	sensitivity.tsv, gr4_split, other_plus_unknown, share_exact
+gr4_split.other_plus_unknown.pct_4	1.0477	sensitivity.tsv, gr4_split, other_plus_unknown, pct_4
+gr4_split.other_plus_unknown.pct_1	1.0	sensitivity.tsv, gr4_split, other_plus_unknown, pct_1
+gr4_split.africa_if_missing_all_african.grants	54	sensitivity.tsv, gr4_split, africa_if_missing_all_african, grants
+gr4_split.africa_if_missing_all_african.whole_commitments_usd	91336406	sensitivity.tsv, gr4_split, africa_if_missing_all_african, whole_commitments_usd
+gr4_split.africa_if_missing_all_african.usd_exact	88127255	sensitivity.tsv, gr4_split, africa_if_missing_all_african, usd_exact
+gr4_split.africa_if_missing_all_african.usd	88127255.00	sensitivity.tsv, gr4_split, africa_if_missing_all_african, usd
+gr4_split.africa_if_missing_all_african.share_exact	881272550/1752250251	sensitivity.tsv, gr4_split, africa_if_missing_all_african, share_exact
+gr4_split.africa_if_missing_all_african.pct_4	50.2938	sensitivity.tsv, gr4_split, africa_if_missing_all_african, pct_4
+gr4_split.africa_if_missing_all_african.pct_1	50.3	sensitivity.tsv, gr4_split, africa_if_missing_all_african, pct_1
+gr4_split.africa_known_countries_only.grants	54	sensitivity.tsv, gr4_split, africa_known_countries_only, grants
+gr4_split.africa_known_countries_only.whole_commitments_usd	91336406	sensitivity.tsv, gr4_split, africa_known_countries_only, whole_commitments_usd
+gr4_split.africa_known_countries_only.usd_exact	88127255	sensitivity.tsv, gr4_split, africa_known_countries_only, usd_exact
+gr4_split.africa_known_countries_only.usd	88127255.00	sensitivity.tsv, gr4_split, africa_known_countries_only, usd
+gr4_split.africa_known_countries_only.share_exact	881272550/1752250251	sensitivity.tsv, gr4_split, africa_known_countries_only, share_exact
+gr4_split.africa_known_countries_only.pct_4	50.2938	sensitivity.tsv, gr4_split, africa_known_countries_only, pct_4
+gr4_split.africa_known_countries_only.pct_1	50.3	sensitivity.tsv, gr4_split, africa_known_countries_only, pct_1
+gr4_split.us_europe_known_countries_only.grants	76	sensitivity.tsv, gr4_split, us_europe_known_countries_only, grants
+gr4_split.us_europe_known_countries_only.whole_commitments_usd	122868200	sensitivity.tsv, gr4_split, us_europe_known_countries_only, whole_commitments_usd
+gr4_split.us_europe_known_countries_only.usd_exact	426309498/5	sensitivity.tsv, gr4_split, us_europe_known_countries_only, usd_exact
+gr4_split.us_europe_known_countries_only.usd	85261899.60	sensitivity.tsv, gr4_split, us_europe_known_countries_only, usd
+gr4_split.us_europe_known_countries_only.share_exact	284206332/584083417	sensitivity.tsv, gr4_split, us_europe_known_countries_only, share_exact
+gr4_split.us_europe_known_countries_only.pct_4	48.6585	sensitivity.tsv, gr4_split, us_europe_known_countries_only, pct_4
+gr4_split.us_europe_known_countries_only.pct_1	48.7	sensitivity.tsv, gr4_split, us_europe_known_countries_only, pct_1
+equal_split.rank.1.grantee	PATH	by_recipient.tsv, equal_split, rank 1 by allocated USD, grantee
+equal_split.rank.1.country	United States	by_recipient.tsv, equal_split, rank 1 by allocated USD, country
+equal_split.rank.1.grants	144	by_recipient.tsv, equal_split, rank 1 by allocated USD, grants
+equal_split.rank.1.usd_exact	17144132978/15	by_recipient.tsv, equal_split, rank 1 by allocated USD, usd_exact
+equal_split.rank.1.usd	1142942198.53	by_recipient.tsv, equal_split, rank 1 by allocated USD, usd
+equal_split.rank.1.pct_1	4.4	by_recipient.tsv, equal_split, rank 1 by allocated USD, pct_1
+equal_split.rank.2.grantee	World Health Organization	by_recipient.tsv, equal_split, rank 2 by allocated USD, grantee
+equal_split.rank.2.country	Switzerland	by_recipient.tsv, equal_split, rank 2 by allocated USD, country
+equal_split.rank.2.grants	180	by_recipient.tsv, equal_split, rank 2 by allocated USD, grants
+equal_split.rank.2.usd_exact	18330566799/20	by_recipient.tsv, equal_split, rank 2 by allocated USD, usd_exact
+equal_split.rank.2.usd	916528339.95	by_recipient.tsv, equal_split, rank 2 by allocated USD, usd
+equal_split.rank.2.pct_1	3.5	by_recipient.tsv, equal_split, rank 2 by allocated USD, pct_1
+equal_split.rank.3.grantee	AGRA	by_recipient.tsv, equal_split, rank 3 by allocated USD, grantee
+equal_split.rank.3.country	Kenya	by_recipient.tsv, equal_split, rank 3 by allocated USD, country
+equal_split.rank.3.grants	33	by_recipient.tsv, equal_split, rank 3 by allocated USD, grants
+equal_split.rank.3.usd_exact	833684673	by_recipient.tsv, equal_split, rank 3 by allocated USD, usd_exact
+equal_split.rank.3.usd	833684673.00	by_recipient.tsv, equal_split, rank 3 by allocated USD, usd
+equal_split.rank.3.pct_1	3.2	by_recipient.tsv, equal_split, rank 3 by allocated USD, pct_1
+equal_split.rank.4.grantee	United States Fund for UNICEF	by_recipient.tsv, equal_split, rank 4 by allocated USD, grantee
+equal_split.rank.4.country	United States	by_recipient.tsv, equal_split, rank 4 by allocated USD, country
+equal_split.rank.4.grants	134	by_recipient.tsv, equal_split, rank 4 by allocated USD, grants
+equal_split.rank.4.usd_exact	5610602341/10	by_recipient.tsv, equal_split, rank 4 by allocated USD, usd_exact
+equal_split.rank.4.usd	561060234.10	by_recipient.tsv, equal_split, rank 4 by allocated USD, usd
+equal_split.rank.4.pct_1	2.2	by_recipient.tsv, equal_split, rank 4 by allocated USD, pct_1
+equal_split.rank.5.grantee	Clinton Health Access Initiative Inc	by_recipient.tsv, equal_split, rank 5 by allocated USD, grantee
+equal_split.rank.5.country	United States	by_recipient.tsv, equal_split, rank 5 by allocated USD, country
+equal_split.rank.5.grants	156	by_recipient.tsv, equal_split, rank 5 by allocated USD, grants
+equal_split.rank.5.usd_exact	5401615979/12	by_recipient.tsv, equal_split, rank 5 by allocated USD, usd_exact
+equal_split.rank.5.usd	450134664.92	by_recipient.tsv, equal_split, rank 5 by allocated USD, usd
+equal_split.rank.5.pct_1	1.7	by_recipient.tsv, equal_split, rank 5 by allocated USD, pct_1
+equal_split.rank.6.grantee	International Bank for Reconstruction and Development	by_recipient.tsv, equal_split, rank 6 by allocated USD, grantee
+equal_split.rank.6.country	United States	by_recipient.tsv, equal_split, rank 6 by allocated USD, country
+equal_split.rank.6.grants	125	by_recipient.tsv, equal_split, rank 6 by allocated USD, grants
+equal_split.rank.6.usd_exact	1709097967/4	by_recipient.tsv, equal_split, rank 6 by allocated USD, usd_exact
+equal_split.rank.6.usd	427274491.75	by_recipient.tsv, equal_split, rank 6 by allocated USD, usd
+equal_split.rank.6.pct_1	1.6	by_recipient.tsv, equal_split, rank 6 by allocated USD, pct_1
+equal_split.rank.7.grantee	World Health Organization Regional Office for Africa	by_recipient.tsv, equal_split, rank 7 by allocated USD, grantee
+equal_split.rank.7.country	Congo	by_recipient.tsv, equal_split, rank 7 by allocated USD, country
+equal_split.rank.7.grants	75	by_recipient.tsv, equal_split, rank 7 by allocated USD, grants
+equal_split.rank.7.usd_exact	362150656	by_recipient.tsv, equal_split, rank 7 by allocated USD, usd_exact
+equal_split.rank.7.usd	362150656.00	by_recipient.tsv, equal_split, rank 7 by allocated USD, usd
+equal_split.rank.7.pct_1	1.4	by_recipient.tsv, equal_split, rank 7 by allocated USD, pct_1
+equal_split.rank.8.grantee	World Health Organization Nigeria Country Office	by_recipient.tsv, equal_split, rank 8 by allocated USD, grantee
+equal_split.rank.8.country	Nigeria	by_recipient.tsv, equal_split, rank 8 by allocated USD, country
+equal_split.rank.8.grants	13	by_recipient.tsv, equal_split, rank 8 by allocated USD, grants
+equal_split.rank.8.usd_exact	711242387/2	by_recipient.tsv, equal_split, rank 8 by allocated USD, usd_exact
+equal_split.rank.8.usd	355621193.50	by_recipient.tsv, equal_split, rank 8 by allocated USD, usd
+equal_split.rank.8.pct_1	1.4	by_recipient.tsv, equal_split, rank 8 by allocated USD, pct_1
+equal_split.rank.9.grantee	Centro Internacional de Mejoramiento de Maiz y Trigo	by_recipient.tsv, equal_split, rank 9 by allocated USD, grantee
+equal_split.rank.9.country	Mexico	by_recipient.tsv, equal_split, rank 9 by allocated USD, country
+equal_split.rank.9.grants	40	by_recipient.tsv, equal_split, rank 9 by allocated USD, grants
+equal_split.rank.9.usd_exact	2025238225/6	by_recipient.tsv, equal_split, rank 9 by allocated USD, usd_exact
+equal_split.rank.9.usd	337539704.17	by_recipient.tsv, equal_split, rank 9 by allocated USD, usd
+equal_split.rank.9.pct_1	1.3	by_recipient.tsv, equal_split, rank 9 by allocated USD, pct_1
+equal_split.rank.10.grantee	The Rotary Foundation of Rotary International	by_recipient.tsv, equal_split, rank 10 by allocated USD, grantee
+equal_split.rank.10.country	United States	by_recipient.tsv, equal_split, rank 10 by allocated USD, country
+equal_split.rank.10.grants	3	by_recipient.tsv, equal_split, rank 10 by allocated USD, grants
+equal_split.rank.10.usd_exact	334662500	by_recipient.tsv, equal_split, rank 10 by allocated USD, usd_exact
+equal_split.rank.10.usd	334662500.00	by_recipient.tsv, equal_split, rank 10 by allocated USD, usd
+equal_split.rank.10.pct_1	1.3	by_recipient.tsv, equal_split, rank 10 by allocated USD, pct_1
