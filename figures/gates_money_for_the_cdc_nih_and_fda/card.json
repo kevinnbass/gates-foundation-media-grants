@@ -1,0 +1,374 @@
+{
+ "blocks": [
+  {
+   "after": 78,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    126,
+    110
+   ],
+   "text": "The Gates Foundation’s money for the CDC, the NIH, the FDA and their foundations",
+   "weight": "bold"
+  },
+  {
+   "after": 40,
+   "color": "emphasis",
+   "face": "serif",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    400,
+    340
+   ],
+   "text": "$919 million",
+   "weight": "regular"
+  },
+  {
+   "after": 92,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    100,
+    90
+   ],
+   "text": "committed, 1999 to 2026",
+   "weight": "regular"
+  },
+  {
+   "after": 96,
+   "bar": 106,
+   "gap": 70,
+   "keys": [
+    "to its foundation",
+    "to the agency itself"
+   ],
+   "kind": "agencies",
+   "rows": [
+    {
+     "label": "NIH",
+     "name": "National Institutes of Health",
+     "usd": [
+      541780579,
+      121737519
+     ],
+     "values": [
+      "$541.8 million",
+      "$121.7 million"
+     ]
+    },
+    {
+     "label": "CDC",
+     "name": "Centers for Disease Control and Prevention",
+     "usd": [
+      216202047,
+      35245650
+     ],
+     "values": [
+      "$216.2 million",
+      "$35.2 million"
+     ]
+    },
+    {
+     "label": "FDA",
+     "name": "Food and Drug Administration",
+     "usd": [
+      1160101,
+      2990929
+     ],
+     "values": [
+      "$1.2 million",
+      "$3.0 million"
+     ]
+    }
+   ]
+  },
+  {
+   "after": 70,
+   "file": "CUT.png",
+   "kind": "picture",
+   "marks": [
+    [
+     575,
+     44,
+     2722,
+     172
+    ],
+    [
+     38,
+     184,
+     1033,
+     312
+    ]
+   ],
+   "where": "One of the grants, October 2014, $315,866, on the Gates Foundation’s own page",
+   "words": "a mid- to senior-level Fellow in the relevant FDA review division"
+  },
+  {
+   "after": 60,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    92,
+    84
+   ],
+   "text": "It also committed $550 million to the TB Alliance,\nwhich develops tuberculosis drugs.",
+   "weight": "bold"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    74,
+    70
+   ],
+   "text": "Congress set up the three foundations by law.\nThe Gates Foundation’s own list, updated Dec. 1, 2026.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2660,
+    245
+   ],
+   "text": "The Gates Foundation’s money for the CDC,"
+  },
+  {
+   "box": [
+    130,
+    287,
+    2351,
+    399
+   ],
+   "text": "the NIH, the FDA and their foundations"
+  },
+  {
+   "box": [
+    130,
+    477,
+    2628,
+    847
+   ],
+   "text": "$919 million"
+  },
+  {
+   "box": [
+    130,
+    887,
+    1220,
+    976
+   ],
+   "text": "committed, 1999 to 2026"
+  },
+  {
+   "box": [
+    208,
+    1070,
+    738,
+    1126
+   ],
+   "text": "to its foundation"
+  },
+  {
+   "box": [
+    916,
+    1070,
+    1540,
+    1141
+   ],
+   "text": "to the agency itself"
+  },
+  {
+   "box": [
+    130,
+    1212,
+    385,
+    1321
+   ],
+   "text": "NIH"
+  },
+  {
+   "box": [
+    130,
+    1355,
+    659,
+    1406
+   ],
+   "text": "National Institutes"
+  },
+  {
+   "box": [
+    130,
+    1442,
+    398,
+    1493
+   ],
+   "text": "of Health"
+  },
+  {
+   "box": [
+    2299,
+    1254,
+    2870,
+    1334
+   ],
+   "text": "$541.8 million"
+  },
+  {
+   "box": [
+    1307,
+    1376,
+    1878,
+    1456
+   ],
+   "text": "$121.7 million"
+  },
+  {
+   "box": [
+    130,
+    1563,
+    453,
+    1676
+   ],
+   "text": "CDC"
+  },
+  {
+   "box": [
+    130,
+    1710,
+    711,
+    1761
+   ],
+   "text": "Centers for Disease"
+  },
+  {
+   "box": [
+    130,
+    1797,
+    806,
+    1848
+   ],
+   "text": "Control and Prevention"
+  },
+  {
+   "box": [
+    1530,
+    1607,
+    2101,
+    1687
+   ],
+   "text": "$216.2 million"
+  },
+  {
+   "box": [
+    1103,
+    1729,
+    1620,
+    1809
+   ],
+   "text": "$35.2 million"
+  },
+  {
+   "box": [
+    130,
+    1918,
+    423,
+    2027
+   ],
+   "text": "FDA"
+  },
+  {
+   "box": [
+    130,
+    2061,
+    569,
+    2125
+   ],
+   "text": "Food and Drug"
+  },
+  {
+   "box": [
+    130,
+    2148,
+    554,
+    2199
+   ],
+   "text": "Administration"
+  },
+  {
+   "box": [
+    1023,
+    1960,
+    1486,
+    2040
+   ],
+   "text": "$1.2 million"
+  },
+  {
+   "box": [
+    1027,
+    2082,
+    1490,
+    2162
+   ],
+   "text": "$3.0 million"
+  },
+  {
+   "box": [
+    130,
+    2295,
+    2766,
+    2375
+   ],
+   "text": "One of the grants, October 2014, $315,866, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    3076,
+    2197,
+    3168
+   ],
+   "text": "It also committed $550 million to the TB Alliance,"
+  },
+  {
+   "box": [
+    130,
+    3203,
+    1627,
+    3292
+   ],
+   "text": "which develops tuberculosis drugs."
+  },
+  {
+   "box": [
+    130,
+    3352,
+    1594,
+    3422
+   ],
+   "text": "Congress set up the three foundations by law."
+  },
+  {
+   "box": [
+    130,
+    3446,
+    1877,
+    3516
+   ],
+   "text": "The Gates Foundation’s own list, updated Dec. 1, 2026."
+  }
+ ]
+}

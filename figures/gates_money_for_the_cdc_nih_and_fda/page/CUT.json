@@ -1,0 +1,30 @@
+{
+ "sha256": "e027491c5c597c97118d2ac15aacaba704a23d3020b885277d2eb966665a2401",
+ "document": "Gates Foundation, committed grants, the page of grant OPP1118304",
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2014/10/opp1118304",
+ "seen": "2026-12-22T03:18:17Z",
+ "page_sha256": "f7a996b8848c4bc8644a0b67fc832dd63019a4b7ac2646e5f5fadce9462737d6",
+ "box": [
+  32,
+  1325,
+  2958,
+  1956
+ ],
+ "words": "to support a mid- to senior-level Fellow in the relevant FDA review division, namely the Division of Anti-Infective Products, to work on specific regulatory science challenges in TB drug and drug regimens",
+ "marked_words": "a mid- to senior-level Fellow in the relevant FDA review division",
+ "marks": [
+  [
+   575,
+   44,
+   2722,
+   172
+  ],
+  [
+   38,
+   184,
+   1033,
+   312
+  ]
+ ],
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 21, 2026, nothing set anew."
+}

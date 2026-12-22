@@ -1,0 +1,13 @@
+agency	to	usd	grants	first	last
+NIH	its foundation	541780579	40	2002-11	2025-10
+NIH	the agency	121737519	49	1999-09	2025-12
+CDC	its foundation	216202047	86	2003-05	2026-10
+CDC	the agency	35245650	16	2004-04	2017-11
+FDA	its foundation	1160101	3	2011-03	2024-05
+FDA	the agency	2990929	4	2014-11	2024-04
+all three foundations		759142727	129	2002-11	2026-10
+all three agencies		159974098	69	1999-09	2025-12
+everything		919116825	198	1999-09	2026-10
+everything without the largest grant		718273704	197	1999-09	2026-10
+TB Alliance		549745731	22	2000-09	2026-10
+TB Alliance, up to August 2019		436401775	9	2000-09	2018-04
