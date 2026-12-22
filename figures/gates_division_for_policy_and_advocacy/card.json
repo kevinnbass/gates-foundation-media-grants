@@ -1,0 +1,88 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 3,109 grants, 1999 to 2026",
+    "value": "$3.4 billion"
+   }
+  ],
+  "cut": {
+   "caption": "One of them, March 2025, $1,186,000, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     50,
+     484,
+     1611,
+     605
+    ]
+   ],
+   "words": "among conservative policymakers"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s division for policy and advocacy"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2296,
+    236
+   ],
+   "text": "The Gates Foundation’s division"
+  },
+  {
+   "box": [
+    130,
+    314,
+    1748,
+    453
+   ],
+   "text": "for policy and advocacy"
+  },
+  {
+   "box": [
+    130,
+    554,
+    2862,
+    1010
+   ],
+   "text": "$3.4 billion"
+  },
+  {
+   "box": [
+    130,
+    1066,
+    2006,
+    1169
+   ],
+   "text": "committed in 3,109 grants, 1999 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1281,
+    2859,
+    1369
+   ],
+   "text": "One of them, March 2025, $1,186,000, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2793,
+    2482,
+    2874
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.12
+}

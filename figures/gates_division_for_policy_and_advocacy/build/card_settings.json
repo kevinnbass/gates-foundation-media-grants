@@ -1,0 +1,47 @@
+{
+ "numbers": {
+  "all": {
+   "table": "sums",
+   "add": "usd",
+   "where": {
+    "what": "this division alone"
+   },
+   "show": "$0.0 billion"
+  },
+  "grants": {
+   "table": "sums",
+   "add": "grants",
+   "where": {
+    "what": "this division alone"
+   },
+   "show": "0"
+  },
+  "from": {
+   "table": "sums",
+   "first": "first",
+   "where": {
+    "what": "this division alone"
+   },
+   "show": "year"
+  },
+  "to": {
+   "table": "sums",
+   "last": "last",
+   "where": {
+    "what": "this division alone"
+   },
+   "show": "year"
+  }
+ },
+ "card": {
+  "title": "The Gates Foundation's division for policy and advocacy",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {grants} grants, {from} to {to}"
+   }
+  ],
+  "cut": "One of them, March 2025, $1,186,000, on the Gates Foundation's own page",
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ }
+}

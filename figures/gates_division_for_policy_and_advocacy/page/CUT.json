@@ -1,0 +1,24 @@
+{
+ "sha256": "fbd1819c8b9bbe97d2a6991e871823d1d6a65d4bb9e19630cd88c84f55c85790",
+ "document": "Gates Foundation, the page of grant INV-080836",
+ "box": [
+  9,
+  1636,
+  1673,
+  2423
+ ],
+ "words": "Purpose To build support for foreign assistance and global health issues among conservative policymakers through education.",
+ "marked_words": "among conservative policymakers",
+ "marks": [
+  [
+   50,
+   484,
+   1611,
+   605
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2025/03/inv-080836",
+ "page_sha256": "b7d62d4d5e43e1ec652441063e6ac04e7b9d96772ee99ec30aac1e65100f2d33",
+ "seen": "2026-12-22T06:43:09Z",
+ "how": "Whole lines, as an ordinary browser 430 points wide showed the page on December 22, 2026, nothing set anew."
+}
