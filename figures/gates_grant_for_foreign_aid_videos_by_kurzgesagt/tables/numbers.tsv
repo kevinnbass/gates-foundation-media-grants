@@ -1,0 +1,4 @@
+what	shown	exact	rule
+new	$2.5 million	2509557	sum of usd, 1 row in tables/grants.tsv, where grant_id is "INV-089083"
+old	$570,000	570000	sum of usd, 1 row in tables/grants.tsv, where grant_id is "INV-006792"
+both	$3,079,557	3079557	sum of usd, 2 rows in tables/grants.tsv

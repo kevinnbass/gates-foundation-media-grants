@@ -1,0 +1,105 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in September 2025",
+    "value": "$2.5 million"
+   }
+  ],
+  "columns": [],
+  "cut": {
+   "caption": "The purpose, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     274,
+     198,
+     2796,
+     326
+    ],
+    [
+     53,
+     337,
+     1023,
+     465
+    ]
+   ],
+   "words": "showcase how ODA commitments have saved and are improving lives"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for the cartoon science channel Kurzgesagt"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2332,
+    278
+   ],
+   "text": "The Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    387,
+    2208,
+    576
+   ],
+   "text": "money for the cartoon"
+  },
+  {
+   "box": [
+    130,
+    646,
+    2768,
+    838
+   ],
+   "text": "science channel Kurzgesagt"
+  },
+  {
+   "box": [
+    130,
+    1022,
+    2867,
+    1455
+   ],
+   "text": "$2.5 million"
+  },
+  {
+   "box": [
+    130,
+    1532,
+    2095,
+    1672
+   ],
+   "text": "committed in September 2025"
+  },
+  {
+   "box": [
+    130,
+    1871,
+    1955,
+    1951
+   ],
+   "text": "The purpose, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2786,
+    2676,
+    2875
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.54
+}

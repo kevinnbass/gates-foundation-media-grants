@@ -1,0 +1,98 @@
+{
+ "folder": "figures/gates_grant_for_foreign_aid_videos_by_kurzgesagt",
+ "subject": "gates",
+ "finding": "The Gates Foundation committed {new} to the science channel Kurzgesagt for videos on what foreign aid has done",
+ "numbers": {
+  "new": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million",
+   "where": {
+    "grant_id": "INV-089083"
+   }
+  },
+  "old": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "grant_id": "INV-006792"
+   }
+  },
+  "both": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$"
+  }
+ },
+ "holds": [
+  [
+   "new",
+   ">",
+   2500000
+  ]
+ ],
+ "card": {
+  "title": "The Gates Foundation's money for the cartoon science channel Kurzgesagt",
+  "big": [
+   {
+    "number": "new",
+    "under": "committed in September 2025"
+   }
+  ],
+  "cut": "The purpose, on the Gates Foundation's own page",
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ },
+ "page": {
+  "picture": "One large number, {new}, over a cut from the Gates Foundation's own page of the grant",
+  "text": [
+   "In September 2025 the Gates Foundation committed {new:exact} to Kurzgesagt, a science channel on YouTube. The purpose on its list: \"To produce video explainers on health and development that showcase how ODA commitments have saved and are improving lives of the world's most vulnerable populations.\" ODA is official development assistance, foreign aid. An earlier grant is of November 2015, {old}.",
+   "The channel names the foundation on its own sponsors page: \"In 2025, we received a generous grant from the Gates Foundation to support our mission of creating free & independently produced videos to educate the public.\""
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "both grants of the Gates Foundation to the channel",
+   "words": "the words quoted here and where they stand"
+  },
+  "not_shown": "that the foundation wrote a video or changed one. The channel says that its videos are independently produced.",
+  "limits": [
+   "The channel names its sponsors, this foundation among them, on its own page. Nothing here is hidden.",
+   "The page does not say which videos the grant is for.",
+   "Coefficient Giving, then called Open Philanthropy, had three contracts with the channel from 2021 to 2023. They are not in these numbers.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Gates Foundation, the page of grant INV-089083",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/2025/09/inv-089083",
+    "sha256": "aae5c61e6001e9a123894af5fada60a74297d4528d418d11eb7ef9e5222cfe56"
+   },
+   {
+    "what": "Kurzgesagt, Sponsors, read December 22, 2026, Central time",
+    "address": "https://kurzgesagt.org/sponsors",
+    "sha256": "681d6bc88f789cbfc14684c536e2bc74345bd7c87b176cc45ea3a2d2c7edef18"
+   }
+  ]
+ }
+}

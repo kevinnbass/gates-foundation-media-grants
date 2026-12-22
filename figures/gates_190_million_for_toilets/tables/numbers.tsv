@@ -1,0 +1,8 @@
+what	shown	exact	rule
+all	$190 million	189789623	sum of usd, 105 rows in tables/grants.tsv
+n	105	105	rows in tables/grants.tsv
+re	$109 million	108796183	sum of usd, 47 rows in tables/grants.tsv, where reinvented is "yes"
+rn	47	47	rows in tables/grants.tsv, where reinvented is "yes"
+ot	$81 million	80993440	sum of usd, 58 rows in tables/grants.tsv, where reinvented is "no"
+a	2011	2011	the first year of committed in tables/grants.tsv
+b	2025	2025	the last year of committed in tables/grants.tsv

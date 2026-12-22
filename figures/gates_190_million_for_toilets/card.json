@@ -1,0 +1,140 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1870,
+    1922,
+    2109
+   ],
+   "color": "#c96442",
+   "name": "The “reinvented” toilet"
+  },
+  {
+   "box": [
+    130,
+    2337,
+    1464,
+    2576
+   ],
+   "color": "#141413",
+   "name": "All other toilets"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "The “reinvented” toilet",
+    "sum": "108796183",
+    "tone": "accent",
+    "value": "$109 million"
+   },
+   {
+    "name": "All other toilets",
+    "sum": "80993440",
+    "tone": "ink",
+    "value": "$81 million"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 105 grants, 2011 to 2025",
+    "value": "$190 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for toilets"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2418,
+    284
+   ],
+   "text": "The Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    397,
+    1769,
+    594
+   ],
+   "text": "money for toilets"
+  },
+  {
+   "box": [
+    130,
+    817,
+    2853,
+    1220
+   ],
+   "text": "$190 million"
+  },
+  {
+   "box": [
+    130,
+    1300,
+    2662,
+    1446
+   ],
+   "text": "committed in 105 grants, 2011 to 2025"
+  },
+  {
+   "box": [
+    130,
+    1717,
+    1655,
+    1828
+   ],
+   "text": "The “reinvented” toilet"
+  },
+  {
+   "box": [
+    1963,
+    1917,
+    2870,
+    2062
+   ],
+   "text": "$109 million"
+  },
+  {
+   "box": [
+    130,
+    2184,
+    1156,
+    2295
+   ],
+   "text": "All other toilets"
+  },
+  {
+   "box": [
+    1505,
+    2384,
+    2312,
+    2529
+   ],
+   "text": "$81 million"
+  },
+  {
+   "box": [
+    130,
+    2784,
+    2676,
+    2873
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.6
+}

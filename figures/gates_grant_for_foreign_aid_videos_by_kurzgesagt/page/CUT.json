@@ -1,0 +1,30 @@
+{
+ "sha256": "241e2996f21424dced5b9d61fc19d598e4eac755b3c53a5d84b6e29873258e6a",
+ "document": "Gates Foundation, grant INV-089083",
+ "box": [
+  18,
+  1908,
+  2908,
+  2569
+ ],
+ "words": "To produce video explainers on health and development that showcase how ODA commitments have saved and are improving lives of the world’s most vulnerable populations.",
+ "marked_words": "showcase how ODA commitments have saved and are improving lives",
+ "marks": [
+  [
+   274,
+   198,
+   2796,
+   326
+  ],
+  [
+   53,
+   337,
+   1023,
+   465
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2025/09/inv-089083",
+ "page_sha256": "aae5c61e6001e9a123894af5fada60a74297d4528d418d11eb7ef9e5222cfe56",
+ "seen": "2026-12-22T06:38:04Z",
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 22, 2026, nothing set anew."
+}
