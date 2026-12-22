@@ -1,0 +1,519 @@
+{
+ "blocks": [
+  {
+   "after": 66,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    104,
+    88
+   ],
+   "text": "Gates Foundation money, 1994 to 2026, committed to groups in",
+   "weight": "regular"
+  },
+  {
+   "after": 56,
+   "bars": true,
+   "kind": "pair",
+   "sides": [
+    {
+     "color": "emphasis",
+     "label": "Washington, D.C.",
+     "note": "618 names in one city",
+     "parts": [
+      {
+       "tone": "accent",
+       "usd": 12352438960
+      }
+     ],
+     "value": "$12.4 billion"
+    },
+    {
+     "color": "ink",
+     "label": "All of Asia",
+     "note": "31 countries and territories",
+     "parts": [
+      {
+       "tone": "ink",
+       "usd": 7100190197
+      }
+     ],
+     "value": "$7.1 billion"
+    }
+   ]
+  },
+  {
+   "after": 56,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    84,
+    76
+   ],
+   "text": "By the region served it differs: grants for Asia alone, $8.3 billion.",
+   "weight": "bold"
+  },
+  {
+   "after": 50,
+   "kind": "rule"
+  },
+  {
+   "after": 30,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    84,
+    84
+   ],
+   "text": "Some of the names in Washington",
+   "weight": "bold"
+  },
+  {
+   "after": 44,
+   "kind": "rows",
+   "rows": [
+    {
+     "label": "The One Campaign",
+     "mark": false,
+     "note": "",
+     "value": "$274 million"
+    },
+    {
+     "label": "RESULTS Educational Fund",
+     "mark": false,
+     "note": "",
+     "value": "$143 million"
+    },
+    {
+     "label": "The Aspen Institute",
+     "mark": false,
+     "note": "",
+     "value": "$132 million"
+    },
+    {
+     "label": "Center for Global Development",
+     "mark": false,
+     "note": "",
+     "value": "$109 million"
+    },
+    {
+     "label": "New America",
+     "mark": false,
+     "note": "",
+     "value": "$47 million"
+    },
+    {
+     "label": "Brookings Institution",
+     "mark": false,
+     "note": "",
+     "value": "$44 million"
+    },
+    {
+     "label": "National Governors Association Center for Best Practices",
+     "mark": false,
+     "note": "",
+     "value": "$35 million"
+    },
+    {
+     "label": "USAID",
+     "mark": true,
+     "note": "a U.S. government agency",
+     "value": "$32 million"
+    },
+    {
+     "label": "National Public Radio",
+     "mark": false,
+     "note": "",
+     "value": "$26 million"
+    },
+    {
+     "label": "Center for American Progress",
+     "mark": false,
+     "note": "",
+     "value": "$19 million"
+    },
+    {
+     "label": "American Enterprise Institute",
+     "mark": false,
+     "note": "",
+     "value": "$11 million"
+    }
+   ]
+  },
+  {
+   "after": 46,
+   "kind": "rule"
+  },
+  {
+   "after": 34,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    84,
+    76
+   ],
+   "text": "This is where the grantee sits, not where the money works.",
+   "weight": "bold"
+  },
+  {
+   "after": 32,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    80,
+    74
+   ],
+   "text": "Without the World Bank and other international banks, the scholarships and the vaccine fund: $7.7 billion.",
+   "weight": "regular"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    74
+   ],
+   "text": "The foundation’s list of committed grants, updated Dec. 1, 2026.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2861,
+    219
+   ],
+   "text": "Gates Foundation money, 1994 to 2026, committed to groups in"
+  },
+  {
+   "box": [
+    130,
+    298,
+    1036,
+    408
+   ],
+   "text": "Washington, D.C."
+  },
+  {
+   "box": [
+    130,
+    460,
+    1429,
+    654
+   ],
+   "text": "$12.4 billion"
+  },
+  {
+   "box": [
+    130,
+    820,
+    883,
+    895
+   ],
+   "text": "618 names in one city"
+  },
+  {
+   "box": [
+    1565,
+    299,
+    2099,
+    385
+   ],
+   "text": "All of Asia"
+  },
+  {
+   "box": [
+    1565,
+    460,
+    2726,
+    654
+   ],
+   "text": "$7.1 billion"
+  },
+  {
+   "box": [
+    1565,
+    820,
+    2481,
+    880
+   ],
+   "text": "31 countries and territories"
+  },
+  {
+   "box": [
+    130,
+    964,
+    2580,
+    1053
+   ],
+   "text": "By the region served it differs: grants for Asia alone, $8.3 billion."
+  },
+  {
+   "box": [
+    130,
+    1189,
+    1449,
+    1269
+   ],
+   "text": "Some of the names in Washington"
+  },
+  {
+   "box": [
+    130,
+    1321,
+    777,
+    1393
+   ],
+   "text": "The One Campaign"
+  },
+  {
+   "box": [
+    2446,
+    1313,
+    2870,
+    1386
+   ],
+   "text": "$274 million"
+  },
+  {
+   "box": [
+    130,
+    1413,
+    1038,
+    1470
+   ],
+   "text": "RESULTS Educational Fund"
+  },
+  {
+   "box": [
+    2446,
+    1405,
+    2870,
+    1478
+   ],
+   "text": "$143 million"
+  },
+  {
+   "box": [
+    130,
+    1506,
+    773,
+    1576
+   ],
+   "text": "The Aspen Institute"
+  },
+  {
+   "box": [
+    2446,
+    1497,
+    2870,
+    1570
+   ],
+   "text": "$132 million"
+  },
+  {
+   "box": [
+    130,
+    1597,
+    1152,
+    1668
+   ],
+   "text": "Center for Global Development"
+  },
+  {
+   "box": [
+    2446,
+    1589,
+    2870,
+    1662
+   ],
+   "text": "$109 million"
+  },
+  {
+   "box": [
+    130,
+    1690,
+    573,
+    1746
+   ],
+   "text": "New America"
+  },
+  {
+   "box": [
+    2495,
+    1681,
+    2870,
+    1754
+   ],
+   "text": "$47 million"
+  },
+  {
+   "box": [
+    130,
+    1782,
+    803,
+    1853
+   ],
+   "text": "Brookings Institution"
+  },
+  {
+   "box": [
+    2495,
+    1773,
+    2870,
+    1846
+   ],
+   "text": "$44 million"
+  },
+  {
+   "box": [
+    130,
+    1873,
+    2006,
+    1930
+   ],
+   "text": "National Governors Association Center for Best Practices"
+  },
+  {
+   "box": [
+    2495,
+    1865,
+    2870,
+    1938
+   ],
+   "text": "$35 million"
+  },
+  {
+   "box": [
+    130,
+    1966,
+    359,
+    2022
+   ],
+   "text": "USAID"
+  },
+  {
+   "box": [
+    385,
+    1965,
+    1251,
+    2037
+   ],
+   "text": "a U.S. government agency"
+  },
+  {
+   "box": [
+    2472,
+    1958,
+    2870,
+    2030
+   ],
+   "text": "$32 million"
+  },
+  {
+   "box": [
+    130,
+    2058,
+    828,
+    2114
+   ],
+   "text": "National Public Radio"
+  },
+  {
+   "box": [
+    2495,
+    2049,
+    2870,
+    2122
+   ],
+   "text": "$26 million"
+  },
+  {
+   "box": [
+    130,
+    2149,
+    1107,
+    2221
+   ],
+   "text": "Center for American Progress"
+  },
+  {
+   "box": [
+    2495,
+    2141,
+    2870,
+    2214
+   ],
+   "text": "$19 million"
+  },
+  {
+   "box": [
+    130,
+    2242,
+    1082,
+    2312
+   ],
+   "text": "American Enterprise Institute"
+  },
+  {
+   "box": [
+    2495,
+    2233,
+    2870,
+    2306
+   ],
+   "text": "$11 million"
+  },
+  {
+   "box": [
+    130,
+    2444,
+    2392,
+    2524
+   ],
+   "text": "This is where the grantee sits, not where the money works."
+  },
+  {
+   "box": [
+    130,
+    2571,
+    1999,
+    2640
+   ],
+   "text": "Without the World Bank and other international banks,"
+  },
+  {
+   "box": [
+    130,
+    2664,
+    1853,
+    2747
+   ],
+   "text": "the scholarships and the vaccine fund: $7.7 billion."
+  },
+  {
+   "box": [
+    130,
+    2792,
+    2325,
+    2868
+   ],
+   "text": "The foundation’s list of committed grants, updated Dec. 1, 2026."
+  }
+ ]
+}

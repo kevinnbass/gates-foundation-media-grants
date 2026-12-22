@@ -1,0 +1,5 @@
+source_id	what	address	sha256	what_it_says
+S1	Gates Foundation, committed grants, the download of the whole list, "Updated 1 December, 2026"	https://www.gatesfoundation.org/about/committed-grants/download	e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c	42,796 grants with grantee, address, region served, division, topic, date and amount. The foundation replaces this file over time
+T1	The same list as a plain table	https://github.com/kevinnbass/gates-foundation-media-grants/blob/main/data/committed/grants_committed.tsv	58bef8fc237911458e38b67f154ae2b5e72aa1aeca22cc32bcaa41a8ba182f6b	One row a grant, 42,796 rows
+S2	RESULTS, Who We Are	https://results.org/who-we-are	5f2161cbf55dc904eedace73e1fb30495e9e22193d8d1e85da9d4a4f3b96b8d3	"There is the 501(c)(3) RESULTS Educational Fund and RESULTS, the 501(c)(4) grassroots lobbying arm."
+S3	Center for American Progress, About Us	https://www.americanprogress.org/about-us/	1de93fc265ba1750a87cd4f1e66cc2e97c0c4e94faf1bf29aa567ab9daa86290	"an independent, nonpartisan policy institute that is dedicated to improving the lives of all Americans through bold, progressive ideas"
