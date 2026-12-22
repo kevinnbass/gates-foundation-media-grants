@@ -1,0 +1,203 @@
+{
+ "bars": [
+  {
+   "box": [
+    718,
+    1388,
+    1272,
+    1537
+   ],
+   "color": "#a29c8e",
+   "name": "Before 2024"
+  },
+  {
+   "box": [
+    718,
+    1584,
+    2869,
+    1733
+   ],
+   "color": "#c96442",
+   "name": "Since 2024"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Before 2024",
+    "sum": "8",
+    "tone": "grey",
+    "value": ""
+   },
+   {
+    "name": "Since 2024",
+    "sum": "31",
+    "tone": "accent",
+    "value": ""
+   }
+  ],
+  "big": [
+   {
+    "name": "Before 2024",
+    "tone": "grey",
+    "under": "grants, $6.6 million committed",
+    "value": "8"
+   },
+   {
+    "name": "Since 2024",
+    "tone": "accent",
+    "under": "grants, $24.0 million committed",
+    "value": "31"
+   }
+  ],
+  "cut": {
+   "caption": "One of the 31, October 2025, $1,000,000, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     2733,
+     58,
+     2906,
+     186
+    ],
+    [
+     53,
+     198,
+     1522,
+     326
+    ],
+    [
+     563,
+     337,
+     2833,
+     465
+    ]
+   ],
+   "words": "the “Christian Middle” community” and “for foreign aid among key US decision makers"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "Without nine hard cases: 6 and 24 grants, $5.0 million and $15.9 million.",
+  "note": "",
+  "stack": null,
+  "title": "Gates Foundation grants to reach American believers on foreign aid and global health"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2783,
+    251
+   ],
+   "text": "Gates Foundation grants to reach American"
+  },
+  {
+   "box": [
+    130,
+    295,
+    2613,
+    420
+   ],
+   "text": "believers on foreign aid and global health"
+  },
+  {
+   "box": [
+    130,
+    563,
+    754,
+    644
+   ],
+   "text": "Before 2024"
+  },
+  {
+   "box": [
+    130,
+    703,
+    483,
+    1103
+   ],
+   "text": "8"
+  },
+  {
+   "box": [
+    130,
+    1147,
+    1225,
+    1235
+   ],
+   "text": "grants, $6.6 million committed"
+  },
+  {
+   "box": [
+    1575,
+    563,
+    2148,
+    644
+   ],
+   "text": "Since 2024"
+  },
+  {
+   "box": [
+    1575,
+    704,
+    2281,
+    1103
+   ],
+   "text": "31"
+  },
+  {
+   "box": [
+    1575,
+    1147,
+    2721,
+    1235
+   ],
+   "text": "grants, $24.0 million committed"
+  },
+  {
+   "box": [
+    130,
+    1428,
+    662,
+    1498
+   ],
+   "text": "Before 2024"
+  },
+  {
+   "box": [
+    130,
+    1624,
+    618,
+    1694
+   ],
+   "text": "Since 2024"
+  },
+  {
+   "box": [
+    130,
+    1857,
+    2852,
+    1951
+   ],
+   "text": "Without nine hard cases: 6 and 24 grants, $5.0 million and $15.9 million."
+  },
+  {
+   "box": [
+    130,
+    2084,
+    2784,
+    2165
+   ],
+   "text": "One of the 31, October 2025, $1,000,000, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2801,
+    2233,
+    2873
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.0
+}

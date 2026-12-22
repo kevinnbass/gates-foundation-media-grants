@@ -1,0 +1,36 @@
+{
+ "sha256": "30c9c870dc1b38fd405efc7347674e69b38a55d42d183b1bc344a5ec76de6b44",
+ "document": "Gates Foundation, the page of grant INV-093789",
+ "box": [
+  18,
+  1908,
+  2977,
+  2429
+ ],
+ "words": "To rebuild the infrastructure and advocacy capacity of the \"Christian Middle\" community, adding voices to build campions for foreign aid among key US decision makers.",
+ "marked_words": "the \"Christian Middle\" community ... for foreign aid among key US decision makers",
+ "marks": [
+  [
+   2733,
+   58,
+   2906,
+   186
+  ],
+  [
+   53,
+   198,
+   1522,
+   326
+  ],
+  [
+   563,
+   337,
+   2833,
+   465
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2025/10/inv-093789",
+ "page_sha256": "88495fd18dc8ab145d51944c0855cdf2d05d30924f0b46861172b9648a3979ae",
+ "seen": "2026-12-22T07:03:32Z",
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 22, 2026, nothing set anew."
+}

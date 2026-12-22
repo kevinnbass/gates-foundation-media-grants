@@ -1,0 +1,100 @@
+{
+ "numbers": {
+  "before": {
+   "table": "sums",
+   "add": "grants_2006_to_2023",
+   "where": {
+    "what": "counted"
+   },
+   "show": "0"
+  },
+  "since": {
+   "table": "sums",
+   "add": "grants_since_2024",
+   "where": {
+    "what": "counted"
+   },
+   "show": "0"
+  },
+  "sum_before": {
+   "table": "sums",
+   "add": "usd_2006_to_2023",
+   "where": {
+    "what": "counted"
+   },
+   "show": "$0.0 million"
+  },
+  "sum_since": {
+   "table": "sums",
+   "add": "usd_since_2024",
+   "where": {
+    "what": "counted"
+   },
+   "show": "$0.0 million"
+  },
+  "clear_before": {
+   "table": "sums",
+   "add": "grants_2006_to_2023",
+   "where": {
+    "what": "without the hard ones"
+   },
+   "show": "0"
+  },
+  "clear_since": {
+   "table": "sums",
+   "add": "grants_since_2024",
+   "where": {
+    "what": "without the hard ones"
+   },
+   "show": "0"
+  },
+  "clear_sum_before": {
+   "table": "sums",
+   "add": "usd_2006_to_2023",
+   "where": {
+    "what": "without the hard ones"
+   },
+   "show": "$0.0 million"
+  },
+  "clear_sum_since": {
+   "table": "sums",
+   "add": "usd_since_2024",
+   "where": {
+    "what": "without the hard ones"
+   },
+   "show": "$0.0 million"
+  }
+ },
+ "card": {
+  "title": "Gates Foundation grants to reach American believers on foreign aid and global health",
+  "big": [
+   {
+    "name": "Before 2024",
+    "number": "before",
+    "under": "grants, {sum_before} committed",
+    "tone": "grey"
+   },
+   {
+    "name": "Since 2024",
+    "number": "since",
+    "under": "grants, {sum_since} committed",
+    "tone": "accent"
+   }
+  ],
+  "bars": [
+   {
+    "name": "Before 2024",
+    "number": "before",
+    "tone": "grey"
+   },
+   {
+    "name": "Since 2024",
+    "number": "since",
+    "tone": "accent"
+   }
+  ],
+  "line": "Without nine hard cases: {clear_before} and {clear_since} grants, {clear_sum_before} and {clear_sum_since}.",
+  "cut": "One of the {since}, October 2025, $1,000,000, on the Gates Foundation's own page",
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ }
+}
