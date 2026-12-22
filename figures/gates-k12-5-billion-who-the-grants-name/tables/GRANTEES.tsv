@@ -1,0 +1,1113 @@
+place	grantee	grants	committed_usd	first	last	city	state	country	joined_name
+1	Council of Chief State School Officers	32	110278841	2003-07	2026-10	Washington	District of Columbia	United States	councilofchiefstateschoolofficers
+2	New Venture Fund	43	93355208	2009-11	2024-10	Washington	District of Columbia	United States	newventurefund
+3	Khan Academy Inc.	9	89666686	2010-10	2025-04	Mountain View	California	United States	khanacademy
+4	Shared Learning Collaborative, LLC	1	87333334	2011-07	2011-07	Atlanta	Georgia	United States	sharedlearningcollaborative
+5	Hillsborough County Public Schools	8	85447153	2009-10	2013-10	Tampa	Florida	United States	hillsboroughcountypublicschools
+6	Shelby County Schools	2	84982475	2009-11	2020-11	Memphis	Tennessee	United States	shelbycountyschools
+7	Advanced Education Research & Development Fund	3	75297847	2019-05	2025-04	Oakland	California	United States	advancededucationresearchdevelopmentfund
+8	The Education Trust Inc.	38	71030815	2005-11	2025-10	Washington	District of Columbia	United States	educationtrust
+9	Southern Regional Education Board	12	67445873	2008-03	2016-11	Atlanta	Georgia	United States	southernregionaleducationboard
+10	TNTP	27	63336823	2007-11	2026-10	New York	New York	United States	tntp
+11	WestEd	45	61963050	2010-11	2026-06	Alameda	California	United States	wested
+12	RAND Corporation	24	61730138	2012-06	2026-01	Santa Monica	California	United States	rand
+13	New Profit Inc.	14	60161520	2014-07	2026-09	Boston	Massachusetts	United States	newprofit
+14	NewSchools Venture Fund	27	58158752	2005-07	2026-11	Oakland	California	United States	newschoolsventurefund
+15	High Tech High Graduate School of Education	10	58140861	2018-08	2025-10	San Diego	California	United States	hightechhighgraduateschoolofeducation
+16	Fund for New York City Public Schools	37	56129931	2009-08	2026-05	New York	New York	United States	fundfornewyorkcitypublicschools
+17	Educause	5	49718210	2011-01	2014-05	Boulder	Colorado	United States	educause
+18	Stanford University	35	47564232	2010-08	2026-11	Redwood City	California	United States	stanforduniversity
+19	Unbounded Learning, Inc.	15	46048116	2015-11	2026-01	New York	New York	United States	unboundedlearning
+20	EdReports.org, Inc.	10	43650022	2016-10	2026-07	Raleigh	North Carolina	United States	edreportsorg
+21	Achieve, Inc.	10	42423213	2004-05	2018-07	Washington	District of Columbia	United States	achieve
+22	Zearn	10	40206298	2016-11	2026-07	New York	New York	United States	zearn
+23	New Visions for Public Schools, Inc	15	39618280	2009-11	2026-02	New York	New York	United States	newvisionsforpublicschools
+24	New Classrooms Innovation Partners, Inc.	11	38729690	2011-08	2026-06	Jersey City	New Jersey	United States	newclassroomsinnovationpartners
+25	Harvard University	39	38714476	2003-07	2026-11	Cambridge	Massachusetts	United States	harvarduniversity
+26	Texas Tech University	12	38283839	2014-09	2026-03	Lubbock	Texas	United States	texastechuniversity
+27	Colorado Education Initiative	16	37044074	2010-06	2019-08	Denver	Colorado	United States	coloradoeducationinitiative
+28	Illustrative Mathematics	12	36667434	2012-06	2026-07	Oro Valley	Arizona	United States	illustrativemathematics
+29	Jobs for the Future Inc.	13	36473913	2004-05	2024-09	Boston	Massachusetts	United States	jobsforthefuture
+30	Charter Fund Inc	8	36120483	2010-08	2026-01	Broomfield	Colorado	United States	charterfund
+31	CORE Districts	11	35778394	2015-08	2025-04	Sacramento	California	United States	coredistricts
+32	UNIVERSITY OF CHICAGO	20	35108169	2010-10	2026-11	Chicago	Illinois	United States	universityofchicago
+33	Student Achievement Partners Inc	16	35082676	2012-06	2026-09	New York	New York	United States	studentachievementpartners
+34	Pittsburgh Public Schools	6	33526325	2009-11	2012-11	Pittsburgh	Pennsylvania	United States	pittsburghpublicschools
+35	American Institutes for Research	22	33512179	2010-08	2025-11	Arlington	Virginia	United States	americaninstitutesforresearch
+36	Johns Hopkins University	14	32977729	2013-11	2025-01	Baltimore	Maryland	United States	johnshopkinsuniversity
+37	Teach Plus, Incorporated	15	32640002	2009-09	2025-11	Boston	Massachusetts	United States	teachplus
+38	National Governors Association Center for Best Practices	12	32060334	2002-05	2018-10	Washington	District of Columbia	United States	nationalgovernorsassociationcenterforbestpractices
+39	Alliance for Excellent Education	15	32031496	2003-07	2024-06	Washington	District of Columbia	United States	allianceforexcellenteducation
+40	Bank Street College of Education	12	30828269	2014-07	2026-07	New York	New York	United States	bankstreetcollegeofeducation
+41	Data Quality Campaign, Inc.	20	30630760	2008-09	2024-08	Washington	District of Columbia	United States	dataqualitycampaign
+42	The College-Ready Promise	8	30549921	2009-11	2016-11	Piedmont	California	United States	collegereadypromise
+43	The Aspen Institute Inc	19	29366234	2003-07	2021-11	Washington	District of Columbia	United States	aspeninstitute
+44	Partnership for Los Angeles Schools	9	28848779	2014-06	2024-08	Los Angeles	California	United States	partnershipforlosangelesschools
+45	Denver Public Schools	11	26808055	2009-11	2024-12	Denver	Colorado	United States	denverpublicschools
+46	The Achievement Network	18	26677768	2010-11	2026-09	Boston	Massachusetts	United States	achievementnetwork
+47	Rockefeller Philanthropy Advisors, Inc.	15	26514589	2008-03	2018-07	New York	New York	United States	rockefellerphilanthropyadvisors
+48	The California Education Partners	5	25890498	2015-09	2024-08	San Francisco	California	United States	californiaeducationpartners
+49	Carnegie Foundation for the Advancement of Teaching	18	25076644	2010-12	2024-06	Stanford	California	United States	carnegiefoundationfortheadvancementofteaching
+50	RTI International	1	25000000	2024-11	2024-11	Research Triangle Park	North Carolina	United States	rtiinternational
+51	Cambiar Education	11	24816135	2020-09	2026-11	San Diego	California	United States	cambiareducation
+52	Fund for Educational Excellence	5	24513633	2011-10	2022-10	Baltimore	Maryland	United States	fundforeducationalexcellence
+53	Summit Public Schools	12	24446750	2011-11	2018-11	Redwood City	California	United States	summitpublicschools
+54	Impact Florida Inc	20	23545482	2018-06	2025-12	Tallahassee	Florida	United States	impactflorida
+55	KIPP Foundation	12	22280287	2009-11	2023-09	San Francisco	California	United States	kippfoundation
+56	BranchED	9	22233966	2018-08	2026-10	Peachtree City	Georgia	United States	branched
+57	Council of the Great City Schools	12	22177336	2008-10	2026-08	Washington	District of Columbia	United States	councilofthegreatcityschools
+58	Kentucky Department of Education	8	21437015	2010-11	2017-05	Frankfort	Kentucky	United States	kentuckydepartmentofeducation
+59	The Teaching Channel	6	21219053	2011-09	2014-11	Oakland	California	United States	teachingchannel
+60	Educate Texas	26	20582522	2009-10	2025-12	Dallas	Texas	United States	educatetexas
+61	New Teacher Center	15	20565252	2009-10	2021-10	Santa Cruz	California	United States	newteachercenter
+62	Carnegie Learning, Inc.	6	20261288	2019-10	2026-11	Pittsburgh	Pennsylvania	United States	carnegielearning
+63	Blueprint Washington	1	19813088	2014-11	2014-11	Seattle	Washington	United States	blueprintwashington
+64	Tennessee State Collaborative on Reforming Education	13	19666369	2010-02	2024-08	Nashville	Tennessee	United States	tennesseestatecollaborativeonreformingeducation
+65	University of Pittsburgh	7	19640865	2014-07	2024-06	Pittsburgh	Pennsylvania	United States	universityofpittsburgh
+66	National Alliance for Public Charter Schools	10	19600000	2007-11	2021-07	Washington	District of Columbia	United States	nationalallianceforpubliccharterschools
+67	University of Michigan	17	19414191	2011-07	2024-12	Ann Arbor	Michigan	United States	universityofmichigan
+68	National Association of Charter School Authorizers	9	18989186	2008-10	2021-06	Chicago	Illinois	United States	nationalassociationofcharterschoolauthorizers
+69	Stand for Children Leadership Center	10	18740921	2010-05	2018-10	Portland	Oregon	United States	standforchildrenleadershipcenter
+70	inBloom, Inc.	1	18694189	2012-10	2012-10	Atlanta	Georgia	United States	inbloom
+71	National Center for Civic Innovation Inc	8	18511923	2018-10	2026-11	New York	New York	United States	nationalcenterforcivicinnovation
+72	Digital Promise Global	10	18209584	2018-04	2026-10	Washington	District of Columbia	United States	digitalpromiseglobal
+73	City Year	7	17807977	2018-07	2021-10	Boston	Massachusetts	United States	cityyear
+74	National Council on Teacher Quality	11	17259550	2005-07	2024-10	Washington	District of Columbia	United States	nationalcouncilonteacherquality
+75	Literacy Design Collaborative, Inc	5	16600687	2013-07	2022-05	New York	New York	United States	literacydesigncollaborative
+76	Kiddom Inc.	2	15789177	2025-06	2025-12	San Francisco	California	United States	kiddom
+77	James B. Hunt, Jr. Institute for Educational Leadership and Policy Foundation, Inc.	12	15531924	2004-07	2019-10	Cary	North Carolina	United States	jamesbhuntjrinstituteforeducationalleadershipandpolicyfoundation
+78	Teaching Lab	12	15193981	2021-02	2026-11	Washington	District of Columbia	United States	teachinglab
+79	Eskolta School Research and Design Inc	3	15136109	2018-10	2024-10	New York	New York	United States	eskoltaschoolresearchanddesign
+80	PowerMyLearning, Inc.	7	15056122	2011-06	2026-05	New York	New York	United States	powermylearning
+81	DC Public Education Fund	7	14685577	2009-11	2016-10	Washington	District of Columbia	United States	dcpubliceducationfund
+82	Partners in School Innovation	2	14571299	2018-07	2019-10	San Francisco	California	United States	partnersinschoolinnovation
+83	Leading Educators Inc	11	14319216	2010-11	2025-11	Chicago	Illinois	United States	leadingeducators
+84	Tides Center	14	13806246	2009-11	2023-10	San Francisco	California	United States	tidescenter
+85	Arizona State University Foundation for A New American University	10	13782675	2011-11	2026-07	Tempe	Arizona	United States	arizonastateuniversityfoundationforanewamericanuniversity
+86	Acuitus, Inc.	1	13763544	2013-08	2013-08	Palo Alto	California	United States	acuitus
+87	DonorsChoose	12	13398662	2010-11	2024-07	New York	New York	United States	donorschoose
+88	University of North Carolina at Chapel Hill	7	13170025	2018-11	2024-08	Chapel Hill	North Carolina	United States	universityofnorthcarolinaatchapelhill
+89	BARR Center	2	13046990	2019-09	2021-04	St. Louis Park	Minnesota	United States	barrcenter
+90	Rice University	12	12703808	2018-10	2024-11	Houston	Texas	United States	riceuniversity
+91	Accelerate - The National Collaborative for Accelerated Learning	2	12500794	2021-10	2024-11	Nashiville	Tennessee	United States	acceleratethenationalcollaborativeforacceleratedlearning
+92	Tennessee Department of Education	7	12365608	2011-09	2015-09	Nashville	Tennessee	United States	tennesseedepartmentofeducation
+93	Denver Public Schools Foundation	5	12275392	2014-05	2024-10	Denver	Colorado	United States	denverpublicschoolsfoundation
+94	Foundation for Excellence in Education	16	12242704	2010-10	2025-10	Tallahassee	Florida	United States	foundationforexcellenceineducation
+95	New Leaders	8	12130001	2013-09	2022-11	New York	New York	United States	newleaders
+96	Transcend Inc.	6	11965890	2015-11	2026-07	Hastings on Hudson	New York	United States	transcend
+97	New Tech Network	1	11957041	2019-06	2019-06	Napa	California	United States	newtechnetwork
+98	University of Texas at Austin - Charles A. Dana Center	9	11845390	2009-11	2024-04	Austin	Texas	United States	universityoftexasataustincharlesadanacenter
+99	University of Kentucky Research Foundation	4	11781799	2013-02	2018-10	Lexington	Kentucky	United States	universityofkentuckyresearchfoundation
+100	Menlo Education Research, LLC	6	11712353	2022-11	2026-04	Menlo Park	California	United States	menloeducationresearch
+101	Teaching Matters, Inc.	6	11680163	2019-09	2026-03	New York	New York	United States	teachingmatters
+102	Education Pioneers Inc.	6	11564775	2011-03	2023-11	Boston	Massachusetts	United States	educationpioneers
+103	Learning Forward	15	11536357	2008-11	2026-02	Richardson	Texas	United States	learningforward
+104	University of California, Berkeley	8	11509509	2004-08	2020-11	Berkeley	California	United States	universityofcaliforniaberkeley
+105	University of Washington Foundation	13	11506839	2004-08	2020-10	Seattle	Washington	United States	universityofwashingtonfoundation
+106	Consortium for Educational Change	5	11489244	2010-11	2014-11	Lombard	Illinois	United States	consortiumforeducationalchange
+107	New America	9	11344002	2006-08	2022-09	Washington	District of Columbia	United States	newamerica
+108	Teach for America, Inc.	14	11332114	2009-06	2023-11	New York	New York	United States	teachforamerica
+109	Cornell University	3	11316461	2024-11	2026-11	Ithaca	New York	United States	cornelluniversity
+110	American Federation Of Teachers Educational Foundation	9	11189497	2009-01	2013-05	Washington	District of Columbia	United States	americanfederationofteacherseducationalfoundation
+111	Education Week	6	11092777	2005-07	2023-10	Bethesda	Maryland	United States	educationweek
+112	Columbia University	11	11071389	2015-08	2026-06	New York	New York	United States	columbiauniversity
+113	The University of the State of New York	10	10948199	2009-07	2023-11	Albany	New York	United States	universityofthestateofnewyork
+114	Educational Testing Service	9	10849105	2008-11	2026-11	Princeton	New Jersey	United States	educationaltestingservice
+115	Aspire Public Schools	10	10739770	2009-10	2015-11	Oakland	California	United States	aspirepublicschools
+116	National Math and Science Initiative Inc.	2	10309790	2007-06	2013-07	Dallas	Texas	United States	nationalmathandscienceinitiative
+117	National Center For Teacher Residencies Inc	5	10178529	2009-09	2018-11	Chicago	Illinois	United States	nationalcenterforteacherresidencies
+118	University of California, Los Angeles	13	10145086	2008-03	2024-11	Los Angeles	California	United States	universityofcalifornialosangeles
+119	Atlanta Public Schools	3	10143337	2010-01	2012-05	Atlanta	Georgia	United States	atlantapublicschools
+120	Learning Policy Institute	6	10140642	2019-11	2026-03	East Palo Alto	California	United States	learningpolicyinstitute
+121	Commit!2Dallas	6	10123004	2018-10	2025-10	Dallas	Texas	United States	commit2dallas
+122	Texas Education Agency	8	10087861	2018-08	2025-09	Austin	Texas	United States	texaseducationagency
+123	UPD Consulting	8	10009462	2016-04	2021-09	Baltimore	Maryland	United States	updconsulting
+124	National Board for Professional Teaching Standards Inc	10	9992610	2010-05	2017-07	Arlington	Virginia	United States	nationalboardforprofessionalteachingstandards
+125	Tulare County Superintendent of Schools	6	9982166	2015-08	2024-08	Visalia	California	United States	tularecountysuperintendentofschools
+126	Hope Street Group	10	9962867	2008-11	2017-12	Washington	District of Columbia	United States	hopestreetgroup
+127	Educators for Excellence Inc	8	9679472	2011-10	2025-08	New York	New York	United States	educatorsforexcellence
+128	University of Florida	15	9630107	2013-07	2025-11	Gainesville	Florida	United States	universityofflorida
+129	Relay Graduate School of Education	7	9605144	2012-11	2023-07	New York	New York	United States	relaygraduateschoolofeducation
+130	Mathematica Inc.	2	9604739	2009-07	2020-10	Seattle	Washington	United States	mathematica
+131	Education First Consulting LLC	19	9517350	2015-09	2025-08	Seattle	Washington	United States	educationfirstconsulting
+132	Fort Worth Education Partnership	5	9515254	2020-08	2026-02	Fort Worth	Texas	United States	fortwortheducationpartnership
+133	English Learners Success Forum	3	9352830	2022-05	2025-10	Albuquerque	New Mexico	United States	englishlearnerssuccessforum
+134	Brown University	10	9139721	2010-08	2026-05	Providence	Rhode Island	United States	brownuniversity
+135	Education Commission of the States	8	9021222	2006-12	2021-10	Northglenn	Colorado	United States	educationcommissionofthestates
+136	ConnectED: The National Center for College and Career	8	8915423	2011-09	2023-10	Berkeley	California	United States	connectedthenationalcenterforcollegeandcareer
+137	University of Texas at Austin	7	8900208	2012-05	2023-08	Austin	Texas	United States	universityoftexasataustin
+138	Education Resource Strategies, Inc.	16	8883802	2010-07	2023-09	Watertown	Massachusetts	United States	educationresourcestrategies
+139	Anne Lewis Strategies LLC	1	8881883	2023-01	2023-01	Washington	District of Columbia	United States	annelewisstrategies
+140	Pivot Learning Partners	13	8796911	2014-07	2021-10	Oakland	California	United States	pivotlearningpartners
+141	The NEA Foundation for the Improvement of Education	8	8727812	2009-10	2014-05	Washington	District of Columbia	United States	neafoundationfortheimprovementofeducation
+142	LEAP Innovations	5	8506963	2014-03	2019-07	Chicago	Illinois	United States	leapinnovations
+143	Long Beach Unified School District	3	8423446	2013-01	2013-10	Long Beach	California	United States	longbeachunifiedschooldistrict
+144	University of Southern California	10	8422246	2011-01	2024-10	Los Angeles	California	United States	universityofsoutherncalifornia
+145	Saga Innovations, Inc.	6	8406480	2018-11	2023-08	Newton	Massachusetts	United States	sagainnovations
+146	Achievement First Inc.	13	8366743	2009-10	2020-10	New Haven	Connecticut	United States	achievementfirst
+147	Florida Association of District School Superintendents	4	8224994	2010-11	2015-11	Tallahassee	Florida	United States	floridaassociationofdistrictschoolsuperintendents
+148	UnidosUS	8	8113597	2005-11	2022-08	Washington	District of Columbia	United States	unidosus
+149	Center for Teaching Quality, Inc.	7	8100183	2010-05	2017-07	Carrboro	North Carolina	United States	centerforteachingquality
+150	City Education Partners	5	8018319	2020-09	2026-06	San Antonio	Texas	United States	cityeducationpartners
+151	Digital Harbor Foundation Inc	1	7999930	2026-11	2026-11	Baltimore	Maryland	United States	digitalharborfoundation
+152	Arizona State University	2	7980874	2011-06	2012-11	Tempe	Arizona	United States	arizonastateuniversity
+153	EducationSuperHighway	4	7905247	2013-09	2020-10	San Francisco	California	United States	educationsuperhighway
+154	Lake County Schools	5	7864822	2013-06	2015-06	Tavares	Florida	United States	lakecountyschools
+155	MDRC	7	7825440	2012-11	2026-03	New York	New York	United States	mdrc
+156	GreatSchools.org	3	7810955	2008-07	2015-09	Oakland	California	United States	greatschoolsorg
+157	Bellwether Education Partners, Inc.	15	7734033	2010-10	2023-10	Boston	Massachusetts	United States	bellwethereducationpartners
+158	Georgia State University Research Foundation Inc.	8	7730985	2019-08	2023-10	Atlanta	Georgia	United States	georgiastateuniversityresearchfoundation
+159	Fordham Institute	14	7714650	2006-08	2024-03	Burke	Virginia	United States	fordhaminstitute
+160	University of Wisconsin	3	7632424	2012-03	2026-08	Madison	Wisconsin	United States	universityofwisconsin
+161	Accelerate Learning, Inc.	2	7547608	2023-10	2024-10	Houston	Texas	United States	acceleratelearning
+162	Louisiana Department of Education	4	7536852	2009-11	2011-06	Baton Rouge	Louisiana	United States	louisianadepartmentofeducation
+163	Alliance for College-Ready Public Schools	5	7481967	2011-10	2013-11	Los Angeles	California	United States	allianceforcollegereadypublicschools
+164	U.S. Education Delivery Institute, Inc.	4	7479000	2010-04	2014-10	Washington	District of Columbia	United States	useducationdeliveryinstitute
+165	Educurious Partners	2	7471817	2010-11	2011-07	Seattle	Washington	United States	educuriouspartners
+166	National Writing Project	8	7352974	2010-07	2020-11	Berkeley	California	United States	nationalwritingproject
+167	International Society for Technology in Education	8	7316520	2014-07	2025-09	Arlington	Virginia	United States	internationalsocietyfortechnologyineducation
+168	Education Strategy Group, LLC	6	7225779	2016-09	2022-09	Chevy Chase	Maryland	United States	educationstrategygroup
+169	Vanderbilt University	11	7173956	2012-11	2024-01	Nashville	Tennessee	United States	vanderbiltuniversity
+170	Center for American Progress	10	7148809	2008-07	2018-10	Washington	District of Columbia	United States	centerforamericanprogress
+171	EnLearn	5	7111211	2012-11	2015-07	Seattle	Washington	United States	enlearn
+172	Los Angeles Unified School District	3	7099936	2013-09	2025-11	Los Angeles	California	United States	losangelesunifiedschooldistrict
+173	North American Council for Online Learning	17	7039362	2010-09	2022-09	Vienna	Virginia	United States	northamericancouncilforonlinelearning
+174	Collaborative for Academic, Social and Emotional Learning - CASEL	10	7025000	2018-10	2025-11	Chicago	Illinois	United States	collaborativeforacademicsocialandemotionallearningcasel
+175	GlassLab, Inc.	2	6923852	2012-06	2014-10	Redwood City	California	United States	glasslab
+176	National Science Foundation	3	6870000	2022-05	2024-09	Arlington	Virginia	United States	nationalsciencefoundation
+177	Education Analytics, Inc.	3	6709551	2020-06	2021-05	Madison	Wisconsin	United States	educationanalytics
+178	The Entertainment Industry Foundation	3	6688208	2014-12	2016-04	Los Angeles	California	United States	entertainmentindustryfoundation
+179	EdSource Inc.	7	6630676	2007-07	2024-11	Oakland	California	United States	edsource
+180	YouthBuild USA, Inc.	1	6598471	2007-10	2007-10	Somerville	Massachusetts	United States	youthbuildusa
+181	National Student Clearinghouse Research Center	2	6555575	2009-11	2010-11	Herndon	Virginia	United States	nationalstudentclearinghouseresearchcenter
+182	CELT Corporation	7	6536040	2009-11	2015-11	Marlborough	Massachusetts	United States	celt
+183	Scholastic Inc.	2	6522027	2009-11	2011-11	New York	New York	United States	scholastic
+184	Northwestern University	2	6487198	2017-10	2021-08	Chicago	Illinois	United States	northwesternuniversity
+185	University of California San Diego	7	6382968	2015-10	2025-10	La Jolla	California	United States	universityofcaliforniasandiego
+186	Chiefs for Change	9	6325314	2016-09	2025-10	Washington	District of Columbia	United States	chiefsforchange
+187	Green Dot Public Schools California	6	6324122	2011-09	2015-11	Los Angeles	California	United States	greendotpublicschoolscalifornia
+188	U.S. Chamber of Commerce Foundation	3	6212815	2013-11	2025-09	Washington	District of Columbia	United States	uschamberofcommercefoundation
+189	Regents University Of California Los Angeles	3	6090409	2009-05	2013-09	Los Angeles	California	United States	regentsuniversityofcalifornialosangeles
+190	Catalyst Exchange	5	6059443	2018-10	2024-08	New Orleans	Louisiana	United States	catalystexchange
+191	Chapman University	4	5981227	2019-09	2025-07	Orange	California	United States	chapmanuniversity
+192	Research for Action Inc	4	5863975	2010-07	2014-09	Philadelphia	Pennsylvania	United States	researchforaction
+193	University of Washington	7	5726919	2009-11	2011-12	Seattle	Washington	United States	universityofwashington
+194	Ed-Fi Alliance LLC	3	5726360	2018-11	2024-05	Austin	Texas	United States	edfialliance
+195	Dallas College Foundation Inc.	4	5715039	2021-06	2025-06	Dallas	Texas	United States	dallascollegefoundation
+196	National Center for Learning Disabilities	8	5656564	2014-10	2024-08	Washington	District of Columbia	United States	nationalcenterforlearningdisabilities
+197	Connecticut Rise Network Inc.	5	5649004	2019-11	2024-08	New Haven	Connecticut	United States	connecticutrisenetwork
+198	Battelle Memorial Institute	2	5646129	2010-11	2011-11	Columbus	Ohio	United States	battellememorialinstitute
+199	Prosper Waco	5	5621254	2020-08	2025-07	Waco	Texas	United States	prosperwaco
+200	Good Reason Houston Inc.	4	5555444	2019-08	2024-08	Houston	Texas	United States	goodreasonhouston
+201	EdLight, PBC	4	5549935	2022-10	2025-10	Ventnor City	New Jersey	United States	edlight
+202	Tides Foundation	2	5495174	2024-10	2026-10	San Francisco	California	United States	tidesfoundation
+203	Massachusetts Institute of Technology	4	5467823	2011-12	2019-10	Cambridge	Massachusetts	United States	massachusettsinstituteoftechnology
+204	The University of Texas Rio Grande Valley	3	5447596	2022-06	2025-07	McAllen	Texas	United States	universityoftexasriograndevalley
+205	Carnegie Mellon University	3	5442158	2011-11	2024-11	Pittsburgh	Pennsylvania	United States	carnegiemellonuniversity
+206	Fresno Unified School District	2	5435713	2013-01	2013-07	Fresno	California	United States	fresnounifiedschooldistrict
+207	Common Sense Media	9	5427674	2013-10	2026-11	San Francisco	California	United States	commonsensemedia
+208	Jefferson County School District R-1	2	5373522	2013-01	2013-07	Golden	Colorado	United States	jeffersoncountyschooldistrictr1
+209	Policy Innovators In Education Network, Inc.	6	5349951	2012-04	2025-10	Minneapolis	Minnesota	United States	policyinnovatorsineducationnetwork
+210	Educational Resources Impact Fund LP	1	5313456	2021-12	2021-12	Brooklyn	New York	United States	educationalresourcesimpactfundlp
+211	Urban Schools Human Capital Academy, Inc	2	5286754	2011-09	2015-11	Reston	Virginia	United States	urbanschoolshumancapitalacademy
+212	Florida Department of Education	7	5284431	2009-10	2020-10	Tallahassee	Florida	United States	floridadepartmentofeducation
+213	University of Virginia	7	5263873	2012-05	2026-10	Charlottesville	Virginia	United States	universityofvirginia
+214	University of South Florida	5	5263475	2021-11	2025-07	Tampa	Florida	United States	universityofsouthflorida
+215	The Broad Center for the Management of School Systems	3	5217757	2010-06	2013-11	Los Angeles	California	United States	broadcenterforthemanagementofschoolsystems
+216	New York City Charter School Center	6	5188114	2009-10	2018-07	New York	New York	United States	newyorkcitycharterschoolcenter
+217	Instruction Partners	10	5098508	2016-11	2024-07	Nashville	Tennessee	United States	instructionpartners
+218	Birmingham City Schools	1	5000000	2023-11	2023-11	Birmingham	Alabama	United States	birminghamcityschools
+219	The Commonwealth of Massachusetts Department of Elementary and Secondary Education	3	4978707	2015-10	2016-11	Malden	Massachusetts	United States	commonwealthofmassachusettsdepartmentofelementaryandsecondaryeducation
+220	George Lucas Educational Foundation	1	4974418	2026-04	2026-04	San Rafael	California	United States	georgelucaseducationalfoundation
+221	National Congress of Parents and Teachers	4	4957686	2009-11	2018-09	Alexandria	Virginia	United States	nationalcongressofparentsandteachers
+222	Providence Public School District	2	4948400	2020-10	2024-10	Providence	Rhode Island	United States	providencepublicschooldistrict
+223	National Center on Education & the Economy	3	4940000	2009-10	2013-11	Washington	District of Columbia	United States	nationalcenteroneducationtheeconomy
+224	DeliverEd LLC	1	4905324	2025-05	2025-05	Washington	District of Columbia	United States	delivered
+225	Tulsa Public Schools	4	4901051	2010-02	2014-09	Tulsa	Oklahoma	United States	tulsapublicschools
+226	El Paso Community Foundation	3	4882500	2023-07	2025-11	El Paso	Texas	United States	elpasocommunityfoundation
+227	University of Maryland	3	4835000	2024-11	2026-11	College Park	Maryland	United States	universityofmaryland
+228	Alder Graduate School of Education	4	4750248	2017-09	2023-09	Redwood City	California	United States	aldergraduateschoolofeducation
+229	National Association of State Boards of Education	10	4745367	2005-10	2018-02	Alexandria	Virginia	United States	nationalassociationofstateboardsofeducation
+230	Empower Schools Inc.	5	4734019	2011-03	2024-05	Boston	Massachusetts	United States	empowerschools
+231	United Way Worldwide	2	4701263	2009-01	2011-11	Alexandria	Virginia	United States	unitedwayworldwide
+232	BetterLesson, Inc.	3	4617734	2012-10	2021-08	Cambridge	Massachusetts	United States	betterlesson
+233	California State University Foundation	4	4520918	2018-10	2021-06	Long Beach	California	United States	californiastateuniversityfoundation
+234	Metropolitan Nashville Public Schools	1	4491513	2024-10	2024-10	Nashville	Tennessee	United States	metropolitannashvillepublicschools
+235	Imagine Learning LLC	1	4471301	2024-11	2024-11	Tempe	Arizona	United States	imaginelearning
+236	Southern Education Foundation Inc	3	4430329	2021-10	2026-08	Atlanta	Georgia	United States	southerneducationfoundation
+237	The Decision Lab	3	4411360	2021-05	2024-10	Montreal	Quebec	Canada	decisionlab
+238	Henry County Schools	3	4392400	2013-10	2015-06	McDonough	Georgia	United States	henrycountyschools
+239	Education Development Center, Inc.	3	4383929	2009-11	2013-08	Waltham	Massachusetts	United States	educationdevelopmentcenter
+240	The Asia Society	5	4360552	2011-01	2014-11	New York	New York	United States	asiasociety
+241	Mass Insight Education and Research Institute Inc.	7	4338625	2007-08	2024-05	Boston	Massachusetts	United States	massinsighteducationandresearchinstitute
+242	Teachers College, Columbia University	7	4316468	2006-11	2023-08	New York	New York	United States	teacherscollegecolumbiauniversity
+243	Academy for Urban School Leadership	3	4250000	2011-07	2019-09	Chicago	Illinois	United States	academyforurbanschoolleadership
+244	FullScale	3	4250000	2012-11	2015-11	Cupertino	California	United States	fullscale
+245	Whiteboard Advisors LLC	1	4244650	2023-11	2023-11	Washington	District of Columbia	United States	whiteboardadvisors
+246	Children Now	9	4235413	2011-04	2022-11	Oakland	California	United States	childrennow
+247	Dallas Independent School District	6	4194481	2010-01	2015-07	Dallas	Texas	United States	dallasindependentschooldistrict
+248	Prichard Committee for Academic Excellence	13	4194314	2009-11	2016-07	Lexington	Kentucky	United States	prichardcommitteeforacademicexcellence
+249	National Center for Research in Advanced Information and Digital Technologies	9	4176180	2012-01	2019-05	Washington DC	District of Columbia	United States	nationalcenterforresearchinadvancedinformationanddigitaltechnologies
+250	Center for Reform of School Systems Inc.	4	4169187	2011-12	2015-11	Houston	Texas	United States	centerforreformofschoolsystems
+251	California Charter Schools Association	5	4100000	2010-09	2020-10	Los Angeles	California	United States	californiacharterschoolsassociation
+252	Measured Progress, Inc.	2	4050360	2010-12	2011-07	Dover	New Hampshire	United States	measuredprogress
+253	Public Education Network	2	4001363	2009-07	2010-11	Washington	District of Columbia	United States	publiceducationnetwork
+254	University of Massachusetts Amherst	1	4000000	2026-11	2026-11	Amherst	Massachusetts	United States	universityofmassachusettsamherst
+255	Character Lab	2	3999936	2019-06	2021-08	Philadelphia	Pennsylvania	United States	characterlab
+256	National Opinion Research Center	4	3993988	2011-11	2022-10	Chicago	Illinois	United States	nationalopinionresearchcenter
+257	Future is Now	3	3925000	2011-06	2012-07	Los Angeles	California	United States	futureisnow
+258	Partnerships to Uplift Communities Lakeview Terrace	5	3907360	2011-09	2015-10	Burbank	California	United States	partnershipstoupliftcommunitieslakeviewterrace
+259	The Edcamp Foundation	2	3900000	2015-06	2017-07	Flourtown	Pennsylvania	United States	edcampfoundation
+260	Georgetown University	7	3895061	2011-04	2023-08	Washington	District of Columbia	United States	georgetownuniversity
+261	School District of Philadelphia	7	3815390	2009-11	2014-10	Philadelphia	Pennsylvania	United States	schooldistrictofphiladelphia
+262	Americas Promise-The Alliance For Youth	5	3811518	2007-05	2013-10	Washington	District of Columbia	United States	americaspromisetheallianceforyouth
+263	National Association for the Education of Young Children	1	3802025	2026-04	2026-04	Washington	District of Columbia	United States	nationalassociationfortheeducationofyoungchildren
+264	Loyola Marymount University	4	3795581	2015-05	2023-11	Los Angeles	California	United States	loyolamarymountuniversity
+265	Institute for a Competitive Workforce	3	3778914	2007-05	2009-11	Washington	District of Columbia	United States	instituteforacompetitiveworkforce
+266	FPF Education and Innovation Foundation	6	3772706	2015-10	2025-10	Washington	District of Columbia	United States	fpfeducationandinnovationfoundation
+267	National Council of Teachers of Mathematics	2	3770270	2023-08	2025-09	Reston	Virginia	United States	nationalcouncilofteachersofmathematics
+268	Center for Effective Philanthropy, Inc.	4	3668757	2011-03	2023-08	Cambridge	Massachusetts	United States	centerforeffectivephilanthropy
+269	4Point0 Schools	5	3664319	2012-11	2019-08	New Orleans	Louisiana	United States	4point0schools
+270	National Urban League Inc	4	3608261	2007-09	2024-04	New York	New York	United States	nationalurbanleague
+271	Boston Private Industry Council Inc	3	3600000	2012-11	2016-11	Boston	Massachusetts	United States	bostonprivateindustrycouncil
+272	East Baton Rouge Parish School System	2	3599026	2022-10	2023-08	Baton Rouge	Louisiana	United States	eastbatonrougeparishschoolsystem
+273	Silicon Valley Education Foundation	4	3598486	2013-10	2019-04	San Jose	California	United States	siliconvalleyeducationfoundation
+274	Degrees of Change	2	3568338	2018-10	2019-11	Tacoma	Washington	United States	degreesofchange
+275	National Assn of Latino Elected Officials Naleo Education Fund	4	3561000	2004-02	2016-10	Monterey Park	California	United States	nationalassnoflatinoelectedofficialsnaleoeducationfund
+276	Riverside Unified School District	3	3559196	2013-09	2015-06	Riverside	California	United States	riversideunifiedschooldistrict
+277	New Schools for New Orleans Inc	5	3518703	2009-10	2013-09	New Orleans	Louisiana	United States	newschoolsforneworleans
+278	Urban Institute	6	3477016	2018-11	2023-10	Washington	District of Columbia	United States	urbaninstitute
+279	MetaMetrics, Inc.	1	3468005	2010-11	2010-11	Durham	North Carolina	United States	metametrics
+280	The Fund For Transforming Education in Kentucky Inc	6	3461046	2012-11	2014-10	Frankfort	Kentucky	United States	fundfortransformingeducationinkentucky
+281	University of Delaware	3	3403855	2019-07	2021-10	Newark	Delaware	United States	universityofdelaware
+282	The King Center Charter School	1	3402417	2012-07	2012-07	Buffalo	New York	United States	kingcentercharterschool
+283	Council for a Strong America	4	3400000	2013-07	2021-11	Washington	District of Columbia	United States	councilforastrongamerica
+284	School Board of Pinellas County, Florida	3	3384626	2013-09	2015-06	Largo	Florida	United States	schoolboardofpinellascountyflorida
+285	Renaissance Philanthropy Fund	3	3348404	2024-10	2026-07	Washington	District of Columbia	United States	renaissancephilanthropyfund
+286	Odell Education, LLC	1	3344595	2017-10	2017-10	Brooklyn	New York	United States	odelleducation
+287	Skew the Script	2	3343772	2023-09	2024-03	San Antonio	Texas	United States	skewthescript
+288	The Big Picture Company	1	3315216	2009-07	2009-07	Providence	Rhode Island	United States	bigpicturecompany
+289	CSU Fullerton Auxiliary Services Corporation	2	3257526	2015-05	2016-05	Fullerton	California	United States	csufullertonauxiliaryservices
+290	Teacher Preparation Inspection-US, Inc.	2	3254182	2015-10	2016-08	Sarasota	Florida	United States	teacherpreparationinspectionus
+291	Public Advocates Inc.	4	3250000	2020-10	2024-11	San Francisco	California	United States	publicadvocates
+292	Houston Independent School District	3	3219518	2009-11	2023-08	Houston	Texas	United States	houstonindependentschooldistrict
+293	OpenUp Resources	2	3167000	2016-08	2018-01	Menlo Park	California	United States	openupresources
+294	Rivet Education, LLC	2	3155874	2022-11	2024-11	Saint Francisville	Louisiana	United States	riveteducation
+295	Kitamba, Inc.	3	3136950	2015-07	2016-07	Montclair	New Jersey	United States	kitamba
+296	Ednovo	2	3089102	2013-01	2013-07	Palo Alto	California	United States	ednovo
+297	Innosight Institute Inc	5	3039517	2008-07	2019-05	Lexington	Massachusetts	United States	innosightinstitute
+298	Schoolzilla	3	3030087	2015-11	2017-04	Oakland	California	United States	schoolzilla
+299	Consortium for School Networking	9	3026364	2011-04	2023-10	Washington	District of Columbia	United States	consortiumforschoolnetworking
+300	Ohio Excels	4	3002573	2018-10	2023-08	Columbus	Ohio	United States	ohioexcels
+301	University of Colorado Boulder	1	3000799	2024-12	2024-12	Boulder	Colorado	United States	universityofcoloradoboulder
+302	Campaign for College Opportunity	2	3000000	2020-10	2022-11	Sacramento	California	United States	campaignforcollegeopportunity
+303	New Meridian Corporation	2	3000000	2017-10	2024-07	Austin	Texas	United States	newmeridian
+304	University of Miami	1	3000000	2024-11	2024-11	Coral Gables	Florida	United States	universityofmiami
+305	Lindsay Unified School District	2	2999860	2015-10	2016-11	Lindsay	California	United States	lindsayunifiedschooldistrict
+306	Pearson Charitable Foundation	1	2999047	2011-02	2011-02	New York	New York	United States	pearsoncharitablefoundation
+307	The Highlander Institute	4	2991295	2015-07	2016-07	Providence	Rhode Island	United States	highlanderinstitute
+308	Public Impact, LLC	3	2982046	2019-10	2020-10	Carrboro	North Carolina	United States	publicimpact
+309	Georgia Department of Education	3	2969776	2009-11	2010-11	Atlanta	Georgia	United States	georgiadepartmentofeducation
+310	Camelback Ventures, Inc.	3	2962973	2015-10	2022-04	New Orleans	Louisiana	United States	camelbackventures
+311	DePaul University	3	2943671	2010-07	2013-07	Chicago	Illinois	United States	depauluniversity
+312	Deans for Impact	5	2933084	2015-02	2026-04	Austin	Texas	United States	deansforimpact
+313	Institute of Play, Inc.	2	2928713	2010-07	2014-09	New York	New York	United States	instituteofplay
+314	Association for Supervision and Curriculum Development	2	2916858	2011-02	2013-07	Alexandria	Virginia	United States	associationforsupervisionandcurriculumdevelopment
+315	Hartford Public Schools	1	2885120	2012-11	2012-11	Hartford	Connecticut	United States	hartfordpublicschools
+316	Mills College	1	2840620	2014-10	2014-10	Oakland	California	United States	millscollege
+317	America Achieves, Inc	4	2817051	2011-07	2020-03	New York	New York	United States	americaachieves
+318	National Academy of Education	3	2792756	2019-09	2026-07	Washington	District of Columbia	United States	nationalacademyofeducation
+319	The Community Foundation of San Joaquin	2	2755650	2019-09	2020-05	Stockton	California	United States	communityfoundationofsanjoaquin
+320	Migration Policy Institute	4	2750000	2016-11	2023-09	Washington	District of Columbia	United States	migrationpolicyinstitute
+321	InnovateEDU	3	2747554	2019-07	2020-04	Brooklyn	New York	United States	innovateedu
+322	The Charles Butt Foundation	2	2695596	2020-09	2023-07	San Antonio	Texas	United States	charlesbuttfoundation
+323	Charlotte-Mecklenburg Schools	6	2690743	2009-09	2013-10	Charlotte	North Carolina	United States	charlottemecklenburgschools
+324	Education Service Center Region XIII	3	2650000	2021-10	2024-08	Austin	Texas	United States	educationservicecenterregionxiii
+325	State Education Technology	7	2648457	2011-11	2019-10	Glen Burnie	Maryland	United States	stateeducationtechnology
+326	EL Education, Inc.	4	2648311	2019-07	2021-11	New York	New York	United States	eleducation
+327	Business Innovation Factory	2	2598408	2013-11	2016-09	Providence	Rhode Island	United States	businessinnovationfactory
+328	New Voice Strategies	2	2597974	2011-11	2013-10	Chicago	Illinois	United States	newvoicestrategies
+329	Equal Opportunity Schools	3	2596195	2018-09	2020-10	Seattle	Washington	United States	equalopportunityschools
+330	Battelle For Kids	5	2588069	2009-06	2013-07	Columbus	Ohio	United States	battelleforkids
+331	Turnaround for Children, Inc.	4	2580650	2016-05	2020-08	New York	New York	United States	turnaroundforchildren
+332	NWEA	2	2555016	2015-09	2018-11	Portland	Oregon	United States	nwea
+333	AASA, The School Superintendents Association	7	2524088	2011-04	2026-09	Alexandria	Virginia	United States	aasatheschoolsuperintendentsassociation
+334	Allen Institute for Artificial Intelligence	2	2506089	2023-10	2024-11	Seattle	Washington	United States	alleninstituteforartificialintelligence
+335	Waco Foundation	1	2500634	2024-09	2024-09	Waco	Texas	United States	wacofoundation
+336	Philadelphia Schools Project	1	2499210	2012-11	2012-11	Philadelphia	Pennsylvania	United States	philadelphiaschoolsproject
+337	IB Fund US Inc	1	2423679	2009-08	2009-08	Bethesda	Maryland	United States	ibfundus
+338	Kitamba MGT, LLC	1	2417015	2019-09	2019-09	Tampa	Florida	United States	kitambamgt
+339	Good Shepherd Services	1	2400000	2006-09	2006-09	New York	New York	United States	goodshepherdservices
+340	Nellie Mae Education Foundation, Inc.	3	2400000	2010-09	2016-11	Quincy	Massachusetts	United States	nelliemaeeducationfoundation
+341	LearnZillion, Inc.	4	2388325	2013-03	2015-03	Washington	District of Columbia	United States	learnzillion
+342	Public Interest Productions Inc	2	2385900	2006-02	2006-06	Santa Monica	California	United States	publicinterestproductions
+343	Inflexion, Inc.	4	2370866	2009-05	2022-08	Eugene	Oregon	United States	inflexion
+344	Ohio Association of Community Colleges	4	2323810	2015-02	2024-03	Columbus	Ohio	United States	ohioassociationofcommunitycolleges
+345	Aha Moments, Inc.	2	2310650	2024-11	2026-10	Brooklyn	New York	United States	ahamoments
+346	The National Center for Special Education in Charter Schools Inc.	3	2307747	2018-08	2021-07	New York	New York	United States	nationalcenterforspecialeducationincharterschools
+347	United Way of New York City	9	2300000	2014-10	2023-08	New York	New York	United States	unitedwayofnewyorkcity
+348	Texas 2036	5	2290957	2019-11	2025-10	Austin	Texas	United States	texas2036
+349	The Innovation Unit Limited	4	2290190	2011-11	2013-11	London		United Kingdom	innovationunitlimited
+350	The Center to Advance CTE	2	2250060	2018-10	2022-09	Silver Spring	Maryland	United States	centertoadvancecte
+351	Californians Dedicated to Education Foundation	3	2250000	2014-03	2023-11	San Francisco	California	United States	californiansdedicatedtoeducationfoundation
+352	The Bridgespan Group, Inc.	1	2237530	2009-04	2009-04	Boston	Massachusetts	United States	bridgespangroup
+353	Prince George's County Public Schools	2	2207775	2010-01	2012-05	Upper Marlboro	Maryland	United States	princegeorgescountypublicschools
+354	University of Pennsylvania	2	2206032	2011-11	2018-06	Philadelphia	Pennsylvania	United States	universityofpennsylvania
+355	Always Be Learning, Inc.	1	2200000	2017-11	2017-11	San Francisco	California	United States	alwaysbelearning
+356	Pahara Institute, Inc	2	2200000	2017-10	2023-08	Covina	California	United States	paharainstitute
+357	Spring Branch Independent School District	1	2192636	2012-11	2012-11	Houston	Texas	United States	springbranchindependentschooldistrict
+358	Education Service Center Region IV of Texas	3	2186254	2018-10	2021-06	Houston	Texas	United States	educationservicecenterregionivoftexas
+359	National Academy of Sciences	4	2183254	2011-12	2024-11	Washington	District of Columbia	United States	nationalacademyofsciences
+360	Bridgeport Public Schools	2	2182716	2013-01	2013-09	Bridgeport	Connecticut	United States	bridgeportpublicschools
+361	Partners for Developing Futures Inc.	1	2173253	2010-10	2010-10	Broomfield	Colorado	United States	partnersfordevelopingfutures
+362	Conexion Americas	2	2150149	2015-10	2018-04	Nashville	Tennessee	United States	conexionamericas
+363	ASSISTments Foundation Inc	2	2148185	2020-10	2025-08	Worcester	Massachusetts	United States	assistmentsfoundation
+364	EdSurge	6	2143472	2011-07	2016-09	Burlingame	California	United States	edsurge
+365	Results for America	2	2120966	2020-06	2021-07	Washington	District of Columbia	United States	resultsforamerica
+366	New Technology Network, LLC	1	2112080	2010-12	2010-12	Napa	California	United States	newtechnologynetwork
+367	Californians for Justice Education Fund, Inc.	3	2100010	2020-10	2024-01	San Francisco	California	United States	californiansforjusticeeducationfund
+368	National Literacy Project Inc.	3	2096112	2011-10	2016-11	Tallahassee	Florida	United States	nationalliteracyproject
+369	TeachFX, Inc.	3	2079024	2021-10	2023-11	Menlo Park	California	United States	teachfx
+370	KnowledgeWorks Foundation	5	2070691	2012-02	2021-07	Cincinnati	Ohio	United States	knowledgeworksfoundation
+371	Inland Empire Community Foundation	3	2042000	2020-05	2023-11	Riverside	California	United States	inlandempirecommunityfoundation
+372	NBCUniversal Media, LLC	1	2033500	2010-07	2010-07	Universal City	California	United States	nbcuniversalmedia
+373	Philanthropy Ohio	5	2025002	2009-07	2024-03	Columbus	Ohio	United States	philanthropyohio
+374	Rennie Center for Education Research & Policy, Inc.	3	2024370	2014-11	2016-11	Boston	Massachusetts	United States	renniecenterforeducationresearchpolicy
+375	Florida Philanthropic Network Inc.	4	2016006	2016-10	2025-10	Tampa	Florida	United States	floridaphilanthropicnetwork
+376	Center on Education Policy	3	2011546	2006-07	2009-09	Washington	District of Columbia	United States	centeroneducationpolicy
+377	Parent Institute for Quality Education, Inc	4	2007048	2015-09	2023-10	National City	California	United States	parentinstituteforqualityeducation
+378	CommonLit	2	2002756	2020-05	2020-11	Washington	District of Columbia	United States	commonlit
+379	Recovery School District	2	2002219	2009-10	2011-07	New Orleans	Louisiana	United States	recoveryschooldistrict
+380	Reach Management, LLC	1	2000872	2015-10	2015-10	Palo Alto	California	United States	reachmanagement
+381	California Community Foundation	2	2000000	2020-05	2022-11	Los Angeles	California	United States	californiacommunityfoundation
+382	New York Hall Of Science	1	2000000	2012-07	2012-07	Queens	New York	United States	newyorkhallofscience
+383	CoreSpring Inc.	1	1999431	2015-06	2015-06	New York	New York	United States	corespring
+384	Discovery Education Inc	1	1978563	2024-11	2024-11	Charlotte	North Carolina	United States	discoveryeducation
+385	Quill	4	1975466	2013-07	2020-11	New York	New York	United States	quill
+386	Community Initiatives	3	1959999	2019-10	2024-06	Oakland	California	United States	communityinitiatives
+387	The Mind Trust Inc.	2	1959334	2011-08	2012-10	Indianapolis	Indiana	United States	mindtrust
+388	Memphis City Schools	4	1954040	2009-11	2012-05	Memphis	Tennessee	United States	memphiscityschools
+389	American Youth Policy Forum	4	1950286	2003-03	2007-11	Washington	District of Columbia	United States	americanyouthpolicyforum
+390	Baton Rouge Area Foundation	4	1943219	2009-11	2014-11	Baton Rouge	Louisiana	United States	batonrougeareafoundation
+391	The Center for Better Schools	4	1935130	2011-07	2016-10	Newport	Rhode Island	United States	centerforbetterschools
+392	Community Wealth Partners	1	1928024	2021-10	2021-10	Washington	District of Columbia	United States	communitywealthpartners
+393	Rose Community Foundation	5	1926744	2013-10	2016-11	Denver	Colorado	United States	rosecommunityfoundation
+394	The Young People's Project	4	1904376	2021-01	2024-07	Cambridge	Massachusetts	United States	youngpeoplesproject
+395	Black Teacher Collaborative	4	1899999	2017-11	2021-07	Atlanta	Georgia	United States	blackteachercollaborative
+396	Institute for Healthcare Improvement	3	1893154	2019-10	2023-03	Boston	Massachusetts	United States	instituteforhealthcareimprovement
+397	Leadership Conference Education Fund, Inc.	3	1878355	2007-09	2015-10	Washington	District of Columbia	United States	leadershipconferenceeducationfund
+398	The Get Schooled Foundation	2	1875601	2015-02	2019-10	Seattle	Washington	United States	getschooledfoundation
+399	Businesses United in Investing, Lending and Development	3	1850000	2020-10	2022-09	Redwood City	California	United States	businessesunitedininvestinglendinganddevelopment
+400	The Woodrow Wilson National Fellowship Foundation	3	1850000	2011-05	2019-02	Princeton	New Jersey	United States	woodrowwilsonnationalfellowshipfoundation
+401	University of California, Irvine	2	1850000	2011-11	2012-01	Irvine	California	United States	universityofcaliforniairvine
+402	Mastery Charter High School	2	1849206	2010-11	2013-09	Philadelphia	Pennsylvania	United States	masterycharterhighschool
+403	Congregations Organized for Prophetic Engagement	4	1826970	2016-10	2023-10	San Bernardino	California	United States	congregationsorganizedforpropheticengagement
+404	Riverside County Office of Education	2	1826047	2015-09	2017-02	Riverside	California	United States	riversidecountyofficeofeducation
+405	Community College League of California	6	1809790	2019-11	2024-11	Sacramento	California	United States	communitycollegeleagueofcalifornia
+406	Northwest Regional Education Service District	2	1804567	2018-08	2020-09	Hillsboro	Oregon	United States	northwestregionaleducationservicedistrict
+407	Californians Together	3	1801529	2019-11	2023-10	Long Beach	California	United States	californianstogether
+408	LearnPlatform, Inc	3	1797816	2015-09	2020-10	Raleigh	North Carolina	United States	learnplatform
+409	Committee for Economic Development	3	1796298	2004-05	2011-07	Washington	District of Columbia	United States	committeeforeconomicdevelopment
+410	Hispanas Organized for Political Equality	3	1794915	2019-11	2023-10	Los Angeles	California	United States	hispanasorganizedforpoliticalequality
+411	Big Picture Learning	2	1788000	2020-01	2021-07	Providence	Rhode Island	United States	bigpicturelearning
+412	Tutor.com, Inc.	1	1784793	2010-11	2010-11	New York	New York	United States	tutorcom
+413	Adams County School District No. 50	2	1774281	2011-01	2011-07	Westminster	Colorado	United States	adamscountyschooldistrictno50
+414	NYSUT Education and Learning Trust	2	1745813	2012-11	2013-11	Latham	New York	United States	nysuteducationandlearningtrust
+415	LA Promise Fund	1	1742469	2018-10	2018-10	Los Angeles	California	United States	lapromisefund
+416	New York University	6	1722369	2010-05	2023-08	New York	New York	United States	newyorkuniversity
+417	Shasta County Office of Education	2	1718766	2015-09	2016-05	Redding	California	United States	shastacountyofficeofeducation
+418	Uncommon Knowledge and Achievement, Inc.	1	1700011	2010-11	2010-11	New York	New York	United States	uncommonknowledgeandachievement
+419	Education Partnership of the Permian Basin	2	1662264	2025-06	2026-02	Midland	Texas	United States	educationpartnershipofthepermianbasin
+420	Government Finance Officers Association of the United States and Canada	2	1660262	2013-02	2015-10	Chicago	Illinois	United States	governmentfinanceofficersassociationoftheunitedstatesandcanada
+421	Hispanic Federation, Inc.	6	1660000	2016-08	2024-07	New York	New York	United States	hispanicfederation
+422	Texas Charter Schools Association	4	1650000	2009-05	2018-09	Austin	Texas	United States	texascharterschoolsassociation
+423	Search Institute	3	1633795	2020-10	2021-07	Minneapolis	Minnesota	United States	searchinstitute
+424	Children First Fund: the Chicago Public School Foundation	3	1633613	2014-02	2023-08	Chicago	Illinois	United States	childrenfirstfundthechicagopublicschoolfoundation
+425	MyVillage Project	3	1624700	2024-07	2026-08	Jacksonville	Florida	United States	myvillageproject
+426	Common Application	1	1611787	2019-12	2019-12	Arlington	Virginia	United States	commonapplication
+427	Prisms of Reality Inc.	2	1607840	2022-10	2023-11	San Francisco	California	United States	prismsofreality
+428	University of Central Florida Foundation Inc.	2	1603055	2011-07	2012-03	Orlando	Florida	United States	universityofcentralfloridafoundation
+429	Los Angeles Parents Union	2	1600738	2010-09	2012-03	Los Angeles	California	United States	losangelesparentsunion
+430	The Children's Aid Society	2	1600000	2020-05	2021-06	New York	New York	United States	childrensaidsociety
+431	Creative Commons Corporation	2	1599687	2011-06	2013-07	Mountain View	California	United States	creativecommons
+432	The Learning First Group	1	1582740	2015-08	2015-08	Collingwood	Victoria	Australia	learningfirstgroup
+433	Data Foundation	2	1550000	2020-10	2022-08	Washington	District of Columbia	United States	datafoundation
+434	NEO Philanthropy, Inc	1	1550000	2006-10	2006-10	New York	New York	United States	neophilanthropy
+435	Southeast Asia Resource Action Center	3	1550000	2007-09	2023-08	Washington	District of Columbia	United States	southeastasiaresourceactioncenter
+436	E Line Ventures LLC	1	1544748	2010-11	2010-11	New York	New York	United States	elineventures
+437	Community Center for Education Results	1	1515802	2018-08	2018-08	Seattle	Washington	United States	communitycenterforeducationresults
+438	Shift Results	2	1511664	2019-11	2021-05	Seattle	Washington	United States	shiftresults
+439	Tennessee Association of Business Foundation	2	1509751	2013-11	2018-07	Nashville	Tennessee	United States	tennesseeassociationofbusinessfoundation
+440	Council for Aid to Education Inc.	1	1508882	2010-10	2010-10	New York	New York	United States	councilforaidtoeducation
+441	Teachley	2	1504700	2018-11	2024-10	New York	New York	United States	teachley
+442	LEV Foundation	2	1503000	2009-10	2012-05	Seattle	Washington	United States	levfoundation
+443	A+ Schools: Pittsburgh's Community Alliance For Public Education	3	1501863	2011-04	2015-01	Pittsburgh	Pennsylvania	United States	aschoolspittsburghscommunityallianceforpubliceducation
+444	Eedi LTD	1	1500000	2026-06	2026-06	London		United Kingdom	eedi
+445	Focusing Philanthropy	1	1500000	2026-09	2026-09	Santa Monica	California	United States	focusingphilanthropy
+446	Niswonger Foundation	1	1500000	2010-11	2010-11	Greeneville	Tennessee	United States	niswongerfoundation
+447	Urban One, Inc.	1	1499998	2016-11	2016-11	Silver Spring	Maryland	United States	urbanone
+448	Project Evident, Inc.	1	1495473	2023-09	2023-09	Boston	Massachusetts	United States	projectevident
+449	San Diego Foundation	2	1490990	2023-10	2023-11	San Diego	California	United States	sandiegofoundation
+450	Measurement Incorporated	1	1490639	2020-08	2020-08	Durham	North Carolina	United States	measurement
+451	100 Black Men of America, Inc.	2	1483531	2013-10	2016-11	Atlanta	Georgia	United States	100blackmenofamerica
+452	The National Academies of Sciences, Engineering, and Medicine	3	1482857	2020-05	2025-10	Washington	District of Columbia	United States	nationalacademiesofsciencesengineeringandmedicine
+453	Coursemojo	3	1475155	2023-03	2024-10	Jersey City	New Jersey	United States	coursemojo
+454	PeerForward	1	1470457	2009-05	2009-05	Washington	District of Columbia	United States	peerforward
+455	Joan Ganz Cooney Center for Educational Media and Research Inc	1	1466983	2012-11	2012-11	New York	New York	United States	joanganzcooneycenterforeducationalmediaandresearch
+456	Education Writers Association	4	1464196	2003-09	2021-07	Washington	District of Columbia	United States	educationwritersassociation
+457	Center for Educational Effectiveness, Inc.	2	1461549	2019-11	2020-11	Redmond	Washington	United States	centerforeducationaleffectiveness
+458	Allovue, LLC	1	1452416	2023-10	2023-10	Folsom	California	United States	allovue
+459	Family Engagement Lab	1	1450000	2024-10	2024-10	San Francisco	California	United States	familyengagementlab
+460	Kern County Superintendent of Schools	1	1450000	2026-05	2026-05	Bakersfield	California	United States	kerncountysuperintendentofschools
+461	The Emancipation Group LLC	1	1450000	2026-11	2026-11	Silver Spring	Maryland	United States	emancipationgroup
+462	Act Inc	1	1445269	2009-09	2009-09	Iowa City	Iowa	United States	act
+463	National Center For Educational Achievement	2	1444377	2007-04	2007-11	Austin	Texas	United States	nationalcenterforeducationalachievement
+464	Center for Inspired Teaching	2	1442644	2010-07	2012-11	Washington	District of Columbia	United States	centerforinspiredteaching
+465	Purdue University	1	1432262	2010-07	2010-07	West Lafayette	Indiana	United States	purdueuniversity
+466	Brookings Institution	3	1431826	2010-07	2011-11	Washington	District of Columbia	United States	brookingsinstitution
+467	Plexus Institute, Inc.	1	1420345	2013-11	2013-11	Washington	District of Columbia	United States	plexusinstitute
+468	American Enterprise Institute	5	1408780	2007-11	2021-10	Washington	District of Columbia	United States	americanenterpriseinstitute
+469	Success Academy Charter Schools Inc	3	1400000	2014-10	2025-12	New York	New York	United States	successacademycharterschools
+470	Array Education, Inc.	1	1373916	2023-10	2023-10	New York	New York	United States	arrayeducation
+471	Grantmakers for Education	12	1356650	2004-11	2023-03	Portland	Oregon	United States	grantmakersforeducation
+472	Edia Learning, Inc.	2	1349950	2024-11	2025-11	New York	New York	United States	edialearning
+473	Motion Math, Inc.	1	1348000	2013-10	2013-10	San Francisco	California	United States	motionmath
+474	Military Child Education Coalition	4	1341636	2008-10	2017-09	Harker Heights	Texas	United States	militarychildeducationcoalition
+475	Center for Education Reform	4	1328356	2010-06	2016-08	Washington	District of Columbia	United States	centerforeducationreform
+476	UPchieve Inc.	4	1323561	2021-05	2023-09	Brooklyn	New York	United States	upchieve
+477	Fayette County Public Schools	3	1319800	2011-06	2013-06	Lexington	Kentucky	United States	fayettecountypublicschools
+478	Consortium of Florida Education Foundations Inc	5	1315839	2014-10	2024-05	Gainesville	Florida	United States	consortiumoffloridaeducationfoundations
+479	CAST, Inc.	2	1299542	2010-10	2011-11	Wakefield	Massachusetts	United States	cast
+480	GO Public Schools	3	1299224	2015-05	2019-10	Oakland	California	United States	gopublicschools
+481	California Mathematics Council	2	1299006	2024-10	2026-08	Escondido	California	United States	californiamathematicscouncil
+482	Pennsylvania Department of Education	2	1295754	2010-05	2010-11	Harrisburg	Pennsylvania	United States	pennsylvaniadepartmentofeducation
+483	Code.org	2	1293695	2023-11	2025-10	Seattle	Washington	United States	codeorg
+484	Lancaster-Lebanon Intermediate Unit 13	2	1290727	2010-06	2011-07	Lancaster	Pennsylvania	United States	lancasterlebanonintermediateunit13
+485	Local Initiatives Support Corporation	3	1287500	2009-08	2014-09	New York	New York	United States	localinitiativessupport
+486	Team Pennsylvania Foundation	2	1281730	2008-11	2012-07	Harrisburg	Pennsylvania	United States	teampennsylvaniafoundation
+487	Cristo Rey Network	5	1267767	2004-10	2011-11	Chicago	Illinois	United States	cristoreynetwork
+488	Boston University	3	1260275	2021-11	2026-11	Boston	Massachusetts	United States	bostonuniversity
+489	Education Cities, Inc	2	1250000	2014-06	2016-07	Memphis	Tennessee	United States	educationcities
+490	NCSL Foundation for State Legislatures	5	1231718	2003-07	2008-05	Denver	Colorado	United States	ncslfoundationforstatelegislatures
+491	National Center for the Improvement of Educational Assessment Inc.	2	1220136	2009-11	2013-11	Dover	New Hampshire	United States	nationalcenterfortheimprovementofeducationalassessment
+492	Change the Equation Inc	2	1200000	2010-10	2012-10	Washington	District of Columbia	United States	changetheequation
+493	Convergence Center for Policy Resolution	1	1200000	2016-07	2016-07	Washington	District of Columbia	United States	convergencecenterforpolicyresolution
+494	Postsecondary National Policy Institute	1	1200000	2021-07	2021-07	Washington	District of Columbia	United States	postsecondarynationalpolicyinstitute
+495	Young Futures	1	1200000	2026-10	2026-10	Berkeley	California	United States	youngfutures
+496	ExpandED Schools Inc.	1	1199980	2022-11	2022-11	New York	New York	United States	expandedschools
+497	Charter Board Partners	1	1198443	2016-05	2016-05	Washington	District of Columbia	United States	charterboardpartners
+498	The Leadership Academy	1	1196020	2021-10	2021-10	Long Island City	New York	United States	leadershipacademy
+499	San Bernardino County Superintendent of Schools	1	1181900	2015-09	2015-09	San Bernardino	California	United States	sanbernardinocountysuperintendentofschools
+500	Mikva Challenge	1	1177659	2020-11	2020-11	Chicago	Illinois	United States	mikvachallenge
+501	Rocketship Education	4	1176000	2011-07	2013-09	Redwood City	California	United States	rocketshipeducation
+502	The Texas Tribune	2	1172725	2022-02	2023-09	Austin	Texas	United States	texastribune
+503	Great Minds PBC	1	1166834	2026-03	2026-03	Washington	District of Columbia	United States	greatminds
+504	District School Board of Putnam County	1	1161875	2025-09	2025-09	Palatka	Florida	United States	districtschoolboardofputnamcounty
+505	The George Washington University	2	1159447	2013-07	2015-08	Washington	District of Columbia	United States	georgewashingtonuniversity
+506	National Equity Project	3	1155350	2019-08	2021-10	Oakland	California	United States	nationalequityproject
+507	Curriculum Associates, LLC	1	1146949	2024-10	2024-10	North Billerica	Massachusetts	United States	curriculumassociates
+508	Illinois Institute of Technology	1	1144856	2010-11	2010-11	Chicago	Illinois	United States	illinoisinstituteoftechnology
+509	National School Boards Association	2	1136626	2024-11	2026-08	Alexandria	Virginia	United States	nationalschoolboardsassociation
+510	Loyola University of Chicago	3	1110589	2019-06	2020-10	Chicago	Illinois	United States	loyolauniversityofchicago
+511	State of Rhode Island	2	1100000	2021-02	2021-08	Providence	Rhode Island	United States	stateofrhodeisland
+512	Village Education Tutors Foundation	2	1100000	2021-01	2021-07	Wilmington	Delaware	United States	villageeducationtutorsfoundation
+513	Youth Guidance	2	1100000	2020-09	2021-10	Chicago	Illinois	United States	youthguidance
+514	Idea Public Schools	4	1099840	2010-10	2015-10	Weslaco	Texas	United States	ideapublicschools
+515	Echoing Green	3	1099015	2019-09	2020-10	New York	New York	United States	echoinggreen
+516	Committee for Children	2	1098581	2021-10	2023-08	Seattle	Washington	United States	committeeforchildren
+517	Mastory	2	1098388	2021-02	2021-08	Debrecen	Hajdú-Bihar	Hungary	mastory
+518	FHI Partners LLC	3	1095484	2020-07	2021-11	Durham	North Carolina	United States	fhipartners
+519	Achieve Atlanta	2	1086708	2018-07	2021-10	Atlanta	Georgia	United States	achieveatlanta
+520	The Lean Lab	2	1076500	2019-05	2020-02	Kansas City	Missouri	United States	leanlab
+521	Learning First Alliance	3	1076137	2006-11	2015-10	Alexandria	Virginia	United States	learningfirstalliance
+522	Delivery Associates Ltd - US	1	1073983	2026-10	2026-10	New York	New York	United States	deliveryassociatesltdus
+523	Colorado Succeeds	4	1060000	2013-09	2017-03	Denver	Colorado	United States	coloradosucceeds
+524	New Haven Public Schools	2	1054375	2013-01	2013-10	New Haven	Connecticut	United States	newhavenpublicschools
+525	Leadership in Mathematics Education	2	1049434	2024-08	2026-10	Englewood	Colorado	United States	leadershipinmathematicseducation
+526	TEACHMEducation Group Inc.	1	1039804	2023-07	2023-07	Cambridge	New York	United States	teachmeducationgroup
+527	National Black Child Development Institute Inc.	1	1007330	2023-08	2023-08	Silver Spring	Maryland	United States	nationalblackchilddevelopmentinstitute
+528	Study Group	1	1000806	2019-06	2019-06		New York	United States	studygroup
+529	United Way Inc	1	1000330	2009-01	2009-01	Los Angeles	California	United States	unitedway
+530	Schott Foundation	3	1000285	2019-09	2023-09	Cambridge	Massachusetts	United States	schottfoundation
+531	Assets Under Movement, Inc.	1	1000000	2025-11	2025-11	Washington	District of Columbia	United States	assetsundermovement
+532	Central Valley Community Foundation	1	1000000	2019-11	2019-11	Fresno	California	United States	centralvalleycommunityfoundation
+533	Kingmakers of Oakland	1	1000000	2021-10	2021-10	Oakland	California	United States	kingmakersofoakland
+534	Public Policy Institute of California	1	1000000	2021-11	2021-11	San Francisco	California	United States	publicpolicyinstituteofcalifornia
+535	Learning Data Insights	1	999995	2026-10	2026-10	Davis	California	United States	learningdatainsights
+536	Claremont Graduate University	1	999606	2022-06	2022-06	Claremont	California	United States	claremontgraduateuniversity
+537	Grantmakers of Western Pennsylvania	1	999600	2019-10	2019-10	Pittsburgh	Pennsylvania	United States	grantmakersofwesternpennsylvania
+538	Kentucky Chamber Foundation, Inc.	3	998343	2011-11	2016-11	Frankfort	Kentucky	United States	kentuckychamberfoundation
+539	Playlab	3	995000	2024-12	2026-11	Union City	California	United States	playlab
+540	Seattle Foundation	1	994750	2020-10	2020-10	Seattle	Washington	United States	seattlefoundation
+541	NCB Capital Impact	2	989373	2005-03	2010-04	Arlington	Virginia	United States	ncbcapitalimpact
+542	Cignition, Inc.	2	988650	2018-11	2020-10	San Mateo	California	United States	cignition
+543	New York Urban League	7	980294	2014-11	2025-09	New York	New York	United States	newyorkurbanleague
+544	Stemuli	1	977354	2023-10	2023-10	Dallas	Texas	United States	stemuli
+545	National Paideia Center Inc	2	958163	2013-01	2014-07	Asheville	North Carolina	United States	nationalpaideiacenter
+546	Public Agenda	3	956310	2009-03	2013-10	Brooklyn	New York	United States	publicagenda
+547	Santa Cruz County Office of Education	2	955608	2015-08	2016-06	Santa Cruz	California	United States	santacruzcountyofficeofeducation
+548	Family Health International	1	950000	2025-04	2025-04	Durham	North Carolina	United States	familyhealthinternational
+549	iCivics, Inc.	4	950000	2013-07	2021-06	Cambridge	Massachusetts	United States	icivics
+550	Boston Public Schools	4	949906	2010-09	2015-11	Roxbury	Massachusetts	United States	bostonpublicschools
+551	TED Foundation, Inc.	1	948346	2021-11	2021-11	New York	New York	United States	tedfoundation
+552	Corporation for Public Broadcasting	2	945040	2010-11	2011-02	Washington	District of Columbia	United States	corporationforpublicbroadcasting
+553	Jumoke Academy Inc	1	942092	2012-11	2012-11	Hartford	Connecticut	United States	jumokeacademy
+554	American Architectural Foundation	2	939040	2014-07	2015-07	Washington	District of Columbia	United States	americanarchitecturalfoundation
+555	Friendship Public Charter School	1	937088	2009-11	2009-11	Washington	District of Columbia	United States	friendshippubliccharterschool
+556	Pennsylvania Partnerships for Children	3	935859	2010-09	2014-06	Harrisburg	Pennsylvania	United States	pennsylvaniapartnershipsforchildren
+557	Civic Builders Inc.	2	935000	2013-09	2014-11	New York	New York	United States	civicbuilders
+558	Massachusetts Business Alliance for Education, Inc.	4	926431	2010-06	2017-09	Boston	Massachusetts	United States	massachusettsbusinessallianceforeducation
+559	Leadership for Educational Achievement Foundation Inc.	2	925036	2014-09	2015-11	Albany	New York	United States	leadershipforeducationalachievementfoundation
+560	Valor Collegiate Academies	2	925000	2018-09	2020-10	Nashville	Tennessee	United States	valorcollegiateacademies
+561	FSG, Inc.	3	912531	2009-09	2016-09	Boston	Massachusetts	United States	fsg
+562	Research Foundation for the State University of New York	4	911642	2010-10	2021-10	Albany	New York	United States	researchfoundationforthestateuniversityofnewyork
+563	CenterPoint Education Solutions	2	905500	2018-10	2020-03	Washington	District of Columbia	United States	centerpointeducationsolutions
+564	PeopleFirst Partnership	2	901637	2014-02	2018-08	Memphis	Tennessee	United States	peoplefirstpartnership
+565	Southern Governors' Association of The Council of State Governments	1	900873	2005-09	2005-09	Washington	District of Columbia	United States	southerngovernorsassociationofthecouncilofstategovernments
+566	PARCC Inc.	1	894836	2014-11	2014-11	Washington	District of Columbia	United States	parcc
+567	Illinois Network Of Charter Schools	2	881800	2011-09	2014-03	Chicago	Illinois	United States	illinoisnetworkofcharterschools
+568	YR Media	2	875000	2021-09	2021-10	Oakland	California	United States	yrmedia
+569	Society for Research on Educational Effectiveness	5	874084	2013-09	2026-06	Rockville	Maryland	United States	societyforresearchoneducationaleffectiveness
+570	The 74 Media, Inc.	2	866000	2016-08	2022-01	New York	New York	United States	74media
+571	Kyron Learning	1	854716	2023-11	2023-11	Los Altos	California	United States	kyronlearning
+572	Lipscomb University	2	849894	2015-07	2018-07	Nashville	Tennessee	United States	lipscombuniversity
+573	DreamBox Learning, Inc.	2	845350	2015-11	2023-09	Bellevue	Washington	United States	dreamboxlearning
+574	Michael & Susan Dell Foundation	2	844371	2019-10	2021-10	Austin	Texas	United States	michaelsusandellfoundation
+575	National Indian Education Association	2	844230	2007-09	2009-08	Washington	District of Columbia	United States	nationalindianeducationassociation
+576	Leadership Florida Statewide Community Foundation, Inc.	4	840029	2014-09	2020-10	Tallahassee	Florida	United States	leadershipfloridastatewidecommunityfoundation
+577	Knox County Schools	1	840000	2013-06	2013-06	Knoxville	Tennessee	United States	knoxcountyschools
+578	California County Superintendents	2	825000	2025-02	2025-10	Sacramento	California	United States	californiacountysuperintendents
+579	Colorado League of Charter Schools	1	818471	2011-11	2011-11	Denver	Colorado	United States	coloradoleagueofcharterschools
+580	Internationals Network For Public Schools Inc	4	815900	2010-03	2020-09	New York	New York	United States	internationalsnetworkforpublicschools
+581	Glen Price Group	2	809736	2021-10	2025-05	El Cerrito	California	United States	glenpricegroup
+582	Woot Math	2	800357	2018-11	2019-11	Boulder	Colorado	United States	wootmath
+583	National Newspaper Publishers Association, Inc.	1	800000	2021-09	2021-09	Washington	District of Columbia	United States	nationalnewspaperpublishersassociation
+584	Sacramento County Office of Education	2	799960	2014-10	2025-07	Sacramento	Washington	United States	sacramentocountyofficeofeducation
+585	Transforming Education, Inc	2	794609	2018-10	2019-11	Boston	Massachusetts	United States	transformingeducation
+586	Greater Good Studio	1	791367	2020-10	2020-10	Chicago	Illinois	United States	greatergoodstudio
+587	LearnLaunch Institute	4	788489	2015-08	2016-12	Boston	Massachusetts	United States	learnlaunchinstitute
+588	Mexican American Legal Defense and Educational Fund	2	775076	2007-09	2009-08	Los Angeles	California	United States	mexicanamericanlegaldefenseandeducationalfund
+589	Education Sector Inc	2	775000	2006-09	2011-03	Washington	District of Columbia	United States	educationsector
+590	LULAC Institute Inc.	2	770022	2008-03	2009-09	Washington	District of Columbia	United States	lulacinstitute
+591	CSG Justice Center	2	769576	2010-03	2011-07	Lexington	Kentucky	United States	csgjusticecenter
+592	National School Boards Association Inc	1	755603	2009-04	2009-04	Alexandria	Virginia	United States	nationalschoolboardsassociation
+593	University of California, Davis	2	750656	2021-06	2023-11	Davis	California	United States	universityofcaliforniadavis
+594	Student Leadership Network	2	750500	2019-08	2020-10	New York	New York	United States	studentleadershipnetwork
+595	Global Impact	1	750362	2026-05	2026-05	Washington	District of Columbia	United States	globalimpact
+596	Central Kentucky Education Cooperative	2	750000	2016-06	2016-10	Lexington	Kentucky	United States	centralkentuckyeducationcooperative
+597	Excelencia in Education	1	750000	2011-11	2011-11	Washington	District of Columbia	United States	excelenciaineducation
+598	ILID Inc	2	750000	2013-10	2014-06	Pennington	New Jersey	United States	ilid
+599	National Public Radio, Inc.	1	750000	2006-12	2006-12	Washington	District of Columbia	United States	nationalpublicradio
+600	Crocus, LLC	1	749976	2020-09	2020-09	Washington	District of Columbia	United States	crocus
+601	Kids First Chicago for Education	5	749369	2012-10	2018-10	Chicago	Illinois	United States	kidsfirstchicagoforeducation
+602	Institute for the Study of Knowledge Management in Education	2	749078	2012-11	2014-06	Half Moon Bay	California	United States	instituteforthestudyofknowledgemanagementineducation
+603	Puget Sound Educational Service District	2	747455	2013-07	2020-11	Renton	Washington	United States	pugetsoundeducationalservicedistrict
+604	Crossroads Education	1	744550	2018-11	2018-11	Indianapolis	Indiana	United States	crossroadseducation
+605	Reasoning Mind, Inc.	1	742996	2011-01	2011-01	Houston	Texas	United States	reasoningmind
+606	Community Design Partners	4	741107	2020-07	2023-06	Portland	Oregon	United States	communitydesignpartners
+607	Advancement Through Opportunity and Knowledge Incorporated	1	729916	2010-11	2010-11	Los Angeles	California	United States	advancementthroughopportunityandknowledge
+608	National Association of Secondary School Principals	2	723300	2004-06	2005-10	Reston	Virginia	United States	nationalassociationofsecondaryschoolprincipals
+609	University of Massachusetts Boston	1	721736	2012-04	2012-04	Boston	Massachusetts	United States	universityofmassachusettsboston
+610	Danielson Group	1	717994	2020-08	2020-08	Chicago	Illinois	United States	danielsongroup
+611	Rodel Charitable Foundation DE	4	715945	2010-09	2023-10	Wilmington	Delaware	United States	rodelcharitablefoundationde
+612	Preva Group, LLC	1	715415	2015-11	2015-11	Bainbridge Island	Washington	United States	prevagroup
+613	Civic News Company	2	700000	2022-05	2023-09	New York	New York	United States	civicnewscompany
+614	Texas Community College Education Initiative	2	700000	2018-09	2020-08	Austin	Texas	United States	texascommunitycollegeeducationinitiative
+615	National Conference on Citizenship	1	699995	2007-11	2007-11	Washington	District of Columbia	United States	nationalconferenceoncitizenship
+616	JUMP Math	1	698587	2012-10	2012-10	Toronto	Ontario	Canada	jumpmath
+617	Magma Math	1	697910	2024-11	2024-11	Palo Alto	California	United States	magmamath
+618	Snorkl, Inc	1	694347	2025-11	2025-11	San Diego	California	United States	snorkl
+619	Chattanooga-Hamilton County Public Education Fund	2	684014	2015-10	2017-11	Chattanooga	Tennessee	United States	chattanoogahamiltoncountypubliceducationfund
+620	Goddard-Riverside Community Center	3	675007	2018-10	2024-08	New York	New York	United States	goddardriversidecommunitycenter
+621	Mid Atlantic Equity Consortium	3	675000	2019-08	2022-10	Bethesda	Maryland	United States	midatlanticequityconsortium
+622	Pennsylvania Business Council Education Foundation	4	674309	2010-02	2014-10	Harrisburg	Pennsylvania	United States	pennsylvaniabusinesscouncileducationfoundation
+623	Jefferson Parish Public School System	3	668707	2012-11	2013-11	Harvey	Louisiana	United States	jeffersonparishpublicschoolsystem
+624	Jacksonville Public Education Fund Inc.	3	663838	2016-07	2017-09	Jacksonville	Florida	United States	jacksonvillepubliceducationfund
+625	Executive Office of Education for the Commonwealth of Massachusetts	1	650000	2010-11	2010-11	Boston	Massachusetts	United States	executiveofficeofeducationforthecommonwealthofmassachusetts
+626	Louisiana Association of Public Charter Schools	2	650000	2011-04	2012-11	New Orleans	Louisiana	United States	louisianaassociationofpubliccharterschools
+627	Michigan State University	1	650000	2013-04	2013-04	East Lansing	Michigan	United States	michiganstateuniversity
+628	Shelby County Schools Education Foundation	2	650000	2012-03	2013-06	Bartlett	Tennessee	United States	shelbycountyschoolseducationfoundation
+629	Technology for Education Consortium	2	650000	2017-03	2019-10	San Diego	California	United States	technologyforeducationconsortium
+630	Council For Excellence In Government	3	648266	2005-11	2007-11	Washington	District of Columbia	United States	councilforexcellenceingovernment
+631	Partnership for Learning	1	643881	2009-03	2009-03	Seattle	Washington	United States	partnershipforlearning
+632	Young Invincibles	4	630000	2022-09	2024-09	Washington	District of Columbia	United States	younginvincibles
+633	Florida Virtual School	1	626327	2010-11	2010-11	Orlando	Florida	United States	floridavirtualschool
+634	Rutgers, The State University of New Jersey	1	623035	2013-11	2013-11	Newark	New Jersey	United States	rutgersthestateuniversityofnewjersey
+635	United States Conference of Mayors	1	622267	2004-12	2004-12	Washington	District of Columbia	United States	unitedstatesconferenceofmayors
+636	North Carolina Business Leaders for Education	3	614001	2018-10	2019-10	Cary	North Carolina	United States	northcarolinabusinessleadersforeducation
+637	Center for Leadership and Educational Equity	1	600243	2018-08	2018-08	Providence	Rhode Island	United States	centerforleadershipandeducationalequity
+638	Citizen Schools, Inc.	2	600000	2015-08	2016-07	Boston	Massachusetts	United States	citizenschools
+639	Daviess County Public Schools	2	600000	2011-06	2011-06	Owensboro	Kentucky	United States	daviesscountypublicschools
+640	Kenton County School District	2	600000	2011-06	2011-06	Ft. Wright	Kentucky	United States	kentoncountyschooldistrict
+641	Learn to Earn Dayton	2	600000	2022-07	2024-03	Dayton	Ohio	United States	learntoearndayton
+642	Los Angeles County Office of Education	1	600000	2025-08	2025-08	Downey	California	United States	losangelescountyofficeofeducation
+643	U.S. Department of Education	2	600000	2012-04	2013-12	Washington	District of Columbia	United States	usdepartmentofeducation
+644	Air Tutors, LLC	1	598288	2020-10	2020-10	Stockton	California	United States	airtutors
+645	California Commission on Teacher Credentialing	2	595400	2021-09	2025-08	Sacramento	California	United States	californiacommissiononteachercredentialing
+646	University of Denver	2	594530	2011-11	2012-11	Denver	Colorado	United States	universityofdenver
+647	Florida State University Research Foundation Inc.	1	594035	2011-07	2011-07	Tallahassee	Florida	United States	floridastateuniversityresearchfoundation
+648	Firstline Schools Inc.	3	588580	2011-01	2012-07	New Orleans	Louisiana	United States	firstlineschools
+649	Ecree	1	587205	2020-08	2020-08	Durham	North Carolina	United States	ecree
+650	San Diego State University Research Foundation	1	587011	2020-11	2020-11	San Diego	California	United States	sandiegostateuniversityresearchfoundation
+651	The Colorado Education Association Foundation for Teacher Quality and Student Achievement	2	584806	2013-02	2015-04	Denver	Colorado	United States	coloradoeducationassociationfoundationforteacherqualityandstudentachievement
+652	University System of Georgia Foundation, Inc.	2	581678	2009-11	2010-10	Atlanta	Georgia	United States	universitysystemofgeorgiafoundation
+653	The Center for Black Educator Development	2	579919	2020-10	2021-08	Elkins Park	Pennsylvania	United States	centerforblackeducatordevelopment
+654	University of Houston-Clear Lake	1	577379	2022-06	2022-06	Houston	Texas	United States	universityofhoustonclearlake
+655	A-Street	1	575000	2023-03	2023-03	Bentonville	Arkansas	United States	astreet
+656	St. Bernard Parish Public Schools	3	572866	2012-11	2014-07	Chalmette	Louisiana	United States	stbernardparishpublicschools
+657	Orange County Superintendent of Schools	1	571200	2024-08	2024-08	Costa Mesa	California	United States	orangecountysuperintendentofschools
+658	The Boston Foundation, Inc.	3	570000	2015-10	2016-10	Boston	Massachusetts	United States	bostonfoundation
+659	Amplify Education, Inc.	3	568907	2019-11	2023-09	Brooklyn	New York	United States	amplifyeducation
+660	Strategic Community Partners Inc	1	567409	2021-10	2021-10	Detroit	Michigan	United States	strategiccommunitypartners
+661	SRI International	1	557743	2013-11	2013-11	Menlo Park	California	United States	sriinternational
+662	National Council for the Social Studies	2	556704	2008-06	2014-07	Silver Spring	Maryland	United States	nationalcouncilforthesocialstudies
+663	New York City Outward Bound Center Inc	3	553606	2010-06	2023-04	Long Island City	New York	United States	newyorkcityoutwardboundcenter
+664	Fresno County Superintendent of Schools	1	553116	2025-07	2025-07	Fresno	California	United States	fresnocountysuperintendentofschools
+665	Common Core Inc.	1	550844	2009-12	2009-12	Washington	District of Columbia	United States	commoncore
+666	National League of Cities, Institute for Youth, Education and Families	2	550001	2020-07	2021-08	Washington	District of Columbia	United States	nationalleagueofcitiesinstituteforyoutheducationandfamilies
+667	Silicon Valley Community Foundation	2	550000	2009-11	2011-02	Mountain View	California	United States	siliconvalleycommunityfoundation
+668	Social Impact Exchange	4	550000	2013-10	2022-10	New York	New York	United States	socialimpactexchange
+669	Imagine Learning	1	540945	2018-11	2018-11	Provo	Utah	United States	imaginelearning
+670	Yale University	2	538591	2019-09	2020-11	New Haven	Connecticut	United States	yaleuniversity
+671	Colorado Children's Campaign	4	536954	2013-09	2017-06	Denver	Colorado	United States	coloradochildrenscampaign
+672	Profound Gentlemen, Inc.	2	536810	2018-10	2019-07	Charlotte	North Carolina	United States	profoundgentlemen
+673	The Fellowship-BMEC, Inc.	3	528000	2017-08	2019-09	Philadelphia	Pennsylvania	United States	fellowshipbmec
+674	The SEED Foundation, Inc.	3	525970	2010-01	2013-11	Washington	District of Columbia	United States	seedfoundation
+675	Center for Public Policy Priorities DBA Every Texan	1	525680	2024-04	2024-04	Austin	Texas	United States	centerforpublicpolicyprioritiesdbaeverytexan
+676	GameDesk Inc.	2	525000	2010-10	2013-07	Playa Del Rey	California	United States	gamedesk
+677	The Institute for College Access and Success	1	516667	2020-11	2020-11	Oakland	California	United States	instituteforcollegeaccessandsuccess
+678	Progressive Policy Institute	2	510000	2004-01	2005-03	Washington	District of Columbia	United States	progressivepolicyinstitute
+679	National Education Equity Lab	1	500225	2020-10	2020-10	New York	New York	United States	nationaleducationequitylab
+680	LightSail Inc.	1	500125	2013-07	2013-07	New York City	New York	United States	lightsail
+681	Agile Mind	1	500000	2019-01	2019-01	Grapevine	Texas	United States	agilemind
+682	Albuquerque Public Schools	1	500000	2010-10	2010-10	Albuquerque	New Mexico	United States	albuquerquepublicschools
+683	Battelle for Kids	1	500000	2020-10	2020-10	Hilliard	Ohio	United States	battelleforkids
+684	Center for Supportive Schools Inc.	1	500000	2020-11	2020-11	Princeton	New Jersey	United States	centerforsupportiveschools
+685	Common Ground Software Inc.	1	500000	2013-07	2013-07	Champaign	Illinois	United States	commongroundsoftware
+686	Crowley Independent School District	1	500000	2024-11	2024-11	Fort Worth	Texas	United States	crowleyindependentschooldistrict
+687	Education Reform Now	2	500000	2017-12	2021-10	West Orange	New Jersey	United States	educationreformnow
+688	Edward M. Kennedy Institute for the United States Senate	1	500000	2019-07	2019-07	Boston	Massachusetts	United States	edwardmkennedyinstitutefortheunitedstatessenate
+689	Facing History and Ourselves	1	500000	2021-10	2021-10	Brookline	Massachusetts	United States	facinghistoryandourselves
+690	Lexia Learning Systems, Inc.	1	500000	2013-07	2013-07	Concord	Massachusetts	United States	lexialearningsystems
+691	Littera Education Inc	1	500000	2021-10	2021-10	Wappingers Falls	New York	United States	litteraeducation
+692	Opportunity Institute	1	500000	2021-11	2021-11	Berkeley	California	United States	opportunityinstitute
+693	Santa Clara County Office of Education	1	500000	2025-08	2025-08	San Jose	California	United States	santaclaracountyofficeofeducation
+694	Scratch Foundation	1	500000	2026-05	2026-05	New York	New York	United States	scratchfoundation
+695	StartL Inc.	1	500000	2009-11	2009-11	Brooklyn	New York	United States	startl
+696	Summer House Institute	1	500000	2022-09	2022-09	Philadelphia	Pennsylvania	United States	summerhouseinstitute
+697	The Center for Better Schools - NAATE Program	1	500000	2013-11	2013-11	Newport	Rhode Island	United States	centerforbetterschoolsnaateprogram
+698	The Spencer Foundation	1	500000	2022-10	2022-10	Chicago	Illinois	United States	spencerfoundation
+699	Urban Teacher Center	1	500000	2015-03	2015-03	Baltimore	Maryland	United States	urbanteachercenter
+700	iMentor Incorporated	1	500000	2011-11	2011-11	New York	New York	United States	imentor
+701	Public Broadcasting Service	1	499997	2010-10	2010-10	Arlington	Virginia	United States	publicbroadcastingservice
+702	OKO Labs, Inc.	1	499978	2024-10	2024-10	New York	New York	United States	okolabs
+703	Drexel University	1	499807	2025-07	2025-07	Philadelphia	Pennsylvania	United States	drexeluniversity
+704	NorthStar Education Partners LLC	1	499551	2020-10	2020-10	Decatur	Georgia	United States	northstareducationpartners
+705	Georgia Tech Research Corporation	1	499498	2026-10	2026-10	Atlanta	Georgia	United States	georgiatechresearch
+706	Gateway to College National Network	1	499398	2008-09	2008-09	Portland	Oregon	United States	gatewaytocollegenationalnetwork
+707	ConnectEDU, Inc.	1	499375	2013-07	2013-07	Boston	Massachusetts	United States	connectedu
+708	Building 21	1	499314	2019-08	2019-08	Allentown	Pennsylvania	United States	building21
+709	LearnerStudio, Inc.	1	497988	2025-05	2025-05	San Francisco	California	United States	learnerstudio
+710	Learning Games Network Inc	1	494953	2013-06	2013-06	Cambridge	Massachusetts	United States	learninggamesnetwork
+711	Successful Practices Network Inc	1	494000	2003-12	2003-12	Rexford	New York	United States	successfulpracticesnetwork
+712	University of Texas at Dallas	1	493352	2011-11	2011-11	Richardson	Texas	United States	universityoftexasatdallas
+713	Florida Chamber of Commerce Foundation Inc	3	491251	2020-09	2025-11	Tallahassee	Florida	United States	floridachamberofcommercefoundation
+714	Cleveland Metropolitan School District	1	489708	2010-10	2010-10	Cleveland	Ohio	United States	clevelandmetropolitanschooldistrict
+715	Clemson University	2	488082	2011-11	2013-07	Clemson	South Carolina	United States	clemsonuniversity
+716	Saint Paul Public Schools	1	487777	2010-10	2010-10	St. Paul	Minnesota	United States	saintpaulpublicschools
+717	YES Prep Public Schools, Inc.	1	487041	2018-10	2018-10	Houston	Texas	United States	yespreppublicschools
+718	Blueprint Schools Network, Inc.	1	479999	2020-10	2020-10	Newton	Massachusetts	United States	blueprintschoolsnetwork
+719	North Carolina State University	1	479874	2014-10	2014-10	Raleigh	North Carolina	United States	northcarolinastateuniversity
+720	Guaranteach	1	475077	2010-03	2010-03	San Jose	California	United States	guaranteach
+721	Howard University Public Charter Middle School For Mathematics & Science	2	472623	2021-02	2021-07	Washington	District of Columbia	United States	howarduniversitypublicchartermiddleschoolformathematicsscience
+722	Tyton Partners Consulting, LLC	1	470456	2021-03	2021-03	Boston	Massachusetts	United States	tytonpartnersconsulting
+723	District Charter Alliance	1	470000	2018-11	2018-11	Dallas	Texas	United States	districtcharteralliance
+724	The Council for the Accreditation of Educator Preparation	2	468639	2013-11	2014-10	Washington	District of Columbia	United States	councilfortheaccreditationofeducatorpreparation
+725	Rhode Island Mayoral Academies	2	463114	2014-06	2014-10	Providence	Rhode Island	United States	rhodeislandmayoralacademies
+726	Denver School of Science and Technology Inc	4	460575	2009-11	2014-10	Denver	Colorado	United States	denverschoolofscienceandtechnology
+727	Timely Schools, Inc.	1	457020	2024-11	2024-11	West Roxbury	Massachusetts	United States	timelyschools
+728	Six Red Marbles LLC	1	451360	2013-07	2013-07	Boston	Massachusetts	United States	sixredmarbles
+729	Florida International University Foundation Inc.	1	450010	2022-09	2022-09	Miami	Florida	United States	floridainternationaluniversityfoundation
+730	The Association of Educational Publishers	1	448201	2013-05	2013-05	Wilmington	Delaware	United States	associationofeducationalpublishers
+731	Vantage Learning USA, LLC	1	447570	2020-08	2020-08	New Hope	Pennsylvania	United States	vantagelearningusa
+732	Alliance for Education	4	445554	2008-09	2010-11	Seattle	Washington	United States	allianceforeducation
+733	MCNC	1	432898	2009-03	2009-03	Research Triangle Park	North Carolina	United States	mcnc
+734	Roads to Success Inc.	1	430000	2009-10	2009-10	Brooklyn	New York	United States	roadstosuccess
+735	University of North Carolina Greensboro	1	425253	2025-06	2025-06	Greensboro	North Carolina	United States	universityofnorthcarolinagreensboro
+736	National Public Education Support Fund	5	425000	2014-10	2022-05	Washington	District of Columbia	United States	nationalpubliceducationsupportfund
+737	State Higher Education Executive Officers Association	2	421200	2005-10	2024-05	Boulder	Colorado	United States	statehighereducationexecutiveofficersassociation
+738	Business Higher Education Forum	1	417517	2009-11	2009-11	Washington	District of Columbia	United States	businesshighereducationforum
+739	DigiLearn Digital Learning Institute	3	412669	2013-07	2018-08	Raleigh	North Carolina	United States	digilearndigitallearninginstitute
+740	Teach For All	1	411514	2015-11	2015-11	New York	New York	United States	teachforall
+741	Cambridge Central School District	1	407245	2019-04	2019-04	Cambridge	New York	United States	cambridgecentralschooldistrict
+742	The Century Foundation Inc.	1	407053	2019-08	2019-08	New York	New York	United States	centuryfoundation
+743	San Diego Unified School District	1	404893	2024-08	2024-08	San Diego	California	United States	sandiegounifiedschooldistrict
+744	Capitol Impact, LLC	2	402239	2020-05	2023-10	Sacramento	California	United States	capitolimpact
+745	Forsyth County Schools	2	401200	2010-06	2011-06	Cumming	Georgia	United States	forsythcountyschools
+746	National Summer Learning Association	1	400366	2009-11	2009-11	Baltimore	Maryland	United States	nationalsummerlearningassociation
+747	Association of Florida Colleges Foundation, Inc.	1	400000	2023-09	2023-09	Tallahassee	Florida	United States	associationoffloridacollegesfoundation
+748	Community Partners	1	400000	2020-10	2020-10	Los Angeles	California	United States	communitypartners
+749	Delaware Department of Education	1	400000	2013-02	2013-02	Dover	Delaware	United States	delawaredepartmentofeducation
+750	Hudson Institute, Inc.	1	400000	2007-11	2007-11	Washington	District of Columbia	United States	hudsoninstitute
+751	Latinos for Education, Inc.	1	400000	2022-08	2022-08	Boston	Massachusetts	United States	latinosforeducation
+752	Texas State University	1	399998	2021-08	2021-08	San Marcos	Texas	United States	texasstateuniversity
+753	SchoolWorks, LLC	1	399370	2014-10	2014-10	Beverly	Massachusetts	United States	schoolworks
+754	Cooperative Educational Service Agency #2	1	395931	2013-11	2013-11	Whitewater	Wisconsin	United States	cooperativeeducationalserviceagency2
+755	Noble Network of Charter Schools	3	391760	2011-11	2014-10	Chicago	Illinois	United States	noblenetworkofcharterschools
+756	The Match Foundation, Inc.	2	390583	2014-10	2015-11	Jamaica Plain	Massachusetts	United States	matchfoundation
+757	Promise54	2	389934	2021-08	2022-10	Atlanta	Georgia	United States	promise54
+758	America Succeeds	2	388780	2016-11	2018-06	Denver	Colorado	United States	americasucceeds
+759	Urban League of Lexington – Fayette County	2	381347	2014-10	2016-07	Lexington	Kentucky	United States	urbanleagueoflexingtonfayettecounty
+760	University System of Georgia	1	370938	2010-10	2010-10	Athens	Georgia	United States	universitysystemofgeorgia
+761	Building Bridges to Careers, Inc.	1	367893	2020-07	2020-07	Marietta	Ohio	United States	buildingbridgestocareers
+762	Jessamine County Schools	2	366991	2011-06	2011-07	Nicholasville	Kentucky	United States	jessaminecountyschools
+763	Pollinate Ventures	2	364782	2009-11	2010-11	Dallas	Texas	United States	pollinateventures
+764	Todos Mathematics For All	1	353750	2023-11	2023-11	Tempe	Arizona	United States	todosmathematicsforall
+765	University of Florida Foundation Inc.	1	351102	2014-10	2014-10	Gainesville	Florida	United States	universityoffloridafoundation
+766	Center for Collaborative Education	1	350000	2014-08	2014-08	Boston	Massachusetts	United States	centerforcollaborativeeducation
+767	KIPP LA Schools	4	350000	2011-06	2012-07	Los Angeles	California	United States	kipplaschools
+768	National Skills Coalition	1	350000	2022-08	2022-08	Washington	District of Columbia	United States	nationalskillscoalition
+769	The 19th News	1	350000	2021-08	2021-08	Austin	Texas	United States	19thnews
+770	Capital Region BOCES	2	349922	2018-10	2020-09	Albany	New York	United States	capitalregionboces
+771	IlliniCloud	1	344000	2015-11	2015-11	Murphysboro	Illinois	United States	illinicloud
+772	StriveTogether, INC.	2	336239	2017-06	2019-10	Cincinnati	Ohio	United States	strivetogether
+773	Boone County Schools	1	334100	2011-06	2011-06	Florence	Kentucky	United States	boonecountyschools
+774	Mozilla Foundation	1	333860	2013-10	2013-10	Mountain View	California	United States	mozillafoundation
+775	BrightBytes, Inc.	1	330781	2013-10	2013-10	San Francisco	California	United States	brightbytes
+776	UNC-TV	1	329034	2011-12	2011-12	Chapel Hill	North Carolina	United States	unctv
+777	Purposeful Ventures	1	324600	2026-02	2026-02	London	London, City of	United Kingdom	purposefulventures
+778	The Art of Problem Solving Initiative, Inc.	1	323233	2019-04	2019-04	New York	New York	United States	artofproblemsolvinginitiative
+779	K12 Lift	1	315000	2024-10	2024-10	DeLand	Florida	United States	k12lift
+780	Worcester Public Schools	1	312266	2010-07	2010-07	Worcester	Massachusetts	United States	worcesterpublicschools
+781	KIPP Chicago Schools	4	311080	2011-11	2024-11	Chicago	Illinois	United States	kippchicagoschools
+782	Improvement Collective	1	310002	2019-11	2019-11	Oakland	California	United States	improvementcollective
+783	ServeMinnesota	2	310000	2021-06	2021-07	Minneapolis	Minnesota	United States	serveminnesota
+784	The Latino Student Fund	2	307200	2021-05	2021-10	Washington	District of Columbia	United States	latinostudentfund
+785	Common Denominator	2	305307	2021-06	2021-08	New York	New York	United States	commondenominator
+786	Alliance For Education, Inc.	1	300013	2010-07	2010-07	Shreveport	Louisiana	United States	allianceforeducation
+787	AICCU Research Foundation	1	300000	2021-11	2021-11	Sacramento	California	United States	aiccuresearchfoundation
+788	Arkansas Department of Education	1	300000	2009-11	2009-11	Little Rock	Arkansas	United States	arkansasdepartmentofeducation
+789	BLU Educational Foundation	1	300000	2023-10	2023-10	San Bernardino	California	United States	blueducationalfoundation
+790	Beloved Community, Inc.	2	300000	2020-10	2022-07	New Orleans	Louisiana	United States	belovedcommunity
+791	California Association of African American Superintendents and Administrators	1	300000	2023-10	2023-10	Granada Hills	California	United States	californiaassociationofafricanamericansuperintendentsandadministrators
+792	California Association of Latino Superintendents and Administrators	1	300000	2023-10	2023-10	Sacramento	California	United States	californiaassociationoflatinosuperintendentsandadministrators
+793	California Polytechnic State University Foundation	1	300000	2009-01	2009-01	San Luis Obispo	California	United States	californiapolytechnicstateuniversityfoundation
+794	EducationNC	1	300000	2018-10	2018-10	Raleigh	North Carolina	United States	educationnc
+795	Low Income Investment Fund	1	300000	2014-08	2014-08	San Francisco	California	United States	lowincomeinvestmentfund
+796	Marquette University	1	300000	2016-07	2016-07	Milwaukee	Wisconsin	United States	marquetteuniversity
+797	Ohio Department of Education	1	300000	2009-11	2009-11	Columbus	Ohio	United States	ohiodepartmentofeducation
+798	Perspectives Charter School	3	300000	2011-11	2013-09	Chicago	Illinois	United States	perspectivescharterschool
+799	WNET	2	300000	2011-03	2012-03	New York	New York	United States	wnet
+800	Breakthrough Collaborative	1	299998	2021-05	2021-05	Oakland	California	United States	breakthroughcollaborative
+801	Community College Association of Texas Trustees	1	299938	2024-09	2024-09	Austin	Texas	United States	communitycollegeassociationoftexastrustees
+802	Warren County Public Schools	1	299902	2011-06	2011-06	Bowling Green	Kentucky	United States	warrencountypublicschools
+803	Constitutional Rights Foundation	1	299709	2014-07	2014-07	Los Angeles	California	United States	constitutionalrightsfoundation
+804	Great Schools Partnership Inc.	2	299605	2013-10	2014-07	Portland	Maine	United States	greatschoolspartnership
+805	STRIVE Preparatory Schools	1	299363	2013-11	2013-11	Denver	Colorado	United States	strivepreparatoryschools
+806	SUNY Impact Foundation	2	296540	2023-10	2024-05	New York	New York	United States	sunyimpactfoundation
+807	ReadWorks, Inc	1	295989	2014-07	2014-07	New York	New York	United States	readworks
+808	Southwest Georgia Regional Educational Service Agency	1	295418	2014-07	2014-07	Camilla	Georgia	United States	southwestgeorgiaregionaleducationalserviceagency
+809	The Clayton Christensen Institute for Disruptive Innovation Inc.	1	294914	2020-05	2020-05	Natick	Massachusetts	United States	claytonchristenseninstitutefordisruptiveinnovation
+810	Learning Tapestry, Inc.	1	292626	2025-08	2025-08	Covina	California	United States	learningtapestry
+811	Chattahoochee Flint Regional Educational Service Agency	1	291451	2014-07	2014-07	Ellaville	Georgia	United States	chattahoocheeflintregionaleducationalserviceagency
+812	Central Savannah River Area Regional Educational Service Agency	1	287115	2014-07	2014-07	Dearing	Georgia	United States	centralsavannahriverarearegionaleducationalserviceagency
+813	SchoolSeed Foundation	3	285000	2009-11	2013-08	Memphis	Tennessee	United States	schoolseedfoundation
+814	Achievement School District	1	282800	2015-06	2015-06	Nashville	Tennessee	United States	achievementschooldistrict
+815	New_Public	1	280000	2026-08	2026-08	Oakland	California	United States	newpublic
+816	DSM Technical Solutions Inc.	1	276933	2020-10	2020-10	Buford	Georgia	United States	dsmtechnicalsolutions
+817	California School Boards Foundation	2	275035	2016-10	2023-11	West Sacramento	California	United States	californiaschoolboardsfoundation
+818	NAACP Empowerment Programs, Inc.	2	275000	2005-10	2021-08	Baltimore	Maryland	United States	naacpempowermentprograms
+819	The Massachusetts Institute for A New Commonwealth, Inc.	1	275000	2016-10	2016-10	Boston	Massachusetts	United States	massachusettsinstituteforanewcommonwealth
+820	Association for Career and Technical Education, Inc	1	272707	2014-07	2014-07	Alexandria	Virginia	United States	associationforcareerandtechnicaleducation
+821	Actively Learn Inc.	1	270000	2013-07	2013-07	Seattle	Washington	United States	activelylearn
+822	UP Partnership	2	270000	2020-10	2021-03	San Antonio	Texas	United States	uppartnership
+823	United Way of Salt Lake	1	266169	2019-08	2019-08	Salt Lake City	Utah	United States	unitedwayofsaltlake
+824	Worcester Polytechnic Institute	1	265759	2011-11	2011-11	Worcester	Massachusetts	United States	worcesterpolytechnicinstitute
+825	Collaborative for Teaching and Learning	3	265579	2015-10	2017-08	Louisville	Kentucky	United States	collaborativeforteachingandlearning
+826	Sevenzo	1	265032	2016-11	2016-11	Pittsburgh	Pennsylvania	United States	sevenzo
+827	Hispanics in Philanthropy	3	265000	2023-07	2025-10	San Francisco	California	United States	hispanicsinphilanthropy
+828	Education Equality Project Inc.	2	260950	2009-06	2010-11	New York City	New York	United States	educationequalityproject
+829	College Entrance Examination Board	1	260000	2012-02	2012-02	New York	New York	United States	collegeentranceexaminationboard
+830	Startup Weekend	2	260000	2011-08	2013-01	Seattle	Washington	United States	startupweekend
+831	Center for Excellence in Educational Leadership	1	255394	2013-01	2013-01	Englewood	Colorado	United States	centerforexcellenceineducationalleadership
+832	The Expectations Project, Inc.	1	255000	2013-10	2013-10	Washington	District of Columbia	United States	expectationsproject
+833	San Francisco Coalition of Essential Small Schools	1	251916	2019-08	2019-08	San Francisco	California	United States	sanfranciscocoalitionofessentialsmallschools
+834	EMERGE Fellowship	1	251610	2020-10	2020-10	Houston	Texas	United States	emergefellowship
+835	Georgia Partnership for Excellence in Education Inc.	1	250005	2016-11	2016-11	Atlanta	Georgia	United States	georgiapartnershipforexcellenceineducation
+836	American Educational Research Association	1	250000	2013-05	2013-05	Washington	District of Columbia	United States	americaneducationalresearchassociation
+837	Expeditionary Learning Outward Bound, Inc.	1	250000	2013-07	2013-07	New York	New York	United States	expeditionarylearningoutwardbound
+838	Florida Association of School Administrators Foundation Inc	1	250000	2016-07	2016-07	Tallahassee	Florida	United States	floridaassociationofschooladministratorsfoundation
+839	Georgia Charter Schools Association Inc.	1	250000	2012-10	2012-10	Atlanta	Georgia	United States	georgiacharterschoolsassociation
+840	Newark Trust for Education	1	250000	2019-08	2019-08	Newark	New Jersey	United States	newarktrustforeducation
+841	Oakland Public Education Fund	2	250000	2012-09	2013-09	Oakland	California	United States	oaklandpubliceducationfund
+842	PAVE Inc.	1	250000	2018-08	2018-08	Washington	District of Columbia	United States	pave
+843	The Brighter Choice Foundation Inc.	1	250000	2011-01	2011-01	Albany	New York	United States	brighterchoicefoundation
+844	The Center	1	250000	2020-11	2020-11	Los Angeles	California	United States	center
+845	The Philadelphia Education Fund	1	250000	2019-07	2019-07	Philadelphia	Pennsylvania	United States	philadelphiaeducationfund
+846	ThinkCERCA	1	250000	2013-07	2013-07	Chicago	Illinois	United States	thinkcerca
+847	Tulsa Community Foundation	1	250000	2020-10	2020-10	Tulsa	Oklahoma	United States	tulsacommunityfoundation
+848	United Schools Network Inc	1	250000	2020-10	2020-10	Columbus	Ohio	United States	unitedschoolsnetwork
+849	exalt	1	250000	2021-10	2021-10	New York	New York	United States	exalt
+850	Center for Public Justice	2	249999	2013-11	2014-10	Washington	District of Columbia	United States	centerforpublicjustice
+851	Curators of the University of Missouri	1	249826	2013-08	2013-08	Columbia	Missouri	United States	curatorsoftheuniversityofmissouri
+852	Envision Excellence in STEM Education	1	249729	2024-01	2024-01	Cleveland Heights		United States	envisionexcellenceinstemeducation
+853	South Bend Empowerment Zone	1	249590	2020-11	2020-11	South Bend	Indiana	United States	southbendempowermentzone
+854	Region 8 ESC of Northeast Indiana	1	249505	2013-07	2013-07	Decatur	Indiana	United States	region8escofnortheastindiana
+855	National Council of Teachers of English	1	249482	2013-07	2013-07	Urbana	Illinois	United States	nationalcouncilofteachersofenglish
+856	Center for Applied Linguistics	1	249396	2013-07	2013-07	Washington	District of Columbia	United States	centerforappliedlinguistics
+857	Perkins School for the Blind	1	249113	2013-07	2013-07	Watertown	Massachusetts	United States	perkinsschoolfortheblind
+858	Edward Charles Foundation	1	248285	2014-11	2014-11	Beverly Hills	California	United States	edwardcharlesfoundation
+859	Tennessee Charter School Center	1	247786	2016-10	2016-10	Nashville	Tennessee	United States	tennesseecharterschoolcenter
+860	Cambridge Education, LLC	1	245741	2019-04	2019-04	Arlington	Virginia	United States	cambridgeeducation
+861	Learning Matters, Inc.	3	245000	2004-07	2013-10	New York	New York	United States	learningmatters
+862	National Center for Families Learning	1	239796	2013-07	2013-07	Louisville	Kentucky	United States	nationalcenterforfamilieslearning
+863	Uplift Education	4	238300	2010-04	2015-11	Dallas	Texas	United States	uplifteducation
+864	ACIAS LLC	1	235150	2013-07	2013-07	New York	New York	United States	acias
+865	KIPP Bay Area Schools	3	232800	2011-11	2013-09	Oakland	California	United States	kippbayareaschools
+866	Facing History and Ourselves National Foundation, Inc.	1	231846	2013-07	2013-07	Brookline	Massachusetts	United States	facinghistoryandourselvesnationalfoundation
+867	Watermark Insights, LLC	1	225264	2018-08	2018-08	New York	New York	United States	watermarkinsights
+868	Envision Education Inc	3	225013	2011-11	2013-09	Oakland	California	United States	envisioneducation
+869	BMe Community	2	225000	2025-07	2026-06	Hollywood	Florida	United States	bmecommunity
+870	LightSIDE Labs LLC	2	225000	2013-07	2014-03	Pittsburgh	Pennsylvania	United States	lightsidelabs
+871	Liquid Interactive	2	225000	2013-07	2014-05	Brisbane		Australia	liquidinteractive
+872	Public School Forum of North Carolina, Inc.	1	225000	2018-10	2018-10	Raleigh	North Carolina	United States	publicschoolforumofnorthcarolina
+873	National Commission on Teachings & America's Future	1	221755	2009-01	2009-01	Washington	District of Columbia	United States	nationalcommissiononteachingsamericasfuture
+874	Portland Public Schools	3	219000	2009-07	2014-12	Portland	Oregon	United States	portlandpublicschools
+875	Fund for the City of New York	1	213640	2020-04	2020-04	New York	New York	United States	fundforthecityofnewyork
+876	Commission on Hispanic Affairs	1	213000	2010-11	2010-11	Olympia	Washington	United States	commissiononhispanicaffairs
+877	World Food Programme	1	212313	2021-03	2021-03	Rome	Roma	Italy	worldfoodprogramme
+878	University of Kansas Center for Research, Inc.	1	212022	2014-10	2014-10	Lawrence	Kansas	United States	universityofkansascenterforresearch
+879	National Network of State Teachers of the Year Inc.	1	212000	2018-04	2018-04	Washington	District of Columbia	United States	nationalnetworkofstateteachersoftheyear
+880	Camber Collective LLC	1	211034	2015-11	2015-11	Seattle	Washington	United States	cambercollective
+881	Jefferson County Public Schools	1	210360	2011-10	2011-10	Louisville	Kentucky	United States	jeffersoncountypublicschools
+882	The Public Policy Institute of New York State Inc	1	209880	2018-10	2018-10	Albany	New York	United States	publicpolicyinstituteofnewyorkstate
+883	Philanthropy Roundtable	3	207749	2005-03	2008-05	Washington	District of Columbia	United States	philanthropyroundtable
+884	Trustees of Indiana University	2	205966	2010-11	2021-09	Bloomington	Indiana	United States	trusteesofindianauniversity
+885	Rensselaer Polytechnic Institute	1	205777	2009-09	2009-09	Troy	New York	United States	rensselaerpolytechnicinstitute
+886	Northeast Charter Schools Network Inc.	1	204988	2010-10	2010-10	Albany	New York	United States	northeastcharterschoolsnetwork
+887	New York State School Counselors Educational Foundation Inc.	3	204000	2022-08	2025-10	Leicester	New York	United States	newyorkstateschoolcounselorseducationalfoundation
+888	University of Houston	1	202500	2019-05	2019-05	Houston	Texas	United States	universityofhouston
+889	San Jose Unified School District	1	201600	2013-11	2013-11	San Jose	California	United States	sanjoseunifiedschooldistrict
+890	Arkansas Public School Resource Center Inc	1	200000	2013-07	2013-07	Little Rock	Arkansas	United States	arkansaspublicschoolresourcecenter
+891	Brooke School Foundation	1	200000	2016-11	2016-11	Roslindale	Massachusetts	United States	brookeschoolfoundation
+892	California Latino School Boards Association	2	200000	2019-10	2021-11	Auburn	California	United States	californialatinoschoolboardsassociation
+893	Candid	4	200000	2013-08	2016-01	New York	New York	United States	candid
+894	Charlotte Chamber of Commerce	1	200000	2010-10	2010-10	Charlotte	North Carolina	United States	charlottechamberofcommerce
+895	Chicano & Latino Youth Leadership Project	1	200000	2021-11	2021-11	Sacramento	California	United States	chicanolatinoyouthleadershipproject
+896	DC Office of the State Superintendent of Education	1	200000	2019-09	2019-09	Washington	District of Columbia	United States	dcofficeofthestatesuperintendentofeducation
+897	Franklin-McKinley School District	1	200000	2014-11	2014-11	San Jose	California	United States	franklinmckinleyschooldistrict
+898	Fulton County School System	1	200000	2014-11	2014-11	Atlanta	Georgia	United States	fultoncountyschoolsystem
+899	Kentucky Valley Education Cooperative	1	200000	2016-05	2016-05	Hazard	Kentucky	United States	kentuckyvalleyeducationcooperative
+900	Northern Kentucky Education Council, Inc.	1	200000	2016-06	2016-06	Florence	Kentucky	United States	northernkentuckyeducationcouncil
+901	Pasadena Independent School District	1	200000	2013-09	2013-09	Pasadena	Texas	United States	pasadenaindependentschooldistrict
+902	School Board of Orange County	1	200000	2014-11	2014-11	Orlando	Florida	United States	schoolboardoforangecounty
+903	Strategic Education Research Partnership Institute	2	200000	2019-05	2023-03	Washington	District of Columbia	United States	strategiceducationresearchpartnershipinstitute
+904	Technet Foundation, Inc.	1	200000	2011-11	2011-11	Washington	District of Columbia	United States	technetfoundation
+905	Texas Association of Business & Chambers of Commerce Foundation	1	200000	2024-09	2024-09	Austin	Texas	United States	texasassociationofbusinesschambersofcommercefoundation
+906	The Arizona Charter Schools Association	1	200000	2010-10	2010-10	Phoenix	Arizona	United States	arizonacharterschoolsassociation
+907	Tiger Woods Foundation Inc	1	200000	2009-08	2009-08	Irvine	California	United States	tigerwoodsfoundation
+908	Seneca Family of Agencies	1	199990	2013-11	2013-11	Oakland	California	United States	senecafamilyofagencies
+909	American Council on Education	1	199985	2006-06	2006-06	Washington	District of Columbia	United States	americancounciloneducation
+910	Center for Curriculum Redesign Inc.	1	198000	2012-08	2012-08	Cambridge	Massachusetts	United States	centerforcurriculumredesign
+911	The George W. Bush Foundation	2	195275	2011-11	2014-07	Dallas	Texas	United States	georgewbushfoundation
+912	National Association for Family School and Community Engagement, Inc.	3	190000	2025-04	2026-07	Alexandria	Virginia	United States	nationalassociationforfamilyschoolandcommunityengagement
+913	Washington State Commission on African American Affairs	1	189275	2009-11	2009-11	Olympia	Washington	United States	washingtonstatecommissiononafricanamericanaffairs
+914	Jefferson Education Accelerator, LLC	1	187500	2016-11	2016-11	Arlington	Virginia	United States	jeffersoneducationaccelerator
+915	Educational Results Partnership	1	187015	2015-07	2015-07	Sacramento	California	United States	educationalresultspartnership
+916	Education Forward DC	2	185000	2018-10	2019-10	Washington	District of Columbia	United States	educationforwarddc
+917	Higher Learning Advocates Inc	1	185000	2021-09	2021-09	Washington	District of Columbia	United States	higherlearningadvocates
+918	Youth Venture Inc	2	184550	2006-09	2008-03	Arlington	Virginia	United States	youthventure
+919	University of Utah	1	181265	2019-10	2019-10	Salt Lake City	Utah	United States	universityofutah
+920	Southern California Grantmakers	1	180000	2020-10	2020-10	Los Angeles	California	United States	southerncaliforniagrantmakers
+921	Georgia Association of Educational Leaders	1	179015	2012-11	2012-11	Athens	Georgia	United States	georgiaassociationofeducationalleaders
+922	American Mathematical Society	1	175375	2025-10	2025-10	Providence	Rhode Island	United States	americanmathematicalsociety
+923	American Association of Colleges for Teacher Education	1	173998	2020-11	2020-11	Washington	District of Columbia	United States	americanassociationofcollegesforteachereducation
+924	Institute for Educational Leadership	1	173542	2005-09	2005-09	Washington	District of Columbia	United States	instituteforeducationalleadership
+925	Citizens' Commission on Civil Rights	1	172515	2005-09	2005-09	Washington	District of Columbia	United States	citizenscommissiononcivilrights
+926	Getting Smart LLC	1	165045	2022-09	2022-09	Federal Way	Washington	United States	gettingsmart
+927	Duquesne University of the Holy Spirit	1	157907	2019-06	2019-06	Pittsburgh	Pennsylvania	United States	duquesneuniversityoftheholyspirit
+928	The Atlantic	1	153231	2021-10	2021-10	Washington	District of Columbia	United States	atlantic
+929	Federation of Protestant Welfare Agencies, Inc.	1	150154	2023-08	2023-08	New York	New York	United States	federationofprotestantwelfareagencies
+930	Friends of Breakthrough Schools	1	150051	2014-08	2014-08	Cleveland	Ohio	United States	friendsofbreakthroughschools
+931	Asian Pacific Youth Leadership Project	1	150000	2021-11	2021-11	Sacramento	California	United States	asianpacificyouthleadershipproject
+932	CSGF Facility Fund III, LLC	1	150000	2016-11	2016-11	Broomfield	Colorado	United States	csgffacilityfundiii
+933	GSV Event Media, LLC	1	150000	2015-03	2015-03	Chicago	Illinois	United States	gsveventmedia
+934	High Tech High Foundation	2	150000	2011-11	2012-07	San Diego	California	United States	hightechhighfoundation
+935	Office of Superintendent of Public Instruction (OSPI)	1	150000	2009-10	2009-10	Olympia	Washington	United States	officeofsuperintendentofpublicinstructionospi
+936	PTA Florida Congress of Parents and Teachers	1	150000	2016-09	2016-09	Orlando	Florida	United States	ptafloridacongressofparentsandteachers
+937	Foundation for Empowering All Tennesseans	1	149800	2020-07	2020-07	Nashville	Tennessee	United States	foundationforempoweringalltennesseans
+938	American Council on the Teaching of Foreign Languages Inc	1	148788	2014-07	2014-07	Alexandria	Virginia	United States	americancouncilontheteachingofforeignlanguages
+939	American University	1	146073	2019-10	2019-10	Washington	District of Columbia	United States	americanuniversity
+940	The Annenberg Foundation Trust at Sunnylands	1	141752	2012-10	2012-10	Rancho Mirage	California	United States	annenbergfoundationtrustatsunnylands
+941	Texas Public Education Reform Foundation	1	140000	2009-07	2009-07	Austin	Texas	United States	texaspubliceducationreformfoundation
+942	Nashville Public Education Foundation	2	137328	2010-11	2015-06	Nashville	Tennessee	United States	nashvillepubliceducationfoundation
+943	Rockcastle County School District	1	134000	2011-07	2011-07	Mount Vernon	Kentucky	United States	rockcastlecountyschooldistrict
+944	Association for Education Finance and Policy Inc.	3	125000	2019-11	2026-06	Charlottesville	Virginia	United States	associationforeducationfinanceandpolicy
+945	College Advising Corps	1	125000	2020-07	2020-07	Chapel Hill	North Carolina	United States	collegeadvisingcorps
+946	Dolores C. Huerta Foundation	1	125000	2025-10	2025-10	Bakersfield	California	United States	doloreschuertafoundation
+947	Ohio Business Alliance for Higher Education and the Economy	1	125000	2011-10	2011-10	Columbus	Ohio	United States	ohiobusinessallianceforhighereducationandtheeconomy
+948	Nonprofit Finance Fund	1	111500	2015-11	2015-11	New York	New York	United States	nonprofitfinancefund
+949	North Carolina Community Foundation Inc	1	111211	2019-09	2019-09	Raleigh	North Carolina	United States	northcarolinacommunityfoundation
+950	The Calculus Project	2	107000	2021-09	2023-08	Randolph	Massachusetts	United States	calculusproject
+951	Teachers as Scholars, Inc.	1	106875	2012-11	2012-11	Newton	Massachusetts	United States	teachersasscholars
+952	Oregon Department of Education	1	105193	2012-11	2012-11	Salem	Oregon	United States	oregondepartmentofeducation
+953	Entrepreneurial Ventures in Education Inc.	1	101965	2012-05	2012-05	Quincy	Massachusetts	United States	entrepreneurialventuresineducation
+954	Forefront	1	100001	2018-10	2018-10	Chicago	Illinois	United States	forefront
+955	Albert Shanker Institute	1	100000	2020-11	2020-11	Washington	District of Columbia	United States	albertshankerinstitute
+956	American Agora Foundation Inc	1	100000	2013-07	2013-07	New York	New York	United States	americanagorafoundation
+957	Asian Pacific Islander Legislative Caucus Foundation	1	100000	2020-10	2020-10	Sacramento	California	United States	asianpacificislanderlegislativecaucusfoundation
+958	California Legislative Black Caucus Policy Institute	1	100000	2020-10	2020-10	Los Angeles	California	United States	californialegislativeblackcaucuspolicyinstitute
+959	Campaign for Black Male Achievement	1	100000	2016-10	2016-10	New York	New York	United States	campaignforblackmaleachievement
+960	Center for Teacher Leadership	1	100000	2005-09	2005-09	Rockville	Maryland	United States	centerforteacherleadership
+961	Center on Budget and Policy Priorities	1	100000	2020-05	2020-05	Washington	District of Columbia	United States	centeronbudgetandpolicypriorities
+962	Classroom, Inc.	1	100000	2013-07	2013-07	New York	New York	United States	classroom
+963	Colorado Nonprofit Development Center	1	100000	2011-07	2011-07	Denver	Colorado	United States	coloradononprofitdevelopmentcenter
+964	ED3 Galaxy	1	100000	2026-02	2026-02	New York	New York	United States	ed3galaxy
+965	Empowerk12 Inc.	1	100000	2019-08	2019-08	Washington	District of Columbia	United States	empowerk12
+966	End the Race	1	100000	2025-08	2025-08	Sausalito	California	United States	endtherace
+967	Giving Back Fund Inc.	2	100000	2013-05	2014-09	Los Angeles	California	United States	givingbackfund
+968	Knox Education Foundation	1	100000	2021-08	2021-08	Knoxville	Tennessee	United States	knoxeducationfoundation
+969	Latino Legislative Caucus Foundation	1	100000	2020-10	2020-10	Los Angeles	California	United States	latinolegislativecaucusfoundation
+970	Memphis Education Fund	1	100000	2021-07	2021-07	Memphis	Tennessee	United States	memphiseducationfund
+971	Minneapolis Foundation	1	100000	2011-06	2011-06	Minneapolis	Minnesota	United States	minneapolisfoundation
+972	Pew Charitable Trusts	1	100000	2020-07	2020-07	Philadelphia	Pennsylvania	United States	pewcharitabletrusts
+973	Plan of Action for Challenging Times Inc.	1	100000	2021-01	2021-01	Vallejo	California	United States	planofactionforchallengingtimes
+974	Rural Schools Collaborative	1	100000	2021-04	2021-04	Cambridge	Wisconsin	United States	ruralschoolscollaborative
+975	TalkingPoints	1	100000	2023-08	2023-08	Pasadena	California	United States	talkingpoints
+976	The School Board of Broward County, Florida	1	100000	2021-01	2021-01	Lauderdale Lakes	Florida	United States	schoolboardofbrowardcountyflorida
+977	The Sycamore Institute, Inc.	1	100000	2021-08	2021-08	Nashville	Tennessee	United States	sycamoreinstitute
+978	Third Future Schools	1	100000	2016-10	2016-10	Colorado Springs	Colorado	United States	thirdfutureschools
+979	Triumph Learning, LLC	1	100000	2013-07	2013-07	New York	New York	United States	triumphlearning
+980	Universidad del Sagrado Corazón, Inc.	1	100000	2023-08	2023-08	San Juan		Puerto Rico	universidaddelsagradocorazn
+981	Urban League of Middle Tennessee	1	100000	2014-10	2014-10	Nashville	Tennessee	United States	urbanleagueofmiddletennessee
+982	Washington NCSL 2005 Host Committee	1	100000	2005-08	2005-08	Olympia	Washington	United States	washingtonncsl2005hostcommittee
+983	Whipsmart Learning LLC	1	100000	2013-07	2013-07	New York	New York	United States	whipsmartlearning
+984	Houston Independent School District Foundation	1	99999	2013-10	2013-10	Houston	Texas	United States	houstonindependentschooldistrictfoundation
+985	Design Innovation Factory	1	99998	2013-07	2013-07	Brooklyn	New York	United States	designinnovationfactory
+986	Jefferson Education Exchange	1	99990	2018-09	2018-09	Arlington	Virginia	United States	jeffersoneducationexchange
+987	uAspire	1	99985	2024-07	2024-07	Boston	Massachusetts	United States	uaspire
+988	Excellent Schools Detroit	1	99902	2013-10	2013-10	Detroit	Michigan	United States	excellentschoolsdetroit
+989	On Deck Systems LLC	1	99500	2013-07	2013-07	Beaver	Pennsylvania	United States	ondecksystems
+990	New York State Association of Black, Puerto Rican, Hispanic & Asian Legislators Inc.	1	99317	2022-10	2022-10	Albany	New York	United States	newyorkstateassociationofblackpuertoricanhispanicasianlegislators
+991	Education Systems Center at Northern Illinois University	1	99000	2024-10	2024-10	Chicago	Illinois	United States	educationsystemscenteratnorthernillinoisuniversity
+992	Mississippi First Inc.	1	98223	2013-10	2013-10	Jackson	Mississippi	United States	mississippifirst
+993	Austin Voices for Education and Youth	2	98000	2009-10	2024-04	Austin	Texas	United States	austinvoicesforeducationandyouth
+994	Montgomery County Public Schools	1	97625	2013-09	2013-09	Rockville	Maryland	United States	montgomerycountypublicschools
+995	eSpark Inc.	1	97121	2013-11	2013-11	Chicago	Illinois	United States	espark
+996	Euphemia L Haynes Public Charter School, Inc.	3	97000	2011-11	2019-01	Washington	District of Columbia	United States	euphemialhaynespubliccharterschool
+997	CREEED Foundation	1	95000	2022-09	2022-09	El Paso	Texas	United States	creeedfoundation
+998	Center for Public Research and Leadership	1	95000	2022-05	2022-05	New York	New York	United States	centerforpublicresearchandleadership
+999	SchoolKit	1	90000	2023-08	2023-08	Philadelphia	Pennsylvania	United States	schoolkit
+1000	Florida College System Foundation Inc.	1	89759	2021-11	2021-11	Tallahassee	Florida	United States	floridacollegesystemfoundation
+1001	The Boston Educational Development Foundation, Inc.	1	88000	2011-11	2011-11	Boston	Massachusetts	United States	bostoneducationaldevelopmentfoundation
+1002	Boyle County Schools	1	86000	2011-07	2011-07	Danville	Kentucky	United States	boylecountyschools
+1003	The Great Schools Partnership Charitable Trust	1	85000	2015-10	2015-10	Knoxville	Tennessee	United States	greatschoolspartnershipcharitabletrust
+1004	City of New Haven	1	82500	2009-11	2009-11	New Haven	Connecticut	United States	cityofnewhaven
+1005	Advanced Programs Initiative, Inc.	1	80000	2011-09	2011-09	Santa Fe	New Mexico	United States	advancedprogramsinitiative
+1006	Thrive Chicago NFP	1	80000	2019-08	2019-08	Chicago	Illinois	United States	thrivechicagonfp
+1007	National Principals Association	1	78578	2026-11	2026-11	Reston	Virginia	United States	nationalprincipalsassociation
+1008	National Catholic Educational Association	1	76593	2013-09	2013-09	Arlington	Virginia	United States	nationalcatholiceducationalassociation
+1009	Boston Schools Fund Inc	1	75000	2016-06	2016-06	Boston	Massachusetts	United States	bostonschoolsfund
+1010	Brian Taylor Leadership Institute	1	75000	2023-05	2023-05	Perth Amboy	New Jersey	United States	briantaylorleadershipinstitute
+1011	Foundation for Educational Administration	1	75000	2016-11	2016-11	Burlingame	California	United States	foundationforeducationaladministration
+1012	KIPP New York Inc.	1	75000	2013-09	2013-09	New York	New York	United States	kippnewyork
+1013	National Geographic Society	6	75000	2011-06	2015-09	Washington	District of Columbia	United States	nationalgeographicsociety
+1014	State Legislative Leaders Foundation Inc.	1	75000	2011-11	2011-11	Centerville	Massachusetts	United States	statelegislativeleadersfoundation
+1015	The Hanover Research Council LLC	1	75000	2025-09	2025-09	Arlington	Virginia	United States	hanoverresearchcouncil
+1016	Urban League of Greater Chattanooga	1	75000	2021-09	2021-09	Chattanooga	Tennessee	United States	urbanleagueofgreaterchattanooga
+1017	AchieveMpls	1	74963	2009-10	2009-10	Minneapolis	Minnesota	United States	achievempls
+1018	KIPP, Inc.	1	74871	2013-09	2013-09	Houston	Texas	United States	kipp
+1019	University of Maryland, Baltimore	1	74813	2011-11	2011-11	Baltimore	Maryland	United States	universityofmarylandbaltimore
+1020	Hamilton County Department of Education	1	74800	2009-11	2009-11	Chattanooga	Tennessee	United States	hamiltoncountydepartmentofeducation
+1021	Research Foundation of the City University of New York	1	71500	2024-08	2024-08	New York	New York	United States	researchfoundationofthecityuniversityofnewyork
+1022	University of Arkansas, Fayetteville	1	70765	2011-12	2011-12	Fayetteville	Arkansas	United States	universityofarkansasfayetteville
+1023	Greater Houston Community Foundation	1	68500	2009-10	2009-10	Houston	Texas	United States	greaterhoustoncommunityfoundation
+1024	Consilium Education Services	1	65133	2023-07	2023-07	Magnolia	Texas	United States	consiliumeducationservices
+1025	EduInnovation	3	61500	2012-09	2020-09	Federal Way	Washington	United States	eduinnovation
+1026	Hillsborough Educational Foundation Inc	1	60000	2009-11	2009-11	Tampa	Florida	United States	hillsborougheducationalfoundation
+1027	MathTrack Institute	1	57500	2025-04	2025-04	Indianapolis	Indiana	United States	mathtrackinstitute
+1028	National Charter Collaborative	1	56520	2018-04	2018-04	Seattle	Washington	United States	nationalchartercollaborative
+1029	E3 Alliance	1	56245	2009-10	2009-10	Austin	Texas	United States	e3alliance
+1030	Metro IAF Inc	1	56000	2005-03	2005-03	Rego Park	New York	United States	metroiaf
+1031	Urban League of Metropolitan Denver	1	55328	2016-10	2016-10	Denver	Colorado	United States	urbanleagueofmetropolitandenver
+1032	Gifts to Share Inc.	1	51700	2009-03	2009-03	Sacramento	California	United States	giftstoshare
+1033	Rochester City School District	1	50806	2011-06	2011-06	Rochester	New York	United States	rochestercityschooldistrict
+1034	Balancing the Equation	1	50000	2020-10	2020-10	Albany	Georgia	United States	balancingtheequation
+1035	Conference Board of the Mathematical Sciences	2	50000	2023-02	2024-07	Poughkeepsie	New York	United States	conferenceboardofthemathematicalsciences
+1036	Earl Monroe New Renaissance Basketball Charter School	1	50000	2021-09	2021-09	Bronx	New York	United States	earlmonroenewrenaissancebasketballcharterschool
+1037	EdFuel	1	50000	2015-09	2015-09	Washington	District of Columbia	United States	edfuel
+1038	Growing Inland Achievement, Inc	1	50000	2022-11	2022-11	Redlands	California	United States	growinginlandachievement
+1039	Innovation For Equity, Inc.	1	50000	2024-01	2024-01	Washington	District of Columbia	United States	innovationforequity
+1040	KIPP New Orleans Inc	1	50000	2011-11	2011-11	New Orleans	Louisiana	United States	kippneworleans
+1041	LOCUS Impact Investing	1	50000	2018-09	2018-09	Richmond	Virginia	United States	locusimpactinvesting
+1042	Lighthouse Academies of Indiana Inc.	1	50000	2011-11	2011-11	Framingham	Massachusetts	United States	lighthouseacademiesofindiana
+1043	Manhattan Institute for Policy Research Inc	1	50000	2025-10	2025-10	New York	New York	United States	manhattaninstituteforpolicyresearch
+1044	MassChallenge, Inc	1	50000	2015-09	2015-09	Boston	Massachusetts	United States	masschallenge
+1045	Morgridge Institute for Research Inc.	1	50000	2011-06	2011-06	Madison	Wisconsin	United States	morgridgeinstituteforresearch
+1046	New Paradigm for Education Inc.	1	50000	2015-10	2015-10	Detroit	Michigan	United States	newparadigmforeducation
+1047	P A S T Foundation	1	50000	2009-03	2009-03	Columbus	Ohio	United States	pastfoundation
+1048	Posse Foundation	1	50000	2019-05	2019-05	New York	New York	United States	possefoundation
+1049	Rocky Mountain Preparatory School	1	50000	2013-05	2013-05	Denver	Colorado	United States	rockymountainpreparatoryschool
+1050	Sociedad Latina, Inc.	1	50000	2016-11	2016-11	Roxbury	Massachusetts	United States	sociedadlatina
+1051	Tennessee PTA	1	50000	2021-09	2021-09	Nashville	Tennessee	United States	tennesseepta
+1052	CHIME Institute	1	49531	2013-10	2013-10	Northridge	California	United States	chimeinstitute
+1053	KIPP Metro Atlanta Collaborative Inc	1	47810	2011-11	2011-11	Atlanta	Georgia	United States	kippmetroatlantacollaborative
+1054	KIPP DC INC	1	42500	2011-11	2011-11	Washington	District of Columbia	United States	kippdc
+1055	Highline Public Schools #401	1	40000	2013-09	2013-09	Burien	Washington	United States	highlinepublicschools401
+1056	The Pittsburgh Promise Foundation	2	37500	2011-06	2012-07	Pittsburgh	Pennsylvania	United States	pittsburghpromisefoundation
+1057	EdBuild, Inc.	2	36000	2016-01	2017-03	Jersey City	New Jersey	United States	edbuild
+1058	Minority Legislative Education Program Inc	1	35000	2004-09	2004-09	MCcLean	Virginia	United States	minoritylegislativeeducationprogram
+1059	Ohio Alliance for Public Charter Schools	1	31715	2012-10	2012-10	Columbus	Ohio	United States	ohioallianceforpubliccharterschools
+1060	United Federation of Teachers Educational Foundation Inc.	1	30250	2010-11	2010-11	New York	New York	United States	unitedfederationofteacherseducationalfoundation
+1061	Florida Coalition on Black Civic Participation Inc	1	30000	2017-08	2017-08	Titusville	Florida	United States	floridacoalitiononblackcivicparticipation
+1062	MarGrady LLC	1	30000	2018-10	2018-10	New York	New York	United States	margrady
+1063	Proforum d/b/a National Superintendents Roundtable	1	30000	2008-10	2008-10	Seattle	Washington	United States	proforumdbanationalsuperintendentsroundtable
+1064	The Tomas Rivera Policy Institute	1	30000	2005-07	2005-07	Los Angeles	California	United States	tomasriverapolicyinstitute
+1065	Trustees of Dartmouth College	1	27727	2009-08	2009-08	Hanover	New Hampshire	United States	trusteesofdartmouthcollege
+1066	Benchmark Education Company LLC	1	25000	2013-07	2013-07	Pelham	New York	United States	benchmarkeducationcompany
+1067	Filament Games, LLC	1	25000	2013-07	2013-07	Madison	Wisconsin	United States	filamentgames
+1068	Greater Atlanta Chamber Foundation, Inc.	1	25000	2010-09	2010-09	Atlanta	Georgia	United States	greateratlantachamberfoundation
+1069	Hillsborough County Council of PTA/PTSAs	1	25000	2011-11	2011-11	Tampa	Florida	United States	hillsboroughcountycouncilofptaptsas
+1070	Metropolitan Area Advisory Committee on Anti-Poverty	1	25000	2024-02	2024-02	Chula Vista	California	United States	metropolitanareaadvisorycommitteeonantipoverty
+1071	Nevada Succeeds	1	25000	2015-03	2015-03	Las Vegas	Nevada	United States	nevadasucceeds
+1072	Newark Public Schools	1	25000	2024-09	2024-09	Newark	New Jersey	United States	newarkpublicschools
+1073	Quackenworth Inc.	1	25000	2013-07	2013-07	Culver Ciity	California	United States	quackenworth
+1074	University of Georgia Research Foundation, Inc.	1	25000	2013-07	2013-07	Athens	Georgia	United States	universityofgeorgiaresearchfoundation
+1075	University of San Diego	1	25000	2024-02	2024-02	San Diego	California	United States	universityofsandiego
+1076	Suklaa Limited	1	24984	2015-04	2015-04	London		United Kingdom	suklaalimited
+1077	Kipp Adelante Preparatory Academy	1	23476	2011-11	2011-11	San Diego	California	United States	kippadelantepreparatoryacademy
+1078	Allegheny Intermediate Unit	1	23000	2011-07	2011-07	Homestead	Pennsylvania	United States	alleghenyintermediateunit
+1079	Metis Associates, INC	1	21016	2015-11	2015-11	New York	New York	United States	metisassociates
+1080	The Equity and Excellence Institute Inc	1	20000	2021-04	2021-04	Boston	Massachusetts	United States	equityandexcellenceinstitute
+1081	International Educational Data Mining Society Incorporated	1	17400	2025-09	2025-09	Worcester	Massachusetts	United States	internationaleducationaldataminingsociety
+1082	The Community Foundation for Prince George's County	1	15213	2010-11	2010-11	Landover	Maryland	United States	communityfoundationforprincegeorgescounty
+1083	Consortium of State Organizations for Texas Teacher Education	1	15000	2022-10	2022-10	Denton	Texas	United States	consortiumofstateorganizationsfortexasteachereducation
+1084	Justice Funders	1	15000	2021-08	2021-08	Oakland	California	United States	justicefunders
+1085	Southern Growth Policies Board	1	15000	2005-06	2005-06	Durham	North Carolina	United States	southerngrowthpoliciesboard
+1086	Washington Regional Association Of Grantmakers	1	10500	2010-05	2010-05	Washington	District of Columbia	United States	washingtonregionalassociationofgrantmakers
+1087	American Association for the Advancement of Science	1	10000	2013-08	2013-08	Washington	District of Columbia	United States	americanassociationfortheadvancementofscience
+1088	EdVestors, Inc.	1	10000	2021-07	2021-07	Boston	Massachusetts	United States	edvestors
+1089	Sojourner Truth Academy	1	10000	2021-07	2021-07	Minneapolis	Minnesota	United States	sojournertruthacademy
+1090	Texas Higher Education Foundation	1	10000	2022-10	2022-10	Austin	Texas	United States	texashighereducationfoundation
+1091	The University of Texas at El Paso	1	10000	2025-01	2025-01	El Paso	Texas	United States	universityoftexasatelpaso
+1092	University of Puget Sound	1	10000	2010-07	2010-07	Tacoma	Washington	United States	universityofpugetsound
+1093	The Tech Interactive	1	8957	2024-04	2024-04	San Jose	California	United States	techinteractive
+1094	Lionman Foundation	1	8500	2014-10	2014-10	New Orleans	Louisiana	United States	lionmanfoundation
+1095	Southeastern Council of Foundations, Inc.	1	7500	2010-07	2010-07	Atlanta	Georgia	United States	southeasterncounciloffoundations
+1096	Idaho Business for Education	1	6000	2015-10	2015-10	Boise	Idaho	United States	idahobusinessforeducation
+1097	DC Bilingual Public Charter School	1	5000	2018-12	2018-12	Washington	District of Columbia	United States	dcbilingualpubliccharterschool
+1098	DREAM	1	5000	2026-11	2026-11	New York	New York	United States	dream
+1099	District of Columbia Public Schools	1	5000	2019-03	2019-03	Washington	District of Columbia	United States	districtofcolumbiapublicschools
+1100	New Mexico Business Roundtable for Educational Excellence	1	5000	2010-02	2010-02	Albuquerque	New Mexico	United States	newmexicobusinessroundtableforeducationalexcellence
+1101	Paso del Norte Community Foundation	1	5000	2025-02	2025-02	El Paso	Texas	United States	pasodelnortecommunityfoundation
+1102	Seattle Universal Math Museum	1	5000	2025-08	2025-08	Seattle	Washington	United States	seattleuniversalmathmuseum
+1103	Spokane Public Schools	1	5000	2025-10	2025-10	Spokane	Washington	United States	spokanepublicschools
+1104	The Greater Washington Community Foundation (DCPS Transtech fund)	1	5000	2018-12	2018-12	Washington	District of Columbia	United States	greaterwashingtoncommunityfoundationdcpstranstechfund
+1105	Truesdell Education Campus	1	5000	2019-05	2019-05	Washington	District of Columbia	United States	truesdelleducationcampus
+1106	Ysleta Independent School District Foundation	1	5000	2025-02	2025-02	El Paso	Texas	United States	ysletaindependentschooldistrictfoundation
+1107	New York City Department of Education	1	387	2013-04	2013-04	New York	New York	United States	newyorkcitydepartmentofeducation
+1108	Mapleton Public Schools	1	350	2012-07	2012-07	Denver	Colorado	United States	mapletonpublicschools
+1109	Chicago Public Schools	1	300	2012-05	2012-05	Chicago	Illinois	United States	chicagopublicschools
+1110	Seattle Public Schools	1	225	2017-04	2017-04	Seattle	Washington	United States	seattlepublicschools
+1111	Mossyrock School District	1	139	2017-04	2017-04	Mossyrock	Washington	United States	mossyrockschooldistrict
+1112	Kent School District #415	1	125	2017-04	2017-04	Kent	Washington	United States	kentschooldistrict415

@@ -1,0 +1,3 @@
+source_id	what	address	sha256	what_it_says
+S1	The Gates Foundation's committed grants, updated December 1, 2026, as kept in kevinnbass/gates-foundation-media-grants	https://github.com/kevinnbass/gates-foundation-media-grants/blob/main/data/committed/grants_committed.tsv	58bef8fc237911458e38b67f154ae2b5e72aa1aeca22cc32bcaa41a8ba182f6b	42,796 grants, 3,699 with the topic K-12 Education
+S2	Trump Accounts, news of December 21, 2026	https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/	4f89b01e379e3cb7ceeb494646da347b927201e42c341a3c8d00b6f50c2eae85	"Two shares of SpaceX stock have been deposited into more than 9 million accounts"

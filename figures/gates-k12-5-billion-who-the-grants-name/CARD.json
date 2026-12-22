@@ -1,0 +1,63 @@
+{
+  "limits": "Committed grants, 2002 to 2026, K-12 Education among the topics. The two gifts are not the same size.",
+  "list_title": "The ten largest names on the Gates money",
+  "name": "Whose name is on the gift?",
+  "names": [
+    {
+      "name": "Council of Chief State School Officers",
+      "value": "$110.3 million"
+    },
+    {
+      "name": "New Venture Fund",
+      "value": "$93.4 million"
+    },
+    {
+      "name": "Khan Academy",
+      "value": "$89.7 million"
+    },
+    {
+      "name": "Shared Learning Collaborative",
+      "value": "$87.3 million"
+    },
+    {
+      "name": "Hillsborough County Public Schools",
+      "value": "$85.4 million"
+    },
+    {
+      "name": "Shelby County Schools",
+      "value": "$85.0 million"
+    },
+    {
+      "name": "Advanced Education Research & Development Fund",
+      "value": "$75.3 million"
+    },
+    {
+      "name": "The Education Trust",
+      "value": "$71.0 million"
+    },
+    {
+      "name": "Southern Regional Education Board",
+      "value": "$67.4 million"
+    },
+    {
+      "name": "TNTP",
+      "value": "$63.3 million"
+    }
+  ],
+  "pair": [
+    {
+      "count": "9 million",
+      "giver": "Elon Musk and SpaceX",
+      "note": "two SpaceX shares each,\nDec. 21, 2026",
+      "unit": "children"
+    },
+    {
+      "count": "0",
+      "giver": "Gates Foundation",
+      "note": "$5.1 billion for K-12 education, about 1,100 names",
+      "unit": "children"
+    }
+  ],
+  "principle": "School districts are among the 1,100.",
+  "source": "trumpaccounts.gov, Dec. 21, 2026: more than 9 million accounts.\nThe foundation’s own list of committed grants."
+}

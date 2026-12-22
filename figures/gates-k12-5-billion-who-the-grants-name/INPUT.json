@@ -1,0 +1,23 @@
+{
+  "children": "9 million",
+  "districts": [
+    "Hillsborough County Public Schools",
+    "Shelby County Schools"
+  ],
+  "gift_page": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+  "givers": [
+    "Elon Musk and SpaceX",
+    "Gates Foundation"
+  ],
+  "limits": "Committed grants, {first} to {last}, {topic} among the topics. The two gifts are not the same size.",
+  "list_title": "The ten largest names on the Gates money",
+  "name": "Whose name is on the gift?",
+  "notes": [
+    "two SpaceX shares each,\nDec. 21, 2026",
+    "{billion} for K-12 education, about {about} names"
+  ],
+  "principle": "School districts are among the {about}.",
+  "rows": 10,
+  "source": "trumpaccounts.gov, Dec. 21, 2026: more than {children} accounts.\nThe foundation’s own list of committed grants.",
+  "topic": "K-12 Education"
+}
