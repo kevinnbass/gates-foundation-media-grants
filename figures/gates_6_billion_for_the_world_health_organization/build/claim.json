@@ -1,0 +1,131 @@
+{
+ "folder": "figures/gates_6_billion_for_the_world_health_organization",
+ "subject": "gates",
+ "finding": "The Gates Foundation committed {who} to the World Health Organization, and only one name on its list has more",
+ "numbers": {
+  "who": {
+   "table": "largest_names",
+   "add": "committed",
+   "where": {
+    "grantee": "World Health Organization, all offices"
+   },
+   "show": "$ billion"
+  },
+  "who_bar": {
+   "table": "largest_names",
+   "add": "committed",
+   "where": {
+    "grantee": "World Health Organization, all offices"
+   },
+   "show": "$0.0 billion"
+  },
+  "gavi": {
+   "table": "largest_names",
+   "add": "committed",
+   "where": {
+    "grantee": "GAVI Alliance"
+   },
+   "show": "$0.0 billion"
+  },
+  "fund": {
+   "table": "largest_names",
+   "add": "committed",
+   "where": {
+    "grantee": {
+     "has": "The Global Fund"
+    }
+   },
+   "show": "$0.0 billion"
+  },
+  "grants": {
+   "table": "largest_names",
+   "add": "grants",
+   "where": {
+    "grantee": "World Health Organization, all offices"
+   },
+   "show": "0"
+  }
+ },
+ "holds": [
+  [
+   "gavi",
+   ">",
+   "who"
+  ],
+  [
+   "who",
+   ">",
+   "fund"
+  ]
+ ],
+ "card": {
+  "title": "The Gates Foundation's money for the World Health Organization",
+  "big": [
+   {
+    "number": "who",
+    "under": "committed, 1998 to 2026. Only one name on its list has more."
+   }
+  ],
+  "bars": [
+   {
+    "name": "Gavi, the vaccine alliance",
+    "number": "gavi",
+    "tone": "ink"
+   },
+   {
+    "name": "World Health Organization",
+    "number": "who_bar",
+    "tone": "accent"
+   },
+   {
+    "name": "The Global Fund",
+    "number": "fund",
+    "tone": "ink"
+   }
+  ],
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ },
+ "page": {
+  "picture": "One large number, {who}, over three bars for Gavi, the World Health Organization and the Global Fund",
+  "text": [
+   "The Gates Foundation's own list has {grants} grants to the World Health Organization with its country and regional offices, {who:exact} together, from 1998 to 2026.",
+   "Only Gavi, the vaccine alliance, has more, {gavi}. The Global Fund is third with {fund}."
+  ],
+  "table": {
+   "from": "largest_names",
+   "columns": [
+    "place",
+    "grantee",
+    "grants",
+    "committed"
+   ],
+   "heads": [
+    "Place",
+    "Name",
+    "Grants",
+    "Committed"
+   ],
+   "dollars": [
+    "committed"
+   ]
+  },
+  "tables": {
+   "largest_names": "the ten largest names on the list, the offices of the World Health Organization joined"
+  },
+  "not_shown": "that the foundation decides what the organization does. Governments together give it more.",
+  "limits": [
+   "More than half of the money is for polio, and every grant is for a named project.",
+   "The count joins the headquarters with the country and regional offices. The headquarters alone would be third.",
+   "The cancer agency in Lyon and the Pan American organization are not counted.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   }
+  ]
+ }
+}

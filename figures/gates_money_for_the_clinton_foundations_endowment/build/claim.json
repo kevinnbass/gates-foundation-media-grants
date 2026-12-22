@@ -1,0 +1,121 @@
+{
+ "folder": "figures/gates_money_for_the_clinton_foundations_endowment",
+ "subject": "gates",
+ "finding": "The Gates Foundation committed {gift} to the Clinton Foundation for its endowment",
+ "numbers": {
+  "gift": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "on_the_card": "yes"
+   },
+   "show": "$ million"
+  },
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million"
+  },
+  "grants": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "largest": {
+   "table": "grants",
+   "largest": "usd",
+   "show": "$ million"
+  },
+  "from": {
+   "table": "grants",
+   "first": "committed",
+   "show": "year"
+  },
+  "to": {
+   "table": "grants",
+   "last": "committed",
+   "show": "year"
+  }
+ },
+ "holds": [
+  [
+   "gift",
+   "=",
+   "largest"
+  ]
+ ],
+ "card": {
+  "title": "The Gates Foundation's money for the Clinton Foundation",
+  "big": [
+   {
+    "number": "gift",
+    "under": "committed in July 2014"
+   }
+  ],
+  "cut": "The grant to the Bill, Hillary & Chelsea Clinton Foundation, on the Gates Foundation's own page",
+  "note": "Hillary Clinton sat on the board from 2013 to April 12, 2015, the day of her announcement for president.",
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ },
+ "page": {
+  "picture": "One large number, {gift}, committed in July 2014, over a cut from the Gates Foundation's own page of the grant with the purpose \"for endowment support\"",
+  "text": [
+   "In July 2014 the Gates Foundation committed {gift:exact} to the Bill, Hillary & Chelsea Clinton Foundation. The whole purpose on its own list is \"for endowment support\". It is the largest of {grants} grants to that foundation on the list, {all} together from {from} to {to}.",
+   "Hillary Clinton \"joined the charity's board in 2013 after stepping down as secretary of state\" ([The Chronicle of Philanthropy](https://www.philanthropy.com/news/hillary-clinton-leaves-foundation-as-white-house-bid-starts/)) and left it on April 12, 2015, the day she [announced](https://www.presidency.ucsb.edu/documents/video-remarks-announcing-candidacy-for-president-1) that she was running for president."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "sort": "usd"
+  },
+  "tables": {
+   "grants": "all {grants} grants to the Bill, Hillary & Chelsea Clinton Foundation, the endowment grant marked in the last column",
+   "words": "the words quoted on this page and where they stand"
+  },
+  "not_shown": "that anything was asked or given in return, or that the grant had to do with the campaign. The dates stand beside each other, no paper read here links them.",
+  "limits": [
+   "Many others gave to the same drive. In June 2014 the Clintons \"have raised four-fifths of their $250-million target\". Endowment grants are nothing rare on this list either: Duke University has two, of 2007 and 2015, the Smithsonian one of 2010.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "Three other names on the list are not in these numbers: the Clinton Global Initiative Inc., the Clinton Health Access Initiative, a separate charity for medicines, and a William J. Clinton Foundation that is a health body in New Delhi.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Gates Foundation, the page of grant OPP1107585",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/2014/07/opp1107585",
+    "sha256": "91b2c956096dbf8a30c7e16f37ad1916bd06ef2201ca3a35df58170a4246a7e6"
+   },
+   {
+    "what": "The Chronicle of Philanthropy, \"Hillary Clinton Leaves Foundation as White House Bid Starts\", April 2015",
+    "address": "https://www.philanthropy.com/news/hillary-clinton-leaves-foundation-as-white-house-bid-starts/",
+    "sha256": "0494215fd54176ecc66d7f95ff23bcc23611ed000bc9bb1149b173b2f9ac2d74"
+   },
+   {
+    "what": "The American Presidency Project, Video Remarks Announcing Candidacy for President, April 12, 2015",
+    "address": "https://www.presidency.ucsb.edu/documents/video-remarks-announcing-candidacy-for-president-1",
+    "sha256": "72abce4e525d261d2c1d24f6cd14a9e379629404817876ea371c896112cdd00d"
+   },
+   {
+    "what": "The Chronicle of Philanthropy, \"Clintons Hit $200-Million in Endowment Drive for Foundation\", June 2014",
+    "address": "https://www.philanthropy.com/news/clintons-hit-200-million-in-endowment-drive-for-foundation/",
+    "sha256": "c91e01e611b543b45e9617e1a017507df92005e15c63b155a65041f0108597f2"
+   }
+  ]
+ }
+}

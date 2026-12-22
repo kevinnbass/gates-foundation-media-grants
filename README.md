@@ -8,7 +8,7 @@ This repository holds three figures from two sources: one of what the foundation
 show as paid (2015 to 2024, and the earlier figure for 2017 to 2024). It also holds the figures drawn from the same list and posted on X
 since, each with its tables and build script (see "Figures as posted" below).
 What the grants to three newsrooms are for, in the list's own words: [CNN, NPR and Semafor](figures/what_the_grants_to_cnn_npr_and_semafor_are_for/).
-Three pages are about the foundation's other grants and not media: [the money for the CDC, the NIH, the FDA and their foundations](figures/gates_money_for_the_cdc_nih_and_fda/),
+Several pages are about the foundation's other grants and not media, each with a line in the list of figures: [the money for the CDC, the NIH, the FDA and their foundations](figures/gates_money_for_the_cdc_nih_and_fda/),
 [who the $5.1 billion in K-12 education grants names](figures/gates-k12-5-billion-who-the-grants-name/) and
 [Washington, D.C. beside all of Asia](figures/washington_more_than_asia/).
 
@@ -185,6 +185,10 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | The Gates Foundation committed $5.1 billion to K-12 education in 3,699 grants, 2002 to 2026. The grants carry 1,112 names, about 1,100 after joining spellings, and every one is an organization. Public school districts are among them. | [figures/gates-k12-5-billion-who-the-grants-name/](figures/gates-k12-5-billion-who-the-grants-name/) |
 | CNN has one grant of $4,600,000 "to report on gender equality", NPR twelve with $26,085,165, every one for news coverage, and Semafor two with $6,075,000 "to convene events". The table prints the purpose of each of the 15 grants word for word. | [figures/what_the_grants_to_cnn_npr_and_semafor_are_for/](figures/what_the_grants_to_cnn_npr_and_semafor_are_for/) |
 | The Gates Foundation committed $12.35 billion to grantees with an address in Washington, D.C. and $7.10 billion to grantees in all 31 countries and territories of Asia on its list, 1994 to 2026. This is where the grantee sits, not where the money works. | [figures/washington_more_than_asia/](figures/washington_more_than_asia/) |
+| The Gates Foundation committed $10,000,000 to the Bill, Hillary & Chelsea Clinton Foundation in July 2014, "for endowment support". It is the largest of 19 grants to that foundation, $35.8 million together. | [figures/gates_money_for_the_clinton_foundations_endowment/](figures/gates_money_for_the_clinton_foundations_endowment/) |
+| The Gates Foundation committed $77.4 million in 14 grants to China's health ministry and its centers, 2007 to 2023, most of it for HIV and tuberculosis. One grant of $150,000 names the Belt and Road Initiative. | [figures/gates_money_for_chinas_health_ministry/](figures/gates_money_for_chinas_health_ministry/) |
+| The Gates Foundation committed $6.05 billion in 730 grants to the World Health Organization with its country and regional offices, 1998 to 2026. Only the GAVI Alliance has more on the list. | [figures/gates_6_billion_for_the_world_health_organization/](figures/gates_6_billion_for_the_world_health_organization/) |
+| The Gates Foundation committed $8.3 million in eight grants to the World Economic Forum, 2002 to 2026, for named projects. | [figures/gates_money_for_the_world_economic_forum/](figures/gates_money_for_the_world_economic_forum/) |
 | The Gates Foundation committed $919.1 million in 198 grants to the CDC, the NIH, the FDA and the three private foundations that Congress set up beside them, 1999 to 2026: $759.1 million to the foundations, $160.0 million to the agencies. | [figures/gates_money_for_the_cdc_nih_and_fda/](figures/gates_money_for_the_cdc_nih_and_fda/) |
 
 ## Reproduce

@@ -1,0 +1,6 @@
+what	shown	exact	rule
+all	$8.3 million	8297168	sum of usd, 8 rows in tables/grants.tsv
+grants	8	8	rows in tables/grants.tsv
+new	$1,970,000	1970000	sum of usd, 1 row in tables/grants.tsv, where grant_id is "INV-109996"
+from	2002	2002	the first year of committed in tables/grants.tsv
+to	2026	2026	the last year of committed in tables/grants.tsv

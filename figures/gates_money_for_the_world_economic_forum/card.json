@@ -1,0 +1,105 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 8 grants, 2002 to 2026",
+    "value": "$8.3 million"
+   }
+  ],
+  "cut": {
+   "caption": "The newest, November 2026, $1,970,000, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     53,
+     198,
+     2050,
+     326
+    ]
+   ],
+   "words": "supporting a multi-stakeholder platform"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for the World Economic Forum, the club that meets in Davos"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2787,
+    302
+   ],
+   "text": "The Gates Foundation’s money"
+  },
+  {
+   "box": [
+    130,
+    365,
+    2797,
+    532
+   ],
+   "text": "for the World Economic Forum,"
+  },
+  {
+   "box": [
+    130,
+    604,
+    2567,
+    744
+   ],
+   "text": "the club that meets in Davos"
+  },
+  {
+   "box": [
+    130,
+    890,
+    2867,
+    1323
+   ],
+   "text": "$8.3 million"
+  },
+  {
+   "box": [
+    130,
+    1394,
+    2297,
+    1524
+   ],
+   "text": "committed in 8 grants, 2002 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1684,
+    1655,
+    1765
+   ],
+   "text": "The newest, November 2026, $1,970,000,"
+  },
+  {
+   "box": [
+    130,
+    1800,
+    1453,
+    1880
+   ],
+   "text": "on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2786,
+    2676,
+    2875
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.42
+}

@@ -1,0 +1,148 @@
+{
+ "folder": "figures/gates_money_for_chinas_health_ministry",
+ "subject": "gates",
+ "finding": "The Gates Foundation committed {all} to China's health ministry and its centers",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million"
+  },
+  "grants": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "ministry": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "who": "the ministry"
+   },
+   "show": "$0.0 million"
+  },
+  "ministry_grants": {
+   "table": "grants",
+   "count": "rows",
+   "where": {
+    "who": "the ministry"
+   },
+   "show": "0"
+  },
+  "centers": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "who": {
+     "not": "the ministry"
+    }
+   },
+   "show": "$0.0 million"
+  },
+  "center_grants": {
+   "table": "grants",
+   "count": "rows",
+   "where": {
+    "who": {
+     "not": "the ministry"
+    }
+   },
+   "show": "0"
+  },
+  "belt": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "grant_id": "OPP1180271"
+   },
+   "show": "$"
+  },
+  "disease": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "grant_id": [
+     "OPP49277",
+     "OPP51914",
+     "INV-006543"
+    ]
+   },
+   "show": "$0.0 million"
+  },
+  "from": {
+   "table": "grants",
+   "first": "committed",
+   "show": "year"
+  },
+  "to": {
+   "table": "grants",
+   "last": "committed",
+   "show": "year"
+  }
+ },
+ "card": {
+  "title": "The Gates Foundation's money for China's health ministry",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed to the ministry and its centers, {from} to {to}"
+   }
+  ],
+  "cut": "One of the {grants} grants, {belt}, on the Gates Foundation's own page",
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a cut from the Gates Foundation's own page of one grant, on China as a development partner for Belt and Road Initiative countries",
+  "text": [
+   "The Gates Foundation's own list has {grants} grants to China's health ministry and its centers, {all:exact} together, committed from {from} to {to}: {ministry} in {ministry_grants} grants to the ministry itself and {centers} in {center_grants} to its centers.",
+   "Most of it was for HIV and tuberculosis, {disease} in three grants. One of the smallest, {belt} of August 2017, was for a forum \"with the purpose of helping China to better fulfill the SDGs and becoming a more effective development partner for Belt and Road Initiative related countries, especially in health related areas\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "grantee",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Name on the list",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "sort": "usd"
+  },
+  "tables": {
+   "grants": "all {grants} grants, with the ministry and its centers told apart in the last column"
+  },
+  "not_shown": "that a grant changed any decision of the ministry.",
+  "limits": [
+   "Most of the money is for disease control and not for Belt and Road: {disease} is for HIV and tuberculosis. The Belt and Road grant is {belt}.",
+   "The list prints two names, the National Health and Family Planning Commission and the National Health Commission. The earliest grants are older than both names, from the time when it was the Ministry of Health.",
+   "China's CDC and the disease control administration are not counted, nor are grants to universities.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Gates Foundation, the page of grant OPP1180271",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/2017/08/opp1180271",
+    "sha256": "e14764f10762692f5a6de3bd17e80e23d10fe96b584676892d5af8440e7db82e"
+   },
+   {
+    "what": "Gates Foundation, the page of grant INV-009447",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/2017/11/inv-009447",
+    "sha256": "7de05b56566725bcdbdc5330a568d439918004e8a735890fa2189a7ebf13d46b"
+   }
+  ]
+ }
+}

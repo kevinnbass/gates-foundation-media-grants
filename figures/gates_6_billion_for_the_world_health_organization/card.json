@@ -1,0 +1,180 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    1747,
+    2207,
+    1932
+   ],
+   "color": "#141413",
+   "name": "Gavi, the vaccine alliance"
+  },
+  {
+   "box": [
+    130,
+    2130,
+    2077,
+    2315
+   ],
+   "color": "#c96442",
+   "name": "World Health Organization"
+  },
+  {
+   "box": [
+    130,
+    2491,
+    1697,
+    2676
+   ],
+   "color": "#141413",
+   "name": "The Global Fund"
+  }
+ ],
+ "card": {
+  "bars": [
+   {
+    "name": "Gavi, the vaccine alliance",
+    "sum": "6455053084",
+    "tone": "ink",
+    "value": "$6.5 billion"
+   },
+   {
+    "name": "World Health Organization",
+    "sum": "6051457052",
+    "tone": "accent",
+    "value": "$6.1 billion"
+   },
+   {
+    "name": "The Global Fund",
+    "sum": "4871233624",
+    "tone": "ink",
+    "value": "$4.9 billion"
+   }
+  ],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed, 1998 to 2026. Only one name on its list has more.",
+    "value": "$6 billion"
+   }
+  ],
+  "cut": null,
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for the World Health Organization"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2460,
+    281
+   ],
+   "text": "The Gates Foundation’s money"
+  },
+  {
+   "box": [
+    130,
+    335,
+    2659,
+    492
+   ],
+   "text": "for the World Health Organization"
+  },
+  {
+   "box": [
+    130,
+    613,
+    2823,
+    1152
+   ],
+   "text": "$6 billion"
+  },
+  {
+   "box": [
+    130,
+    1214,
+    1720,
+    1327
+   ],
+   "text": "committed, 1998 to 2026. Only"
+  },
+  {
+   "box": [
+    130,
+    1368,
+    1661,
+    1456
+   ],
+   "text": "one name on its list has more."
+  },
+  {
+   "box": [
+    130,
+    1614,
+    1450,
+    1715
+   ],
+   "text": "Gavi, the vaccine alliance"
+  },
+  {
+   "box": [
+    2248,
+    1783,
+    2870,
+    1896
+   ],
+   "text": "$6.5 billion"
+  },
+  {
+   "box": [
+    130,
+    1990,
+    1517,
+    2098
+   ],
+   "text": "World Health Organization"
+  },
+  {
+   "box": [
+    2118,
+    2166,
+    2740,
+    2279
+   ],
+   "text": "$6.1 billion"
+  },
+  {
+   "box": [
+    130,
+    2373,
+    984,
+    2459
+   ],
+   "text": "The Global Fund"
+  },
+  {
+   "box": [
+    1738,
+    2527,
+    2360,
+    2640
+   ],
+   "text": "$4.9 billion"
+  },
+  {
+   "box": [
+    130,
+    2785,
+    2676,
+    2874
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.24
+}

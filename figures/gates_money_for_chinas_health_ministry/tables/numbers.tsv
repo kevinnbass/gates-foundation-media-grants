@@ -1,0 +1,11 @@
+what	shown	exact	rule
+all	$77 million	77377070	sum of usd, 14 rows in tables/grants.tsv
+grants	14	14	rows in tables/grants.tsv
+ministry	$71.3 million	71317789	sum of usd, 8 rows in tables/grants.tsv, where who is "the ministry"
+ministry_grants	8	8	rows in tables/grants.tsv, where who is "the ministry"
+centers	$6.1 million	6059281	sum of usd, 6 rows in tables/grants.tsv, where who is not "the ministry"
+center_grants	6	6	rows in tables/grants.tsv, where who is not "the ministry"
+belt	$150,000	150000	sum of usd, 1 row in tables/grants.tsv, where grant_id is "OPP1180271"
+disease	$59.7 million	59676349	sum of usd, 3 rows in tables/grants.tsv, where grant_id is one of "OPP49277", "OPP51914", "INV-006543"
+from	2007	2007	the first year of committed in tables/grants.tsv
+to	2023	2023	the last year of committed in tables/grants.tsv

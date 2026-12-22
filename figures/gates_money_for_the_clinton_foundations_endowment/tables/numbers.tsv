@@ -1,0 +1,7 @@
+what	shown	exact	rule
+gift	$10 million	10000000	sum of usd, 1 row in tables/grants.tsv, where on_the_card is "yes"
+all	$35.8 million	35821586	sum of usd, 19 rows in tables/grants.tsv
+grants	19	19	rows in tables/grants.tsv
+largest	$10 million	10000000	largest of usd, 19 rows in tables/grants.tsv
+from	2005	2005	the first year of committed in tables/grants.tsv
+to	2025	2025	the last year of committed in tables/grants.tsv

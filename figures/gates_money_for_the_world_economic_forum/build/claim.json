@@ -1,0 +1,97 @@
+{
+ "folder": "figures/gates_money_for_the_world_economic_forum",
+ "subject": "gates",
+ "finding": "The Gates Foundation committed {all} to the World Economic Forum, the club that meets in Davos",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$0.0 million"
+  },
+  "grants": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "new": {
+   "table": "grants",
+   "add": "usd",
+   "where": {
+    "grant_id": "INV-109996"
+   },
+   "show": "$"
+  },
+  "from": {
+   "table": "grants",
+   "first": "committed",
+   "show": "year"
+  },
+  "to": {
+   "table": "grants",
+   "last": "committed",
+   "show": "year"
+  }
+ },
+ "card": {
+  "title": "The Gates Foundation's money for the World Economic Forum, the club that meets in Davos",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {grants} grants, {from} to {to}"
+   }
+  ],
+  "cut": "The newest, November 2026, {new}, on the Gates Foundation's own page",
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a cut from the Gates Foundation's own page of the newest grant",
+  "text": [
+   "The Gates Foundation's own list has {grants} grants to the World Economic Forum, {all:exact} together, from {from} to {to}. The newest is of November 2026, {new}.",
+   "The Forum holds its annual meeting in Davos ([Wikipedia](https://en.wikipedia.org/wiki/World_Economic_Forum))."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "sort": "usd"
+  },
+  "tables": {
+   "grants": "all {grants} grants"
+  },
+  "not_shown": "that any of it was for the meeting in Davos.",
+  "limits": [
+   "The grants are for named projects, tuberculosis, malaria, farming and women's health. None is for the annual meeting.",
+   "For the Gates Foundation it is a very small sum.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Gates Foundation, the page of grant INV-109996",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/2026/11/inv-109996",
+    "sha256": "1a4e554ef8823b8709c99e297c03bdede6846c126d7817c82b7fb96fe6e07559"
+   },
+   {
+    "what": "Wikipedia, World Economic Forum",
+    "address": "https://en.wikipedia.org/wiki/World_Economic_Forum",
+    "sha256": "e8da73445f3d8c4c58b825e8a1f4c046925da563ffff6e183bffd9afd7e096a7"
+   }
+  ]
+ }
+}

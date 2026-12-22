@@ -1,0 +1,36 @@
+{
+ "sha256": "c0d3289a1a04d377439f360a0782f5722fbae0b8377703844ab6359358401a3a",
+ "document": "Gates Foundation, committed grants, the page of grant OPP1180271",
+ "box": [
+  18,
+  2519,
+  3021,
+  3319
+ ],
+ "words": "to support the organization of the Forum with the purpose of helping China to better fulfill the SDGs and becoming a more effective development partner for Belt and Road Initiative related countries, especially in health related areas",
+ "marked_words": "a more effective development partner for Belt and Road Initiative related countries",
+ "marks": [
+  [
+   2800,
+   197,
+   2878,
+   325
+  ],
+  [
+   53,
+   337,
+   2742,
+   465
+  ],
+  [
+   53,
+   477,
+   1338,
+   605
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2017/08/opp1180271",
+ "page_sha256": "e14764f10762692f5a6de3bd17e80e23d10fe96b584676892d5af8440e7db82e",
+ "seen": "2026-12-22T05:56:17Z",
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 21, 2026, nothing set anew."
+}

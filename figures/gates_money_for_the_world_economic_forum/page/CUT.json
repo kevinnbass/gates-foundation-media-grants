@@ -1,0 +1,24 @@
+{
+ "sha256": "94a1e3504ddde43d581e3a1e38169958401d1b63061ed614c96824b227ebc964",
+ "document": "Gates Foundation, committed grants, the page of grant INV-109996",
+ "box": [
+  18,
+  1908,
+  3009,
+  2709
+ ],
+ "words": "to improve women’s health outcomes globally by supporting a multi-stakeholder platform to strengthen the evidence base, mobilize public and private investment, and accelerate adoption of high-impact health innovations for women and girls.",
+ "marked_words": "supporting a multi-stakeholder platform",
+ "marks": [
+  [
+   53,
+   198,
+   2050,
+   326
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2026/11/inv-109996",
+ "page_sha256": "1a4e554ef8823b8709c99e297c03bdede6846c126d7817c82b7fb96fe6e07559",
+ "seen": "2026-12-22T06:07:14Z",
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 22, 2026, nothing set anew."
+}

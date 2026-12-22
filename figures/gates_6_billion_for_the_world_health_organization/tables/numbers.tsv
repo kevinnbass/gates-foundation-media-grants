@@ -1,0 +1,6 @@
+what	shown	exact	rule
+who	$6 billion	6051457052	sum of committed, 1 row in tables/largest_names.tsv, where grantee is "World Health Organization, all offices"
+who_bar	$6.1 billion	6051457052	sum of committed, 1 row in tables/largest_names.tsv, where grantee is "World Health Organization, all offices"
+gavi	$6.5 billion	6455053084	sum of committed, 1 row in tables/largest_names.tsv, where grantee is "GAVI Alliance"
+fund	$4.9 billion	4871233624	sum of committed, 1 row in tables/largest_names.tsv, where grantee contains "The Global Fund"
+grants	730	730	sum of grants, 1 row in tables/largest_names.tsv, where grantee is "World Health Organization, all offices"

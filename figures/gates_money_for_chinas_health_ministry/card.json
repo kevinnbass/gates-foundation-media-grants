@@ -1,0 +1,108 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed to the ministry and its centers, 2007 to 2023",
+    "value": "$77 million"
+   }
+  ],
+  "cut": {
+   "caption": "One of the 14 grants, $150,000, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     2800,
+     197,
+     2878,
+     325
+    ],
+    [
+     53,
+     337,
+     2742,
+     465
+    ],
+    [
+     53,
+     477,
+     1338,
+     605
+    ]
+   ],
+   "words": "a more effective development partner for Belt and Road Initiative related countries"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for China’s health ministry"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2787,
+    302
+   ],
+   "text": "The Gates Foundation’s money"
+  },
+  {
+   "box": [
+    130,
+    364,
+    2376,
+    541
+   ],
+   "text": "for China’s health ministry"
+  },
+  {
+   "box": [
+    130,
+    732,
+    2858,
+    1183
+   ],
+   "text": "$77 million"
+  },
+  {
+   "box": [
+    130,
+    1254,
+    1636,
+    1381
+   ],
+   "text": "committed to the ministry"
+  },
+  {
+   "box": [
+    130,
+    1426,
+    1871,
+    1546
+   ],
+   "text": "and its centers, 2007 to 2023"
+  },
+  {
+   "box": [
+    130,
+    1751,
+    2618,
+    1839
+   ],
+   "text": "One of the 14 grants, $150,000, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2786,
+    2676,
+    2875
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.42
+}

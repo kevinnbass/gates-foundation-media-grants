@@ -1,0 +1,115 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in July 2014",
+    "value": "$10 million"
+   }
+  ],
+  "cut": {
+   "caption": "The grant to the Bill, Hillary & Chelsea Clinton Foundation, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     53,
+     254,
+     1262,
+     382
+    ]
+   ],
+   "words": "for endowment support"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "note": "Hillary Clinton sat on the board from 2013 to April 12, 2015, the day of her announcement for president.",
+  "stack": null,
+  "title": "The Gates Foundation’s money for the Clinton Foundation"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1892,
+    244
+   ],
+   "text": "The Gates Foundation’s money"
+  },
+  {
+   "box": [
+    130,
+    284,
+    1625,
+    378
+   ],
+   "text": "for the Clinton Foundation"
+  },
+  {
+   "box": [
+    130,
+    463,
+    2601,
+    872
+   ],
+   "text": "$10 million"
+  },
+  {
+   "box": [
+    130,
+    919,
+    1040,
+    1005
+   ],
+   "text": "committed in July 2014"
+  },
+  {
+   "box": [
+    130,
+    1099,
+    1559,
+    1169
+   ],
+   "text": "The grant to the Bill, Hillary & Chelsea Clinton"
+  },
+  {
+   "box": [
+    130,
+    1192,
+    1671,
+    1262
+   ],
+   "text": "Foundation, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2879,
+    1483,
+    2947
+   ],
+   "text": "Hillary Clinton sat on the board from 2013 to"
+  },
+  {
+   "box": [
+    130,
+    2970,
+    1895,
+    3038
+   ],
+   "text": "April 12, 2015, the day of her announcement for president."
+  },
+  {
+   "box": [
+    130,
+    3066,
+    2095,
+    3134
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 0.94
+}
