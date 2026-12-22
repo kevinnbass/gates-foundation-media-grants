@@ -1,0 +1,31 @@
+{
+ "sha256": "416227a9f94262a6adb7e3b42ba0b72251ddbda8d80995a041003126897c9b3f",
+ "document": "Gates Foundation, press release of December 3, 2025",
+ "box": [
+  40,
+  5663,
+  2081,
+  6284
+ ],
+ "pad": 29,
+ "words": "SEATTLE (December 3, 2025) – The number of children dying before their 5 th birthday is projected to rise for the first time this century, reversing decades of",
+ "marked_words": "projected to rise for the first time this century,",
+ "marks": [
+  [
+   573,
+   381,
+   1895,
+   487
+  ],
+  [
+   51,
+   535,
+   869,
+   641
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/newsroom/press-releases/2025/12/goalkeepers-child-deaths-rising-high-impact-solutions",
+ "page_sha256": "70cd8bc3c097be39b2a96610eeb1cd88d44f05796c5884d89f086791080bb0e6",
+ "seen": "2026-12-22T23:16:39Z",
+ "how": "Whole lines, as an ordinary browser 354 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}

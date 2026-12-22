@@ -1,0 +1,228 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_GRANT",
+      "marks": [
+       [
+        76,
+        82,
+        691,
+        264
+       ]
+      ],
+      "pieces": [],
+      "says": "to create the Health Metrics and Evaluation Institute at the University of Washington",
+      "source": "Gates Foundation, grant of May 2007"
+     }
+    ],
+    "label": "The foundation helped create the institute.",
+    "scale": 0.76,
+    "size": 102
+   },
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_PRESS",
+      "marks": [
+       [
+        573,
+        381,
+        1895,
+        487
+       ],
+       [
+        51,
+        535,
+        869,
+        641
+       ]
+      ],
+      "pieces": [],
+      "says": "SEATTLE (December 3, 2025) – The number of children dying before their 5 th birthday is projected to rise for the first time this century, reversing decades of",
+      "source": "Gates Foundation, press release"
+     }
+    ],
+    "label": "The foundation announced the number. It was a model.",
+    "scale": 0.92,
+    "size": 102
+   },
+   {
+    "big": "",
+    "cuts": [
+     {
+      "cut": "CUT_NPR",
+      "marks": [
+       [
+        41,
+        44,
+        2009,
+        142
+       ],
+       [
+        41,
+        197,
+        1540,
+        295
+       ]
+      ],
+      "pieces": [],
+      "says": "(The Gates Foundation provides financial support for this blog and NPR.)",
+      "source": "NPR, December 5, 2025"
+     }
+    ],
+    "label": "The foundation funds NPR, which reported it.",
+    "scale": 0.98,
+    "size": 102
+   }
+  ],
+  "foot": [
+   "An outside expert told NPR that the method looks sound."
+  ],
+  "foot_size": 86,
+  "high": 3600,
+  "kind": "papers",
+  "number": "More than $1 billion",
+  "title": [
+   "from the Gates Foundation to the institute",
+   "that projected rising child deaths"
+  ],
+  "under": "Committed, 2007 to 2026",
+  "usd": 1024004877
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    115,
+    2851,
+    369
+   ],
+   "text": "More than $1 billion"
+  },
+  {
+   "box": [
+    130,
+    425,
+    2293,
+    510
+   ],
+   "text": "from the Gates Foundation to the institute"
+  },
+  {
+   "box": [
+    130,
+    544,
+    1828,
+    650
+   ],
+   "text": "that projected rising child deaths"
+  },
+  {
+   "box": [
+    130,
+    698,
+    1302,
+    790
+   ],
+   "text": "Committed, 2007 to 2026"
+  },
+  {
+   "box": [
+    130,
+    3406,
+    2244,
+    3485
+   ],
+   "text": "An outside expert told NPR that the method looks sound."
+  },
+  {
+   "box": [
+    130,
+    923,
+    2133,
+    1019
+   ],
+   "text": "The foundation helped create the institute."
+  },
+  {
+   "box": [
+    130,
+    1501,
+    1197,
+    1564
+   ],
+   "text": "Gates Foundation, grant of May 2007"
+  },
+  {
+   "box": [
+    130,
+    1702,
+    2697,
+    1778
+   ],
+   "text": "The foundation announced the number. It was a model."
+  },
+  {
+   "box": [
+    130,
+    2493,
+    1047,
+    2556
+   ],
+   "text": "Gates Foundation, press release"
+  },
+  {
+   "box": [
+    130,
+    2694,
+    2238,
+    2790
+   ],
+   "text": "The foundation funds NPR, which reported it."
+  },
+  {
+   "box": [
+    130,
+    3192,
+    827,
+    3250
+   ],
+   "text": "NPR, December 5, 2025"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1059,
+    2533,
+    1478
+   ],
+   "name": "CUT_GRANT"
+  },
+  {
+   "box": [
+    130,
+    1838,
+    2015,
+    2470
+   ],
+   "name": "CUT_PRESS"
+  },
+  {
+   "box": [
+    130,
+    2830,
+    2146,
+    3169
+   ],
+   "name": "CUT_NPR"
+  }
+ ],
+ "size": 1
+}

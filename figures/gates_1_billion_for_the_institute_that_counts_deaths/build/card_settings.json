@@ -1,0 +1,68 @@
+{
+ "card": {
+  "title": [
+   "from the Gates Foundation to the institute",
+   "that projected rising child deaths"
+  ],
+  "under": "Committed, 2007 to 2026",
+  "foot": [
+   "An outside expert told NPR that the method looks sound."
+  ],
+  "foot_size": 86
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "words",
+  "tables": [
+   "words",
+   "the_grants"
+  ],
+  "words": "words",
+  "high": 3600,
+  "sum": {
+   "table": "the_grants",
+   "usd": "usd_committed",
+   "by": "why_it_is_here",
+   "in": [
+    "core grant",
+    "names the institute or its study"
+   ],
+   "words": "More than $1 billion"
+  },
+  "blocks": [
+   {
+    "label": "The foundation helped create the institute.",
+    "size": 102,
+    "scale": 0.76,
+    "cuts": [
+     "CUT_GRANT"
+    ],
+    "from": {
+     "CUT_GRANT": "Gates Foundation, grant of May 2007"
+    }
+   },
+   {
+    "label": "The foundation announced the number. It was a model.",
+    "size": 102,
+    "scale": 0.92,
+    "cuts": [
+     "CUT_PRESS"
+    ],
+    "from": {
+     "CUT_PRESS": "Gates Foundation, press release"
+    }
+   },
+   {
+    "label": "The foundation funds NPR, which reported it.",
+    "size": 102,
+    "scale": 0.98,
+    "cuts": [
+     "CUT_NPR"
+    ],
+    "from": {
+     "CUT_NPR": "NPR, December 5, 2025"
+    }
+   }
+  ]
+ }
+}
