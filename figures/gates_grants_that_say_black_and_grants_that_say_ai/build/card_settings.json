@@ -1,0 +1,38 @@
+{
+ "card": {
+  "title": [
+   "Gates Foundation grants a year",
+   "whose stated purpose has the word"
+  ],
+  "foot": [
+   "The foundation's own list, updated December 1, 2026. It is about the word.",
+   "Groups such as the Black Freedom Fund still get grants."
+  ]
+ },
+ "picture": {
+  "kind": "lines",
+  "table": "by_year",
+  "tables": [
+   "by_year"
+  ],
+  "by": "year",
+  "high": 3000,
+  "mark": 2021,
+  "grid": [
+   100,
+   200
+  ],
+  "lines": [
+   {
+    "column": "black",
+    "name": "\"Black\"",
+    "tone": "ink"
+   },
+   {
+    "column": "ai",
+    "name": "\"AI\"",
+    "tone": "accent"
+   }
+  ]
+ }
+}
