@@ -1,0 +1,30 @@
+{
+ "sha256": "c96726d16e108d2d142c0b92ba87bb97ad699e3bcac4230a02c2a5db6337a7b7",
+ "document": "Gates Foundation, grant OPP1091256",
+ "box": [
+  18,
+  1908,
+  2929,
+  2290
+ ],
+ "words": "to host a conference to discuss strategies for banana and plantain improvement",
+ "marked_words": "strategies for banana and plantain improvement",
+ "marks": [
+  [
+   1580,
+   58,
+   2858,
+   186
+  ],
+  [
+   53,
+   198,
+   1187,
+   326
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2013/08/opp1091256",
+ "page_sha256": "9b372fbc1572aa7072eadada089a3be7975908ec929a0dc29aa2ce2129c36afa",
+ "seen": "2026-12-22T06:51:43Z",
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 22, 2026, nothing set anew."
+}

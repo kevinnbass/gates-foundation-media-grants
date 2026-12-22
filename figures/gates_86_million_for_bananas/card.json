@@ -1,0 +1,96 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 28 grants, 2005 to 2026",
+    "value": "$86 million"
+   }
+  ],
+  "columns": [],
+  "cut": {
+   "caption": "One of them, August 2013, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     1580,
+     58,
+     2858,
+     186
+    ],
+    [
+     53,
+     198,
+     1187,
+     326
+    ]
+   ],
+   "words": "strategies for banana and plantain improvement"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for bananas"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2418,
+    284
+   ],
+   "text": "The Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    398,
+    1996,
+    594
+   ],
+   "text": "money for bananas"
+  },
+  {
+   "box": [
+    130,
+    882,
+    2858,
+    1333
+   ],
+   "text": "$86 million"
+  },
+  {
+   "box": [
+    130,
+    1413,
+    2672,
+    1559
+   ],
+   "text": "committed in 28 grants, 2005 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1879,
+    2447,
+    1959
+   ],
+   "text": "One of them, August 2013, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2616,
+    2676,
+    2705
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.6
+}

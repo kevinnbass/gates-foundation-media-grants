@@ -1,0 +1,94 @@
+{
+ "folder": "figures/gates_grant_for_artificial_insemination_of_cows",
+ "subject": "gates",
+ "digits": [
+  "Venture37"
+ ],
+ "finding": "The Gates Foundation committed {new} to doorstep artificial insemination for cows, \"AI\" on its own page",
+ "numbers": {
+  "new": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million",
+   "where": {
+    "grant_id": "INV-009917"
+   }
+  },
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$"
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  }
+ },
+ "holds": [
+  [
+   "new",
+   ">",
+   18000000
+  ]
+ ],
+ "card": {
+  "title": "The Gates Foundation's money for the other AI",
+  "big": [
+   {
+    "number": "new",
+    "under": "committed in October 2015"
+   }
+  ],
+  "cut": "The purpose, on the Gates Foundation's own page",
+  "foot": "The Gates Foundation's own list of grants, updated Dec. 1, 2026."
+ },
+ "page": {
+  "picture": "One large number, {new}, over a cut from the Gates Foundation's own page of the grant",
+  "text": [
+   "In October 2015 the Gates Foundation committed {new:exact} to Land O'Lakes Venture37. The purpose on its page: \"to establish sustainable channels for more efficient and effective private and public sector-led doorstep delivery of cattle artificial insemination (AI) and related dairy cattle development services to farmers in Ethiopia and Tanzania\".",
+   "With two smaller grants that name artificial insemination of cattle it is {all:exact} in {n} grants."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "grantee",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Grantee",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "grants": "the {n} grants"
+  },
+  "not_shown": "how many calves were born.",
+  "limits": [
+   "Better cows mean more milk and more income for small farmers. That is what the grant is for.",
+   "Counted by the words \"artificial insemination\" in the purpose. A grant that writes only \"AI\" is not counted.",
+   "The foundation also commits money to artificial intelligence. That is not counted here.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Gates Foundation, the page of grant INV-009917",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/2015/10/inv-009917",
+    "sha256": "5e77610fe8a8be0352b04b979416ab896799c9dfac758d7debe5874e21d2dd74"
+   }
+  ]
+ }
+}

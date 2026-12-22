@@ -1,0 +1,90 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in October 2015",
+    "value": "$18 million"
+   }
+  ],
+  "columns": [],
+  "cut": {
+   "caption": "The purpose, on the Gates Foundation’s own page",
+   "marks": [
+    [
+     53,
+     337,
+     1637,
+     465
+    ]
+   ],
+   "words": "cattle artificial insemination (AI)"
+  },
+  "foot": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for the other AI"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2418,
+    284
+   ],
+   "text": "The Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    398,
+    2298,
+    594
+   ],
+   "text": "money for the other AI"
+  },
+  {
+   "box": [
+    130,
+    867,
+    2858,
+    1318
+   ],
+   "text": "$18 million"
+  },
+  {
+   "box": [
+    130,
+    1398,
+    1948,
+    1514
+   ],
+   "text": "committed in October 2015"
+  },
+  {
+   "box": [
+    130,
+    1803,
+    1955,
+    1883
+   ],
+   "text": "The purpose, on the Gates Foundation’s own page"
+  },
+  {
+   "box": [
+    130,
+    2784,
+    2676,
+    2873
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated Dec. 1, 2026."
+  }
+ ],
+ "size": 1.6
+}

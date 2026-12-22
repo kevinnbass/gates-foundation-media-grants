@@ -1,0 +1,8 @@
+what	shown	exact	rule
+one	$86 million	85663908	sum of usd, 28 rows in tables/grants.tsv, where only_bananas is "yes"
+n	28	28	rows in tables/grants.tsv, where only_bananas is "yes"
+all	$159,512,836	159512836	sum of usd, 40 rows in tables/grants.tsv
+m	40	40	rows in tables/grants.tsv
+co	$29,848	29848	sum of usd, 1 row in tables/grants.tsv, where grant_id is "OPP1091256"
+a	2005	2005	the first year of committed in tables/grants.tsv
+b	2026	2026	the last year of committed in tables/grants.tsv

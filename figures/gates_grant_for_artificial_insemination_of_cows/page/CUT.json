@@ -1,0 +1,24 @@
+{
+ "sha256": "7d91b1172061e6ff1e771d12c6975b2fa0b970f0db2c77e99d3f231d607cd57e",
+ "document": "Gates Foundation, grant INV-009917",
+ "box": [
+  18,
+  1908,
+  3014,
+  2569
+ ],
+ "words": "to establish sustainable channels for more efficient and effective private and public sector-led doorstep delivery of cattle artificial insemination (AI) and related dairy cattle development services to farmers in Ethiopia and Tanzania",
+ "marked_words": "cattle artificial insemination (AI)",
+ "marks": [
+  [
+   53,
+   337,
+   1637,
+   465
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2015/10/inv-009917",
+ "page_sha256": "5e77610fe8a8be0352b04b979416ab896799c9dfac758d7debe5874e21d2dd74",
+ "seen": "2026-12-22T06:50:17Z",
+ "how": "Whole lines, as an ordinary browser 760 points wide showed the page on December 22, 2026, nothing set anew."
+}
