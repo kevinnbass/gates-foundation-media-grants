@@ -1,0 +1,161 @@
+{
+ "card": {
+  "foot": [
+   "Counted by the words in each grant’s stated purpose.",
+   "The topic Water, Sanitation and Hygiene is $1.63 of every $100."
+  ],
+  "high": 2960,
+  "kind": "squares",
+  "row": 6,
+  "shares": [
+   {
+    "drawn": "18",
+    "exact": "18.21",
+    "name": "grants that name vaccines",
+    "said": [
+     "$18"
+    ]
+   },
+   {
+    "drawn": "0.5",
+    "exact": "0.52",
+    "name": "grants that name water",
+    "said": [
+     "About",
+     "50 cents"
+    ]
+   }
+  ],
+  "title": [
+   "Of every $100 the Gates",
+   "Foundation has committed"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1691,
+    271
+   ],
+   "text": "Of every $100 the Gates"
+  },
+  {
+   "box": [
+    130,
+    305,
+    1859,
+    410
+   ],
+   "text": "Foundation has committed"
+  },
+  {
+   "box": [
+    130,
+    2770,
+    2097,
+    2845
+   ],
+   "text": "The topic Water, Sanitation and Hygiene is $1.63 of every $100."
+  },
+  {
+   "box": [
+    130,
+    2676,
+    1794,
+    2744
+   ],
+   "text": "Counted by the words in each grant’s stated purpose."
+  },
+  {
+   "box": [
+    2154,
+    514,
+    2801,
+    819
+   ],
+   "text": "$18"
+  },
+  {
+   "box": [
+    2154,
+    867,
+    2621,
+    955
+   ],
+   "text": "grants that"
+  },
+  {
+   "box": [
+    2154,
+    984,
+    2790,
+    1054
+   ],
+   "text": "name vaccines"
+  },
+  {
+   "box": [
+    2154,
+    1515,
+    2666,
+    1644
+   ],
+   "text": "About"
+  },
+  {
+   "box": [
+    2154,
+    1678,
+    2837,
+    1804
+   ],
+   "text": "50 cents"
+  },
+  {
+   "box": [
+    2154,
+    1852,
+    2621,
+    1940
+   ],
+   "text": "grants that"
+  },
+  {
+   "box": [
+    2154,
+    1977,
+    2656,
+    2039
+   ],
+   "text": "name water"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    514,
+    2064,
+    2448
+   ],
+   "full": 18,
+   "half": 59,
+   "name": "the squares",
+   "square": 170,
+   "step": 196
+  },
+  {
+   "box": [
+    2078,
+    1575,
+    2130,
+    1582
+   ],
+   "name": "the way to its words"
+  }
+ ],
+ "size": 1
+}

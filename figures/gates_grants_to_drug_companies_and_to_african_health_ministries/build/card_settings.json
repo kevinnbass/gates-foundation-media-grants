@@ -1,0 +1,40 @@
+{
+ "card": {
+  "title": [
+   "Money the Gates Foundation",
+   "has committed to"
+  ],
+  "foot": [
+   "43 names of 29 companies, 19 ministries.",
+   "Only the large American, European and Japanese makers against every",
+   "African public health body: $668 million and $548 million."
+  ]
+ },
+ "picture": {
+  "kind": "bars",
+  "table": "both_ways_to_count",
+  "tables": [
+   "both_ways_to_count"
+  ],
+  "sum": "usd_committed",
+  "high": 3000,
+  "bars": [
+   {
+    "where": {
+     "way": "this page",
+     "side": "drug and vaccine companies"
+    },
+    "name": "Drug companies",
+    "tone": "accent"
+   },
+   {
+    "where": {
+     "way": "this page",
+     "side": "health ministries in Africa"
+    },
+    "name": "All health ministries in Africa",
+    "tone": "ink"
+   }
+  ]
+ }
+}

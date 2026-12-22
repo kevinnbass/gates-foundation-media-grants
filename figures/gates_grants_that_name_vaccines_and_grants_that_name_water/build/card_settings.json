@@ -1,0 +1,51 @@
+{
+ "card": {
+  "title": [
+   "Of every $100 the Gates",
+   "Foundation has committed"
+  ],
+  "foot": [
+   "Counted by the words in each grant's stated purpose.",
+   "The topic Water, Sanitation and Hygiene is $1.63 of every $100."
+  ]
+ },
+ "picture": {
+  "kind": "squares",
+  "table": "ways_to_count",
+  "tables": [
+   "ways_to_count"
+  ],
+  "sum": "usd_committed",
+  "printed": "of_every_100_dollars",
+  "whole": {
+   "word": "all"
+  },
+  "high": 2960,
+  "row": 6,
+  "shares": [
+   {
+    "where": {
+     "word": "vaccines",
+     "what_is_counted": "\"vaccin\" in any form, the count of this page"
+    },
+    "step": "1",
+    "said": [
+     "$18"
+    ],
+    "name": "grants that name vaccines"
+   },
+   {
+    "where": {
+     "word": "water",
+     "what_is_counted": "\"water\" in any form that means water, wastewater too, the count of this page"
+    },
+    "step": "0.5",
+    "said": [
+     "About",
+     "50 cents"
+    ],
+    "name": "grants that name water"
+   }
+  ]
+ }
+}

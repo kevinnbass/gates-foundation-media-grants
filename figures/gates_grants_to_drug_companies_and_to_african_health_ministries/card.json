@@ -1,0 +1,134 @@
+{
+ "card": {
+  "bars": [
+   {
+    "name": "Drug companies",
+    "number": "$1.1 billion",
+    "tone": "accent",
+    "usd": 1108031204
+   },
+   {
+    "name": "All health ministries in Africa",
+    "number": "$154 million",
+    "tone": "ink",
+    "usd": 153608888
+   }
+  ],
+  "foot": [
+   "43 names of 29 companies, 19 ministries.",
+   "Only the large American, European and Japanese makers against every",
+   "African public health body: $668 million and $548 million."
+  ],
+  "high": 3000,
+  "kind": "bars",
+  "title": [
+   "Money the Gates Foundation",
+   "has committed to"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1993,
+    258
+   ],
+   "text": "Money the Gates Foundation"
+  },
+  {
+   "box": [
+    130,
+    292,
+    1255,
+    397
+   ],
+   "text": "has committed to"
+  },
+  {
+   "box": [
+    130,
+    2810,
+    1923,
+    2885
+   ],
+   "text": "African public health body: $668 million and $548 million."
+  },
+  {
+   "box": [
+    130,
+    2716,
+    2355,
+    2784
+   ],
+   "text": "Only the large American, European and Japanese makers against every"
+  },
+  {
+   "box": [
+    130,
+    2622,
+    1420,
+    2690
+   ],
+   "text": "43 names of 29 companies, 19 ministries."
+  },
+  {
+   "box": [
+    130,
+    649,
+    1068,
+    767
+   ],
+   "text": "Drug companies"
+  },
+  {
+   "box": [
+    130,
+    811,
+    2121,
+    1144
+   ],
+   "text": "$1.1 billion"
+  },
+  {
+   "box": [
+    130,
+    1605,
+    1763,
+    1699
+   ],
+   "text": "All health ministries in Africa"
+  },
+  {
+   "box": [
+    130,
+    1743,
+    2378,
+    2076
+   ],
+   "text": "$154 million"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1196,
+    2869,
+    1385
+   ],
+   "name": "the bar of Drug companies"
+  },
+  {
+   "box": [
+    130,
+    2128,
+    509,
+    2317
+   ],
+   "name": "the bar of All health ministries in Africa"
+  }
+ ],
+ "size": 1
+}
