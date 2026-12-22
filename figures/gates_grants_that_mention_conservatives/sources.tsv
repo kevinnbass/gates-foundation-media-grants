@@ -1,0 +1,10 @@
+source_id	what	address	sha256
+S1	Gates Foundation, committed grants, the download of the whole list, "Updated 1 December, 2026"	https://www.gatesfoundation.org/about/committed-grants/download	e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c
+S2	The four grants on the foundation's own pages, saved December 22, 2026	addresses and hashes in tables/the_four_grants.tsv	
+S3	Kyle House Group, its 37 filings of 2026 under the Lobbying Disclosure Act, as given by the register on December 22, 2026	https://lda.gov/api/v1/filings/?registrant_name=Kyle+House+Group&filing_year=2026	the eleven reports of the third quarter in tables/clients_2026.tsv
+S4	Wellington Advocacy, registration of 2023 under the Lobbying Disclosure Act	https://lda.gov/filings/public/filing/f4bef632-860b-4c45-903c-18128cec586b/print/	
+S5	Kyle House Group, front page, saved December 22, 2026	https://www.kylehousegroup.com/	95d1d46d584ae9ab363b9d1d6a6efca82f9801622e1f71b10de2356b7b5ca3ea
+S6	Wellington Advocacy, NGO Partnership Development, saved December 22, 2026	https://wellingtonadvocacy.com/services/ngo-partnership-development/	34d17a1da9cb2073e6013c547fe8ada4932f6ca84da91527c226a6218021ea08
+S7	Gates Foundation, grant of April 2014 to the Center for American Progress	https://www.gatesfoundation.org/about/committed-grants/2014/04/opp1105906	4fe46aabf315830c83c42b2b56fdcb61b88e816331b2cc5aef56149b91b76985
+S8	Coefficient Giving, the public list of grants, all years, read December 21, 2026	https://coefficientgiving.org/grants/	09c03e584195e8d7bc101ca28205ec8f0563a7ea5b0b0776b788295ddb805d94
+S9	Gates Foundation, grant of September 2023 to Kyle House Group, saved December 22, 2026	https://www.gatesfoundation.org/about/committed-grants/2023/09/inv-059684	d69ffecc28c569477a1d1b4cabfa9ff8e924e9c6b47bc6c7b6a3b1ce1a3b0525

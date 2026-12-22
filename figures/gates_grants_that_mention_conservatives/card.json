@@ -1,0 +1,257 @@
+{
+ "card": {
+  "cut": {
+   "caption": "The foundation’s own page of the grant of September 2023",
+   "marks": [
+    [
+     91,
+     532,
+     2818,
+     744
+    ]
+   ],
+   "reads": "to build support for foreign assistance and global health issues among conservative policymakers",
+   "rows": [],
+   "tall": 560
+  },
+  "do": "mention conservatives.",
+  "few": "4",
+  "foot": [
+   "The word in the purpose, on the foundation’s own list of December 1, 2026.",
+   "The grant of 2025 adds “through education”. The American Enterprise Institute,",
+   "a conservative think tank, has 22 grants. None uses the word."
+  ],
+  "high": 3220,
+  "kind": "few",
+  "of": "grants of the Gates Foundation",
+  "rows": [
+   {
+    "usd": "$257,500",
+    "when": "Sept. 2022",
+    "who": "Wellington Advocacy, Calgary"
+   },
+   {
+    "usd": "$750,000",
+    "when": "Sept. 2023",
+    "who": "Kyle House Group, Washington"
+   },
+   {
+    "usd": "$614,198",
+    "when": "June 2024",
+    "who": "Wellington Advocacy, Calgary"
+   },
+   {
+    "usd": "$1,186,000",
+    "when": "March 2025",
+    "who": "Kyle House Group, Washington"
+   }
+  ],
+  "then": "All four are for lobbying firms.",
+  "title": [],
+  "total": "42,796",
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    3037,
+    2039,
+    3105
+   ],
+   "text": "a conservative think tank, has 22 grants. None uses the word."
+  },
+  {
+   "box": [
+    130,
+    2943,
+    2586,
+    3011
+   ],
+   "text": "The grant of 2025 adds “through education”. The American Enterprise Institute,"
+  },
+  {
+   "box": [
+    130,
+    2849,
+    2452,
+    2917
+   ],
+   "text": "The word in the purpose, on the foundation’s own list of December 1, 2026."
+  },
+  {
+   "box": [
+    130,
+    2080,
+    2306,
+    2156
+   ],
+   "text": "The foundation’s own page of the grant of September 2023"
+  },
+  {
+   "box": [
+    130,
+    125,
+    1646,
+    524
+   ],
+   "text": "42,796"
+  },
+  {
+   "box": [
+    130,
+    570,
+    1788,
+    680
+   ],
+   "text": "grants of the Gates Foundation"
+  },
+  {
+   "box": [
+    130,
+    820,
+    548,
+    1281
+   ],
+   "text": "4"
+  },
+  {
+   "box": [
+    638,
+    904,
+    2255,
+    1016
+   ],
+   "text": "mention conservatives."
+  },
+  {
+   "box": [
+    638,
+    1072,
+    2434,
+    1197
+   ],
+   "text": "All four are for lobbying firms."
+  },
+  {
+   "box": [
+    130,
+    1401,
+    533,
+    1480
+   ],
+   "text": "Sept. 2022"
+  },
+  {
+   "box": [
+    630,
+    1397,
+    1841,
+    1482
+   ],
+   "text": "Wellington Advocacy, Calgary"
+  },
+  {
+   "box": [
+    2452,
+    1388,
+    2870,
+    1475
+   ],
+   "text": "$257,500"
+  },
+  {
+   "box": [
+    130,
+    1531,
+    536,
+    1610
+   ],
+   "text": "Sept. 2023"
+  },
+  {
+   "box": [
+    630,
+    1527,
+    1885,
+    1612
+   ],
+   "text": "Kyle House Group, Washington"
+  },
+  {
+   "box": [
+    2452,
+    1518,
+    2870,
+    1605
+   ],
+   "text": "$750,000"
+  },
+  {
+   "box": [
+    130,
+    1661,
+    529,
+    1724
+   ],
+   "text": "June 2024"
+  },
+  {
+   "box": [
+    630,
+    1657,
+    1841,
+    1742
+   ],
+   "text": "Wellington Advocacy, Calgary"
+  },
+  {
+   "box": [
+    2452,
+    1648,
+    2870,
+    1735
+   ],
+   "text": "$614,198"
+  },
+  {
+   "box": [
+    130,
+    1791,
+    577,
+    1854
+   ],
+   "text": "March 2025"
+  },
+  {
+   "box": [
+    630,
+    1787,
+    1885,
+    1872
+   ],
+   "text": "Kyle House Group, Washington"
+  },
+  {
+   "box": [
+    2372,
+    1778,
+    2870,
+    1865
+   ],
+   "text": "$1,186,000"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    2196,
+    2146,
+    2763
+   ],
+   "name": "the cut"
+  }
+ ],
+ "size": 1
+}

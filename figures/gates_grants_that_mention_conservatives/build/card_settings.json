@@ -1,0 +1,41 @@
+{
+ "card": {
+  "title": [],
+  "cut": "The foundation's own page of the grant of September 2023",
+  "tall": 560,
+  "reads": "to build support for foreign assistance and global health issues among conservative policymakers",
+  "foot": [
+   "The word in the purpose, on the foundation's own list of December 1, 2026.",
+   "The grant of 2025 adds “through education”. The American Enterprise Institute,",
+   "a conservative think tank, has {n} grants. None uses the word."
+  ]
+ },
+ "picture": {
+  "kind": "few",
+  "table": "the_four_grants",
+  "tables": [
+   "the_four_grants",
+   "political_words",
+   "two_think_tanks"
+  ],
+  "high": 3220,
+  "total": 42796,
+  "of": "grants of the Gates Foundation",
+  "do": "mention conservatives.",
+  "then": "All four are for lobbying firms.",
+  "count": {
+   "table": "political_words",
+   "where": {
+    "word": "conservative, conservatives"
+   },
+   "column": "grants"
+  },
+  "foot": {
+   "table": "two_think_tanks",
+   "where": {
+    "names_on_the_gates_list": "American Enterprise Institute"
+   },
+   "column": "gates_grants"
+  }
+ }
+}

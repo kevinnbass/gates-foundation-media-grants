@@ -1,0 +1,25 @@
+{
+ "sha256": "4a4fd52fda48c20ece6d55026872ed6a1adf08a366044e09599b47c8c447a2de",
+ "document": "Gates Foundation, grant of September 2023",
+ "box": [
+  15,
+  3220,
+  2928,
+  3928
+ ],
+ "pad": 52,
+ "words": "to build support for foreign assistance and global health issues among conservative policymakers",
+ "marked_words": "among conservative policymakers",
+ "marks": [
+  [
+   91,
+   532,
+   2818,
+   744
+  ]
+ ],
+ "address": "https://www.gatesfoundation.org/about/committed-grants/2023/09/inv-059684",
+ "page_sha256": "d69ffecc28c569477a1d1b4cabfa9ff8e924e9c6b47bc6c7b6a3b1ce1a3b0525",
+ "seen": "2026-12-22T21:57:44Z",
+ "how": "Whole lines, as an ordinary browser 421 points wide showed the page on December 22, 2026, with blank paper above and below, nothing set anew."
+}
