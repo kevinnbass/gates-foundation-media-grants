@@ -108,8 +108,9 @@ b2df91589a8edf63003a91fd634bc7e8257304eff4f2e3a7e72afee50fc116ee  figures/GN2-we
 2bd6a5670f5ffd87fb96613bdbc4ac91b0aced183a85f6d62017e1041f4e5577  figures/GN2-well-known-western-news-names-one-line/sources.tsv
 03287599ddd93c3291d241cfd765a405159fd4b507a691bad01eae7940a4c81c  figures/GN3-well-known-western-news-names-no-purpose-line/CHECKS.md
 753948a87bd6a2a6e8b0e028a217fc78dcbceb2765b5002f0f08b54e07201f3f  figures/GN3-well-known-western-news-names-no-purpose-line/LIMITS.md
-96afdac65d80654abd1e62425337305a545ffa8ce075374e74c489a1945041ef  figures/GN3-well-known-western-news-names-no-purpose-line/MANIFEST.sha256
-99d2ed8d5ca2c68ace7241d420fe1be07d4a0629b4a147a7f8182bf51232da30  figures/GN3-well-known-western-news-names-no-purpose-line/MANIFEST.tsv
+35f5b505e888753da64d91cda8b958ef70749aee5cb0a467bc7e1e9ec8459b36  figures/GN3-well-known-western-news-names-no-purpose-line/MANIFEST.sha256
+8a6847190cf9e0b1c19032280cbf1da1db786758e02da2208b6cfe740c211ca4  figures/GN3-well-known-western-news-names-no-purpose-line/MANIFEST.tsv
+2bb9e8124e81d57901fd0ed6a39af1f515e22fac532d6c9afb9aa17d31bb8b75  figures/GN3-well-known-western-news-names-no-purpose-line/README.md
 10a746ba45f0ab89d5aa26a6345be27ed698b8b7ba38f70252dc0aeb9eabe010  figures/GN3-well-known-western-news-names-no-purpose-line/REPRODUCE.md
 8a4f18db13eda93ac5fb1db052ca384699cf161c602a1c402a885a3f51f5d34a  figures/GN3-well-known-western-news-names-no-purpose-line/build/build.py
 3b9fcf90e96cc81233dc5b60927ac10761a4141893d4b5eca4a25865a06f8847  figures/GN3-well-known-western-news-names-no-purpose-line/build/check.py
