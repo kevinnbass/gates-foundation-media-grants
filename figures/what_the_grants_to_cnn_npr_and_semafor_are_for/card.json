@@ -1,0 +1,262 @@
+{
+ "blocks": [
+  {
+   "after": 80,
+   "color": "ink",
+   "face": "serif",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    150,
+    130
+   ],
+   "text": "What the Gates Foundation’s grants to three newsrooms are for",
+   "weight": "regular"
+  },
+  {
+   "after": 60,
+   "full": 26085165,
+   "gap": 62,
+   "kind": "grants",
+   "rows": [
+    {
+     "name": "CNN",
+     "purpose": "“... to report on gender equality with a particular focus on least developed countries ...”",
+     "small": [
+      "CNN.com · 1 grant · September 2020"
+     ],
+     "usd": 4600000,
+     "value": "$4.6 million"
+    },
+    {
+     "name": "NPR",
+     "purpose": "“to support NPR’s ongoing coverage of global health and development issues ...”",
+     "small": [
+      "National Public Radio, Inc. · 12 grants · February 2000 to November 2023",
+      "The words are those of the newest grant, November 2023, $4.6 million of the $26 million."
+     ],
+     "usd": 26085165,
+     "value": "$26 million"
+    },
+    {
+     "name": "Semafor",
+     "purpose": "“to convene events focused on sustainable digital financial infrastructure for Africa”",
+     "small": [
+      "Semafor · 2 grants · August 2025 to September 2026",
+      "The words are those of the newest grant, September 2026, $1.4 million of the $6.1 million."
+     ],
+     "usd": 6075000,
+     "value": "$6.1 million"
+    }
+   ]
+  },
+  {
+   "after": 44,
+   "kind": "rule"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    76,
+    72
+   ],
+   "text": "The foundation’s own list, updated Dec. 1, 2026. Committed, can be paid over several years. CNN and NPR name the foundation as a funder themselves.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2220,
+    243
+   ],
+   "text": "What the Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    318,
+    2559,
+    466
+   ],
+   "text": "grants to three newsrooms are for"
+  },
+  {
+   "box": [
+    130,
+    647,
+    435,
+    753
+   ],
+   "text": "CNN"
+  },
+  {
+   "box": [
+    1408,
+    546,
+    2870,
+    777
+   ],
+   "text": "$4.6 million"
+  },
+  {
+   "box": [
+    130,
+    921,
+    2140,
+    1032
+   ],
+   "text": "“... to report on gender equality with a"
+  },
+  {
+   "box": [
+    130,
+    1064,
+    2675,
+    1173
+   ],
+   "text": "particular focus on least developed countries ...”"
+  },
+  {
+   "box": [
+    130,
+    1207,
+    1345,
+    1279
+   ],
+   "text": "CNN.com · 1 grant · September 2020"
+  },
+  {
+   "box": [
+    130,
+    1509,
+    411,
+    1612
+   ],
+   "text": "NPR"
+  },
+  {
+   "box": [
+    1472,
+    1407,
+    2870,
+    1638
+   ],
+   "text": "$26 million"
+  },
+  {
+   "box": [
+    130,
+    1782,
+    2197,
+    1893
+   ],
+   "text": "“to support NPR’s ongoing coverage of"
+  },
+  {
+   "box": [
+    130,
+    1925,
+    2268,
+    2036
+   ],
+   "text": "global health and development issues ...”"
+  },
+  {
+   "box": [
+    130,
+    2070,
+    2523,
+    2142
+   ],
+   "text": "National Public Radio, Inc. · 12 grants · February 2000 to November 2023"
+  },
+  {
+   "box": [
+    130,
+    2164,
+    2863,
+    2239
+   ],
+   "text": "The words are those of the newest grant, November 2023, $4.6 million of the $26 million."
+  },
+  {
+   "box": [
+    130,
+    2469,
+    685,
+    2574
+   ],
+   "text": "Semafor"
+  },
+  {
+   "box": [
+    1408,
+    2367,
+    2870,
+    2598
+   ],
+   "text": "$6.1 million"
+  },
+  {
+   "box": [
+    130,
+    2742,
+    2375,
+    2829
+   ],
+   "text": "“to convene events focused on sustainable"
+  },
+  {
+   "box": [
+    130,
+    2885,
+    2357,
+    2996
+   ],
+   "text": "digital financial infrastructure for Africa”"
+  },
+  {
+   "box": [
+    130,
+    3030,
+    1881,
+    3102
+   ],
+   "text": "Semafor · 2 grants · August 2025 to September 2026"
+  },
+  {
+   "box": [
+    130,
+    3124,
+    2863,
+    3199
+   ],
+   "text": "The words are those of the newest grant, September 2026, $1.4 million of the $6.1 million."
+  },
+  {
+   "box": [
+    130,
+    3307,
+    2661,
+    3378
+   ],
+   "text": "The foundation’s own list, updated Dec. 1, 2026. Committed, can be paid over"
+  },
+  {
+   "box": [
+    130,
+    3404,
+    2568,
+    3475
+   ],
+   "text": "several years. CNN and NPR name the foundation as a funder themselves."
+  }
+ ]
+}

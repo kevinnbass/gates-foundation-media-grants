@@ -7,6 +7,7 @@ A payment is what a tax return reports for one year.
 This repository holds three figures from two sources: one of what the foundation's own list shows as committed, and two of what its tax returns
 show as paid (2015 to 2024, and the earlier figure for 2017 to 2024). It also holds the figures drawn from the same list and posted on X
 since, each with its tables and build script (see "Figures as posted" below).
+What the grants to three newsrooms are for, in the list's own words: [CNN, NPR and Semafor](figures/what_the_grants_to_cnn_npr_and_semafor_are_for/).
 Two pages are about the foundation's other grants and not media: [who the $5.1 billion in K-12 education grants names](figures/gates-k12-5-billion-who-the-grants-name/) and
 [Washington, D.C. beside all of Asia](figures/washington_more_than_asia/).
 
@@ -181,6 +182,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 | One card: what the Gates Foundation's own list of committed grants holds for 19 well-known news outlets of the United States and Western Europe, one row a name with its sum, grants and years, and the sum for the 19 as the one large number: $119,953,806 in 73 grants, 1998 to 2026. No purpose line is drawn. A selection of names made for this figure, not a ranking; commitments, not payments; 0.11% of the $105,742,498,514 on the whole list; a grant record shows money and its stated purpose, not what anyone published. | [figures/GN3-well-known-western-news-names-no-purpose-line/](figures/GN3-well-known-western-news-names-no-purpose-line/) |
 | Where the grantees are on grants to serve Africa. Of 42,796 grants on the Gates Foundation list updated December 1, 2026, 9,042 name Africa. Dividing each commitment equally among its listed regions assigns $26.08 billion to Africa. Of that estimate, 65.8% was committed to grantees listed in the United States or Europe and 28.1% to grantees listed in Africa. The grantee’s listed country does not establish where the money was spent. | [figures/GR7-where-the-grantees-are-on-the-whole-list/](figures/GR7-where-the-grantees-are-on-the-whole-list/) |
 | The Gates Foundation committed $5.1 billion to K-12 education in 3,699 grants, 2002 to 2026. The grants carry 1,112 names, about 1,100 after joining spellings, and every one is an organization. Public school districts are among them. | [figures/gates-k12-5-billion-who-the-grants-name/](figures/gates-k12-5-billion-who-the-grants-name/) |
+| CNN has one grant of $4,600,000 "to report on gender equality", NPR twelve with $26,085,165, every one for news coverage, and Semafor two with $6,075,000 "to convene events". The table prints the purpose of each of the 15 grants word for word. | [figures/what_the_grants_to_cnn_npr_and_semafor_are_for/](figures/what_the_grants_to_cnn_npr_and_semafor_are_for/) |
 | The Gates Foundation committed $12.35 billion to grantees with an address in Washington, D.C. and $7.10 billion to grantees in all 31 countries and territories of Asia on its list, 1994 to 2026. This is where the grantee sits, not where the money works. | [figures/washington_more_than_asia/](figures/washington_more_than_asia/) |
 
 ## Reproduce
