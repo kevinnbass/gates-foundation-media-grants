@@ -1,0 +1,97 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed to the New Venture Fund",
+    "value": "$393 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "The Gates Foundation’s own list of grants, updated December 1, 2026. The fund’s tax return for 2022.",
+  "line": "In 2022 Arabella Advisors helped to run it.",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for one fund"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2418,
+    284
+   ],
+   "text": "The Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    398,
+    2023,
+    594
+   ],
+   "text": "money for one fund"
+  },
+  {
+   "box": [
+    130,
+    882,
+    2853,
+    1285
+   ],
+   "text": "$393 million"
+  },
+  {
+   "box": [
+    130,
+    1365,
+    2544,
+    1479
+   ],
+   "text": "committed to the New Venture Fund"
+  },
+  {
+   "box": [
+    130,
+    1767,
+    1316,
+    1885
+   ],
+   "text": "In 2022 Arabella"
+  },
+  {
+   "box": [
+    130,
+    1969,
+    1927,
+    2116
+   ],
+   "text": "Advisors helped to run it."
+  },
+  {
+   "box": [
+    130,
+    2372,
+    2141,
+    2461
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated"
+  },
+  {
+   "box": [
+    130,
+    2490,
+    2108,
+    2572
+   ],
+   "text": "December 1, 2026. The fund’s tax return for 2022."
+  }
+ ],
+ "size": 1.6
+}

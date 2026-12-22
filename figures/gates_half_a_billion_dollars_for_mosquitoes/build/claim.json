@@ -1,0 +1,109 @@
+{
+ "folder": "figures/gates_half_a_billion_dollars_for_mosquitoes",
+ "subject": "gates",
+ "digits": [
+  "P. falciparum"
+ ],
+ "finding": "The Gates Foundation committed {all} in {n} grants that name mosquitoes",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million"
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "a": {
+   "table": "grants",
+   "first": "committed",
+   "show": "year"
+  },
+  "b": {
+   "table": "grants",
+   "last": "committed",
+   "show": "year"
+  },
+  "re": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "grant_id": "INV-010687"
+   }
+  },
+  "im": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "grant_id": "INV-060136"
+   }
+  }
+ },
+ "holds": [
+  [
+   "all",
+   ">",
+   500000000
+  ]
+ ],
+ "card": {
+  "title": "The Gates Foundation's money for mosquitoes",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {n} grants, {a} to {b}"
+   }
+  ],
+  "line": "Mostly to fight them, and some to release a special kind.",
+  "foot": "The Gates Foundation's own list of grants, updated December 1, 2026."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a line that most of it is to fight them and some to release a special kind",
+  "text": [
+   "The Gates Foundation's own list has {n} grants whose purpose names mosquitoes, together {all:exact}, {a} to {b}. Many of them name malaria as well.",
+   "One of them, {re:exact} to Monash University in Australia, is \"to accelerate the release of Wolbachia introgressed mosquitos to combat the spread of dengue, Zika, and Chikungunya in regions of the Americas that are battling these diseases\". Wolbachia is a bacterium. Mosquitoes that carry it do not pass the dengue virus on so easily.",
+   "It is not the only one. {im:exact} were committed to Imperial College London \"to fund the trial release and monitoring of self-limited GM mosquitoes\", and more grants are for trials in the field with mosquitoes of this kind."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "grantee",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Grantee",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "top": 12
+  },
+  "tables": {
+   "grants": "every one of the grants, the table above shows the twelve largest"
+  },
+  "not_shown": "how many people did not fall ill because of it.",
+  "limits": [
+   "Malaria kills hundreds of thousands of people a year, most of them small children in Africa. That is what the money is against.",
+   "Most of the purposes name the control of mosquitoes or the stopping of the diseases they carry, counted by a program from the words. Others are for research and for counting mosquitoes. The special kinds are made to fight the diseases as well.",
+   "Counted by the word mosquito in the purpose. Many grants against malaria do not print the word and are not in the number.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   }
+  ]
+ }
+}

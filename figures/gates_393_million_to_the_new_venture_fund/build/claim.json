@@ -1,0 +1,101 @@
+{
+ "folder": "figures/gates_393_million_to_the_new_venture_fund",
+ "subject": "gates",
+ "finding": "The Gates Foundation committed {all} to the New Venture Fund in Washington",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million"
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "a": {
+   "table": "grants",
+   "first": "committed",
+   "show": "year"
+  },
+  "b": {
+   "table": "grants",
+   "last": "committed",
+   "show": "year"
+  },
+  "ar": {
+   "table": "arabella",
+   "add": "usd",
+   "show": "$ million",
+   "where": {
+    "tax_year": "2022"
+   }
+  }
+ },
+ "holds": [
+  [
+   "all",
+   ">",
+   390000000
+  ]
+ ],
+ "card": {
+  "title": "The Gates Foundation's money for one fund",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed to the New Venture Fund"
+   }
+  ],
+  "line": "In 2022 Arabella Advisors helped to run it.",
+  "foot": "The Gates Foundation's own list of grants, updated December 1, 2026. The fund's tax return for 2022."
+ },
+ "page": {
+  "picture": "One large number, {all}, over a line on Arabella Advisors",
+  "text": [
+   "The Gates Foundation's own list has {n} grants to the New Venture Fund, a public charity in Washington, {a} to {b}. Together they come to {all:exact}.",
+   "The fund's tax return for 2022 lists its largest contractors. Arabella Advisors, a consulting firm, had {ar:exact} for \"ADMIN, OPERATIONS & MANAGEMENT SERVICES\". The return says that the firm \"PROVIDES ADMINISTRATIVE SERVICES TO NEW VENTURE FUND\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "top": 12
+  },
+  "tables": {
+   "grants": "every one of the grants, the table above shows the twelve largest",
+   "arabella": "what the fund's tax return says of the firm",
+   "words": "the words of the return"
+  },
+  "not_shown": "that money from the foundation went to Arabella.",
+  "limits": [
+   "The New Venture Fund is a public charity that hosts hundreds of projects. The foundation's grants name projects of their own, such as scholarships and global health.",
+   "The fund hired the firm, and the foundation did not.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "New Venture Fund, Form 990 for tax year 2022 as filed with the Internal Revenue Service, in a public copy of the agency's files",
+    "address": "https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202323149349302362_public.xml",
+    "sha256": "8051e0034dd1723d99fc9a396ea5a771c9edf03bc33ebf0e97dbe4007032b8af"
+   }
+  ]
+ }
+}

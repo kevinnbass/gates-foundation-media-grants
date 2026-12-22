@@ -1,0 +1,6 @@
+what	shown	exact	rule
+all	$393 million	392767249	sum of usd, 109 rows in tables/grants.tsv
+n	109	109	rows in tables/grants.tsv
+a	2008	2008	the first year of committed in tables/grants.tsv
+b	2024	2024	the last year of committed in tables/grants.tsv
+ar	$33 million	33114389	sum of usd, 1 row in tables/arabella.tsv, where tax_year is "2022"

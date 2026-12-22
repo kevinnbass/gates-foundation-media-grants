@@ -1,0 +1,14 @@
+what	shown	exact	rule
+all	$336 million	336006812	sum of usd, 265 rows in tables/grants.tsv
+n	265	265	rows in tables/grants.tsv
+a	2008	2008	the first year of committed in tables/grants.tsv
+b	2019	2019	the last year of committed in tables/grants.tsv
+y09	6	6	rows in tables/grants.tsv, where year is "2009"
+y10	23	23	rows in tables/grants.tsv, where year is "2010"
+y11	30	30	rows in tables/grants.tsv, where year is "2011"
+y12	20	20	rows in tables/grants.tsv, where year is "2012"
+y13	84	84	rows in tables/grants.tsv, where year is "2013"
+y14	45	45	rows in tables/grants.tsv, where year is "2014"
+y15	44	44	rows in tables/grants.tsv, where year is "2015"
+y16	9	9	rows in tables/grants.tsv, where year is "2016"
+y17	2	2	rows in tables/grants.tsv, where year is "2017"

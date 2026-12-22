@@ -1,0 +1,213 @@
+{
+ "folder": "figures/gates_336_million_for_the_common_core",
+ "subject": "gates",
+ "finding": "The Gates Foundation committed {all} in {n} grants for the Common Core",
+ "numbers": {
+  "all": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$ million"
+  },
+  "n": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0"
+  },
+  "a": {
+   "table": "grants",
+   "first": "committed",
+   "show": "year"
+  },
+  "b": {
+   "table": "grants",
+   "last": "committed",
+   "show": "year"
+  },
+  "y09": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2009"
+   }
+  },
+  "y10": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2010"
+   }
+  },
+  "y11": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2011"
+   }
+  },
+  "y12": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2012"
+   }
+  },
+  "y13": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2013"
+   }
+  },
+  "y14": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2014"
+   }
+  },
+  "y15": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2015"
+   }
+  },
+  "y16": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2016"
+   }
+  },
+  "y17": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "year": "2017"
+   }
+  }
+ },
+ "holds": [
+  [
+   "y13",
+   ">",
+   "y14"
+  ]
+ ],
+ "card": {
+  "title": "The Gates Foundation's money for the Common Core",
+  "big": [
+   {
+    "number": "all",
+    "under": "committed in {n} grants, {a} to {b}"
+   }
+  ],
+  "columns": [
+   {
+    "name": "2009",
+    "number": "y09",
+    "tone": "grey"
+   },
+   {
+    "name": "2010",
+    "number": "y10",
+    "tone": "grey"
+   },
+   {
+    "name": "2011",
+    "number": "y11",
+    "tone": "grey"
+   },
+   {
+    "name": "2012",
+    "number": "y12",
+    "tone": "grey"
+   },
+   {
+    "name": "2013",
+    "number": "y13",
+    "tone": "accent"
+   },
+   {
+    "name": "2014",
+    "number": "y14",
+    "tone": "grey"
+   },
+   {
+    "name": "2015",
+    "number": "y15",
+    "tone": "grey"
+   },
+   {
+    "name": "2016",
+    "number": "y16",
+    "tone": "grey"
+   },
+   {
+    "name": "2017",
+    "number": "y17",
+    "tone": "grey"
+   }
+  ],
+  "foot": "The Gates Foundation's own list of grants, updated December 1, 2026. The columns count the grants of each year. One more each in 2008 and 2019."
+ },
+ "page": {
+  "picture": "One large number, {all}, over nine columns with the number of grants a year, 2009 to 2017",
+  "text": [
+   "The Gates Foundation's own list has {n} grants whose purpose names the Common Core, the standards for math and English in American schools. Together they come to {all:exact}, from {a} to {b}.",
+   "In May 2016 the foundation's chief executive wrote that it had \"underestimated the level of resources and support required for our public education systems to be well-equipped to implement the standards\"."
+  ],
+  "table": {
+   "from": "grants",
+   "columns": [
+    "committed",
+    "usd",
+    "grantee",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Grantee",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ],
+   "top": 12
+  },
+  "tables": {
+   "grants": "every one of the grants, the table above shows the twelve largest",
+   "words": "the foundation's own words on it"
+  },
+  "not_shown": "whether the standards helped children, or who wrote them.",
+  "limits": [
+   "Governors and state school chiefs led the work on the standards, and each state decided for itself whether to adopt them. The foundation is one of the groups that supported the work.",
+   "Counted by the words Common Core or the abbreviation CCSS in the purpose. A grant that names other goals as well counts in full, and a grant for the same work without these words is not in it.",
+   "The columns leave out 2008 and 2019, with one grant each.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Education Week, \"Gates Chief Acknowledges Common-Core Missteps\", May 2016, with the words of the letter",
+    "address": "https://www.edweek.org/teaching-learning/gates-chief-acknowledges-common-core-missteps/2016/05",
+    "sha256": "f630bdbc8fe0b37a08cb269827cf1e6eb5e36219234ce8e7ce9f44e86e6a4955"
+   }
+  ]
+ }
+}

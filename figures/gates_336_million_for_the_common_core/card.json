@@ -1,0 +1,387 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 265 grants, 2008 to 2019",
+    "value": "$336 million"
+   }
+  ],
+  "columns": [
+   {
+    "name": "2009",
+    "sum": "6",
+    "tone": "grey",
+    "value": "6"
+   },
+   {
+    "name": "2010",
+    "sum": "23",
+    "tone": "grey",
+    "value": "23"
+   },
+   {
+    "name": "2011",
+    "sum": "30",
+    "tone": "grey",
+    "value": "30"
+   },
+   {
+    "name": "2012",
+    "sum": "20",
+    "tone": "grey",
+    "value": "20"
+   },
+   {
+    "name": "2013",
+    "sum": "84",
+    "tone": "accent",
+    "value": "84"
+   },
+   {
+    "name": "2014",
+    "sum": "45",
+    "tone": "grey",
+    "value": "45"
+   },
+   {
+    "name": "2015",
+    "sum": "44",
+    "tone": "grey",
+    "value": "44"
+   },
+   {
+    "name": "2016",
+    "sum": "9",
+    "tone": "grey",
+    "value": "9"
+   },
+   {
+    "name": "2017",
+    "sum": "2",
+    "tone": "grey",
+    "value": "2"
+   }
+  ],
+  "cut": null,
+  "foot": "The Gates Foundation’s own list of grants, updated December 1, 2026. The columns count the grants of each year. One more each in 2008 and 2019.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for the Common Core"
+ },
+ "columns": [
+  {
+   "box": [
+    130,
+    2312,
+    404,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2009"
+  },
+  {
+   "box": [
+    438,
+    2149,
+    712,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2010"
+  },
+  {
+   "box": [
+    746,
+    2082,
+    1020,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2011"
+  },
+  {
+   "box": [
+    1054,
+    2178,
+    1328,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2012"
+  },
+  {
+   "box": [
+    1362,
+    1564,
+    1636,
+    2369
+   ],
+   "color": "#c96442",
+   "name": "2013"
+  },
+  {
+   "box": [
+    1670,
+    1938,
+    1944,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2014"
+  },
+  {
+   "box": [
+    1978,
+    1948,
+    2252,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2015"
+  },
+  {
+   "box": [
+    2286,
+    2284,
+    2560,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2016"
+  },
+  {
+   "box": [
+    2594,
+    2351,
+    2868,
+    2369
+   ],
+   "color": "#a29c8e",
+   "name": "2017"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1735,
+    236
+   ],
+   "text": "The Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    314,
+    2100,
+    453
+   ],
+   "text": "money for the Common Core"
+  },
+  {
+   "box": [
+    130,
+    655,
+    2865,
+    1060
+   ],
+   "text": "$336 million"
+  },
+  {
+   "box": [
+    130,
+    1116,
+    1954,
+    1219
+   ],
+   "text": "committed in 265 grants, 2008 to 2019"
+  },
+  {
+   "box": [
+    234,
+    2206,
+    300,
+    2283
+   ],
+   "text": "6"
+  },
+  {
+   "box": [
+    175,
+    2404,
+    360,
+    2462
+   ],
+   "text": "2009"
+  },
+  {
+   "box": [
+    509,
+    2043,
+    642,
+    2120
+   ],
+   "text": "23"
+  },
+  {
+   "box": [
+    491,
+    2404,
+    659,
+    2462
+   ],
+   "text": "2010"
+  },
+  {
+   "box": [
+    817,
+    1976,
+    950,
+    2053
+   ],
+   "text": "30"
+  },
+  {
+   "box": [
+    809,
+    2404,
+    957,
+    2462
+   ],
+   "text": "2011"
+  },
+  {
+   "box": [
+    1125,
+    2072,
+    1258,
+    2149
+   ],
+   "text": "20"
+  },
+  {
+   "box": [
+    1109,
+    2404,
+    1273,
+    2462
+   ],
+   "text": "2012"
+  },
+  {
+   "box": [
+    1433,
+    1458,
+    1566,
+    1535
+   ],
+   "text": "84"
+  },
+  {
+   "box": [
+    1416,
+    2404,
+    1583,
+    2462
+   ],
+   "text": "2013"
+  },
+  {
+   "box": [
+    1741,
+    1834,
+    1874,
+    1909
+   ],
+   "text": "45"
+  },
+  {
+   "box": [
+    1723,
+    2404,
+    1891,
+    2462
+   ],
+   "text": "2014"
+  },
+  {
+   "box": [
+    2049,
+    1844,
+    2182,
+    1919
+   ],
+   "text": "44"
+  },
+  {
+   "box": [
+    2033,
+    2404,
+    2198,
+    2462
+   ],
+   "text": "2015"
+  },
+  {
+   "box": [
+    2390,
+    2178,
+    2456,
+    2255
+   ],
+   "text": "9"
+  },
+  {
+   "box": [
+    2341,
+    2404,
+    2506,
+    2462
+   ],
+   "text": "2016"
+  },
+  {
+   "box": [
+    2698,
+    2246,
+    2764,
+    2322
+   ],
+   "text": "2"
+  },
+  {
+   "box": [
+    2651,
+    2404,
+    2811,
+    2462
+   ],
+   "text": "2017"
+  },
+  {
+   "box": [
+    130,
+    2642,
+    2867,
+    2723
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated December 1, 2026. The"
+  },
+  {
+   "box": [
+    130,
+    2751,
+    2833,
+    2832
+   ],
+   "text": "columns count the grants of each year. One more each in 2008 and 2019."
+  }
+ ],
+ "size": 1.12
+}

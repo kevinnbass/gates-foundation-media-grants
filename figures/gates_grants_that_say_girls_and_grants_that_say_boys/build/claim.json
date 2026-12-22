@@ -1,0 +1,134 @@
+{
+ "folder": "figures/gates_grants_that_say_girls_and_grants_that_say_boys",
+ "subject": "gates",
+ "finding": "The word \"girls\" is in {g} of the Gates Foundation's grants, the word \"boys\" in {b}",
+ "numbers": {
+  "g": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "says_girls": "yes"
+   }
+  },
+  "b": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "says_boys": "yes"
+   }
+  },
+  "both": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "says_girls": "yes",
+    "says_boys": "yes"
+   }
+  },
+  "gu": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "says_girls": "yes"
+   }
+  },
+  "bu": {
+   "table": "grants",
+   "add": "usd",
+   "show": "$",
+   "where": {
+    "says_boys": "yes"
+   }
+  },
+  "six": {
+   "table": "the_ten",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "since_december_2006": "yes"
+   }
+  },
+  "gg": {
+   "table": "grants",
+   "count": "rows",
+   "show": "0",
+   "where": {
+    "says_girl_or_girls": "yes"
+   }
+  }
+ },
+ "holds": [
+  [
+   "g",
+   ">",
+   "b"
+  ]
+ ],
+ "card": {
+  "title": "Words in the Gates Foundation's grants",
+  "big": [
+   {
+    "name": "\"girls\"",
+    "number": "g",
+    "under": "grants committed with the word"
+   },
+   {
+    "name": "\"boys\"",
+    "number": "b",
+    "under": "grants committed with the word"
+   }
+  ],
+  "foot": "The Gates Foundation's own list of grants, updated December 1, 2026. Four grants have both words."
+ },
+ "page": {
+  "picture": "Two large numbers side by side, {g} for the word girls and {b} for the word boys",
+  "text": [
+   "The Gates Foundation prints the purpose of every grant. The word \"girls\" is in {g} of them, together {gu:exact}. The word \"boys\" is in {b}, together {bu:exact}. {both} have both words.",
+   "Since December 2006 the word \"boys\" is in {six} grants. Three are about family planning, one about \"healthier online narratives around masculinity\", one about gender equality, one about \"gender-equitable attitudes among boys\". All ten are in the table."
+  ],
+  "table": {
+   "from": "the_ten",
+   "columns": [
+    "committed",
+    "usd",
+    "grantee",
+    "about",
+    "purpose"
+   ],
+   "heads": [
+    "Committed",
+    "Sum",
+    "Grantee",
+    "What it is about",
+    "Purpose on the list"
+   ],
+   "dollars": [
+    "usd"
+   ]
+  },
+  "tables": {
+   "the_ten": "the ten grants with the word \"boys\"",
+   "grants": "every grant with the word girl, girls or boys"
+  },
+  "not_shown": "how many boys or girls the foundation helps. Most grants name neither.",
+  "limits": [
+   "In many countries where the foundation works, girls leave school earlier and marry younger than boys. That is a reason to name them.",
+   "This is a count of two words. A grant for a vaccine or a school is for boys and girls and says neither word.",
+   "With the word \"girl\" as well it is {gg} grants. The word \"boy\" alone is in none.",
+   "The column on what a grant is about is our reading of its purpose.",
+   "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
+   "The foundation replaces its list over time, so a later list can give other numbers."
+  ],
+  "sources": [
+   {
+    "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   }
+  ]
+ }
+}

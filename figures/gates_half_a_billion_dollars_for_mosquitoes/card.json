@@ -1,0 +1,97 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "",
+    "tone": "accent",
+    "under": "committed in 161 grants, 2006 to 2026",
+    "value": "$501 million"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "The Gates Foundation’s own list of grants, updated December 1, 2026.",
+  "line": "Mostly to fight them, and some to release a special kind.",
+  "note": "",
+  "stack": null,
+  "title": "The Gates Foundation’s money for mosquitoes"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2418,
+    284
+   ],
+   "text": "The Gates Foundation’s"
+  },
+  {
+   "box": [
+    130,
+    397,
+    2311,
+    594
+   ],
+   "text": "money for mosquitoes"
+  },
+  {
+   "box": [
+    130,
+    882,
+    2853,
+    1285
+   ],
+   "text": "$501 million"
+  },
+  {
+   "box": [
+    130,
+    1365,
+    2699,
+    1511
+   ],
+   "text": "committed in 161 grants, 2006 to 2026"
+  },
+  {
+   "box": [
+    130,
+    1799,
+    1935,
+    1947
+   ],
+   "text": "Mostly to fight them, and"
+  },
+  {
+   "box": [
+    130,
+    2000,
+    2327,
+    2147
+   ],
+   "text": "some to release a special kind."
+  },
+  {
+   "box": [
+    130,
+    2403,
+    1494,
+    2473
+   ],
+   "text": "The Gates Foundation’s own list of"
+  },
+  {
+   "box": [
+    130,
+    2521,
+    1526,
+    2610
+   ],
+   "text": "grants, updated December 1, 2026."
+  }
+ ],
+ "size": 1.6
+}

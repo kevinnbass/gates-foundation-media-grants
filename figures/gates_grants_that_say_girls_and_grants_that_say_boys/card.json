@@ -1,0 +1,139 @@
+{
+ "bars": [],
+ "card": {
+  "bars": [],
+  "big": [
+   {
+    "name": "“girls”",
+    "tone": "accent",
+    "under": "grants committed with the word",
+    "value": "268"
+   },
+   {
+    "name": "“boys”",
+    "tone": "ink",
+    "under": "grants committed with the word",
+    "value": "10"
+   }
+  ],
+  "columns": [],
+  "cut": null,
+  "foot": "The Gates Foundation’s own list of grants, updated December 1, 2026. Four grants have both words.",
+  "line": "",
+  "note": "",
+  "stack": null,
+  "title": "Words in the Gates Foundation’s grants"
+ },
+ "columns": [],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1971,
+    284
+   ],
+   "text": "Words in the Gates"
+  },
+  {
+   "box": [
+    130,
+    397,
+    2050,
+    595
+   ],
+   "text": "Foundation’s grants"
+  },
+  {
+   "box": [
+    130,
+    947,
+    614,
+    1109
+   ],
+   "text": "“girls”"
+  },
+  {
+   "box": [
+    130,
+    1169,
+    1149,
+    1569
+   ],
+   "text": "268"
+  },
+  {
+   "box": [
+    130,
+    1639,
+    1149,
+    1765
+   ],
+   "text": "grants committed"
+  },
+  {
+   "box": [
+    130,
+    1811,
+    918,
+    1911
+   ],
+   "text": "with the word"
+  },
+  {
+   "box": [
+    1575,
+    947,
+    2108,
+    1108
+   ],
+   "text": "“boys”"
+  },
+  {
+   "box": [
+    1575,
+    1177,
+    2255,
+    1562
+   ],
+   "text": "10"
+  },
+  {
+   "box": [
+    1575,
+    1639,
+    2594,
+    1765
+   ],
+   "text": "grants committed"
+  },
+  {
+   "box": [
+    1575,
+    1811,
+    2363,
+    1911
+   ],
+   "text": "with the word"
+  },
+  {
+   "box": [
+    130,
+    2167,
+    2141,
+    2256
+   ],
+   "text": "The Gates Foundation’s own list of grants, updated"
+  },
+  {
+   "box": [
+    130,
+    2285,
+    2059,
+    2374
+   ],
+   "text": "December 1, 2026. Four grants have both words."
+  }
+ ],
+ "size": 1.6
+}
