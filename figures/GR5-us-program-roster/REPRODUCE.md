@@ -127,12 +127,13 @@ rendered: figure.png 2625 x 3000; 223 text elements, none overlapping, none outs
 byte-identical: no; mean difference per channel 8.361 of 255; grey correlation at 64 x 64 0.99378
 elements.tsv: the same bytes
 figure.png: OK
+README.md: OK
 ```
 
 This other build gives the page and every text element as drawn byte for byte, and a picture alike but not byte-equal: the browser draws
 every glyph anew. The first line names the browser the reader's own render used. Besides `figure.png`, `build/build.py` writes
 `figure_1200.png`, `figure_560.png`, `figure.html` and `elements.tsv` into the same folder. The last command checks this folder's own
-`figure.png` against `SHA256SUMS`. When it renders, `build/build.py` fails with `FAIL: layout: ...` on a page that overflows, a text
+`figure.png` and `README.md` against `SHA256SUMS`. When it renders, `build/build.py` fails with `FAIL: layout: ...` on a page that overflows, a text
 outside the margins, two texts that overlap, a clipped text or an amount over its bar, and with `FAIL: embedded fonts not applied` when
 the browser did not use the fonts in `fonts/`.
 
@@ -194,7 +195,7 @@ Investigative Reporting, Kindling Group and Lapham's Quarterly ($100,000).
 | `CHECKS.md` | what was compared with what, by which script, and what was compared before this folder was written |
 | `LIMITS.md` | the notes and foot of the figure word for word, then the rules the tables were counted under |
 | `MANIFEST.tsv` | path, sha256 and bytes of every other file of the folder |
-| `SHA256SUMS` | the sha256 of the picture, for `sha256sum -c` |
+| `SHA256SUMS` | the sha256 of the picture and of README.md, for `sha256sum -c` |
 | `figure.png` | the picture (2625 x 3000) |
 | `elements.tsv` | the text of every text element of the page, read from the browser's render (read by check_entry.py) |
 | `record.tsv` | every text element as derive.py writes it, with the facts it rests on (read by build/build.py and check_entry.py) |

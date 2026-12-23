@@ -50,6 +50,7 @@ PASS | self-test 1 (one organisation's first media grant dated one year earlier 
 REPRODUCED
 claims: PASS (22 claims)
 figure.png: OK
+README.md: OK
 ```
 
 `reproduce_figure.py` recounts the four tables, `facts.tsv` and `rows.tsv` from `data/committed/` and compares them byte for byte;
@@ -122,7 +123,7 @@ plain tab-separated text.
 - `LIMITS.md`: the limits printed on the figure, the limits said here, and what the figure does not show.
 - `WORDING.md`: the fixed words of this figure, which record.tsv cites.
 - `MANIFEST.tsv`: every other file of this folder with its sha256 and bytes.
-- `SHA256SUMS`: the picture's sha256, in the form `sha256sum -c` reads.
+- `SHA256SUMS`: the sha256 of the picture and of README.md, in the form `sha256sum -c` reads.
 - `figure.png`: the picture, GR6, as built with the build named above (sha256 in SHA256SUMS and MANIFEST.tsv).
 - `elements.tsv`: the text of every element of the page (262 rows: element id, kind, text, record id, source).
 - `record.tsv`: every element of the picture (262 rows): id, kind, text as printed, the facts it states (column fields), fixed numbers with their reason, source, and source_words (the words or value of the source the text rests on).

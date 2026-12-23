@@ -1,6 +1,7 @@
 path	sha256	bytes	what	origin
+README.md	b919eba9ff1594023f5c1032f82262363710d99fb1b9b14dab8d34bc5c9bf5ef	3321	the finding, the picture, what the record shows and what it does not show	written for this repository
 REPRODUCE.md	b27dde03752bd2cce8d7bd69ce0224e3d618d6b9fc6fb0df914b556fa42a4056	8406	directions for an agent: inputs, commands, expected outputs, levels, checks	written for this repository
-SHA256SUMS	1e44d3eebba7b396e14cdc9341cd0e8f182c74ae8ac23ac079e6b19ec7d9821a	77	SHA-256 of the picture(s)	written for this repository
+SHA256SUMS	08c6571d1e523156f82d41c0aada22cf57bdc161a68dd9ae4244bca3cb32bd8d	153	SHA-256 of the picture(s)	written for this repository
 build/build.py	bc830f0c29b5d927327272c2b13036d2fbc01949fc09aaaf1fbbf3cd636937ee	20058	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
 derive.py	331219d47b54059695d15ba050ae5452013bdeb604ca06a2e9b9f80e434d3b9b	5873	recounts every number of the figure from data/committed/ by script; writes facts.tsv and rows.tsv (and input/values.json where the builder reads values)	written for this repository
 expected/elements.tsv	ddac65e71fbae09511a5c03c7b83e7fc391fcb4720cb1c534173d702d6d83df0	5252	the text of every element of the page (element id, text)	build/build.py --page-only, read by posted/common/page_text.py

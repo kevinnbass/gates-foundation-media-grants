@@ -1,6 +1,7 @@
 path	sha256	bytes	what	origin
+README.md	66208bf3b3cb7045c063b5f956544a14073f67ce2cb6fb55ceb0d34953275138	3576	the finding, the picture, what the record shows and what it does not show	written for this repository
 REPRODUCE.md	b74d48fd15bc0ba3cba7157312f60dba52d5a8aba5e9482e5562dda144c1fe30	9114	directions for an agent: inputs, commands, expected outputs, levels, checks	written for this repository
-SHA256SUMS	24c4d68366250bcfed6cc2d41863d5f36e503746ded2427dc53417d811a4b8dd	162	SHA-256 of the picture(s)	written for this repository
+SHA256SUMS	74f4c602daaa53e478d9414693d47bfbf4b17237fc80ec2cbe25ed021ff0df47	238	SHA-256 of the picture(s)	written for this repository
 build/build.py	8e4d57f1eee3514ca852ba71d2e96efeb2aa86eca16da8f5628a423a27750836	8090	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
 build/listlib.py	6ec09672c7ba003bf66c8d689f9406902f002ce9ba4563ef3df627f4da285a8e	11984	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
 derive.py	679e8b3d97f612a67eaff1634211e52d693a274580b57311c7c775f5764f90bd	5219	recounts every number of the figure from data/committed/ by script; writes facts.tsv and rows.tsv (and input/values.json where the builder reads values)	written for this repository

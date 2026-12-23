@@ -1,6 +1,7 @@
 path	sha256	bytes	what	origin
+README.md	8c276d2594d18a37e6f7e7c810d36326915bfd6eb45715df209aa2b59529b744	2988	the finding, the picture, what the record shows and what it does not show	written for this repository
 REPRODUCE.md	714a64534fb29533d302509e9423c1dadce53d15dc8e3178c446594de1e866d5	8047	directions for an agent: inputs, commands, expected outputs, levels, checks	written for this repository
-SHA256SUMS	5cce03aee11894cdd9ce11779b2cfba8f9de83c5803e7cad1b543768f70a03be	77	SHA-256 of the picture(s)	written for this repository
+SHA256SUMS	f5705f21fb50f457b21878b28e92e2a0b568483046ef590712802f0e16059c2e	153	SHA-256 of the picture(s)	written for this repository
 build/build.py	8aebd258b0a9127929b702acf77555c5efa7fcccfd7acd934ebb0a118c33a436	853	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
 build/figlib.py	9af9731ebb937d3046c244539312798bc1eaeae16acd3b39d442fafb4de43c5d	10537	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder
 build/figspecs.py	1f8d08ec7372133cd5d1dc4f25dfb451a1a2c4323ab36d3694ac50489cd00a75	7480	build script (as the figure was built; changed only as REPRODUCE.md lists)	the figure's builder

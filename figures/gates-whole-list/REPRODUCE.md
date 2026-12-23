@@ -59,7 +59,7 @@ Set `PYTHON` to a Python that has Playwright for Python and Pillow installed for
 ```sh
 "${PYTHON:-python3}" -I -B figures/gates-whole-list/build/build.py --out out/whole-list-render
 cmp out/whole-list-render/elements.tsv figures/gates-whole-list/elements.tsv && echo "elements.tsv: the same bytes"
-(cd out/whole-list-render && sha256sum -c ../../figures/gates-whole-list/SHA256SUMS)
+(cd out/whole-list-render && grep png ../../figures/gates-whole-list/SHA256SUMS | sha256sum -c -)
 ```
 
 It prints:
@@ -129,7 +129,7 @@ The pictures were made with Playwright for Python 1.62.0 driving Google Chrome 1
 | `CHECKS.md` | what was compared with what, by which script, and what was compared before this folder was written |
 | `LIMITS.md` | the limits of the two pictures: their feet word for word, then the rules the tables were counted under |
 | `MANIFEST.tsv` | path, sha256 and bytes of every other file of the folder |
-| `SHA256SUMS` | the sha256 of the two pictures, for `sha256sum -c` |
+| `SHA256SUMS` | the sha256 of the two pictures and of README.md, for `sha256sum -c` |
 | `figure.png` | picture 1: the whole list as one bar and the forty largest names (3000 x 4320) |
 | `figure_2.png` | picture 2: every grant by size, and the 25 largest grants (3000 x 3372) |
 | `elements.tsv` | every text element and mark of both pictures as the browser drew them (read by check_entry.py; the render must give the same bytes) |

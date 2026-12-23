@@ -188,7 +188,7 @@ python3 -I reproduce_posted.py --figure all
 python3 -I reproduce_posted.py --figure GO1 --self-test
 ```
 
-The first checks every file of each figure's folder against its `MANIFEST.tsv` and its pictures against `SHA256SUMS`. The
+The first checks every file of each figure's folder against its `MANIFEST.tsv`, and its pictures and its page against `SHA256SUMS`. The
 second, for each figure, runs its `derive.py`, which recounts every number from `data/committed/` and must write `facts.tsv`,
 `rows.tsv` and any builder values byte for byte as published; then runs `build/build.py --page-only`, which writes the page
 without a browser, and compares its SHA-256 with `expected/page.sha256`; then reads the text of every element of the page and
