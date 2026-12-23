@@ -45,8 +45,8 @@ def inventory():
         f = HERE / name
         check(f.stat().st_size == int(rec["bytes"]) and digest(f) == rec["sha256"],
               f"Changed entry file {name}")
-    check((HERE / "SHA256SUMS").read_text() == digest(HERE / "figure.png") + "  figure.png\n",
-          "Figure checksum differs")
+    check((HERE / "SHA256SUMS").read_text() == "".join(f"{digest(HERE / n)}  {n}\n" for n in ("figure.png", "README.md")),
+          "Figure or page checksum differs")
 
 
 def references():
