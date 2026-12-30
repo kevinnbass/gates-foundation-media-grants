@@ -1,0 +1,13 @@
+document	address	file	day	sha256
+Table	tables/counted_in_the_whole_list.tsv	counted_in_the_whole_list.tsv	2026-12-30	47195b8c742e0ec9ce4ca2709426c2454c7b797632716801be4520eb8ba780f9
+Table	tables/quotations.tsv	quotations.tsv	2026-12-30	79a25ad16a29b5496a57d8fe2cb0fb3ea4d63f2e4301768a7ed6bd31e1374bf1
+Table	tables/the_fourteen_grants.tsv	the_fourteen_grants.tsv	2026-12-30	04b343ba4b77c8c495c8ae5f0e15332ead53c3df6ba0ce5819a568940a4d8c2c
+Table	tables/the_unions_charities.tsv	the_unions_charities.tsv	2026-12-30	847e7e754ed51c184b2f1b9f15bc95f6cb7f9b26f9344042b8513bcaa3e13ea7
+Gates Foundation, grant OPP1021432	https://www.gatesfoundation.org/about/committed-grants/2010/11/opp1021432	opp1021432.html	November 2010	aa999ddd625fd9c49eb9783df3e910e344ac543975852cb5172167a23abced3d
+Gates Foundation, grant OPP1033887	https://www.gatesfoundation.org/about/committed-grants/2011/10/opp1033887	opp1033887.html	October 2011	a027079e28611734064dd9ae9c9a99da80f3728176974605163cf26bec572fe5
+Gates Foundation, grant OPP1089892	https://www.gatesfoundation.org/about/committed-grants/2013/07/opp1089892	opp1089892.html	July 2013	f2254af2ca46339d39ae1b124440fdb0159917874d7786c3e6abc5455d37b1dd
+Gates Foundation, grant OPP1155289	https://www.gatesfoundation.org/about/committed-grants/2016/08/opp1155289	opp1155289.html	August 2016	dafe3ce892eb32a74fb73506347fe3bcf3ab5c6acc8178bdc6629640e716deaa
+Gates Foundation, grant INV-008994	https://www.gatesfoundation.org/about/committed-grants/2018/09/inv-008994	inv-008994.html	September 2018	877b33bad77720c65797312122d3cfd58305142457a9ca0156ff84a12d1f3cca
+Educators for Excellence, About Us	https://e4e.org/about-us	about.html	as of Dec. 30, 2026	f069a89fb7ccad170a291cbc9cde2bb11b78821abbde2482b754685cd5adcdc7
+Education Week, article on Gates grants for teachers' voices	https://edweek.org/ew/articles/2013/11/06/11gates-voice.h33.html	edweek2013.html	Nov. 6, 2013	ba6ec522400f0d0550f8fadeccbf9f3bcfbcec3ea654299964bc3d2c5f1d509c
+Gates Foundation, the whole list of its grants	https://www.gatesfoundation.org/about/committed-grants/download	gates_committed_grants_updated_20261215.csv	updated Dec. 15, 2026	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
