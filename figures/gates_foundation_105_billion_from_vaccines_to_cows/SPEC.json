@@ -1,0 +1,174 @@
+{
+ "pictures": [
+  {
+   "n": 1,
+   "kind": "bars",
+   "source": {
+    "file": "tables/grants_by_subject.tsv",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "day": "December 1, 2026"
+   },
+   "top": "Bill Gates’s foundation has committed $105.7 billion, from vaccines to cows",
+   "below": "Committed since 1994 in grants whose stated purpose names each thing",
+   "foot": "In color: the four in the post. We picked these twelve; they are not the twelve largest. A grant that names two of them is counted in full in both bars. Source: Gates Foundation, list of committed grants, updated December 1, 2026.",
+   "rows": [
+    {
+     "label": "Vaccines: 2,629 grants",
+     "shown": "$19.3 billion",
+     "point": true,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Vaccines"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Polio: 672 grants",
+     "shown": "$9.6 billion",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Polio"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Malaria: 1,247 grants",
+     "shown": "$9.1 billion",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Malaria"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "HIV and AIDS: 1,370 grants",
+     "shown": "$9.0 billion",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "HIV and AIDS"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Schools: 2,049 grants",
+     "shown": "$3.7 billion",
+     "point": true,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Schools"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Farming: 680 grants",
+     "shown": "$3.6 billion",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Farming"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Family planning: 803 grants",
+     "shown": "$3.2 billion",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Family planning"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Scholarships: 146 grants",
+     "shown": "$1.1 billion",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Scholarships"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Public libraries: 242 grants",
+     "shown": "$408 million",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Public libraries"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Cows and cattle: 67 grants",
+     "shown": "$273 million",
+     "point": true,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Cows and cattle"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Toilets: 105 grants",
+     "shown": "$190 million",
+     "point": true,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Toilets"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    },
+    {
+     "label": "Homelessness: 169 grants",
+     "shown": "$112 million",
+     "point": false,
+     "value": {
+      "file": "tables/grants_by_subject.tsv",
+      "where": {
+       "subject": "Homelessness"
+      },
+      "column": "usd_committed",
+      "do": "sum"
+     }
+    }
+   ]
+  }
+ ]
+}
