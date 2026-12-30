@@ -174,6 +174,7 @@ Each folder under `figures/` holds one figure as built, the table of every strin
 
 | Figure | Folder |
 |---|---|
+| **Bill Gates's climate network put $11 million into election politics in 2024** Breakthrough Energy Action, a nonprofit in the climate network that Bill Gates founded, reported $11,135,000 of political campaign spending on its tax return for 2024, all of it grants to six groups. The six receivers, three years side by side, the sentence of the return on candidates, who funded the groups behind the 2024 climate ads for Harris, and who gave to the nonprofit as far as other returns show it. What speaks against a big reading: it is legal and reported, most of its grants of 2024 were not marked political, a conservative group got $800,000, the return names no candidate, and no paper says how much of the money, if any, came from Gates. | [figures/bill_gatess_climate_network_put_11_million_into_election_politics_in_2024/](figures/bill_gatess_climate_network_put_11_million_into_election_politics_in_2024/) |
 | In 2025, 73 media organisations had a Gates grant running, the most of any year. 51 have one listed to run into 2027 or later. | [figures/GR1-grants-running/](figures/GR1-grants-running/) |
 | 89 of the 184 media organisations first appear on the Gates list in 2016 or later; 17 in 2025 or 2026 | [figures/GR6-who-joined-when/](figures/GR6-who-joined-when/) |
 | 40 of the 13,730 names on the Gates Foundation's list of committed grants account for 43.0% of its $105.7 billion | [figures/gates-whole-list/](figures/gates-whole-list/) |
