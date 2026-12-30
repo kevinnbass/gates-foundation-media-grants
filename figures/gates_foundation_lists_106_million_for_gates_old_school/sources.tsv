@@ -1,0 +1,24 @@
+file	what it is	address	sha256
+gates_committed_grants_updated_20261215.csv	Gates Foundation, all committed grants, file of December 15, 2026	https://www.gatesfoundation.org/about/committed-grants/download	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
+about.html	Gates Foundation, page of the grants database, on what the list covers	https://www.gatesfoundation.org/about/committed-grants	dd8710e602cf58cf256e3a125ef2f97a1b6794137ca8e5f5f3e0d32ea1ecb5a8
+about.txt	words of that page	https://www.gatesfoundation.org/about/committed-grants	4cc3250b12b4a6682b4df1aa5737b400e0e81cbec2f77b539c2c9a52e4259989
+capital1.html	Gates Foundation, commitment OPP37801, September 2005	https://www.gatesfoundation.org/about/committed-grants/2005/09/opp37801	e8612ab3688f6d7cb2e1f7df4ca0c72bc42b768d3e1070d243bb4dcbf490036c
+capital2.html	Gates Foundation, commitment OPP51695, October 2008	https://www.gatesfoundation.org/about/committed-grants/2008/10/opp51695	d6f146cbaad8a6462d932bddb307b5a8b9e51f0d76679c86c9febe47d85692c6
+lakeside.html	Gates Foundation, commitment INV-053602, January 2023	https://www.gatesfoundation.org/about/committed-grants/2023/01/inv-053602	74feaf33058775efc5538f4e7202b0424b170b3e9444572e5b9e93d8a82c06a3
+start.html	Gates Foundation, commitment OPP124, February 1998	https://www.gatesfoundation.org/about/committed-grants/1998/02/opp124	d4a679d76a3687ea1da4c023d74f8e2e1ef0138e0312ba2d6963ce7148652fb1
+life.html	Bill Gates, speech at Lakeside School, September 23, 2005	https://www.gatesfoundation.org/stories/bill-gates-lakeside-school	53dcdde97cec940727aac4e6fb6068bb639023a73531f0fa0c5ebec9bbcd6027
+life.txt	words of the speech	https://www.gatesfoundation.org/stories/bill-gates-lakeside-school	d658985becb73425fc4a70facb310d79cce5b5b539f2bd85c91ec3edf33351d3
+letter2009.html	Bill Gates, Annual Letter 2009	https://www.gatesfoundation.org/stories/annual-letter-2009	e740565d2b3a9c673d53ec953e1e5846d6a6cdcea55199ef87bfb48d327692f7
+letter2009.txt	words of the letter	https://www.gatesfoundation.org/stories/annual-letter-2009	d9e0748dfe7fe75160f4bfe5c1adcc03453b6d98dd0291a881bc56e696beb0bc
+headed.pdf	MDRC, "Headed to College", October 2014, study of New York small schools	https://www.mdrc.org/work/publications/headed-college/file-full	4b07afee3147b350c5a0ce51a2497805ba0af677c8edbd4f0bab18533218449c
+headed.txt	words of the study	https://www.mdrc.org/work/publications/headed-college/file-full	d0c453266327edc58d78c591fd8d51233e1f6108fb76db748f54d035fa6f3093
+WA.xlsx	Washington State Board of Education, private school enrollment, sheet 2026-27, rows 10 and 23	https://sbe.wa.gov/sites/default/files/2026-12/Annual%20Enrollment%20by%20School.xlsx	3d0555c80d085a69e917699ad189df6301bb1960b50dbf3f514e09a9de404edf
+202433189349102233.xml	Gates Foundation, Form 990-PF for 2023, the Lakeside entries	https://www.irs.gov/charities-non-profits/form-990-series-downloads	ebaca5a97e0cebfeba52f83148514a43d5d8be921ded4ce807997dd4f3b25ef3
+202523189349103667.xml	Gates Foundation, Form 990-PF for 2024, the Lakeside entries	https://www.irs.gov/charities-non-profits/form-990-series-downloads	2e634526b6158435eafd3d693507ec913346e06f088b0791ef35b4fc0683fea5
+202613179349103631.xml	Gates Foundation, Form 990-PF for 2025, the Lakeside entries	https://www.irs.gov/charities-non-profits/form-990-series-downloads	ef6b8e9c088819e669fdeb7c908e7b2778e004004fc536bf5fdfd880b982345b
+202603189349302525.xml	Lakeside School, Form 990 for the year to June 30, 2026, parts on aid and programs	https://www.irs.gov/charities-non-profits/form-990-series-downloads	c5525776330d221dcfbaf289287f8492926efd43d1b01462ad238553d39d6ff0
+education_topics.tsv	table of this page	tables/education_topics.tsv	8ef29eda55ce13405a97c9bb2f172d113dbcacc47fdeb48109505138a175e4bc
+lakeside_commitments.tsv	table of this page	tables/lakeside_commitments.tsv	e013b008f63b770b30cade869d5f1d90cf12cb1ee6454c06339b1006a8aa58c1
+students.tsv	table of this page	tables/students.tsv	215ff8b41ef2cb68338fb07a515bb945b3b2cc577ba50b3d1a642bd358d974c2
+tax_returns.tsv	table of this page	tables/tax_returns.tsv	55f96e96c21cc6b022ecd490a582b71d08ca8403e8b17ab6b9ac7c5fd2a9263c
+what_they_wrote.tsv	table of this page	tables/what_they_wrote.tsv	e62dd985ec99dc1f0690d7f7a3cedb9453081153a9b9ac57a4c362293ab52139
