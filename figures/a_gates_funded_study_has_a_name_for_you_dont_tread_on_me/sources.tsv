@@ -1,0 +1,11 @@
+paper	address	file	day	sha256
+Table	tables/every_tips_page.tsv	every_tips_page.tsv	2026-12-30	ffef5bba88547d4e232968e86fe1797653f3ebe2dbfd6597a5acad13f7f42ea7
+Table	tables/four_groups.tsv	four_groups.tsv	2026-12-30	2e6c6be315972a32d9facd5626f879d843bedee51d4913fe6e9411b0e4fef194
+Table	tables/gates_grants_to_the_lab.tsv	gates_grants_to_the_lab.tsv	2026-12-30	b7474d45b57592821b7e25ccecabb729aeb575c2c67c6f0df02a17a42a97c678
+Table	tables/quotations.tsv	quotations.tsv	2026-12-30	e74d89a01adf715a8d5874c09f2249449b8dbcd5ba6f7f6eecebfe3d79f11efb
+Harmony Labs, Audiences for Poverty Narratives in the U.S. media	https://harmony-strapi-storage.s3.amazonaws.com/Audience_Narratives_Harmony_Labs_Final_7d56274878.pdf	harmony_audience_narratives.pdf	2020-11-24	4aaaff3d7302a026a8019928558e7ad24953607ab13c81c4abadff48214547cb
+Harmony Labs, Audiences for climate comms	https://harmony-strapi-storage.s3.amazonaws.com/Harmony_Labs_Culture_First_Climate_Report_240229_edcc5faedc.pdf	harmony_climate.pdf	2024-02-29	8f24a8f28cc25cef67f2fdf9fce53019d5989fa552bc9cc980b14e974a368747
+Harmony Labs, The Narrative Observatory (website)	https://narrativeobservatory.org/	no_home.html	2026-12-30	21ecb874124db73042baea7233dbac62debe433c92d57e2f990ffdfcf4e7393a
+Harmony Labs, How to Reach New Climate Audiences (website)	https://narrativeobservatory.org/climate	no_climate.html	2026-12-30	8c6d3c33427ec751fa1b9756900d85a7d9fdef681dc598010d8ee4fbcee63e2d
+Gates Foundation, Committed grant INV-069177	https://www.gatesfoundation.org/about/committed-grants/2024/10/inv-069177	gates_inv069177.html	2026-12-30	1795fe22046f08aab36fda42a38f007e3b0ff311b91db84302b9b2bd9a6e3825
+Gates Foundation, list of committed grants, the rows for Harmony Labs	https://www.gatesfoundation.org/about/committed-grants	gates_harmony_grants.csv	2026-12-15	242b9a5898f0f087392d128d012206f6073e1003a0852813e81414cd3718b553
