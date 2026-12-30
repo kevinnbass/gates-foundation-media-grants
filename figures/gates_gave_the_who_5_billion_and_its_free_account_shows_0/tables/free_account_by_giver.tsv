@@ -1,0 +1,217 @@
+years	giver	dollars	kind	page in the file
+2008-09	Australia	14260456	country	4
+2008-09	Belgium	8157430	country	4
+2008-09	China	884956	country	4
+2008-09	Denmark	7754642	country	4
+2008-09	Finland	9003573	country	4
+2008-09	Ireland	3103668	country	5
+2008-09	Italy	746798	country	5
+2008-09	Netherlands	23063935	country	5
+2008-09	Norway	30068776	country	5
+2008-09	Spain	7290568	country	6
+2008-09	Sweden	15564548	country	6
+2008-09	Switzerland	4480789	country	6
+2008-09	United Kingdom	36042146	country	6
+2010-11	Australia	28706498	country	5
+2010-11	Belgium	16466699	country	5
+2010-11	Denmark	13628620	country	6
+2010-11	Finland	14074937	country	6
+2010-11	Ireland	3189056	country	6
+2010-11	Italy	404858	country	6
+2010-11	Luxembourg	13606186	country	7
+2010-11	Monaco	219583	country	7
+2010-11	Netherlands	18933978	country	7
+2010-11	Norway	47925896	country	7
+2010-11	Spain	22261410	country	8
+2010-11	Sweden	9641873	country	8
+2010-11	Switzerland	6325442	country	8
+2010-11	United Kingdom	39298146	country	8
+2010-11	other and miscellaneous receipts	109092	not a country	25
+2012	Australia	23772800	country	4
+2012	Belgium	8885938	country	4
+2012	Denmark	6968641	country	4
+2012	Finland	6740196	country	5
+2012	Ireland	1492537	country	5
+2012	Luxembourg	6501340	country	5
+2012	Monaco	172643	country	5
+2012	Netherlands	9677403	country	6
+2012	Norway	19141914	country	6
+2012	Sweden	9675499	country	6
+2012	Switzerland	3344482	country	6
+2012	United Kingdom	19778481	country	7
+2013	Australia	20858000	country	4
+2013	Belgium	6377205	country	4
+2013	Denmark	7118704	country	4
+2013	Finland	7170795	country	5
+2013	Ireland	1564537	country	5
+2013	Luxembourg	6274256	country	5
+2013	Monaco	166028	country	5
+2013	Netherlands	10110719	country	6
+2013	Norway	19829060	country	6
+2013	Spain	1221167	country	6
+2013	Sweden	9002770	country	6
+2013	Switzerland	3307608	country	6
+2013	United Kingdom	21781445	country	7
+2014	Australia	18552876	country	4
+2014	Belgium	9918478	country	4
+2014	Denmark	5301290	country	5
+2014	Finland	7523940	country	5
+2014	France	2338377	country	5
+2014	Ireland	1537433	country	6
+2014	Kuwait	721430	country	6
+2014	Luxembourg	2205882	country	6
+2014	Monaco	41265	country	6
+2014	Netherlands	5980978	country	6
+2014	Norway	9168256	country	7
+2014	Spain	805452	country	7
+2014	Sweden	24422735	country	7
+2014	Switzerland	3325942	country	8
+2014	United Kingdom	24248577	country	8
+2014	left in a will by a private person	184169	not a country	10
+2014	other and miscellaneous receipts	9179	not a country	19
+2015	Australia	15665399	country	4
+2015	Belgium	9918478	country	4
+2015	Denmark	5120328	country	5
+2015	Finland	5958830	country	5
+2015	France	1907968	country	5
+2015	Ireland	1092896	country	6
+2015	Luxembourg	1941176	country	6
+2015	Monaco	32503	country	6
+2015	Netherlands	5980979	country	6
+2015	Norway	5590866	country	6
+2015	Sweden	23930384	country	7
+2015	Switzerland	3586957	country	7
+2015	United Kingdom	21895884	country	8
+2016	Australia	9523810	country	4
+2016	Belgium	6688963	country	4
+2016	Denmark	3646179	country	5
+2016	France	318471	country	5
+2016	Ireland	339751	country	5
+2016	Kuwait	500000	country	5
+2016	Luxembourg	1870748	country	6
+2016	Monaco	33520	country	6
+2016	Netherlands	5980978	country	6
+2016	Norway	5892156	country	6
+2016	Sweden	25878434	country	7
+2016	Switzerland	2553626	country	7
+2016	United Kingdom	18125000	country	7
+2017	Australia	9483364	country	4
+2017	Belgium	4086538	country	4
+2017	Denmark	3963221	country	4
+2017	France	357274	country	4
+2017	Kuwait	500000	country	5
+2017	Luxembourg	1772288	country	5
+2017	Monaco	32017	country	5
+2017	Netherlands	5980978	country	5
+2017	Norway	7385431	country	5
+2017	Sweden	12520447	country	6
+2017	Switzerland	2540650	country	6
+2017	United Kingdom	18438573	country	6
+2017	left in a will by a private person	21946	not a country	8
+2018	Australia	9342403	country	4
+2018	Belgium	4009434	country	4
+2018	Denmark	3927730	country	4
+2018	France	368098	country	4
+2018	Monaco	36810	country	5
+2018	Netherlands	5002273	country	5
+2018	Norway	14290819	country	5
+2018	Sweden	17648356	country	5
+2018	Switzerland	2507523	country	5
+2018	United Kingdom	31744488	country	5
+2018	left in a will by a private person	262996	not a country	7
+2019	Australia	8828572	country	4
+2019	Belgium	4009434	country	4
+2019	Denmark	3681343	country	4
+2019	France	547046	country	4
+2019	Luxembourg	3644091	country	5
+2019	Monaco	34247	country	5
+2019	Netherlands	5000000	country	5
+2019	Norway	12998267	country	5
+2019	Spain	228305	country	6
+2019	Sweden	17740326	country	6
+2019	Switzerland	2558854	country	6
+2019	United Kingdom	32982310	country	6
+2019	left in a will by a private person	77692	not a country	7
+2019	other and miscellaneous receipts	3000	not a country	12
+2020	Australia	8289739	country	5
+2020	Belgium	4009434	country	5
+2020	Denmark	3938869	country	5
+2020	Finland	6159015	country	5
+2020	France	5682962	country	5
+2020	Netherlands	5000000	country	6
+2020	Sweden	17515052	country	7
+2020	Switzerland	2759382	country	7
+2021	Australia	24269878	country	4
+2021	Belgium	4651163	country	4
+2021	Denmark	9590793	country	4
+2021	Finland	5973716	country	4
+2021	France	1533097	country	4
+2021	Ireland	1548492	country	4
+2021	Netherlands	10917000	country	5
+2021	Qatar	10000000	country	5
+2021	Spain	4504505	country	5
+2021	Sweden	18271096	country	5
+2021	Switzerland	5662514	country	5
+2021	United Kingdom	135127324	country	6
+2022	Belgium	4662005	country	4
+2022	Denmark	8597220	country	4
+2022	France	2666917	country	4
+2022	Germany	14042126	country	4
+2022	Ireland	2008032	country	5
+2022	Netherlands	9744030	country	5
+2022	Norway	4112121	country	5
+2022	Spain	3331557	country	6
+2022	Sweden	9692484	country	6
+2022	United Kingdom	123039435	country	6
+2022	left in a will by a private person	32102	not a country	7
+2022	left in a will by a private person	140041	not a country	7
+2023	Australia	9993338	country	4
+2023	Belgium	4662005	country	4
+2023	Denmark	8822232	country	4
+2023	France	4854369	country	4
+2023	Germany	24054908	country	4
+2023	Ireland	3148287	country	5
+2023	Netherlands	8979943	country	5
+2023	Norway	10211375	country	5
+2023	Spain	3985122	country	6
+2023	Sweden	16409063	country	6
+2023	Switzerland	2853881	country	6
+2023	United Kingdom	139117011	country	6
+2024	Australia	9702458	country	4
+2024	Belgium	4662005	country	4
+2024	Denmark	8445946	country	4
+2024	France	4880694	country	4
+2024	Germany	18756677	country	4
+2024	Ireland	3406160	country	5
+2024	Netherlands	9629997	country	5
+2024	Norway	9245562	country	5
+2024	Qatar	4000000	country	5
+2024	Spain	1822917	country	6
+2024	Sweden	10468093	country	6
+2024	Switzerland	2994012	country	6
+2024	United Kingdom	189280948	country	6
+2024	WHO Foundation	48942	not a country	13
+2025	Australia	9380863	country	4
+2025	Belgium	4634994	country	4
+2025	Cambodia	400000	country	4
+2025	Denmark	8670520	country	5
+2025	Finland	524659	country	5
+2025	France	4013761	country	5
+2025	Germany	29226797	country	5
+2025	Ireland	3532965	country	5
+2025	Luxembourg	2708639	country	5
+2025	Malta	114025	country	5
+2025	Mongolia	100000	country	6
+2025	Netherlands	9630701	country	6
+2025	Niger	500000	country	6
+2025	Norway	9904345	country	6
+2025	Qatar	2000000	country	6
+2025	Seychelles	50000	country	6
+2025	South Africa	1000000	country	6
+2025	Spain	4327368	country	6
+2025	Sweden	13589797	country	7
+2025	Switzerland	1564331	country	7
+2025	United Republic of Tanzania	955646	country	7
+2025	Hamdard Foundation Pakistan	50000	not a country	10
+2025	WHO Foundation	588091	not a country	14
+2025	other and miscellaneous receipts	5000	not a country	15
