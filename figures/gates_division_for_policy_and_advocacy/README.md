@@ -1,5 +1,40 @@
 # The Gates Foundation has a whole division for policy and advocacy, with $3.4 billion committed
 
+## The card with the post, Dec. 30, 2026
+
+![Bill Gates's foundation committed five grants, $8.9 million, to educate Congress](card_dec30/CARD.png)
+
+Since 2016 the Gates Foundation has committed five grants to the Aspen Institute for an "educational resource for members of Congress", $8,895,000 in all. The newest, $2,520,000 in October 2026, is the largest of the five. The subject is foreign aid and developing countries. The money was committed to the Aspen Institute, not to members of Congress, and the list doesn't show how much of it was paid out.
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/five_grants.tsv](card_dec30/tables/five_grants.tsv): the five grants with month, sum, length and purpose
+- [card_dec30/tables/by_year.tsv](card_dec30/tables/by_year.tsv): the bars of the card, year by year
+- [card_dec30/tables/aspen_grants_that_name_congress.tsv](card_dec30/tables/aspen_grants_that_name_congress.tsv): all 14 grants to the Aspen Institute whose purpose names Congress or its staff, the five and nine others
+- [card_dec30/tables/other_groups_grants_that_name_congress.tsv](card_dec30/tables/other_groups_grants_that_name_congress.tsv): 12 grants to other groups, found by a search for phrases such as "members of Congress" and "congressional staff"; not a full list
+
+**What stands against it**
+
+- The grants are about foreign aid, not about technology or other subjects of hearings. The purpose says "development assistance", and in 2016 "U.S. interests in developing countries".
+- The newest grant is of October 2026 and runs for 24 months. The other four are older.
+- $0 on the card means no new grant with these words, not a year without the program: the grant of 2016 was for 38 months. Other grants that name Congress or its staff were committed in some of those years. The Aspen Institute had $441,600 in 2017, $3,645,098 in 2018 and $445,000 in 2020. Other groups had at least three in 2017, the largest $10,178,578 to Global Citizen for political will in general, and at least two in 2023, $439,709 together.
+- $8,895,000 is only the grants with these words. The list has 14 grants to the Aspen Institute that name Congress or its staff, $20,162,106 in all, and nine of them aren't on the card. A grant of April 2014, $279,750, is for "an educational resource for policymakers" and doesn't name Congress. Other groups have at least 12, among them Catholic Relief Services, $276,500 in October 2013, "to educate Members of Congress about the impact of foreign assistance through a learning trip to Zambia".
+- Nothing here is hidden, and these papers show no broken rule. The foundation publishes every one of these grants on its own website, and no purpose among the five speaks of lobbying.
+- The card uses the foundation's list as updated on December 15, 2026, the rest of this page the list of December 1. The five grants are the same in both. All five stand under this division alone and are among the 107 grants counted below.
+
+**Sources of this card**
+
+- Gates Foundation, committed grants, the whole list, "Updated 15 December, 2026": https://www.gatesfoundation.org/about/committed-grants/download
+- The grant of November 2016: https://www.gatesfoundation.org/about/committed-grants/2016/11/opp1160876
+- The grant of October 2022: https://www.gatesfoundation.org/about/committed-grants/2022/10/inv-050009
+- The grant of January 2024: https://www.gatesfoundation.org/about/committed-grants/2024/01/inv-065755
+- The grant of January 2025: https://www.gatesfoundation.org/about/committed-grants/2025/01/inv-080443
+- The grant of October 2026: https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-110812
+- The grant for the trip to Zambia, October 2013: https://www.gatesfoundation.org/about/committed-grants/2013/10/inv-007717
+
+**Make it again.** In the folder of this page: `python3 -m pip install -r build/requirements.txt`, then `python3 -I card_dec30/code/draw.py card_dec30 new.png`. It reads by_year.tsv and five_grants.tsv in card_dec30/tables and the fonts in build/fonts. The last line is `card: SAME, pixel by pixel`. Drawn with Python 3.14.4 and pillow 12.1.1; another version of pillow may move a few pixels. To make the four tables again, download the foundation's list and run `python3 -I card_dec30/code/count.py card_dec30 committed-grants.csv`. The last line is `count: PASS` with the list of December 15, 2026; a later list can give other numbers.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![One large number, $3.4 billion, over a cut from the Gates Foundation's own page of one grant, with the words "among conservative policymakers" marked](CARD.png)
 
 The division is called Global Policy and Advocacy. From 1999 to 2026 the foundation's own list has 3,109 grants of this division alone, $3,353.7 million. With the grants it shares with other divisions it is 4,012 grants, $7,109.1 million.
