@@ -1,0 +1,22 @@
+# Limits
+- **A purpose line isn't a contract.** It says what a grant is for. Who proposed the subject first, the newsroom or the foundation, isn't on the list.
+- **A subject isn't a verdict.** Nothing here shows that money changed a story, stopped one or made one kinder. NPR, asked about its Gates money, wrote that "they" don't get to pick its stories. This count can't test that.
+- **Newsrooms aren't treated differently.** On the foundation's whole list of 42,864 grants, 3,333 are general operating support, 3.8 cents of every dollar, the same as for news outlets.
+- **Ten more lines are close to free money.** They stand under "other". With them free money is 37 grants, $16,893,669, and the ratio is 14 to 1:
+  - Education Week, $2,597,280, "to support capacity building efforts"
+  - YR Media, $250,000 and $450,000, both "to support amplification of youth voices and storytelling"
+  - The Daily Yonder, $249,944 (start-up money for reporting in and about rural America), $500,001 (the Yonder "and related communications needs") and $750,000 (audience growth)
+  - Grist, $500,000, a new journalism unit on "topics infrequently covered"
+  - EducationNC, $300,000, media coverage and work with policymakers in North Carolina
+  - Crosscut, $450,000, civic dialogue in Seattle
+  - The Texas Tribune, $50,000, issues of importance for rural Texas
+- **An eleventh is as vague:** Project Syndicate, $2,007,220, "to support Visionary Voices". With it free money is $18,900,889, and the ratio is 13 to 1.
+- **Seven lines could be sorted the other way.** Five under "other" do name a subject: PBS, $499,997 (school mathematics), PBS North Carolina, $349,998 (a health trial in Kenya) and $329,034 (Common Core courses), and the Center for Investigative Reporting, $592,727 and $253,300 (measuring the impact of journalism, mostly on global health). Two under "names a subject" hardly do: WhereBy.Us, $100,000 ("the foundation's priorities"), and Evening Standard, $20,000 ("social change"). Moved, the subject money is $246,408,112, and it stays 23 to 1.
+- **Education outlets.** Ten outlets that we sorted as education-only have 52 of the 220 grants with a subject, $32,294,947, and $7,570,000 of the general support. Without them it is 66 to 1. The ten: Education Week, EdSource, EdSurge, The 74, Chalkbeat, Inside Higher Ed, Open Campus, EducationNC, Learning Matters and The Chronicle of Higher Education.
+- **"Names a subject"** includes events, tools and studies on a named subject, not only articles. Semafor's two grants are for events.
+- Committed, not paid. A commitment can run over several years. Dollars are as listed, not adjusted for inflation.
+- News outlets only, 97 of the 184 media organizations on our list. Journalism groups and film or campaign producers aren't in it. BBC Media Action, the BBC's charity, isn't in it either: 20 grants, $64,067,645, none of them general support.
+- Two grants to Public Radio International from October 2007 have the same amount and line. The list prints both, so both count.
+- The 19 names were picked for an earlier figure because readers know them. They aren't the 19 largest.
+- Money that reached a newsroom through another group, or as advertising, isn't on the list.
+- NPR's words were read on its page on December 7, 2026. The page wasn't opened again for this count.

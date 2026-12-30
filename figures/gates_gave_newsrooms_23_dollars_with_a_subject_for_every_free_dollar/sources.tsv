@@ -1,0 +1,5 @@
+id	what	address	read	sha256	used_for
+S1	Gates Foundation, committed grants, download of the whole list, "Updated 15 December, 2026"	https://www.gatesfoundation.org/about/committed-grants/download	2026-12-30	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff	every grant, amount and purpose line; not in this folder (13 MB)
+S2	Gates Foundation, Glossary of Terms, the entry "Grant"	https://www.gatesfoundation.org/about/policies-and-resources/glossary-of-terms	2026-12-30	5d57ee9328b1c4973d8a0b892ab02da2cc835cc4284d65d94e429b67a9c517b5	what the foundation calls a grant
+S3	NPR Ed, on Gates money, July 25, 2014	https://www.npr.org/sections/ed/2014/07/25/334036514/thanks-for-your-support-well-take-it-from-here	2026-12-07	0d76f1df198772b170c00bc402418ff278138a5bc895dbe9c3a9608b8522e483	the words of NPR, as held in the public folder "what the grants to CNN, NPR and Semafor are for"
+S4	Which grantees are news outlets, and the 19 names	https://github.com/kevinnbass/gates-foundation-media-grants	2026-12-30	-	two readers sorted every grantee for that page

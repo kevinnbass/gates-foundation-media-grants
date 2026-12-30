@@ -1,0 +1,12 @@
+pile	grants	amount_usd	cents_of_every_dollar
+free	27	10796444	3.8
+subject	220	244503056	86.3
+other	37	27911792	9.9
+all	284	283211292	100.0
+subject: health and development	111	170577836	60.2
+subject: education	93	60821041	21.5
+subject: both	3	5300000	1.9
+subject: other	13	7804179	2.8
+second way, words only: free	27	10796444	3.8
+second way, words only: subject	224	245048549	86.5
+second way, words only: other	33	27366299	9.7
