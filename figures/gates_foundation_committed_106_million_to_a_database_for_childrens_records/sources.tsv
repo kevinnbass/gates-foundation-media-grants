@@ -1,0 +1,26 @@
+file	what it is	address	sha256
+contract_read_by_eye.txt	New York's contract, the passages read by eye on the scan	https://www.classsizematters.org/wp-content/uploads/2013/01/NYSED-SLC-Agreement-10-2012.pdf	95f486a045f0575f48db569bcc1e61d0022478f0e51ce0b6a47a226f6eaf03b4
+slc_agreement_2012.pdf	New York's contract, 68 pages, scan	https://www.classsizematters.org/wp-content/uploads/2013/01/NYSED-SLC-Agreement-10-2012.pdf	184f4dbd54300bbf66dc04cca93c6e907d6fc8ab0fad78530e92fedeeedc3c47
+letter_read_by_eye.txt	the state's letter, the passages read by eye on the scan	https://www.classsizematters.org/wp-content/uploads/2013/02/SED-response-letter-10.24.12.pdf	2791340b44910701d8aadab9827cc128353b123cc3bb9b07082c57ba48079af6
+sed_response_20121024.pdf	the state's letter, 5 pages, scan	https://www.classsizematters.org/wp-content/uploads/2013/02/SED-response-letter-10.24.12.pdf	3e00b428a18d3998c8ce11a1b4f43aa5a4a732624ff1aa2bff0ce764edfd510c
+csm_ag_letter_20121014.pdf	the letter of the lawyers, 7 pages	https://www.classsizematters.org/wp-content/uploads/2012/10/AG+letter-wletterhead.pdf	6bc1e5a7c691de833a409621d4d668f1bc8d3296948395f68e4e94a3659d8fec
+full_data_elements.pdf	inBloom's manual for developers, 54 pages	https://www.classsizematters.org/wp-content/uploads/2013/04/full-data-elements-to-be-uploaded-into-inBloom.pdf	b16e4250ddf9354a0650f51308ac8acf31f24607d0e1d45265418005875b2681
+full_data_elements.txt	inBloom's manual; words	https://www.classsizematters.org/wp-content/uploads/2013/04/full-data-elements-to-be-uploaded-into-inBloom.pdf	8802c6f869698de4668ebf03d8d7c10a56fbf154c00b0b98e0ea668523012af2
+ds_legacy_inbloom_2017.pdf	Data & Society, The Legacy of inBloom, 2017	https://datasociety.net/wp-content/uploads/2017/02/InBloom_feb_2017.pdf	dcc78ab37538518e269b7910a5c2721734b0c55ebdfd9dba38223743077e2bd5
+ds_legacy_inbloom_2017.txt	Data & Society; words	https://datasociety.net/wp-content/uploads/2017/02/InBloom_feb_2017.pdf	9a0e6f89335315aa6d5acb0e505e59dbd14e6fb121ed9159c1c9466e22801638
+ew_judge.txt	Education Week, February 10, 2014; words	https://www.edweek.org/policy-politics/judge-dismisses-new-york-parents-lawsuit-against-inbloom/2014/02	c0cd69f274d02a7f8e55dc8b832af1d51bf2c4b7dbd8510256435ae5df0b71c6
+ew_la.txt	Education Week, May 7, 2013; words	https://www.edweek.org/policy-politics/louisiana-ends-data-storage-arrangement-with-inbloom/2013/05	72c3cb8e121b6f0f4a3298b0dc7ba6731aa2a83239d64cdf289d913553ead68f
+ew_shutdown.txt	Education Week, April 21, 2014; words	https://www.edweek.org/technology/inbloom-to-shut-down-amid-growing-data-privacy-concerns/2014/04	65aa645947aba779c7d82e689555abcfdf138faa31347ccf146426a6f7130a78
+ny_law_2014_S6356D.txt	S. 6356-D of 2014; words	https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06356&term=2013&Summary=Y&Actions=Y&Text=Y	2d6acf7a460c42e9043bdf72921543a1c29a76d6270a473fb713327539b8632f
+inbloom_home_20140422_wb.txt	inBloom's front page, saved April 22, 2014; words	https://web.archive.org/web/20140422154039id_/https://www.inbloom.org/	b69bd10322f604222567d62a3119c960654f9aa847771a25857e2f9f6b3f7cf5
+inbloom_policy_wb.txt	inBloom's privacy policy, saved May 1, 2013; words	https://web.archive.org/web/20130501134647id_/https://inbloom.org/privacy-security-policy	a56a09a1b5604f66a95f64ed9888fccaaa029b2d9b81e343ace3fa01b31b3f8b
+csm_lawsuit.txt	Class Size Matters on the lawsuit; words	https://classsizematters.org/ny-lawsuit-filed-to-protect-student-privacy-and-block-inbloom/	09293232e34d1c7d4fb9c766965aacbd9c1bc65593fa32fb9531fcc24d19d4b0
+blog_part4_foil.txt	the parents' account; words	https://nycpublicschoolparents.blogspot.com/2016/01/part-iv-of-inbloom-saga-through-foiled.html	b5fa29d1ff510c1f0f3895095518e0533fff1181a5376193ac23fd2cf9d667b3
+gates_grant_OPP1041367.txt	Gates Foundation, first grant; words	https://www.gatesfoundation.org/about/committed-grants/2011/07/opp1041367	8101c01dae1766573c0c87ccbb9040c9ab396361ab348b7625e4cae4876ed7ee
+gates_grant_OPP1070519.txt	Gates Foundation, second grant; words	https://www.gatesfoundation.org/about/committed-grants/2012/10/opp1070519	c4648c369bfa6aac82d8721287bf567531552ece29bf6a1ab58d155b949d937f
+gates_committed_grants_updated_20261215.csv	the foundation's list of grants, updated December 15, 2026	https://www.gatesfoundation.org/about/committed-grants	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
+the_boxes.tsv	table of this page	tables/the_boxes.tsv	1b9b15c57d025330fd133cfa6f777ed0c8a4b01bbfef7ea0d18f71d78dbd0be0
+the_days.tsv	table of this page	tables/the_days.tsv	a6d15fbf648c4c74097e70136d79bb87d3995c97b0260bcd6eebdb0e87f2ae5c
+the_limits_of_the_contract.tsv	table of this page	tables/the_limits_of_the_contract.tsv	ba0315a10d76146d056881c2c6aebd24a1977f0bf661c369aeb7452285c7a999
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	90a8410ef1933f92f2d4c443643f26c47f15492b84cfbe8cfede25203de8c997
+the_two_grants.tsv	table of this page	tables/the_two_grants.tsv	d8b155dfd8e3a1c0738d88c93ad7bf91c49762343b7c28a545c8239ecbad97a8

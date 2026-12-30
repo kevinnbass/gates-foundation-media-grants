@@ -1,0 +1,15 @@
+what it is about	words of the manual	list in the manual	page	cut-out
+What home is like	Homeless	StudentCharacteristicType	51	manual_page_51_home
+What home is like	Pregnant	StudentCharacteristicType	51	manual_page_51_home
+What home is like	Single Parent	StudentCharacteristicType	51	manual_page_51_home
+In a school discipline case	Victim	StudentParticipationCodeType	51	manual_page_51_discipline
+In a school discipline case	Perpetrator	StudentParticipationCodeType	51	manual_page_51_discipline
+Why the child left the school	Removed by Child Protective Services	ExitWithdrawType	23	manual_page_23
+Who is in the child's life	Mother's significant other	RelationType	41	manual_page_41_a
+Who is in the child's life	Probation officer	RelationType	41	manual_page_41_b
+Which disability the child has	Emotional Disturbance	DisabilityType	18	manual_page_18
+Who is in the child's life	Case Worker, CPS	RelationType	40	not on the card
+Who is in the child's life	Minister or priest	RelationType	41	not marked on the card
+Why the child left the school	Incarcerated in a state jail or federal penitentiary as an adult	ExitWithdrawType	23	not on the card
+Which kind of test	Personality test	AssessmentCategoryType	4	not on the card
+Which kind of test	Psychological test	AssessmentCategoryType	4	not on the card
