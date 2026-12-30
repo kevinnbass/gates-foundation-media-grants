@@ -1,6 +1,6 @@
-# Four of the Gates Foundation's 42,796 grants mention conservatives, and all four are for lobbying firms
+# Four of the Gates Foundation's 42,864 grants mention conservatives, and all four are for lobbying firms
 
-![Two numbers, 42,796 grants of the Gates Foundation and 4 that mention conservatives, over the four grants with firm, city and sum, and a cut from the foundation's page with the words "among conservative policymakers" marked](CARD.png)
+![Two numbers, 42,864 grants of the Gates Foundation and 4 that mention conservatives, over the four grants with firm, city and sum, and a cut from the foundation's page with the words "among conservative policymakers" marked](CARD.png)
 
 The Gates Foundation prints one sentence of purpose for each of its grants. The word "conservative" or "Conservatives" stands in four of them, $2.8 million together.
 
@@ -8,7 +8,7 @@ The Gates Foundation prints one sentence of purpose for each of its grants. The 
 | --- | --- | ---: | --- |
 | [September 2022](https://www.gatesfoundation.org/about/committed-grants/2022/09/inv-050718) | Wellington Advocacy Inc., Calgary | $257,500 | "to engage Canadian Conservatives on foreign assistance and international development" |
 | [September 2023](https://www.gatesfoundation.org/about/committed-grants/2023/09/inv-059684) | Kyle House Group, Washington | $750,000 | "to build support for foreign assistance and global health issues among conservative policymakers" |
-| [June 2024](https://www.gatesfoundation.org/about/committed-grants/2024/06/inv-071811) | Wellington Advocacy Inc., Calgary | $614,198 | "To engage Canadian Conservatives on foreign assistance and international development" |
+| [June 2024](https://www.gatesfoundation.org/about/committed-grants/2024/06/inv-071811) | Wellington Advocacy Inc., Calgary | $600,966 | "To engage Canadian Conservatives on foreign assistance and international development" |
 | [March 2025](https://www.gatesfoundation.org/about/committed-grants/2025/03/inv-080836) | Kyle House Group, Washington | $1,186,000 | "To build support for foreign assistance and global health issues among conservative policymakers through education." |
 
 **Both firms lobby.** Kyle House Group files lobbying reports in Washington for eleven clients this year. Wellington Advocacy offers "Lobbying" by that word [on its own site](https://wellingtonadvocacy.com/services/ngo-partnership-development/), and it was registered in Washington for one client in 2023 and 2024.
@@ -18,7 +18,7 @@ The Gates Foundation prints one sentence of purpose for each of its grants. The 
 **The firm in Washington is on two lists.** Kyle House Group has six grants of the Gates Foundation in all, $7,858,612 since June 2015. It also has four contracts on the list of Coefficient Giving, the charity that was called Open Philanthropy, $3,902,500 since January 2023, all with the title "Aid Policy Strategy". [All ten](tables/kyle_house_group_on_two_lists.tsv).
 
 - **The tables:** [the four grants](tables/the_four_grants.tsv), [political words on the whole list](tables/political_words.tsv), [the firm's clients in 2026](tables/clients_2026.tsv), [the two think tanks](tables/two_think_tanks.tsv), [the firm on two lists](tables/kyle_house_group_on_two_lists.tsv), [the words quoted here](tables/words.tsv).
-- **The source:** the foundation's own [download of its committed grants](https://www.gatesfoundation.org/about/committed-grants/download), 42,796 grants, 1994 to December 1, 2026, and the federal lobbying register. See [sources.tsv](sources.tsv).
+- **The source:** the foundation's own [download of its committed grants](https://www.gatesfoundation.org/about/committed-grants/download), 42,864 grants, 1994 to December 15, 2026, and the federal lobbying register. See [sources.tsv](sources.tsv).
 - **What it does not show:** that a grant paid for lobbying. See [LIMITS.md](LIMITS.md).
 
 ## The clients of the firm in Washington
@@ -37,7 +37,7 @@ In the third quarter of 2026 Kyle House Group reported lobbying on the foreign a
 | [WINROCK INTERNATIONAL](https://lda.gov/filings/public/filing/9219b74f-0240-4d91-a7f7-d7e1d825ec10/print/) | $70,000 | no | 1 | $250,785 | 2007-08 |
 | [CUMMINS INC.](https://lda.gov/filings/public/filing/44fe98c9-bf65-4e93-bfbb-3b6ea23b8e1a/print/) | $60,000 | no | none |  |  |
 | [US PHARMACOPEIA](https://lda.gov/filings/public/filing/5c1609cc-3a9e-4e1f-9bdd-8e4629637a19/print/) | $60,000 | yes | 2 | $2.3 million | 2025-12 |
-| [PATH](https://lda.gov/filings/public/filing/160ecaff-77d7-463b-a57e-2a958331d0ef/print/) | $30,000 | yes | 464 | $3,303.4 million | 2026-11 |
+| [PATH](https://lda.gov/filings/public/filing/160ecaff-77d7-463b-a57e-2a958331d0ef/print/) | $30,000 | yes | 467 | $3,314.4 million | 2026-12 |
 
 ## Other political words
 

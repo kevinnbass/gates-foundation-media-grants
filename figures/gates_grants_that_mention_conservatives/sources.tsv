@@ -1,5 +1,5 @@
 source_id	what	address	sha256
-S1	Gates Foundation, committed grants, the download of the whole list, "Updated 1 December, 2026"	https://www.gatesfoundation.org/about/committed-grants/download	e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c
+S1	Gates Foundation, committed grants, the download of the whole list, "Updated 15 December, 2026"	https://www.gatesfoundation.org/about/committed-grants/download	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
 S2	The four grants on the foundation's own pages, saved December 22, 2026	addresses and hashes in tables/the_four_grants.tsv	
 S3	Kyle House Group, its 37 filings of 2026 under the Lobbying Disclosure Act, as given by the register on December 22, 2026	https://lda.gov/api/v1/filings/?registrant_name=Kyle+House+Group&filing_year=2026	the eleven reports of the third quarter in tables/clients_2026.tsv
 S4	Wellington Advocacy, registration of 2023 under the Lobbying Disclosure Act	https://lda.gov/filings/public/filing/f4bef632-860b-4c45-903c-18128cec586b/print/	

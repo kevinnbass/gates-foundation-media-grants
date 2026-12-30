@@ -15,7 +15,7 @@ if __name__=='__main__':
         n=0;P=dict(R[0],**{'AMOUNT COMMITTED':'1'})
         for p,i,d in(('to win over Conservatives',0,1),('for the conservation of water',0,0),('conservatively estimated',0,0),('for a Republican club',1,1),('for bipartisan work',6,1)):n+=words(R+[dict(P,PURPOSE=p)])[i][1]-a[i][1]==d
         print('planted rows right',n,'of 5');sys.exit(n!=5)
-    if len(R)!=42796:e.append('the list has '+str(len(R))+' grants')
+    if len(R)!=42864:e.append('the list has '+str(len(R))+' grants')
     if [(r['word'],int(r['grants']),int(r['usd_committed'])) for r in L('political_words')]!=a:e.append('political_words.tsv')
     F={r['GRANT ID']:r for r in R};H={r['GRANT ID'] for r in R if re.search(WORDS[0][1],r['PURPOSE'],re.I)};G=L('the_four_grants')
     if H!={g['grant_id'] for g in G} or any((F[g['grant_id']]['GRANTEE'],F[g['grant_id']]['PURPOSE'],F[g['grant_id']]['DATE COMMITTED'],round(usd(F[g['grant_id']])))!=(g['grantee'],g['purpose'],g['month'],int(g['usd_committed_on_the_list'])) for g in G):e.append('the_four_grants.tsv')

@@ -17,7 +17,7 @@
   "do": "mention conservatives.",
   "few": "4",
   "foot": [
-   "The word in the purpose, on the foundation’s own list of December 1, 2026.",
+   "The word in the purpose, on the foundation’s own list of December 15, 2026.",
    "The grant of 2025 adds “through education”. The American Enterprise Institute,",
    "a conservative think tank, has 22 grants. None uses the word."
   ],
@@ -36,7 +36,7 @@
     "who": "Kyle House Group, Washington"
    },
    {
-    "usd": "$614,198",
+    "usd": "$600,966",
     "when": "June 2024",
     "who": "Wellington Advocacy, Calgary"
    },
@@ -48,7 +48,7 @@
   ],
   "then": "All four are for lobbying firms.",
   "title": [],
-  "total": "42,796",
+  "total": "42,864",
   "under": ""
  },
  "lines": [
@@ -74,10 +74,10 @@
    "box": [
     130,
     2849,
-    2452,
+    2491,
     2917
    ],
-   "text": "The word in the purpose, on the foundation’s own list of December 1, 2026."
+   "text": "The word in the purpose, on the foundation’s own list of December 15, 2026."
   },
   {
    "box": [
@@ -93,151 +93,151 @@
     130,
     125,
     1646,
-    524
+    519
    ],
-   "text": "42,796"
+   "text": "42,864"
   },
   {
    "box": [
     130,
-    570,
+    565,
     1788,
-    680
+    675
    ],
    "text": "grants of the Gates Foundation"
   },
   {
    "box": [
     130,
-    820,
+    815,
     548,
-    1281
+    1276
    ],
    "text": "4"
   },
   {
    "box": [
     638,
-    904,
+    899,
     2255,
-    1016
+    1011
    ],
    "text": "mention conservatives."
   },
   {
    "box": [
     638,
-    1072,
+    1067,
     2434,
-    1197
+    1192
    ],
    "text": "All four are for lobbying firms."
   },
   {
    "box": [
     130,
-    1401,
+    1396,
     533,
-    1480
+    1475
    ],
    "text": "Sept. 2022"
   },
   {
    "box": [
     630,
-    1397,
+    1392,
     1841,
-    1482
+    1477
    ],
    "text": "Wellington Advocacy, Calgary"
   },
   {
    "box": [
     2452,
-    1388,
+    1383,
     2870,
-    1475
+    1470
    ],
    "text": "$257,500"
   },
   {
    "box": [
     130,
-    1531,
+    1526,
     536,
-    1610
+    1605
    ],
    "text": "Sept. 2023"
   },
   {
    "box": [
     630,
-    1527,
+    1522,
     1885,
-    1612
+    1607
    ],
    "text": "Kyle House Group, Washington"
   },
   {
    "box": [
     2452,
-    1518,
+    1513,
     2870,
-    1605
+    1600
    ],
    "text": "$750,000"
   },
   {
    "box": [
     130,
-    1661,
+    1656,
     529,
-    1724
+    1719
    ],
    "text": "June 2024"
   },
   {
    "box": [
     630,
-    1657,
+    1652,
     1841,
-    1742
+    1737
    ],
    "text": "Wellington Advocacy, Calgary"
   },
   {
    "box": [
     2452,
-    1648,
+    1643,
     2870,
-    1735
+    1730
    ],
-   "text": "$614,198"
+   "text": "$600,966"
   },
   {
    "box": [
     130,
-    1791,
+    1786,
     577,
-    1854
+    1849
    ],
    "text": "March 2025"
   },
   {
    "box": [
     630,
-    1787,
+    1782,
     1885,
-    1872
+    1867
    ],
    "text": "Kyle House Group, Washington"
   },
   {
    "box": [
     2372,
-    1778,
+    1773,
     2870,
-    1865
+    1860
    ],
    "text": "$1,186,000"
   }
