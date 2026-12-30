@@ -1,0 +1,13 @@
+file	what it is	address	sha256
+grants.csv	Gates Foundation, list of committed grants, updated December 15, 2026; the foundation replaces the file over time	https://www.gatesfoundation.org/about/committed-grants/download	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
+study.html	Education Week, article on the math study, May 24, 2021	https://www.edweek.org/teaching-learning/whats-the-best-way-to-address-unfinished-learning-its-not-remediation-study-says/2021/05	fb1e569be31812fec52ca8392881ad86876bdfc49f97c60f8a50aa6f6aac80cc
+study.txt	Education Week, article on the math study, May 24, 2021, as plain text	https://www.edweek.org/teaching-learning/whats-the-best-way-to-address-unfinished-learning-its-not-remediation-study-says/2021/05	1267806ecdd77667b6e719628086e1b5e24a3e95665b4b17df193c0dfdf7467b
+why.html	Education Week, article on the Gates Foundation and math, October 19, 2022	https://www.edweek.org/teaching-learning/why-the-gates-foundation-is-investing-1-1-billion-in-math-education/2022/10	88e57f9623a285199e415edb1f8d26a94ceced6c15ff94387c791df4f87867be
+why.txt	Education Week, article on the Gates Foundation and math, October 19, 2022, as plain text	https://www.edweek.org/teaching-learning/why-the-gates-foundation-is-investing-1-1-billion-in-math-education/2022/10	6f8013d8268b31bc29da12176ae6e38746a462696e2cc127a9b872baffbb2df0
+policy.html	Education Week, Statement of Editorial Independence and Standards	https://www.edweek.org/about/editorial-standards-policy/editorial-independence-and-standards/	7f54c5a5a35ec97fb886da01f007937a05e62165038dd896d81ca51c79be7b68
+policy.txt	Education Week, Statement of Editorial Independence and Standards, as plain text	https://www.edweek.org/about/editorial-standards-policy/editorial-independence-and-standards/	307ca2b3eac9f5fc251eb1395da08a7e9eb59bdb966d863e255fc4220c85eede
+support.html	Education Week, Our Supporters	https://www.edweek.org/about/our-supporters	f1e02d7d1576769480c7bd6127740d34ca3af3f4a68143efb4432ec5e24fdc62
+support.txt	Education Week, Our Supporters, as plain text	https://www.edweek.org/about/our-supporters	a3a978abe864b393303ba0bffb6baeac1db8859068b4574dbaef2324d70ad44b
+commitments.tsv	table of this page	tables/commitments.tsv	ebc61c3eb16398d75220ea961aad98d39b7522d7f7f50e391c2bada31d722d21
+totals.tsv	table of this page	tables/totals.tsv	21bf231b67cd63abe0908e716ca68eb339c07fb9053630271f551396a4147faa
+the_words.tsv	table of this page	tables/the_words.tsv	332abc103b5b5a68d9fde8426184a4fa3dbf75ad27f6349cf77f5cf9b8a33624
