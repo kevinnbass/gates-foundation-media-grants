@@ -1,8 +1,8 @@
-# In 2021, 51 Gates Foundation grants had the word "Black" in their purpose and 3 had AI. In 2026 it is 0 and 244
+# In 2021, 51 Gates Foundation grants had the word "Black" in their purpose and 3 had AI. In 2026 it is 0 and 251
 
-![Two lines that cross, 2019 to 2026, on one scale, grants a year whose stated purpose has the word. "Black" goes from 34 in 2019 over 51 in 2021 to 0 in 2026, "AI" from 7 over 3 to 244](CARD.png)
+![Two lines that cross, 2019 to 2026, on one scale, grants a year whose stated purpose has the word. "Black" goes from 34 in 2019 over 51 in 2021 to 0 in 2026, "AI" from 7 over 3 to 251](CARD.png)
 
-The Gates Foundation prints one sentence of purpose for each of its grants. This page counts two words in those sentences, year by year, on the foundation's own list as updated on December 1, 2026. The last grant with the word "Black" is of January 2025. The 4,911 grants since then do without it.
+The Gates Foundation prints one sentence of purpose for each of its grants. This page counts two words in those sentences, year by year, on the foundation's own list as updated on December 15, 2026. The last grant with the word "Black" is of January 2025. The 4,979 grants since then do without it.
 
 | Year | All grants | "Black" | Different sentences | "AI" | Different sentences |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -13,9 +13,9 @@ The Gates Foundation prints one sentence of purpose for each of its grants. This
 | 2023 | 2,395 | 45 | 17 | 107 | 36 |
 | 2024 | 2,568 | 18 | 15 | 89 | 87 |
 | 2025 | 2,499 | 1 | 1 | 158 | 153 |
-| 2026 | 2,465 | 0 | 0 | 244 | 226 |
+| 2026 | 2,533 | 0 | 0 | 251 | 232 |
 
-From 2020 to 2023 the word "Black" stands in 182 grants, $237.5 million together. In 2026 one grant in ten names AI, 244 of 2,465.
+From 2020 to 2023 the word "Black" stands in 182 grants, $237.5 million together. In 2026 one grant in ten names AI, 251 of 2,533.
 
 - **The tables:** [by year](tables/by_year.tsv), [every grant that says "Black"](tables/grants_that_say_black.tsv), [every grant that says AI](tables/grants_that_say_ai.tsv), [left out, with the reason](tables/left_out.tsv), [other words about race](tables/words_about_race.tsv), [groups with such a name since February 2025](tables/groups_since_february_2025.tsv), [every quotation with its place](tables/words.tsv).
 - **The source:** the foundation's own [download of its committed grants](https://www.gatesfoundation.org/about/committed-grants/download). Addresses and hashes are in [sources.tsv](sources.tsv).

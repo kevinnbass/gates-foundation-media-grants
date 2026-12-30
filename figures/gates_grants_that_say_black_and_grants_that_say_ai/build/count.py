@@ -37,4 +37,9 @@ for x in t.split('\n'):
     if x.startswith(('- **J','- **A')):
         for i,k in enumerate(x.split('"')):
             if i%2 and not any(K(k) in w for w in q):e.append('no source for the words '+k[:60])
+if f"Many of the {y['2026']['ai']} are" not in l:e.append('LIMITS lacks the AI grants of 2026')
+import hashlib
+for x in (H/'MANIFEST.sha256').read_text(encoding='utf-8').splitlines():
+    d,n=x.split('  ',1)
+    if hashlib.sha256((H/n).read_bytes()).hexdigest()!=d:e.append('changed file '+n)
 print('count: PASS' if not e else 'count: FAIL '+'; '.join(e));sys.exit(bool(e))
