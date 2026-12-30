@@ -1,0 +1,16 @@
+column	in plain words	words of the report	neighbors	difference	stars	standard error	farmers in the program	percent difference, computed	percent printed in the main report, page 39	farmers counted	who was counted	on the card
+1	Met with a farm adviser in the past year	Household met with extension officer in last year	0.22	0.39	***	0.032	0.61	177.3	177%	2099	all surveyed farmers	yes
+2	Distance to the farm shop, km	Distance to agro-dealer in km	14.5	-7.73	**	3.25	6.77	-53.3		601	all surveyed farmers	no
+3	Way to the farm shop, minutes	Distance to agro-dealer in minutes	30.6	-4.85		6.82	25.75	-15.8		1352	all surveyed farmers	no
+4	Planted improved corn seed	Adoption of improved maize varieties	0.34	0.19	**	0.050	0.53	55.9	56%	1082	corn growers	yes
+5	Used mineral fertilizer on corn	Use of inorganic fertilizer on maize crop	1	-0.0016		0.0014	0.9984	-0.2	-0.2%	1082	corn growers	no
+6	Had a bank account or other formal financial service	Access to formal financial services	0.56	0.090	***	0.028	0.650	16.1	16%	2101	all surveyed farmers	no
+7	Watered the corn	Irrigated maize crop	0.045	-0.027		0.021	0.018	-60.0		1078	corn growers	no
+8	Corn harvest better than usual	Maize harvest better than usual	0.10	0.13	***	0.019	0.23	130.0		1080	corn growers	no
+9	Corn harvest, kg a hectare	Maize yield (kg/ha)	2497.9	346.6	***	84.6	2844.5	13.9	14%	1068	corn growers	yes
+10	Sold any corn	Sold any maize	0.94	-0.024	*	0.011	0.916	-2.6	-3%	1057	corn growers	no
+11	Had corn left over to sell	Had marketable maize surplus	0.95	0.0057		0.0064	0.9557	0.6		1070	corn growers	no
+12	Sold any crop	Sold any crop	0.91	-0.0057		0.018	0.9043	-0.6		2043	all surveyed farmers	no
+13	Reported food insecurity in the past year	Experienced food insecurity during the last year	0.50	0.095	**	0.033	0.595	19.0	19%	2101	all surveyed farmers	yes
+14	Rated themselves resilient	High self-reported resilience	0.30	0.033		0.033	0.333	11.0	11%	2078	all surveyed farmers	no
+15	Took a loan	Household took a loan	0.038	0.11	***	0.022	0.148	289.5		2090	all surveyed farmers	no
