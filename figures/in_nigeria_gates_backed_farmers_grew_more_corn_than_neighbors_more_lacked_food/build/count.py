@@ -12,7 +12,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import draw_card
 ROOT = Path(__file__).resolve().parent.parent
-TITLE = 'In Nigeria, Gates-backed farmers grew more corn than neighbors. More lacked food.'
+TITLE = 'In Nigeria, Gates-backed farmers grew more corn. More reported food insecurity.'
 USD, IN, OUT = 'dollars committed', 'farmers in the program', 'neighbors'
 
 
@@ -65,18 +65,19 @@ def check(args):
     need(all(r['the words'] in body for r in S if r['key'] not in ('only_nigeria', 'survey', 'assuming', 'states', 'food_2018_rice', 'region')), 'a passage is wrong below the picture')
     need('**14% more**' in body and '**19% more likely**' in body and 'about 60 in 100, against 50 in 100' in body and 'about 60 in 100, against 50 in 100' in limits, 'the headline numbers')
     pairs = [f'{int(100*float(R[i][IN])+.5)} and {int(100*float(R[i][OUT])+.5)} in 100' for i in (1, 4, 13)]+['2,845 and 2,498 kg a hectare']
+    need([R[i]['farmers counted'] for i in (4, 9, 13)] == ['1082', '1068', '2101'] and all('1,082 and 1,068 corn growers' in w and '2,101 farmers' in w for w in (alt, (ROOT/'build/draw_card.py').read_text(encoding='utf-8'))), 'whom the corn and the food numbers cover')
     need(all(x in w for x in pairs for w in (alt, head)) and '19% more likely' in alt and '14% more' in alt and '$216 million' in alt, 'a number in the description')
     said = [flat(r['the words']) for r in S]
     for name, words in (('the page', page), ('the description', alt)):
         for quoted in re.findall(r'"([^"]+)"', words):
-            if quoted in ('Green Revolution', 'Maize', 'Neighbors', 'Food insecurity', 'food insecurity', 'mixed', 'More lacked food', 'Experienced food insecurity during the last year'):
+            if quoted in ('Green Revolution', 'Maize', 'Neighbors', 'neighbors', 'Food insecurity', 'food insecurity', 'mixed', 'Experienced food insecurity during the last year'):
                 continue
             goal = flat(' '.join(next(r['the words'] for r in S if r['key'] == k) for k in ('goals', 'not_met', 'progress')))
             need(any(flat(quoted) in w for w in said) or flat(quoted) == goal, name+' quotes what is in no table: '+quoted[:60])
     drawn = (ROOT/'build/draw_card.py').read_text(encoding='utf-8')
     for name, words in (('the page', page), ('the limits', limits), ('the description', alt), ('the card', drawn)):
-        for bad in ('19 of 100', 'went hungry', 'same farmers grew', 'Gates paid $', 'in default', 'next door', 'an short of food', 'farming part worked', '25 million'):
-            need(bad not in words, name+' says: '+bad)
+        for bad in ('19 of 100', 'went hungry', 'same farmers grew', 'Gates paid $', 'in default', 'next door', 'short of food', 'lacked food', 'food shortage', 'farming part worked', '25 million'):
+            need(bad not in words.replace('said "More lacked food"', ''), name+' says: '+bad)
     with (ROOT/'sources.tsv').open(encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
             if r['address'].startswith('tables/'):

@@ -1,4 +1,4 @@
-# In Nigeria, Gates-backed farmers grew more corn than neighbors. More lacked food.
+# In Nigeria, Gates-backed farmers grew more corn. More reported food insecurity.
 
 ![Four pairs of bars for Nigeria, farmers in the program beside similar farmers in the same districts: met with a farm adviser 61 and 22 in 100, planted improved corn seed 53 and 34 in 100, corn harvest 2,845 and 2,498 kg a hectare, reported food insecurity about 60 and 50 in 100. Below, two marked passages of the evaluation, the promise of 2006, the $216 million committed since the evaluation with the foundation's reason, and the foundation's words of November 2, 2026.](CARD.png)
 
@@ -6,7 +6,7 @@
 
 The Gates Foundation helped to fund a farm program in Nigeria, run by an alliance called AGRA. Evaluators whom the foundation paid compared farmers in it with similar farmers in the same districts who weren't in it. The program's corn growers harvested **14% more** on the same amount of land. Its farmers were **19% more likely** to have reported food insecurity in the past year: about 60 in 100, against 50 in 100 of the others. Both numbers come from the same comparison, and it can't prove what caused either of them.
 
-"Neighbors" on this page means similar farmers in the same districts. "Food insecurity" means not having enough food, or not being sure of it; that is the usual meaning, the report itself doesn't define it.
+The title compares them with similar farmers in the same districts; "neighbors" on this page means those. More corn is the harvest on the same amount of land, counted among 1,068 corn growers. Food was counted among 2,101 farmers, whether they grew corn or not. "Food insecurity" means not having enough food, or not being sure of it; that is the usual meaning, the report itself doesn't define it.
 
 ## The promise
 

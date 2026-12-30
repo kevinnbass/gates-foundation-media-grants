@@ -71,14 +71,14 @@ def draw():
         return words
 
     t(L, 196, 'In Nigeria, Gates-backed farmers grew more', 190, 600, serif=True, width=RR-L)
-    x = L+t(L, 382, 'corn than neighbors. ', 186, 600, serif=True)
-    t(x, 382, 'More lacked food.', 186, 600, RUST, serif=True, width=RR-x)
+    x = L+t(L, 382, 'corn. ', 186, 600, serif=True)
+    t(x, 382, 'More reported food insecurity.', 186, 600, RUST, serif=True, width=RR-x)
     y = para(L, 514, 'Farmers in AGRA, a program that the Gates Foundation helped to fund, beside similar farmers in the same districts. Survey of 2020. The foundation paid the evaluators, too.', 80, RR-L, 500, SEC, 1.22, serif=False)
     d.line((L, y-34, RR, y-34), fill=INK, width=4)
 
     # 1: five results, two bars each
     y = round(y)+60
-    t(L, y, '1  More advice, better seed, more corn. And more farmers short of food.', 80, 780, width=RR-L)
+    t(L, y, '1  More advice, better seed, more corn. And more reported food insecurity.', 80, 780, width=RR-L)
     y += 84
     d.rectangle((L, y-46, L+56, y+6), fill=RUST)
     z = L+80+t(L+80, y, 'farmers in the program', 60, 640)
@@ -148,7 +148,7 @@ def draw():
         low.append(para(x, a-2, under, 72, wd, 500, SEC, 1.2, serif=False))
     y = max(low)-28
     d.line((L, y, RR, y), fill=INK, width=4)
-    y = para(L, y+96, 'One survey, in a pandemic year. Nobody was measured before the program, so it can’t prove what caused the food shortage, or the bigger harvest. Seed and harvest: corn growers only, none from Niger state. Ghana and Burkina Faso: no clear difference on food. Others funded AGRA, too.', 84, RR-L, 580, INK, 1.2, serif=False)
+    y = para(L, y+96, 'One survey, in a pandemic year. Nobody was measured before the program, so it can’t prove what caused the food insecurity, or the bigger harvest. Seed and harvest: 1,082 and 1,068 corn growers, none from Niger state. Food: 2,101 farmers. Ghana and Burkina Faso: no clear difference on food. Others funded AGRA, too.', 84, RR-L, 580, INK, 1.2, serif=False)
     y = para(L, y-8, 'Sources: Mathematica, evaluation of AGRA, 2021; Gates Foundation, 2006 and 2026, and its list of grants. The yellow is mine.', 54, RR-L, 480, MUTE, 1.2, serif=False)
     return im.crop((0, 0, W, int(y+2)))
 
