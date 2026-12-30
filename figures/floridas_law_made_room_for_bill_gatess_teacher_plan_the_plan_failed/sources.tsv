@@ -1,0 +1,35 @@
+file	what it is	address	sha256
+air.txt	American Institutes for Research and RAND, text of the page	https://air.org/project/intensive-partnerships-effective-teaching	805aaf2cd73b774388b8a4882f9af0ce727ba134778c1d6a567f589530a0a657
+air_impl2016.pdf	American Institutes for Research and RAND	https://air.org/sites/default/files/2021-06/Improving-Teaching-Effectiveness-Implementation-June-2016.pdf	38f9ae001e7051a656ea94952046f055ed3f95536f4afa8f766e91d55c64db99
+air_impl2016.txt	American Institutes for Research and RAND, text of the page	https://air.org/sites/default/files/2021-06/Improving-Teaching-Effectiveness-Implementation-June-2016.pdf	47106f2ae1dc4731df6a357fbef4765b105f73af2695c3366186ff6f75a5c298
+chalkbeat.txt	Chalkbeat, text of the page	https://www.chalkbeat.org/2018/6/21/21105193/the-gates-foundation-bet-big-on-teacher-evaluation-the-report-it-commissioned-explains-how-those-eff	6cd1fc0eeb19933d647118f9504e6fcf88e70d0d96c8d56af8608e6521cce435
+edweek2009.txt	Education Week, text of the page	https://www.edweek.org/policy-politics/winners-named-for-gates-teacher-grants/2009/11	e61b5342096f83540403d1724d6c06b0b71a4c4410b3d0be475c3c009626c00f
+edweek2018.txt	Education Week, text of the page	https://www.edweek.org/ew/articles/2018/06/21/an-expensive-experiment-gates-teacher-effectiveness-program-show.html	9be2c89a1366adad86fa5616281d69fb4566fb14a6cc35b54bc18d1f2b91ff4d
+gates2017.txt	Gates Foundation, text of the page	https://www.gatesfoundation.org/ideas/speeches/2017/10/bill-gates-council-of-the-great-city-schools	6037a638323a77601e2e8c77fababd6866f04b1a56176f4d66cb1fd445b722a2
+gates_committed_grants_updated_20261215.csv	Gates Foundation	https://www.gatesfoundation.org/about/committed-grants	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
+gates_release_335m.txt	Gates Foundation, text of the page	https://www.gatesfoundation.org/about/newsroom/press-releases/2009/11/foundation-commits-335-million-to-promote-effective-teaching-and-raise-student-achievement	bac2986aeb1fa75c1994f831e35e658d8380808087f997567d3f93fd5d0c8cdd
+grant.txt	Gates Foundation, text of the page	https://www.gatesfoundation.org/about/committed-grants/2009/11/opp1006121	ede6ec82188145f17a8b2ab03f2a9af6bc0f568fa0368436183e839ff727165c
+h7019_analysis.pdf	Florida House, final analysis of the law	https://flsenate.gov/Session/Bill/2011/7019/Analyses/h7019z.EDC.PDF	49debbdef75351a2cdbb4f0e22924df7557960ba938075c5ad7dd4fafa7252b2
+h7019_analysis.txt	Florida House, final analysis of the law, text of the page	https://flsenate.gov/Session/Bill/2011/7019/Analyses/h7019z.EDC.PDF	0b74deb9501f14b8f242d20b0c2f0fb1ab5008047cc7a2e68f5235245fb7a967
+jax.txt	a blog that reprints The Tampa Tribune, text of the page	https://jaxkidsmatter.blogspot.com/2011/02/hillsborough-exempt-from-reforms.html	e9f0271a972d2df5fa05e1ccda71a2a72d6fff287bb0ed1fd5c85ab2878c28de
+letter2009.txt	Bill Gates, annual letter, text of the page	https://www.gatesfoundation.org/ideas/annual-letters/annual-letter-2009	da4087a9e33b9d4c574a4e0471ea047b5e6c2c57182c40c1732d85a879a724c8
+letter2010.txt	Bill Gates, annual letter, text of the page	https://www.gatesfoundation.org/ideas/annual-letters/annual-letter-2010	95cd238c39e03adb0e832c332b7d9e9f80675c275154fab6d5e3bbf19ac7fd19
+nepc.txt	National Education Policy Center, text of the page	https://nepc.colorado.edu/blog/bill-gates-spent	96c67e0aae1ac08fb812e72cc3e9b8fd0283e3f6f496d50676fa518cfecfa407
+sb736_c1.pdf	Florida Senate	https://flsenate.gov/Session/Bill/2011/736/BillText/c1/PDF	aea30a53f30be4e34f50a08e900b38330de6279b29551bcf2010edc1bf3d1da7
+sb736_c1.txt	Florida Senate, text of the page	https://flsenate.gov/Session/Bill/2011/736/BillText/c1/PDF	7cf4a624549fe4d7005222332b0b5c75141960e079fea7d871d524eeab8c0326
+sb736_ed.pdf	Florida Senate	https://flsenate.gov/Session/Bill/2011/736/Analyses/2011s0736.ed.PDF	9ff44a0d1844680aedf4b13c3d89087d4ceb342457e800a8e8b0d8d7fec20609
+sb736_ed.txt	Florida Senate, text of the page	https://flsenate.gov/Session/Bill/2011/736/Analyses/2011s0736.ed.PDF	0e51fa3962a1abe65711dda066a52f22ba99d00cdb467002eea1cd332c20ec98
+sb736_enrolled.pdf	Florida Senate	https://flsenate.gov/Session/Bill/2011/736/BillText/er/PDF	f764c067d8be08fe5867effca9a56383c612a9e86221fed7949979dc0b13bd35
+sb736_enrolled.txt	Florida Senate, text of the page	https://flsenate.gov/Session/Bill/2011/736/BillText/er/PDF	032c419787009f3dfbc6b1cfd5dae167755aef965ab0a3159960555d19b62c4e
+sb736_filed.pdf	Florida Senate	https://flsenate.gov/Session/Bill/2011/736/BillText/Filed/PDF	5a241c5669f0106423bc72c6086841679836629bf6e46869917095f965fa2990
+sb736_filed.txt	Florida Senate, text of the page	https://flsenate.gov/Session/Bill/2011/736/BillText/Filed/PDF	0895cec866353adc922e88620707353926d3eec67b4fae0133f9908929a11a49
+sb736_summary.txt	Florida Senate, text of the page	https://www.flsenate.gov/PublishedContent/Session/2011/Publications/BillSummary/PDF/ED0736.pdf	c45daca34360b35138078e9bd4d043730eab60fd8a98ba6bd80f646e89d65643
+swier.txt	a blog that quotes The Tampa Tribune, text of the page	https://drrichswier.com/2015/09/24/florida-hillsborough-county-schools-loses-both-gates-money-and-financial-reserves/	7a7b77aec78c735fd7e5414ad407a7a5af0792877e7e3fa04fb5362d71ebfd70
+wusf2015.txt	WUSF, text of the page	https://www.wusf.org/education/2015-10-05/hillsborough-superintendent-deficit-spending-cant-continue	6038e441d9fb0738f1b78e585ff128f0f75c401417b5ead5f59f80249b7929d0
+every_gates_grant_in_florida.tsv	table of this page	tables/every_gates_grant_in_florida.tsv	01f6baa6919621b6624093ae1f2967361d2f69ea05da775f9c7a8ff083337f46
+every_gates_grant_to_the_district.tsv	table of this page	tables/every_gates_grant_to_the_district.tsv	321115b53005013f7b853708cb5b9b1c704749b177ee03f79d6129fc75b6eecd
+the_law_in_two_versions.tsv	table of this page	tables/the_law_in_two_versions.tsv	8cb8cd7d9a7d56eec451a7adb9305d4e8a0499eb819652760fa82b1ce1c87263
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	3dfd314c8f5d517d0735feb9e8e551408278e0e1849d3b765ad2c4c9fdfe50ca
+who_paid_in_tampa.tsv	table of this page	tables/who_paid_in_tampa.tsv	e8d771d5bf6125ce43299fc0819dc162e8cbe7717b14a76c2b4099ad891b2b0d
+rand2018.pdf	RAND and American Institutes for Research, final report of 2018, copy of the Internet Archive	https://www.rand.org/content/dam/rand/pubs/research_reports/RR2200/RR2242/RAND_RR2242.pdf	9a71a632d445777b4e117a24e5f8500b35a23c011265a0007fe7ee212b1fdf71
+rand2018.txt	the same, its text	https://www.rand.org/content/dam/rand/pubs/research_reports/RR2200/RR2242/RAND_RR2242.pdf	4aa3e156d1ac9cd94f3863b94aa89ace42a078357002b3d2d560fdb224b13072
