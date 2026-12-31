@@ -26,4 +26,14 @@
 
 **The day of Gates's visit.** MIT Technology Review wrote in July 2014 that it was "two years ago", so the page says around 2012. That article is quoted here from Lead Stories.
 
+**That $58 million is all the foundation ever paid for the implant.** The second card adds up the tax returns for 2015 to 2025. Payments before 2015 and the $1.5 million of 2026 aren't in its bars.
+
+**That the tax returns name the implant.** They give a topic for each payment, such as "EMPOWER WOMEN AND GIRLS", and no product. Both grants to Microchips Biotech have the same purpose, so all its payments count. Of the payments to Dare, four are left out because their sums fit its grants for other products. That matching is ours ([the four](tables/dare_payments_not_counted.tsv)).
+
+**That the orange bars are another product.** The colors show which company got the money. Dare calls today's device an enhanced version of the first technology.
+
+**That a return can't change later.** The one for 2017 was amended in May 2019, and the payment in it stayed the same, $2,559,018.
+
+**That today's version has the remote of 2014.** The third card shows what Smithsonian magazine wrote in 2014. The foundation's grant of 2021 says "user-controlled".
+
 The 10-K and 10-Q are read in the copies at Stock Titan. The numbers of the filings are 0001401914-26-000004 and 0001401914-26-000055. Nobody was asked for a comment.

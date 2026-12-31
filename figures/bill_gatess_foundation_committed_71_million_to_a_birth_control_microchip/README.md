@@ -4,7 +4,29 @@
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
+Two more cards: [$58 million was paid from 2015 to 2025](#58-million-was-paid-from-2015-to-2025) · [the remote](#a-woman-would-turn-it-off-with-a-remote)
+
 The Gates Foundation's list has three grants for one device, **$70,951,403** together. It's a microchip that goes under a woman's skin and gives off a birth control hormone. She turns it on and off herself, by remote. Around 2012 Bill Gates and his colleagues asked an MIT professor if birth control that a woman could turn on and off was feasible. On October 30, 2026, the company that owns the device wrote: "It has not been approved or cleared for clinical investigation in humans or for any use in humans." In the same release it named weight-loss drugs among the next uses that it has in mind.
+
+## $58 million was paid from 2015 to 2025
+
+![Gates's foundation paid $58 million to develop one birth control implant. One bar a year: under $6 million a year to Microchips Biotech from 2015 to 2020, then $3.5 million to $12.4 million a year to Daré Bioscience from 2021 to 2025](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the payments as a table](tables/paid_by_year.tsv) · [390 px](preview390__v2.png) · [1000 px](preview1000__v2.png)
+
+The foundation's tax returns for 2015 to 2025 have eleven payments for this implant, one a year, **$57,705,301** together: $15,855,390 to Microchips Biotech and $41,849,911 to Dare Bioscience. Dare's annual report for 2025 gives the same second sum: "a cumulative total of approximately $41.8 million in funding under the agreement".
+
+It's one implant in the hands of two companies. Dare writes of the method that came with Microchips Biotech: "This candidate is now known as DARE-LARC1".
+
+The $58 million is money paid. The $71 million on the first card is money committed, and the payments come out of it, so don't add the two together. Four payments to Dare for other products, $10,365,802 together, aren't in the bars ([which ones, and why](tables/dare_payments_not_counted.tsv)).
+
+## A woman would turn it off with a remote
+
+![A passage from Smithsonian magazine, July 10, 2014, with two marks: the device is backed by the Bill and Melinda Gates Foundation, and a woman would be able to turn the hormone off with a small remote control](CARD__v3.png)
+
+[This card in words](ALT__v3.txt) · [the article](https://www.smithsonianmag.com/smart-news/remote-control-contraceptives-it-could-happen-180951990/) · [390 px](preview390__v3.png) · [1000 px](preview1000__v3.png)
+
+The remote is the woman's own. The article goes on: "The remote control is designed to give women more control over their reproductive choices, but it does raise security concerns." The chip was in development then: "the device could go on sale as soon as 2018". The foundation's grant of 2021 calls the next version "user-controlled".
 
 ## The three grants
 
@@ -68,6 +90,7 @@ Committed isn't paid. At least **$59,205,301** was paid by October 2026: $15,855
 - [The six grants](tables/the_grants.tsv)
 - [How the committed money grew](tables/the_steps.tsv)
 - [What was paid, year by year](tables/paid_by_year.tsv)
+- [Four payments to Dare that aren't counted](tables/dare_payments_not_counted.tsv)
 - [Four dates of the story](tables/the_dates.tsv)
 - [Every passage, word for word](tables/the_passages.tsv)
 
@@ -80,4 +103,4 @@ python3 -IB build/count.py --check
 sha256sum -c MANIFEST.sha256
 ```
 
-Success ends with `count: PASS`. With the saved sources, `--papers FOLDER` finds every passage in its source and reads the grants, their steps and the payments again. [Addresses and file hashes](sources.tsv). The card has no quotation. Its line on human tests is the company's sentence of October 30, 2026, in plain words.
+Success ends with `count: PASS`. To draw the second and the third card again, pixel for pixel: `python3 -IB build/draw_card_v2.py OUT.png` and `python3 -IB build/draw_card_v3.py OUT.png`. With the saved sources, `--papers FOLDER` finds every passage in its source and reads the grants, their steps and the payments again. [Addresses and file hashes](sources.tsv). The first card has no quotation. Its line on human tests is the company's sentence of October 30, 2026, in plain words.
