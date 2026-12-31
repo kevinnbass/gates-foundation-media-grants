@@ -2,6 +2,12 @@
 
 ![Cut-outs of the inBloom manual with boxes marked in yellow: Homeless, Pregnant, Single Parent, Victim, Perpetrator, Removed by Child Protective Services, Mother's significant other, Probation officer, Emotional Disturbance. Below, two bars on one scale: $106 million committed by Gates's foundation in two grants, $18.7 million of it a grant that was first start-up money and later money for closing down, and $1 million, the most that inBloom would owe the state for breaking privacy law. Then the contract, the letter of the state, and five days from October 11, 2012 to April 21, 2014.](CARD.png)
 
+**A second card, one point only:**
+
+![Gates's foundation backed a children's database with a box for "Pregnant"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 The database was called inBloom. Its manual had a box for "Pregnant" and one for "Perpetrator". New York State signed the contract in October 2012 without asking the parents, and said that it didn't need their consent. No document I have shows a real child marked "Pregnant" or "Perpetrator". Twelve parents sued and lost. **54 days** later a new law stopped the state.

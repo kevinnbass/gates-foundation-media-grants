@@ -2,6 +2,12 @@
 
 ![Title: A Gates-funded study has a name for you: "Don't Tread on Me". Panel 1, cut out of the study of 2020: the group "is whiter, more likely to identify as Republican, more likely to go to church". It is 30% of the people in the study. The Gates Foundation has promised the lab $12.96 million since 2019. Panel 2, cut out of a guide of 2024 for the climate group Earth Alliance: "Their superpower is strength and strategy; their kryptonite is compassion", and a story should avoid "anything that feels like subordination to nature, aka saving owls over local jobs". Panel 3, all four groups with share, description, answer to poverty and kryptonite: Don't Tread on Me 30%, People Power 29%, If You Say So 21%, Tough Cookies 20%. The foot: the left has its group, too, and Gates did not pay for the climate guide.](CARD.png)
 
+**A second card, one point only:**
+
+![A Gates-funded study calls one group of Americans "Don't Tread on Me"](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The Gates Foundation paid for [a study](https://harmony-strapi-storage.s3.amazonaws.com/Audience_Narratives_Harmony_Labs_Final_7d56274878.pdf) that sorts Americans into four groups. One of them is called "Don't Tread on Me". It is 30% of the people in the study, and it is "whiter, more likely to identify as Republican, more likely to go to church, and earns more than any other audience". The same lab, Harmony Labs in New York, later wrote [a guide](https://harmony-strapi-storage.s3.amazonaws.com/Harmony_Labs_Culture_First_Climate_Report_240229_edcc5faedc.pdf) for a climate group with tips on how to write for "Don't Tread on Me": "Their superpower is strength and strategy; their kryptonite is compassion."
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

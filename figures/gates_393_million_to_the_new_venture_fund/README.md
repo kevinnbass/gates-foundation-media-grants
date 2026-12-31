@@ -2,6 +2,12 @@
 
 ![One large number, $393 million, over a line on Arabella Advisors](CARD.png)
 
+**A second card, one point only:**
+
+![The Gates Foundation committed $393 million to a fund Arabella helped run](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 The Gates Foundation's own list has 109 grants to the New Venture Fund, a public charity in Washington, 2008 to 2024. Together they come to $392,767,249.
 
 The fund's tax return for 2022 lists its largest contractors. Arabella Advisors, a consulting firm, had $33,114,389 for "ADMIN, OPERATIONS & MANAGEMENT SERVICES". The return says that the firm "PROVIDES ADMINISTRATIVE SERVICES TO NEW VENTURE FUND".

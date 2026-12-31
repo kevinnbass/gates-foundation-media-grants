@@ -1,0 +1,26 @@
+{
+ "title": "Gates's foundation backed a children's database with *a box for \"Pregnant\"*",
+ "sub": "The manual of inBloom, page 51. New York State signed up in 2012 without asking the parents.",
+ "number": {
+  "big": "$106 million",
+  "line": "committed by Gates's foundation to the database, in two grants"
+ },
+ "passage": [
+  {
+   "label": "What the database had room for",
+   "crop": "crops_v2/home.png",
+   "yellow": [
+    [
+     152,
+     395,
+     505,
+     489
+    ]
+   ],
+   "says": "Homeless ... ==Pregnant== ... Single Parent"
+  }
+ ],
+ "foot": [
+  "The manual shows the boxes, not a real child marked \"Pregnant\". New York didn't say that it would send this. A judge let the deal stand, then a law of 2014 stopped it. Committed doesn't mean paid. The second grant, now $18.7 million, was first listed to start it up, later to close it down. Carnegie helped to pay. The yellow is ours."
+ ]
+}
