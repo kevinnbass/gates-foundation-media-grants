@@ -40,6 +40,8 @@ def papers(d, G, C, Y):
     for r in C:
         for k, n in (('voluntary_main_fund_usd', 'who2025.pdf'), ('voluntary_side_funds_usd', 'who2025.pdf'), ('dues_usd_part', 'a79_17.pdf'), ('dues_swiss_franc_part', 'a79_17.pdf')):
             need(r[k] == '0' or spaced(int(r[k])) in t[n], f"{r['country']} {k}")
+    for r in rows('tables/who_list_2025_both_funds_first_15.tsv'):
+        need(r['usd_side_funds'] == '0' or spaced(int(r['usd_side_funds'])) in t['who2025.pdf'], 'side funds: '+r['giver'])
     for r in Y:
         for k in ('gates_foundation_usd', 'united_states_usd', 'germany_usd'):
             need(spaced(int(r[k])) in t[r['paper']], r['year']+' '+k)
@@ -76,6 +78,16 @@ def main():
         need(round(I(r, 'voluntary_main_fund_usd')+I(r, 'voluntary_side_funds_usd')+I(r, 'dues_usd_part')+I(r, 'dues_swiss_franc_part')/0.789) == I(r, tot), 'sum of '+r['country'])
     top = max(C, key=lambda r: I(r, tot))
     need(top['country'] == 'Germany' and round(I(top, tot)/1e6) == 179 and I(top, tot) < 0.6*gates, 'with dues')
+    dues = lambda r: I(r, 'voluntary_main_fund_usd')+I(r, 'dues_usd_part')+I(r, 'dues_swiss_franc_part')/0.789
+    first = max(C, key=dues)
+    need(first['country'] == 'Germany' and round(dues(first)) == 178437742, 'main fund with dues')
+    F = rows('tables/who_list_2025_both_funds_first_15.tsv')
+    both, side, by = [I(r, 'usd_both') for r in F], {r['country']: r['voluntary_side_funds_usd'] for r in C}, {r['giver']: r for r in G}
+    need(len(F) == 15 and both == sorted(both, reverse=True) and [r['rank'] for r in F] == [str(n) for n in range(1, 16)], 'the order of both funds')
+    for r in F:
+        need(I(r, 'usd_main_fund')+I(r, 'usd_side_funds') == I(r, 'usd_both') and r['usd_main_fund'] == by[r['giver']]['usd_main_fund'] and (r['kind'] != 'country' or r['usd_side_funds'] == side[r['giver']]), 'both funds of '+r['giver'])
+    names = [r['giver'] for r in F]
+    need(names[:9] == [r['giver'] for r in G[:9]] and names[9:11] == ['Norway', 'Canada'] and both[0] == 327218986 and both[4] == 141165488 == max(I(r, 'voluntary_main_fund_usd')+I(r, 'voluntary_side_funds_usd') for r in C) < both[0]/2 and round(100*both[4]/both[0]) == 43, 'first nine, tenth and half in both funds')
     need([r['year'] for r in Y if I(r, 'united_states_usd') > I(r, 'gates_foundation_usd')] == ['2022', '2023', '2024'] and round(100*gates/2600004951, 1) == 12.4, 'the years before')
     need(Counter(r['mark'] for r in W) == {'for': 32, 'against': 9} and Counter(r['seat'] for r in W) == {'yes': 6, 'no': 12, 'unclear': 23}, 'the 41 bodies')
     six = [r for r in W if 'L3' in r['where_it_stands']]
@@ -86,6 +98,9 @@ def main():
     page, limits, alt = [(R/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
     for r in G[:10]:
         need(f"| {r['rank']} | {r['giver']} | {r['kind']} | ${I(r, 'usd_main_fund'):,} |" in page, 'on the page: '+r['giver'])
+    for r in F:
+        need(f"| {r['rank']} | {r['giver']} | ${I(r, 'usd_main_fund'):,} | {'$'+format(I(r, 'usd_side_funds'), ',') if I(r, 'usd_side_funds') else 'none'} | ${I(r, 'usd_both'):,} |" in page, 'both funds on the page: '+r['giver'])
+    need('$178,437,742' in page and 'about $178 million' in alt and 'main fund' in alt, 'dues and fund on the card')
     for r in W:
         need(f"| {r['body']} | {'yes' if r['mark'] == 'for' else 'none on record'}" in page, 'on the page: '+r['body'])
     bars = json.loads((R/'build/card.json').read_text(encoding='utf-8'))['bars']['rows']

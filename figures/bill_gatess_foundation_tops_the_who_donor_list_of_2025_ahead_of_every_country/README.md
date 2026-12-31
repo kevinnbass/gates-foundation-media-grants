@@ -1,12 +1,12 @@
-# On the WHO's 2025 donor list, Bill Gates's foundation is ahead of every country: $321.7 million, Germany $141.0 million
+# On the WHO's 2025 donor list, Bill Gates's foundation is ahead of every country: $321.7 million in the main fund, Germany $141.0 million
 
-![Ten bars for the largest givers of voluntary money on the World Health Organization's list for 2025. The Gates Foundation is first with $321.7 million, then Gavi, the European Commission, the World Bank and, as the first country, Germany with $141.0 million.](CARD.png)
+![Ten bars for the largest givers of voluntary money to the World Health Organization's main fund on its list for 2025. The Gates Foundation is first with $321.7 million, then Gavi, the European Commission, the World Bank and, as the first country, Germany with $141.0 million.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](CARD_390.png) · [1000 px](CARD_1000.png)
 
-The World Health Organization (WHO) prints every year what it books as voluntary money from each giver. On [its list for 2025](https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_INF4-en.pdf) (Schedule 2A, the main fund) the Gates Foundation stands first. No country comes to half of its sum.
+The World Health Organization (WHO) prints every year what it books as voluntary money from each giver. On [its list for 2025](https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_INF4-en.pdf) (Schedule 2A, the main fund) the Gates Foundation stands first. No country comes to half of its sum, with or without the side funds.
 
-## The ten largest givers of voluntary money, 2025
+## The ten largest givers of voluntary money to the main fund, 2025
 
 | Rank | Giver | Kind | Main fund |
 | ---: | --- | --- | ---: |
@@ -21,11 +21,35 @@ The World Health Organization (WHO) prints every year what it books as voluntary
 | 9 | United Kingdom of Great Britain and Northern Ireland | country | $76,328,886 |
 | 10 | Canada | country | $58,089,144 |
 
-[Every giver from $20 million up](tables/who_list_2025_givers_from_20_million.tsv). The smaller side funds (Schedule 2B) add $5,566,571 for the Gates Foundation and $173,321 for Germany.
+[Every giver from $20 million up](tables/who_list_2025_givers_from_20_million.tsv).
+
+## With the side funds added
+
+The card and the table above count the main fund, which the WHO calls the General Fund (Schedule 2A). A second, much smaller list has the side funds, for example for the secretariat of the tobacco treaty. The WHO calls them the Fiduciary Fund (Schedule 2B). With both added the first nine stay in the same order, and Norway passes Canada for tenth place. Germany is still the first country, with 43% of the foundation's sum.
+
+| Rank | Giver | Main fund | Side funds | Both |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | Gates Foundation | $321,652,415 | $5,566,571 | $327,218,986 |
+| 2 | Gavi, the Vaccine Alliance | $295,771,914 | $364,600 | $296,136,514 |
+| 3 | European Commission | $250,754,314 | $1,853,012 | $252,607,326 |
+| 4 | World Bank | $154,086,995 | none | $154,086,995 |
+| 5 | Germany | $140,992,167 | $173,321 | $141,165,488 |
+| 6 | European Investment Bank | $121,386,016 | none | $121,386,016 |
+| 7 | Rotary International | $100,110,782 | none | $100,110,782 |
+| 8 | Saudi Arabia | $85,206,942 | none | $85,206,942 |
+| 9 | United Kingdom of Great Britain and Northern Ireland | $76,328,886 | $5,224,077 | $81,552,963 |
+| 10 | Norway | $54,304,040 | $4,115,338 | $58,419,378 |
+| 11 | Canada | $58,089,144 | none | $58,089,144 |
+| 12 | United Nations Central Emergency Response Fund | $51,001,650 | none | $51,001,650 |
+| 13 | India | $47,325,703 | $2,000,000 | $49,325,703 |
+| 14 | Netherlands (Kingdom of the) | $44,575,011 | $255,102 | $44,830,113 |
+| 15 | Japan | $37,626,963 | $137,933 | $37,764,896 |
+
+[The same as a table file](tables/who_list_2025_both_funds_first_15.tsv)
 
 ## With members' dues
 
-Countries also owe the WHO dues, part in dollars and part in Swiss francs. We took [the dues of all 197 members and associate members for 2025](https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_17-en.pdf), paid or not, and changed the francs at the WHO's own rate for December 31, 2025 (0.789 francs a dollar). Germany stays the first country and comes to 55% of the foundation's sum. Only countries vote: "Each Member shall have one vote in the Health Assembly" ([constitution](https://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf), Article 59).
+Countries also owe the WHO dues, part in dollars and part in Swiss francs. We took [the dues of all 197 members and associate members for 2025](https://apps.who.int/gb/ebwha/pdf_files/WHA79/A79_17-en.pdf), paid or not, and changed the francs at the WHO's own rate for December 31, 2025 (0.789 francs a dollar). Germany stays the first country and comes to 55% of the foundation's sum. In the main fund alone it has $178,437,742 with its dues, the "about $178 million" of the card. The table here adds the side funds. Only countries vote: "Each Member shall have one vote in the Health Assembly" ([constitution](https://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf), Article 59).
 
 | Country | Voluntary, main and side funds | With dues, about |
 | --- | ---: | ---: |
@@ -41,7 +65,7 @@ Countries also owe the WHO dues, part in dollars and part in Swiss francs. We to
 
 [All 197](tables/every_country_2025_with_dues.tsv)
 
-## The years before
+## The years before, main fund
 
 | Year | Gates Foundation | United States | Germany |
 | --- | ---: | ---: | ---: |

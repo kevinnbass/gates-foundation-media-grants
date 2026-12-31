@@ -4,7 +4,7 @@
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](CARD_390.png) · [1000 px](CARD_1000.png)
 
-The foundation's [own list of committed grants](https://www.gatesfoundation.org/about/committed-grants/download), edition of December 15, 2026, has 42,864 grants. We looked up 52 bodies whose work is to measure, rate, check or report on world health or on giving. 34 have had a grant, 15 have none, and for 3 only the parent has one. 27 of the 34 have had one since 2023. The latest grants of the other seven are from 2012 to 2020: Cochrane, Columbia, Boston University, the Wilson Center, Abt Global, CNN and NBC News. 28 of the 34 stand on the list in their own name or that of their own fund, center or charity. 6 have the grant through a university or parent company: Emory, Berkeley, UCLA, the University of Washington, Boston University and NBC News.
+The foundation's [own list of committed grants](https://www.gatesfoundation.org/about/committed-grants/download), edition of December 15, 2026, has 42,864 grants. We looked up 52 bodies whose work is to measure, rate, check or report on world health or on giving. 34 have had a grant, 15 have none, and for 3 only the parent has one. 27 of the 34 have had one since 2023. The latest grants of the other seven are from 2012 to 2020: Cochrane, Columbia, Boston University, the Wilson Center, Abt Global, CNN and NBC News. 27 of the 34 stand on the list in their own name or that of their own fund, center or charity. 7 have the grant through a university, parent company or publisher: Emory, Berkeley, UCLA, the University of Washington, Boston University, NBC News and The BMJ.
 
 | Group | Bodies | With a grant | None | Only the parent |
 | --- | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ The foundation's [own list of committed grants](https://www.gatesfoundation.org/
 | Charity raters | 4 | 3 | 1 | 0 |
 | Evaluators of Gavi and the Global Fund | 3 | 1 | 2 | 0 |
 | News and fact checks | 11 | 5 | 4 | 2 |
-| Medical journals | 4 | 1 | 3 | 0 |
+| Journals and publishers | 4 | 1 | 3 | 0 |
 | By law | 3 | 0 | 3 | 0 |
 | **All** | **52** | **34** | **15** | **3** |
 
@@ -73,8 +73,8 @@ The money is committed, which means promised and often paid over several years. 
 | People | 0 | | | | | **None.** no grant |
 | CNBC | 3 | $4,373,500 | 2010 | 2013 | "to support the 2013 Education Nation Summit’s Teacher Town Hall and expand education coverage" | **Only the parent.** grants to NBCUniversal, its parent then, for NBC's Education Nation; none names CNBC |
 | International Fact-Checking Network | 1 | $382,997 | 2015 | 2015 | "to improve the accuracy in worldwide media of claims related to global health and development" | **Only the parent.** one grant to the Poynter Institute, its home; the purpose does not name the network |
-| **Medical journals** | | | | | | |
-| The BMJ | 1 | $189,408 | 2024 | 2024 | "To build a steady drumbeat for women’s health discussions among the global health research community with a series of new peer-reviewed published articles across BMJ outlets." | one grant to its publisher |
+| **Journals and publishers** | | | | | | |
+| The BMJ's publisher, BMJ Publishing Group | 1 | $189,408 | 2024 | 2024 | "To build a steady drumbeat for women’s health discussions among the global health research community with a series of new peer-reviewed published articles across BMJ outlets." | one grant to the publisher; its purpose names "BMJ outlets" and not the journal |
 | The Lancet | 0 | | | | | **None.** no grant to the journal or its publisher; 22 grants to other bodies, $21,032,598, name The Lancet in their purpose |
 | New England Journal of Medicine | 0 | | | | | **None.** no grant |
 | JAMA | 0 | | | | | **None.** no grant |
@@ -98,8 +98,8 @@ A body is on it because of its office, not because of its money. The rule was fi
 | Think tanks | the American names in the global health table of the University of Pennsylvania's index of 2020 | they are ranked for their work on health policy | some have little on world health |
 | Charity raters | Charity Navigator, Candid, Center for Effective Philanthropy, GiveWell | rating or measuring giving is their work | Charity Navigator rates public charities and says ["We do not evaluate private foundations."](https://www.charitynavigator.org/about-us/our-methodology/ratings/) Without it the count is 33 of 51 |
 | Evaluators | lead firms of evaluations of the whole of Gavi or the Global Fund | both funds have billions from the foundation | they were hired to judge the funds, not Gates |
-| News and fact checks | the ten largest American and British news sites, Press Gazette, November 2026, and the International Fact-Checking Network | reporting on power is their work | the size of a site says nothing about its health reporting |
-| Medical journals | The Lancet, New England Journal of Medicine, JAMA, The BMJ | they print the studies | a journal judges papers |
+| News and fact checks | the ten largest American and British news sites, Press Gazette, November 2026, without MSN, Google News, Yahoo and Substack, and the International Fact-Checking Network | reporting on power is their work | the size of a site says nothing about its health reporting |
+| Journals and publishers | The Lancet, New England Journal of Medicine, JAMA, The BMJ, each with its publisher | they print the studies | a journal judges papers |
 | By law | Internal Revenue Service, Attorney General of Washington State, Government Accountability Office | the first two oversee charities | the third audits federal programs, not the foundation |
 
 ## The cases behind the count

@@ -10,7 +10,7 @@ IH = re.compile(r'health metrics|\bIHME\b|global burden of disease', re.I)
 IHX = {'INV-010294', 'INV-008959', 'INV-002166', 'INV-005218', 'INV-022952', 'INV-026971', 'INV-024910', 'INV-045910', 'INV-047286', 'INV-049646', 'INV-050441', 'INV-063994', 'INV-064087', 'INV-071859', 'INV-079617', 'INV-089255', 'INV-086216', 'INV-089048', 'INV-091068', 'INV-097177', 'OPP43650_01'} | set(IHME)
 # no, group, name, name on the card, mark, names of grantees on the list (a pattern), what decides
 F, N, U = 'grant', 'none', 'unclear'
-G = ['Measures, teaches or regulates health', 'Think tanks', 'Charity raters', 'Evaluators of Gavi and the Global Fund', 'News and fact checks', 'Medical journals', 'By law']
+G = ['Measures, teaches or regulates health', 'Think tanks', 'Charity raters', 'Evaluators of Gavi and the Global Fund', 'News and fact checks', 'Journals and publishers', 'By law']
 J = [
 (1, 0, 'World Health Organization', 'WHO', F, r'^world health organi[sz]ation', 'grants to the organization and its offices'),
 (2, 0, 'Institute for Health Metrics and Evaluation, which estimates the deaths of the world', 'IHME (counts deaths)', F, 'IHME', 'the first grant is "to create the Health Metrics and Evaluation Institute at the University of Washington" (OPP48046); most of the money stands under the university'),
@@ -57,7 +57,7 @@ J = [
 (43, 4, 'People', 'People', N, r'^people( inc|\.com| mag)|dotdash|meredith corp', 'no grant'),
 (44, 4, 'CNBC', 'CNBC', U, r'^nbcuniversal', 'grants to NBCUniversal, its parent then, for NBC\'s Education Nation; none names CNBC'),
 (45, 4, 'International Fact-Checking Network', 'Fact-Checking Network', U, r'^the poynter', 'one grant to the Poynter Institute, its home; the purpose does not name the network'),
-(46, 5, 'The BMJ', 'The BMJ', F, r'^bmj\b', 'one grant to its publisher'),
+(46, 5, "The BMJ's publisher, BMJ Publishing Group", "The BMJ's publisher", F, r'^bmj\b', 'one grant to the publisher; its purpose names "BMJ outlets" and not the journal'),
 (47, 5, 'The Lancet', 'The Lancet', N, r'^the lancet|elsevier|\brelx\b', 'no grant to the journal or its publisher; 22 grants to other bodies, $21,032,598, name The Lancet in their purpose'),
 (48, 5, 'New England Journal of Medicine', 'New England Journal', N, r'new england journal|\bnejm\b|^massachusetts medical soc', 'no grant'),
 (49, 5, 'JAMA', 'JAMA', N, r'\bjama\b|^american medical assoc', 'no grant'),
@@ -65,6 +65,7 @@ J = [
 (51, 6, 'Attorney General of Washington State', 'Washington State AG', N, r'attorney.? general', 'no grant to this office; other offices of the state have grants'),
 (52, 6, 'Government Accountability Office', 'GAO', N, r'accountability office', 'no grant; it audits federal programs'),
 ]
+VIA = {8, 12, 13, 14, 15, 38, 46}   # have the grant through a university, parent company or publisher
 def money(x): return int(float(x))
 def rows_from_list(folder):
     with open(Path(folder)/'gates_committed_download.csv', encoding='utf-8-sig') as f:
@@ -110,10 +111,13 @@ if __name__ == '__main__':
     if (len(T), m(F), m(N), m(U)) != (52, 34, 15, 3): bad.append(f'sum {len(T)} {m(F)} {m(N)} {m(U)}')
     h = [r for r in T if r[1] == G[0]]
     if (len(h), m(F, h)) != (16, 15): bad.append('health group')
+    via = sum(r[0] in VIA and r[3] == F for r in T)
     for g in G: print(f'{g}: {m(F, [r for r in T if r[1] == g])} of {sum(r[1] == g for r in T)}')
     print(f'all: {m(F)} with a grant, {m(N)} none, {m(U)} unclear, {len(T)} in all')
     if (H/'README.md').exists():
         t = (H/'README.md').read_text(encoding='utf-8')
+        for s in (f'{m(F)-via} of the {m(F)} stand on the list in their own name', f'{via} have the grant through a university'):
+            if s not in t: bad.append(f'README: {s}')
         for r in T:
             if r[4] and f'| {r[4]} | ${r[5]:,} | {r[6]} | {r[7]} |' not in t: bad.append(f'README row: {r[2]}')
     print('\n'.join(['FAILED: '+b for b in bad]) or 'ok')

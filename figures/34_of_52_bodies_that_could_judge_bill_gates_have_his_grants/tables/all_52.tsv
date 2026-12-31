@@ -44,10 +44,10 @@ no	group	body	mark	grants	committed_usd	first_year	latest_year	latest_purpose	la
 43	News and fact checks	People	none	0	0					no grant
 44	News and fact checks	CNBC	unclear	3	4373500	2010	2013	to support the 2013 Education Nation Summit’s Teacher Town Hall and expand education coverage	OPP1095727	grants to NBCUniversal, its parent then, for NBC's Education Nation; none names CNBC
 45	News and fact checks	International Fact-Checking Network	unclear	1	382997	2015	2015	to improve the accuracy in worldwide media of claims related to global health and development	OPP1138320	one grant to the Poynter Institute, its home; the purpose does not name the network
-46	Medical journals	The BMJ	grant	1	189408	2024	2024	To build a steady drumbeat for women’s health discussions among the global health research community with a series of new peer-reviewed published articles across BMJ outlets.	INV-078153	one grant to its publisher
-47	Medical journals	The Lancet	none	0	0					no grant to the journal or its publisher; 22 grants to other bodies, $21,032,598, name The Lancet in their purpose
-48	Medical journals	New England Journal of Medicine	none	0	0					no grant
-49	Medical journals	JAMA	none	0	0					no grant
+46	Journals and publishers	The BMJ's publisher, BMJ Publishing Group	grant	1	189408	2024	2024	To build a steady drumbeat for women’s health discussions among the global health research community with a series of new peer-reviewed published articles across BMJ outlets.	INV-078153	"one grant to the publisher; its purpose names ""BMJ outlets"" and not the journal"
+47	Journals and publishers	The Lancet	none	0	0					no grant to the journal or its publisher; 22 grants to other bodies, $21,032,598, name The Lancet in their purpose
+48	Journals and publishers	New England Journal of Medicine	none	0	0					no grant
+49	Journals and publishers	JAMA	none	0	0					no grant
 50	By law	Internal Revenue Service	none	0	0					no grant
 51	By law	Attorney General of Washington State	none	0	0					no grant to this office; other offices of the state have grants
 52	By law	Government Accountability Office	none	0	0					no grant; it audits federal programs

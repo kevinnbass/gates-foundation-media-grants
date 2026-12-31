@@ -4,7 +4,9 @@
 
 **That the foundation is ahead of countries added together.** The European Commission is third on the list with $250.8 million. The Commission and Germany together have more than the foundation.
 
-**The whole budget of the WHO.** The foundation's $321.7 million is 12.4% of the $2,600.0 million of voluntary money. Dues come on top.
+**The order in all funds.** The card counts the main fund. With the side funds added, Norway is tenth and not Canada. The first nine stay, and the foundation has $327.2 million, Germany $141.2 million.
+
+**The whole budget of the WHO.** The foundation's $321.7 million in the main fund is 12.4% of the $2,600.0 million of voluntary money in all funds. Dues come on top.
 
 **Cash received.** The WHO books money by signed agreements and their payment terms. At the end of 2025, $207.8 million of the foundation's money was still to come. That's why this page says "lists".
 

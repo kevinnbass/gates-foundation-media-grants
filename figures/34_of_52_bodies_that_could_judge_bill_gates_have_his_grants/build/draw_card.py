@@ -42,7 +42,7 @@ for i, (k, s) in enumerate((('grant', f"{m['grant']} have had a grant"), ('none'
 y += TH+44
 g.line((L, y, R, y), fill=RULE, width=4)
 y += 6
-heads = ['Health and schools', 'Think tanks', 'Charity raters', 'Aid evaluators', 'News and fact checks', 'Medical journals', 'By law']
+heads = ['Health and schools', 'Think tanks', 'Charity raters', 'Aid evaluators', 'News and fact checks', 'Journals and publishers', 'By law']
 cols = [[0], [1, 2, 3], [4, 5, 6]]
 end = y
 for i, gs in enumerate(cols):
@@ -64,7 +64,7 @@ for i, gs in enumerate(cols):
     end = max(end, yy)
 y = end+4
 ff = font(46, 500)
-for s in ('Gates Foundation, list of committed grants, Dec. 15, 2026. Our list of bodies, by a rule on the page. Johns Hopkins to Michigan:', 'schools of public health. Six of the 34 have it through a university or parent company. New York Times: one grant, to its charity.'):
+for s in ('Gates Foundation, list of committed grants, Dec. 15, 2026. Our list of bodies, by a rule on the page. Johns Hopkins to Michigan:', 'schools of public health. Seven of the 34 have it via a university, parent or publisher. New York Times: one grant, to its charity.'):
     line([(s, SEC)], ff, 60)
 y += 60
 im = im.crop((0, 0, W, round(y)))
