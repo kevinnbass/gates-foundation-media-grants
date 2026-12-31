@@ -86,11 +86,32 @@ for name, n in S["numbers"].items():
     said = show(done[name], n["show"], n.get("down", False))
     if name in listed and (listed[name][1] != said or abs(Fraction(listed[name][2]) - done[name]) > Fraction(1, 10**4)):
         wrong.append(f"{name}: {said} here, {listed[name][1]} in tables/numbers.tsv")
-    places = {"README.md": name in used(S["finding"], words["text"], words["picture"], words["not_shown"], words["tables"], words["table"].get("lines", "")), "LIMITS.md": name in used(words["limits"]),
+    places = {"README.md": name in used(S["finding"], words["text"], words["picture"], words["not_shown"], words["tables"], words["table"].get("lines", ""), words["second"]), "LIMITS.md": name in used(words["limits"]),
               "ALT.txt": name in used(card) or name in [b["number"] for b in card["big"]]}
     for file, there in places.items():
         if there and said not in page[file]:
             wrong.append(f"{file} lacks {said} ({name})")
+years, chart = {}, json.loads((F / "build/card_v2.json").read_text(encoding="utf-8"))          # the chart: every bar from the single grants
+head, body = load("grants")
+for label, n, total in load("by_year")[1]:
+    a, b = (re.findall(r"\d{4}", label) * 2)[:2]
+    mine = [int(r[head.index("usd")]) for r in body if a <= r[head.index("committed")][:4] <= b]
+    years[label] = (len(mine), sum(mine))
+    if years[label] != (int(n), int(total)):
+        wrong.append(f"by_year.tsv, {label}: {years[label]} from the single grants")
+bars, alt = chart["rows"], (F / "ALT__v2.txt").read_text(encoding="utf-8")
+if [r["value"]["where"]["year"] for r in bars] != [r[0] for r in load("by_year")[1][:-1]] or sum(years[r["value"]["where"]["year"]][1] for r in bars) != done["all"]:
+    wrong.append("the bars are not all the grants")
+for r in bars:
+    n, total = years[r["value"]["where"]["year"]]
+    said = show(Fraction(total), "$ million" if total == 10**7 else "$0.0 million" if total >= 10**6 else "$", False)
+    if r["shown"] != said or f"{r['label']}: {said}\n" not in alt or {0: "no grant", 1: "one grant", 2: "two grants", 3: "three grants"}[n] not in r["label"]:
+        wrong.append(f"chart, {r['label']}: {n} grants, {said} here")
+top = max(int(r[head.index("usd")]) for r in body if r[head.index("committed")][:4] == "2006")
+if f"the largest {show(Fraction(top), '$0.0 million', False)}," not in bars[1]["label"]:
+    wrong.append("chart, the largest grant of 2006")
+for text, names in ((chart["below"], ("grants", "all")), (chart["foot"], ("health", "health_one", "kenya", "delhi", "global"))):
+    wrong += [f"chart lacks {name}" for name in names if show(done[name], S["numbers"][name]["show"], False) not in text]
 for a, sign, b in S.get("holds", []):
     x, y = (done[v] if v in done else Fraction(str(v)) for v in (a, b))
     if not {">": x > y, "<": x < y, "=": x == y}[sign]:

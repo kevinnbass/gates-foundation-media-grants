@@ -1,0 +1,149 @@
+{
+ "source": {
+  "file": "tables/by_year.tsv",
+  "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+  "day": "Dec. 15, 2026"
+ },
+ "top": "Gates grant to Clinton Foundation:\n$10 million for its endowment",
+ "below": "Committed by the Gates Foundation, by year: 19 grants, $35.8 million",
+ "foot": "Not counted: Clinton Health Access Initiative ($855.0 million, single grants of up to $74.8 million; Kenya $4.4 million), William J. Clinton Foundation, New Delhi ($18.0 million since 2023), Clinton Global Initiative Inc. ($2.0 million, 2012, 2013). Source: Gates Foundation’s list, Dec. 15, 2026.",
+ "rows": [
+  {
+   "label": "2005, three grants",
+   "shown": "$2.0 million",
+   "value": {
+    "where": {
+     "year": "2005"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2006, three grants, the largest $8.4 million, for HIV/AIDS medicines",
+   "shown": "$14.1 million",
+   "value": {
+    "where": {
+     "year": "2006"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2007, three grants",
+   "shown": "$1.5 million",
+   "value": {
+    "where": {
+     "year": "2007"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2008, one grant, for the Clinton Global Initiative",
+   "shown": "$493,000",
+   "value": {
+    "where": {
+     "year": "2008"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2009, three grants, two of them for health",
+   "shown": "$6.1 million",
+   "value": {
+    "where": {
+     "year": "2009"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2010, two grants",
+   "shown": "$813,145",
+   "value": {
+    "where": {
+     "year": "2010"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2011, one grant, for the Clinton Global Initiative",
+   "shown": "$500,000",
+   "value": {
+    "where": {
+     "year": "2011"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2012 and 2013, no grant in this count",
+   "shown": "$0",
+   "value": {
+    "where": {
+     "year": "2012 and 2013"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2014, one grant, “for endowment support”",
+   "shown": "$10 million",
+   "value": {
+    "where": {
+     "year": "2014"
+    },
+    "column": "committed"
+   },
+   "point": true
+  },
+  {
+   "label": "2015, no grant in this count",
+   "shown": "$0",
+   "value": {
+    "where": {
+     "year": "2015"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2016, one grant, for the Clinton Global Initiative",
+   "shown": "$100,000",
+   "value": {
+    "where": {
+     "year": "2016"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2017 to 2024, no grant in this count",
+   "shown": "$0",
+   "value": {
+    "where": {
+     "year": "2017 to 2024"
+    },
+    "column": "committed"
+   }
+  },
+  {
+   "label": "2025, one grant, for general support",
+   "shown": "$200,000",
+   "value": {
+    "where": {
+     "year": "2025"
+    },
+    "column": "committed"
+   }
+  }
+ ],
+ "whole": {
+  "where": {
+   "year": "all, 2005 to 2025"
+  },
+  "column": "committed"
+ }
+}

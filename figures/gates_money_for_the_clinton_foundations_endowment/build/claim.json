@@ -21,11 +21,6 @@
    "count": "rows",
    "show": "0"
   },
-  "largest": {
-   "table": "grants",
-   "largest": "usd",
-   "show": "$ million"
-  },
   "from": {
    "table": "grants",
    "first": "committed",
@@ -35,15 +30,101 @@
    "table": "grants",
    "last": "committed",
    "show": "year"
+  },
+  "in_2006": {
+   "table": "by_year",
+   "add": "committed",
+   "where": {
+    "year": "2006"
+   },
+   "show": "$0.0 million"
+  },
+  "health": {
+   "table": "other_clinton_names",
+   "add": "committed",
+   "where": {
+    "grantee": "Clinton Health Access Initiative Inc"
+   },
+   "show": "$0.0 million"
+  },
+  "health_one": {
+   "table": "other_clinton_names",
+   "add": "largest",
+   "where": {
+    "grantee": "Clinton Health Access Initiative Inc"
+   },
+   "show": "$0.0 million"
+  },
+  "health_2009": {
+   "table": "other_grants_named",
+   "add": "usd",
+   "where": {
+    "grant_id": "OPP52790"
+   },
+   "show": "$0.0 million"
+  },
+  "kenya": {
+   "table": "other_clinton_names",
+   "add": "committed",
+   "where": {
+    "grantee": "Clinton Health Access Initiative (Kenya)"
+   },
+   "show": "$0.0 million"
+  },
+  "delhi": {
+   "table": "other_clinton_names",
+   "add": "committed",
+   "where": {
+    "grantee": "William J. Clinton Foundation"
+   },
+   "show": "$0.0 million"
+  },
+  "global": {
+   "table": "other_clinton_names",
+   "add": "committed",
+   "where": {
+    "grantee": "Clinton Global Initiative Inc."
+   },
+   "show": "$0.0 million"
+  },
+  "duke_2007": {
+   "table": "other_grants_named",
+   "add": "usd",
+   "where": {
+    "grantee": "Duke University",
+    "committed": {
+     "from": "2007",
+     "to": "2007"
+    }
+   },
+   "show": "$ million"
+  },
+  "duke_2015": {
+   "table": "other_grants_named",
+   "add": "usd",
+   "where": {
+    "grantee": "Duke University",
+    "committed": {
+     "from": "2015",
+     "to": "2015"
+    }
+   },
+   "show": "$ million"
+  },
+  "smithsonian": {
+   "table": "other_grants_named",
+   "add": "usd",
+   "where": {
+    "grantee": "Smithsonian Institution",
+    "committed": {
+     "from": "2010",
+     "to": "2010"
+    }
+   },
+   "show": "$ million"
   }
  },
- "holds": [
-  [
-   "gift",
-   "=",
-   "largest"
-  ]
- ],
+ "holds": [],
  "card": {
   "title": "The Gates Foundation's money for the Clinton Foundation",
   "big": [
@@ -59,9 +140,14 @@
  "page": {
   "picture": "One large number, {gift}, committed in July 2014, over a cut from the Gates Foundation's own page of the grant with the purpose \"for endowment support\"",
   "text": [
-   "In July 2014 the Gates Foundation committed {gift:exact} to the Bill, Hillary & Chelsea Clinton Foundation. The whole purpose on its own list is \"for endowment support\". It is the largest of {grants} grants to that foundation on the list, {all} together from {from} to {to}.",
+   "In July 2014 the Gates Foundation committed {gift:exact} to the Bill, Hillary & Chelsea Clinton Foundation. The whole purpose on its own list is \"for endowment support\". This grant is one of {grants} grants to that foundation on the list, {all} together from {from} to {to}.",
    "Hillary Clinton \"joined the charity's board in 2013 after stepping down as secretary of state\" ([The Chronicle of Philanthropy](https://www.philanthropy.com/news/hillary-clinton-leaves-foundation-as-white-house-bid-starts/)) and left it on April 12, 2015, the day she [announced](https://www.presidency.ucsb.edu/documents/video-remarks-announcing-candidacy-for-president-1) that she was running for president."
   ],
+  "second": {
+   "head": "All {grants} grants, year by year",
+   "picture": "Bars by year of the {grants} grants, {all} together. 2014 is marked: one grant, {gift}, for endowment support",
+   "text": "2006 has the longest bar: {in_2006} in three grants. The chart counts one name on the list, the Bill, Hillary & Chelsea Clinton Foundation. Other bodies with Clinton in their name had grants of their own: {health} went to the Clinton Health Access Initiative Inc alone, in single grants of up to {health_one}."
+  },
   "table": {
    "from": "grants",
    "columns": [
@@ -81,13 +167,18 @@
   },
   "tables": {
    "grants": "all {grants} grants to the Bill, Hillary & Chelsea Clinton Foundation, the endowment grant marked in the last column",
+   "by_year": "the same {grants} grants added up by year, the bars of the chart",
+   "other_clinton_names": "the four other bodies with Clinton in their name on the list, not counted in the {grants}",
+   "other_grants_named": "the single grants to others that [LIMITS.md](LIMITS.md) names",
    "words": "the words quoted on this page and where they stand"
   },
-  "not_shown": "that anything was asked or given in return, or that the grant had to do with the campaign. The dates stand beside each other, no paper read here links them.",
+  "not_shown": "that anything was asked or given in return, or that the grant had to do with the campaign. The dates stand beside each other, and the list gives no reason beyond \"for endowment support\".",
   "limits": [
-   "Many others gave to the same drive. In June 2014 the Clintons \"have raised four-fifths of their $250-million target\". Endowment grants are nothing rare on this list either: Duke University has two, of 2007 and 2015, the Smithsonian one of 2010.",
+   "Many others gave to the same drive. In June 2014 the Clintons \"have raised four-fifths of their $250-million target\". The Gates Foundation gave to other endowments, too: {duke_2007} (2007) and {duke_2015} (2015) for Duke University, {smithsonian} (2010) for the Smithsonian.",
    "\"Committed\" is the word of the list. It does not show what was paid out or how it was used.",
-   "Three other names on the list are not in these numbers: the Clinton Global Initiative Inc., the Clinton Health Access Initiative, a separate charity for medicines, and a William J. Clinton Foundation that is a health body in New Delhi.",
+   "These {grants} grants are not all the Gates money for bodies with Clinton in their name. Not counted: the Clinton Health Access Initiative Inc ({health}, among it {health_2009} in March 2009 and one grant of {health_one} in October 2024), its body in Kenya ({kenya}), the William J. Clinton Foundation in New Delhi ({delhi} since 2023) and the Clinton Global Initiative Inc. ({global}, 2012 and 2013).",
+   "A year with $0 on the chart is a year without a grant to this one name. In 2012 and 2013 the Clinton Global Initiative Inc. had grants, and the Clinton Health Access Initiative Inc had some in every year from 2009 to 2026.",
+   "Two rows of 2007 are alike, $247,000 each, with the numbers OPP48760 and OPP48760_01. The list prints both, and both are counted.",
    "The foundation replaces its list over time, so a later list can give other numbers."
   ],
   "sources": [
@@ -95,6 +186,11 @@
     "what": "Gates Foundation, committed grants, the download of the whole list, \"Updated 1 December, 2026\"",
     "address": "https://www.gatesfoundation.org/about/committed-grants/download",
     "sha256": "e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c"
+   },
+   {
+    "what": "Gates Foundation, committed grants, the same download two weeks later, \"Updated 15 December, 2026\": the chart by year and the other names. The 19 grants are the same on both",
+    "address": "https://www.gatesfoundation.org/about/committed-grants/download",
+    "sha256": "5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff"
    },
    {
     "what": "Gates Foundation, the page of grant OPP1107585",

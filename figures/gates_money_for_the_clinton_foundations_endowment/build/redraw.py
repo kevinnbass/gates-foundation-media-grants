@@ -32,6 +32,13 @@ def main():
         same = (FOLDER / name).read_bytes() == data
         print("SAME " if same else "OTHER", name)
         wrong += [] if same else [name]
+    import draw_card_v2
+    from PIL import Image, ImageChops
+    with Image.open(FOLDER / "CARD__v2.png") as saved:
+        again, saved = draw_card_v2.draw(), saved.convert("RGB")
+    same = again.size == saved.size and ImageChops.difference(again, saved).getbbox() is None
+    print("SAME " if same else "OTHER", "CARD__v2.png, every pixel")
+    wrong += [] if same else ["CARD__v2.png"]
     if a.out:
         if a.out.resolve().is_relative_to(FOLDER):
             raise SystemExit("use a new folder outside this one")

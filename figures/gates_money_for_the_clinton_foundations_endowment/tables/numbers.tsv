@@ -2,6 +2,15 @@ what	shown	exact	rule
 gift	$10 million	10000000	sum of usd, 1 row in tables/grants.tsv, where on_the_card is "yes"
 all	$35.8 million	35821586	sum of usd, 19 rows in tables/grants.tsv
 grants	19	19	rows in tables/grants.tsv
-largest	$10 million	10000000	largest of usd, 19 rows in tables/grants.tsv
 from	2005	2005	the first year of committed in tables/grants.tsv
 to	2025	2025	the last year of committed in tables/grants.tsv
+in_2006	$14.1 million	14119365	sum of committed, 1 row in tables/by_year.tsv, where year is "2006"
+health	$855.0 million	855004055	sum of committed, 1 row in tables/other_clinton_names.tsv, where grantee is "Clinton Health Access Initiative Inc"
+health_one	$74.8 million	74777998	sum of largest, 1 row in tables/other_clinton_names.tsv, where grantee is "Clinton Health Access Initiative Inc"
+health_2009	$11.5 million	11501045	sum of usd, 1 row in tables/other_grants_named.tsv, where grant_id is "OPP52790"
+kenya	$4.4 million	4438224	sum of committed, 1 row in tables/other_clinton_names.tsv, where grantee is "Clinton Health Access Initiative (Kenya)"
+delhi	$18.0 million	18004640	sum of committed, 1 row in tables/other_clinton_names.tsv, where grantee is "William J. Clinton Foundation"
+global	$2.0 million	2000000	sum of committed, 1 row in tables/other_clinton_names.tsv, where grantee is "Clinton Global Initiative Inc."
+duke_2007	$25 million	25000000	sum of usd, 1 row in tables/other_grants_named.tsv, where grantee is "Duke University" and committed from 2007 and committed up to 2007
+duke_2015	$10 million	10000000	sum of usd, 1 row in tables/other_grants_named.tsv, where grantee is "Duke University" and committed from 2015 and committed up to 2015
+smithsonian	$30 million	30000000	sum of usd, 1 row in tables/other_grants_named.tsv, where grantee is "Smithsonian Institution" and committed from 2010 and committed up to 2010

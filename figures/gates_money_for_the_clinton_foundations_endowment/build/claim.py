@@ -1,7 +1,7 @@
 """One short claim: its numbers from the tables, its card and its page. Everything is said in claim.json, nothing about a subject is said here.
 
 number(settings, tables)   every number of claim.json, exact, as shown, and the rule in words
-outputs(settings, tables, pictures, fonts)   CARD.png, ALT.txt, card.json, README.md, LIMITS.md, REPRODUCE.md, sources.tsv, tables/numbers.tsv
+outputs(settings, tables, pictures, fonts)   CARD.png, ALT.txt, ALT__v2.txt, card.json, README.md, LIMITS.md, REPRODUCE.md, sources.tsv, tables/numbers.tsv
 
 A number is one of
   {"table": T, "add": COLUMN, "where": W}       the sum of a column
@@ -207,6 +207,11 @@ def table(settings, numbers, read):
     return "\n".join(["| " + " | ".join(t["heads"]) + " |", "| " + " | ".join("---:" if r else "---" for r in right) + " |"] + ["| " + " | ".join(map(cell, b)) + " |" for b in body])
 
 
+def alt_v2(c):
+    """The chart by year in words."""
+    return "\n".join([c["top"].replace("\n", " "), c["below"], *(f"{r['label']}: {r['shown']}" for r in c["rows"]), c["foot"]]) + "\n"
+
+
 def outputs(settings, tables, pictures, fonts):
     numbers, read = number(settings, tables), {n: rows(d) for n, d in tables.items()}
     say, p = lambda t: fill(t, numbers, settings), settings["page"]
@@ -222,9 +227,19 @@ def outputs(settings, tables, pictures, fonts):
 
 {(chr(10) * 2).join(map(say, p['text']))}
 
+## {say(p['second']['head'])}
+
+![{say(p['second']['picture'])}](CARD__v2.png)
+
+[The chart in words](ALT__v2.txt) · [the years as a table](tables/by_year.tsv)
+
+{say(p['second']['text'])}
+
+## The grants, by size
+
 {table(settings, numbers, read)}
 
-- **The tables behind the card:**
+- **The tables behind the card and the chart:**
 {where}
 - **The source** (addresses with hashes in [sources.tsv](sources.tsv)):
 {source}
@@ -236,16 +251,17 @@ def outputs(settings, tables, pictures, fonts):
 python3 -IB build/count.py --check
 ```
 
-It counts every number of this page again from the tables, apart from the program that drew the card. The last line is `count: PASS`. It needs nothing but Python.
+It counts every number of this page and of the chart again from the tables, apart from the programs that drew them. The last line is `count: PASS`. It needs nothing but Python.
 
-## Draw the card again
+## Draw the card and the chart again
 
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/redraw.py
+python3 -IB build/draw_card_v2.py OUT.png
 ```
 
-It checks every file against `MANIFEST.sha256`, makes the numbers, the card and this page again and compares them. The last line is `redraw: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. The rules behind every number are in [REPRODUCE.md](REPRODUCE.md).
+`redraw.py` checks every file against `MANIFEST.sha256`, makes the numbers, the card, the chart and this page again and compares them. The last line is `redraw: PASS`. `draw_card_v2.py` draws the chart alone. It needs no other folder and no network. Both were drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow a picture may differ by a few pixels. The rules behind every number are in [REPRODUCE.md](REPRODUCE.md).
 """
     lines = [f"- {n['shown']}: {n['how']}." + ("" if settings['numbers'][k]['show'] == "year" else f" Exactly {sign_of(settings['numbers'][k]) + plain(n['exact'])}.") for k, n in numbers.items()]
     cut = ""
@@ -253,13 +269,15 @@ It checks every file against `MANIFEST.sha256`, makes the numbers, the card and 
         info = json.loads(pictures["CUT.json"])
         cut = f"\n- `page/CUT.png` is a cut from {info['document']}, {info['address']}. {info['how']} The tint marks: {' and '.join(chr(34) + w + chr(34) for w in info['marked_words'].split(' ... '))}. The hash of the page and the place of the cut are in `page/CUT.json`."
     bars = "\n- The bars stand on one scale that begins at zero. No bar is drawn longer than its sum." if card["bars"] else ""
-    reproduce = f"""# The rules behind the card
+    reproduce = f"""# The rules behind the card and the chart
 
 {chr(10).join(lines)}{bars}{cut}
+- `CARD__v2.png`: `build/draw_card_v2.py` draws one bar for each row of `tables/by_year.tsv`, on one scale that begins at zero. Its words stand in `build/card_v2.json`.
+- `build/make_tables.py LIST.csv OUT_FOLDER` makes by_year.tsv, other_clinton_names.tsv and other_grants_named.tsv from the foundation's download.
 
 `build/claim.json` says what is counted and what the card and the page say. `build/count.py --check` counts it with its own rules. `build/redraw.py` makes the numbers, the card and the page again and compares.
 """
     listing = "what\tshown\texact\trule\n" + "".join(f"{k}\t{n['shown']}\t{plain(n['exact']).replace(',', '')}\t{n['how']}\n" for k, n in numbers.items())
     sources = "what\taddress\tsha256\n" + "".join(f"{s['what']}\t{s['address']}\t{s.get('sha256', '')}\n" for s in p["sources"])
-    return {"CARD.png": png.getvalue(), "ALT.txt": alt(card).encode(), "card.json": (json.dumps(dict(card=card, **record), ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode(), "README.md": readme.encode(),
+    return {"CARD.png": png.getvalue(), "ALT__v2.txt": alt_v2(json.loads((fonts.parent / "card_v2.json").read_text(encoding="utf-8"))).encode(), "ALT.txt": alt(card).encode(), "card.json": (json.dumps(dict(card=card, **record), ensure_ascii=False, sort_keys=True, indent=1) + "\n").encode(), "README.md": readme.encode(),
             "LIMITS.md": ("# Limits\n\n" + "".join(f"- {say(x)}\n" for x in p["limits"])).encode(), "REPRODUCE.md": reproduce.encode(), "tables/numbers.tsv": listing.encode(), "sources.tsv": sources.encode()}
