@@ -1,0 +1,8 @@
+document	address	file	day	sha256
+Table, grants	tables/grants.tsv	grants.tsv	2026-12-30	996e4de68e22ea374b5e437fb040359d87c3eecbd2fa7524eed937777bd81589
+Table, the_words	tables/the_words.tsv	the_words.tsv	2026-12-30	c3a91aa4825707ba76640ce716f86160b26174d2a1cfa9186f3eb74a2996d2ed
+Gates Foundation, purpose of grant INV-004582	https://www.gatesfoundation.org/about/committed-grants/2023/12/inv-004582	inv-004582.html	2023-12	5602332980b6ea5b5d9d1cbd26118541b21b90c54df54d52e36fb670652ca16a
+The Associated Press, About	https://www.ap.org/about/	ap_about.html	read 2026-12-30	27a88b4b084b0ec739ff8cba92db8d87c0038c7f8f63aa40b0c5da7c3209f3d0
+The Associated Press, standards with outside groups	https://www.ap.org/about/our-standards-with-outside-groups/	ap_standards.html	read 2026-12-30	3709d712d1b4ecb3ab830c8aef72a69c44a9dde5d31cd1ee052d4f0ab49c4905
+Gates Foundation, the whole list of its grants	https://www.gatesfoundation.org/about/committed-grants/download	grants.csv	2026-12-15	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
+The Associated Press, Supporting AP	https://www.ap.org/about/supporting-ap/	ap_support.html	read 2026-12-30	6f576b7829c1f8fb5d1b04dfaa42105ab122c8903a9b9dfc14c71300f54baa5a

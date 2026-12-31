@@ -1,0 +1,8 @@
+document	address	file	day	sha256
+Table, grants	tables/grants.tsv	grants.tsv	2026-12-30	71f688acea2683477fd1a809441e3664fb5d41abc6c9ab62db5755cc8cc9b647
+Table, the_words	tables/the_words.tsv	the_words.tsv	2026-12-30	7ff22a007cf178e51c35d8545ffa1ab46d2e4e1f42b77fe6a7d9cc91c47a3074
+Gates Foundation, purpose of grant OPP1064842	https://www.gatesfoundation.org/about/committed-grants/2012/10/opp1064842	opp1064842.html	2012-10	18bfcb72f4b12a619c0e2f6fc6930cff0de435c4d4441e0731cefca55e09bc50
+Journal of Communication, summary	https://doi.org/10.57912/23895504	study_record.json	2017-08-07	2d4c579b04114713f36f489020a50c11cfb86cc10d6efa9a002e21c51283d327
+KCETLink, press release	https://www.pbssocal.org/press-room/comedy-goes-global-on-may-14-with-the-worldwide-premiere-of-stand-up-planet-an-original-documentary-presented-jointly-by-kcetlink-and-participant-medias-pivot	premiere.html	2014-04-09	0d7aed45c58e18a6eb65adba1171dd15f44dacffa056008dc40a32ead6632e82
+KCETLink, press release	https://www.pbssocal.org/press-room/kcetlinks-original-documentary-stand-up-planet-premieres-at-the-57th-annual-san-francisco-international-film-festival-on-april-28	festival.html	2014-04-14	a5906adade506ee21fbb070670b521c8c76fbbe18398f4a0fd1cc5da260ab3c9
+Gates Foundation, the whole list of its grants	https://www.gatesfoundation.org/about/committed-grants/download	grants.csv	2026-12-15	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff
