@@ -1,10 +1,16 @@
 # Bill Gates's goal for 2025 was 80 percent ready for college. In math, 33 percent of the class of 2024 were.
 
+![Bill Gates's goal: 80 percent. It was 40. Now it's 33. Three marked lines of his letter of 2009, then three bars each for math (40, 80, 33 percent) and reading (38, 80, 35 percent)](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [390 px](preview390__v2.png) · [1000 px](preview1000__v2.png)
+
+The first card, without the year 2009:
+
 ![Three lines cut from Bill Gates's letter of 2009, with "80 percent" and "by 2025" marked yellow. Under them three bars on one scale: his goal 80 percent, class of 2024 ready for college math 33 percent, ready for college reading 35 percent](CARD.png)
 
 [The card in words](ALT.txt) · [All that speaks against it](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-In January 2009 Bill Gates wrote: "Our goal as a nation should be to ensure that 80 percent of our students graduate from high school fully ready to attend college by 2025." The next sentence says: "This goal will probably be more difficult to achieve than anything else the foundation works on" ([S1](https://www.gatesfoundation.org/ideas/annual-letters/annual-letter-2009)). The federal test of 12th graders in early 2024 put **33 percent** of them as academically prepared for college math and **35 percent** for reading ([S2](https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/2025-09-01-nagb-press-release-final.pdf)).
+In January 2009 Bill Gates wrote: "Our goal as a nation should be to ensure that 80 percent of our students graduate from high school fully ready to attend college by 2025." The next sentence says: "This goal will probably be more difficult to achieve than anything else the foundation works on" ([S1](https://www.gatesfoundation.org/ideas/annual-letters/annual-letter-2009)). The federal test of 12th graders in early 2024 put **33 percent** of them as academically prepared for college math and **35 percent** for reading ([S2](https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/2025-09-01-nagb-press-release-final.pdf)). In early 2009, when he wrote the letter, it was **40 percent** in math ([S14](https://www.educationnext.org/college-preparedness-years-according-naep/), first chart) and **38 percent** in reading ([S15](https://nces.ed.gov/nationsreportcard/pdf/main2009/2011455.pdf), page 1).
 
 ## What speaks against it first
 
@@ -22,10 +28,12 @@ In January 2009 Bill Gates wrote: "Our goal as a nation should be to ensure that
 | Bill Gates's goal: ready for college | 80 | by 2025 | [S1](https://www.gatesfoundation.org/ideas/annual-letters/annual-letter-2009) |
 | 12th graders ready for college math | 33 | class of 2024 | [S2](https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/2025-09-01-nagb-press-release-final.pdf) |
 | 12th graders ready for college reading | 35 | class of 2024 | [S2](https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/2025-09-01-nagb-press-release-final.pdf) |
+| 12th graders ready for college math, worked out later with the same line | 40 | class of 2009 | [S14](https://www.educationnext.org/college-preparedness-years-according-naep/) |
+| 12th graders ready for college reading, at or above "proficient", the same score | 38 | class of 2009 | [S15](https://nces.ed.gov/nationsreportcard/pdf/main2009/2011455.pdf) |
 | 12th graders ready for college math | 37 | class of 2019 | [S2](https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/2025-09-01-nagb-press-release-final.pdf) |
 | 12th graders ready for college reading | 37 | class of 2019 | [S2](https://www.nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2025/2025-09-01-nagb-press-release-final.pdf) |
 
-The test is the Nation's Report Card. The board that sets its policy decides what counts as "academically prepared". The test of early 2026 was for the 4th and 8th grades in math and reading, and the board's schedule has the 12th grade next in 2028 ([S10](https://www.nagb.gov/about-naep/assessment-schedule.html)).
+The test is the Nation's Report Card. The board that sets its policy decides what counts as "academically prepared". It set the line after 2009 (163 points in math, 302 in reading) and first reported by it for 2013: 39 and 38 percent. The number for math in 2009 was worked out with that line by the National Center for Education Statistics for two education writers; for reading the line is the old mark "proficient". The test of early 2026 was for the 4th and 8th grades in math and reading, and the board's schedule has the 12th grade next in 2028 ([S10](https://www.nagb.gov/about-naep/assessment-schedule.html)).
 
 ## One idea after another
 

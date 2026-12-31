@@ -32,7 +32,7 @@ def plain(s):
 def check(papers):
     G, P, Q, S = rows('tables/goal_and_test.tsv'), rows('tables/the_19_programs.tsv'), rows('tables/quotations.tsv'), {r['id']: r for r in rows('sources.tsv')}
     page, limits, alt = ((ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt'))
-    need([int(r['percent']) for r in G] == [80, 33, 35, 37, 37], 'the goal and the test')
+    need([int(r['percent']) for r in G] == [80, 33, 35, 37, 37, 40, 38], 'the goal and the test')
     for r in G:
         need(f"| {r['percent']} | {r['class_or_year']} |" in page, 'not on the page: '+r['what'])
     need(all(f'{r["percent"]}%' in alt for r in G[:3]) and 'goal of 80 percent and results of 33 and 35 percent' in limits, 'ALT.txt or LIMITS.md')
@@ -65,6 +65,13 @@ def check(papers):
     for link in re.findall(r'\]\((?!https?:|\.\./)([^)#]+)\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)
     import draw_card
+    import draw_card_v2
+    v2 = draw_card_v2.draw()
+    for n, w in (('CARD__v2.png', None), ('preview1000__v2.png', 1000), ('preview390__v2.png', 390)):
+        want = v2 if w is None else v2.resize((w, round(v2.height*w/v2.width)), Image.Resampling.LANCZOS)
+        with Image.open(ROOT/n) as saved:
+            need(saved.size == want.size and ImageChops.difference(saved.convert('RGB'), want).getbbox() is None, 'the picture differs: '+n)
+    need(all(f'{x}%' in (ROOT/'ALT__v2.txt').read_text(encoding='utf-8') for x in (40, 80, 33, 38, 35)), 'ALT__v2.txt')
     im = draw_card.draw()
     for n, w in (('CARD.png', None), ('preview1000.png', 1000), ('preview390.png', 390)):
         want = im if w is None else im.resize((w, round(im.height*w/im.width)), Image.Resampling.LANCZOS)
