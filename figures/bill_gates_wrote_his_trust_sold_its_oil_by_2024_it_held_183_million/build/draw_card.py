@@ -1,4 +1,4 @@
-"""Draws CARD.png and three previews: six years of oil and gas stock, company by company, and the words of Bill Gates."""
+"""Draws CARD.png and three previews: seven years of oil and gas stock, company by company, and the words of Bill Gates."""
 import csv
 import sys
 from functools import lru_cache
@@ -71,21 +71,21 @@ def draw():
     trust = int(Y[-1]['whole trust at market value, dollars'])
     names = list(dict.fromkeys(r['company'] for r in sorted(R+A, key=lambda r: -max(v for (y, c), v in val.items() if c == r['company']))))
     need(all(sum(v for (a, c), v in val.items() if a == y) == tot[y] for y in years) and len(val) == len(R)+len(A), 'the sums')
-    need(years == ['2019', '2020', '2021', '2022', '2023', '2024'] and tot['2024'] == 183230834, 'the years')
+    need(years == ['2019', '2020', '2021', '2022', '2023', '2024', '2025'] and tot['2025'] == 229579169, 'the years')
     m = lambda n: f'{n/1e6:.1f}'
 
-    t(L, 226, 'Bill Gates wrote his trust sold its oil.', 212, 600, serif=True, width=RR-L)
-    t(L, 436, f'By 2024 it held ${tot["2024"]/1e6:.0f} million.', 212, 600, RUST, serif=True, width=RR-L)
+    t(L, 224, 'Gates wrote his trust sold its oil.', 226, 600, serif=True, width=RR-L)
+    t(L, 434, f'By 2025 it held ${tot["2025"]//10**6}M.', 226, 600, RUST, serif=True, width=RR-L)  # whole millions, never rounded up
     para(L, 556, 'Oil and gas stock on the tax returns of the trust that holds the Gates Foundation’s money, at year-end value.', 66, RR-L, 520, SEC, 1.25, serif=False)
     d.line((L, 612, RR, 612), fill=INK, width=4)
 
-    # 1: five bars, and every company under its bar
+    # 1: seven bars, and every company under its bar
     x1, X2 = 2130, 2290
-    x0, step, bw = L+560, (x1-L-560)/6, 206
+    x0, step, bw = L+560, (x1-L-560)/7, 178
     top = 720
     t(L, top, f'1  Down to ${m(tot["2020"])} million, then up every year', 80, 780, width=x1-L)
     base, k = top+1330, 1090/max(tot.values())
-    mid = [x0+step*(i+.5)+14 for i in range(6)]
+    mid = [x0+step*(i+.5)+14 for i in range(7)]
     d.rectangle((L, top+66, L+48, top+114), fill=RUST)
     t(L+70, top+108, 'Inpex, a Japanese', 58, 620, SEC)
     t(L+70, top+172, 'oil and gas producer', 58, 620, SEC)
@@ -96,7 +96,7 @@ def draw():
         a, b = tot[y]*k, val[y, 'Inpex']*k
         d.rectangle((x-bw/2, base-round(a), x+bw/2, base), fill=SAND)
         d.rectangle((x-bw/2, base-round(b), x+bw/2, base), fill=RUST)
-        t(x, base-round(a)-28, '$'+m(tot[y]), 72, 640, serif=True, a='m')
+        t(x, base-round(a)-28, '$'+m(tot[y]), 58, 640, serif=True, a='m')
     d.line((L, base, x1, base), fill=INK, width=4)
     P = table('inpex_price_and_stake')
     up = lambda c: float(P[-1][c])/float(P[0][c])
@@ -144,9 +144,9 @@ def draw():
     # 3: the return
     y = ye+4
     d.line((X2, y, RR, y), fill=INK, width=4)
-    t(X2, y+100, '3  BP and Inpex are on its 2024 return', 80, 780, width=RR-X2)
+    t(X2, y+100, '3  BP and Inpex are on its 2025 return', 80, 780, width=RR-X2)
     b0 = y+140
-    rows = sorted((r for r in R if r['end of year'] == '2024'), key=lambda r: r['name on the return'])
+    rows = sorted((r for r in R if r['end of year'] == '2025'), key=lambda r: r['name on the return'])
     d.rectangle((X2, b0, RR, b0+120+len(rows)*84), fill='#ffffff', outline='#8d877a', width=4)
     t(X2+36, b0+78, 'CORPORATE STOCK', 50, 800)
     t(RR-36, b0+78, 'market value', 50, 560, a='r')
@@ -158,7 +158,7 @@ def draw():
         t(X2+36, yy, r['name on the return'], 48, 600, width=850)
         t(RR-36, yy, f"{int(r['market value, dollars']):,}", 52, 640, a='r')
         yy += 84
-    para(X2, b0+120+len(rows)*84+72, 'Listed as the trust’s own stock, not as shares in a fund. Four of 669 named lines, typeset from the return’s data. The yellow is mine.', 54, RR-X2, 500, SEC, 1.24, serif=False)
+    para(X2, b0+120+len(rows)*84+72, 'Listed as the trust’s own stock, not as shares in a fund. Four of 631 named lines, typeset from the return’s data. The yellow is mine.', 54, RR-X2, 500, SEC, 1.24, serif=False)
     low2 = b0+120+len(rows)*84+72+62+92
 
     # 4: who decides
@@ -168,7 +168,7 @@ def draw():
     say = 'With the exception of Bill, the foundation’s board and staff have no influence over trust investment decisions'
     need(q['exception'].startswith(say), 'the exception')
     y = para(L, y+216, '“'+say+' …”', 88, RR-L, 560, RUST, lh=1.14, mark='')
-    t(L, y-14, 'The foundation’s own page. The return for 2024 lists Gates as “TRUSTEE AND CEO” of the trust.', 58, 500, SEC, width=RR-L)
+    t(L, y-14, 'The foundation’s own page. The return for 2025 lists Gates as “TRUSTEE AND CEO” of the trust.', 58, 500, SEC, width=RR-L)
     y += 36
     d.line((L, y, RR, y), fill=INK, width=4)
     y += 14

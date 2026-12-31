@@ -35,11 +35,11 @@ def check(args):
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
     usd = lambda n: f'${int(n):,}'
     body = page.split('](CARD.png)', 1)[1]
-    need((len(R), len(Y), len(S), len(N), len(P)) == (26, 5, 22, 25, 5), 'a row is missing')
+    need((len(R), len(Y), len(S), len(N), len(P)) == (30, 6, 22, 26, 5), 'a row is missing')
     A = draw_card.table('oil_stock_end_of_2019')
     sum19 = sum(int(x[MV]) for x in A)
     need(len(A) == 9 and sum19 == 130037937 and all(usd(x[MV]) in body for x in A) and body.count(usd(sum19)) == 2 and usd(sum19) in limits and all('$130.0 million' in x for x in (alt, page.split('](CARD.png)', 1)[0])), 'the end of 2019')
-    need(page.startswith('# Bill Gates wrote his trust sold its oil. By 2024 it held $183 million.\n') and 'sold its oil. By 2024 it held $183 million.' in alt and len(alt) < 2200, 'headline or ALT')
+    need(page.startswith('# Gates wrote his trust sold its oil. By 2025 it held $229M.\n') and 'Gates wrote his trust sold its oil. By 2025 it held $229M.' in alt and int(Y[-1][SUM])//10**6 == 229 and len(alt) < 2200, 'headline or ALT')
     for r in Y:
         y = r['end of year']
         have = [int(x[MV]) for x in R if x['end of year'] == y]
@@ -75,7 +75,7 @@ def check(args):
         old = [(m[1].strip(), int(m[2].replace(',', ''))) for m in re.finditer(r'(?m)^ *(\S.*?) +\$ +([\d,]+) +(?:COMMON STOCK|DEPOSITORY RECEIPTS|PREFERRED STOCK)\s*$', text('r2019.txt'))]
         need('For calendar year 2019' in text('r2019.txt') and any(n.startswith('BERKSHIRE HATHAWAY') for n, _ in old) and len(old) > 500, 'the return for 2019')
         need(sorted(x for x in old if OIL.match(x[0])) == sorted((x['name on the return'], int(x[MV])) for x in A), 'the oil and gas stock of 2019')
-        names = set()
+        names, before, latest = set(), 0, Y[-1]['end of year']
         for r in Y:
             t, y = text(r['saved file']), r['end of year']
             need(f'<TaxPeriodEndDt>{y}-12-31<' in t, 'the year of the return, '+y)
@@ -84,6 +84,7 @@ def check(args):
                 b = b.split('</InvestmentsCorporateStockGrp>')[0]
                 n = re.search(r'<StockNm>([^<]*)<', b)
                 lines.append((html.unescape(n[1]) if n else '', int(re.search(r'<EOYFMVAmt>(\d+)<', b)[1])))
+            before = len(names)
             names |= {n for n, _ in lines if n}
             need(any(n.startswith('BERKSHIRE HATHAWAY') for n, _ in lines), 'control: Berkshire Hathaway, '+y)
             need(sum(v for _, v in lines) == int(r[ALL]) == int(re.search(r'<CorporateStockEOYFMVAmt>(\d+)<', t)[1]), 'the whole stock list adds up, '+y)
@@ -91,19 +92,23 @@ def check(args):
             need(sorted(x for x in lines if OIL.match(x[0])) == sorted((x['name on the return'], int(x[MV])) for x in R if x['end of year'] == y), 'the oil and gas stock of '+y)
             for x in N:
                 need(sum(v for n, v in lines if n == x['name on the return']) == int(x[f'end of {y}, dollars']), 'left out: '+x['name on the return'])
-        need(len(names) == 1243, f'names on the five lists: {len(names)}')
-        t = re.sub(r'\s+', '', text(Y[-1]['saved file']))
+        need(latest == '2025' and before == 1243 and len(names) == 1243+89 and len({n for n, _ in lines}) == 612, f'names on the lists: {before}, {len(names)}')
+        now = re.sub(r'\s+', '', text(Y[-1]['saved file']))
+        need('WILLIAMHGATESIII' in now and now.count('<TitleTxt>TRUSTEE') == now.count('<TitleTxt>TRUSTEEANDCEO<') == 1 and '<SignatureDt>2026-11-13<' in now, 'the trustee of 2025')
+        need(not re.search(r'(?i)<[^>]*(?:shares|quantity|units)[^>]*>', text(Y[-1]['saved file']).split('<InvestmentsCorporateStockGrp>', 1)[1].rsplit('</InvestmentsCorporateStockGrp>', 1)[0]), 'no number of shares on the list of 2025')
+        t = re.sub(r'\s+', '', text(Y[-2]['saved file']))
         need('WILLIAMHGATESIII' in t and '<TitleTxt>TRUSTEEANDCEO<' in t and t.count('<TitleTxt>TRUSTEE<') == 1 and 'END10012024' in t, 'the trustees')
-        bonds = re.findall(r'<BondNm>([^<]*)<', text(Y[-1]['saved file']))
-        need(all(any(n.startswith(k) for n in bonds) for k in ('BP CAP', 'CHEVRON', 'OCCIDENTAL')), 'the bonds of LIMITS.md')
+        for y in Y[-2:]:
+            bonds = re.findall(r'<BondNm>([^<]*)<', text(y['saved file']))
+            need(all(any(n.startswith(k) for n in bonds) for k in ('BP CAP', 'CHEVRON', 'OCCIDENTAL')) and all(x['name on the return'] in bonds for x in bonds_t), 'the bonds of LIMITS.md, '+y['end of year'])
         for x in bonds_t:
-            need(sum(int(v) for n, v in re.findall(r'<BondNm>([^<]*)</BondNm>.*?<EOYFMVAmt>(\d+)<', text(Y[-1]['saved file']), re.S) if n == x['name on the return']) == int(x['market value at the end of 2024, dollars']), 'bond: '+x['company'])
+            need(sum(int(v) for n, v in re.findall(r'<BondNm>([^<]*)</BondNm>.*?<EOYFMVAmt>(\d+)<', text(Y[-2]['saved file']), re.S) if n == x['name on the return']) == int(x['market value at the end of 2024, dollars']), 'bond: '+x['company'])
         need(text('citi_actions.html').count('Ratio Change') == 2, 'the changes of the US share')
-        need(not re.search(r',911663695,2019', text('irs_index_rows.txt')) and '911663695,202512,2026,GATES FOUNDATION TRUST,990T' in text('irs_index_rows.txt') and '202512,2026,GATES FOUNDATION TRUST,990PF' not in text('irs_index_rows.txt'), 'the gaps')
+        need(not re.search(r',911663695,2019', text('irs_index_rows.txt')) and '911663695,' in text('irs_index_rows.txt'), 'no return for 2019 in the IRS lists')
         for r in P:
             need(any(l.startswith('IPXHY|'+r['last trading day']) and l.split('|')[5] == r['US-traded share of Inpex, closing price, dollars'] for l in text('inpex_us_share_prices.txt').splitlines()), 'a price')
         need('Creative Commons Attribution 4.0 International' in text('commons_file_page.html'), 'the license of the photo')
-        print(len(S), 'quotations found in their papers, six returns counted again.')
+        print(len(S), 'quotations found in their papers, seven returns counted again.')
     for link in re.findall(r'\]\((?!https?:)([^)#]+)[^)]*\)', page+limits):
         need((ROOT/link).is_file(), 'local link '+link)
     for n, im in draw_card.pictures():

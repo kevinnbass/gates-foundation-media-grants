@@ -7,6 +7,7 @@ Gates Foundation Trust, tax return (Form 990-PF) for 2021	202243159349100204_pub
 Gates Foundation Trust, tax return (Form 990-PF) for 2022	202303189349102350_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202303189349102350_public.xml	7844282e13fbdd2cbbf3ab53bddfac6efcf46b01823d45c7001ac3725e4ea297
 Gates Foundation Trust, tax return (Form 990-PF) for 2023	202413199349103216_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413199349103216_public.xml	c4efaa89863002fd8a4d164541365e5f1ea25a56ad4ab946cdc3dd1cf5feaf5b
 Gates Foundation Trust, tax return (Form 990-PF) for 2024	202503189349104100_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202503189349104100_public.xml	950e5cd85fd99e223e21611db0c9d6fb929ca4b4e38beeffcf6df27a27e3ec4a
+Gates Foundation Trust, tax return (Form 990-PF) for 2025, signed November 13, 2026	202613179349104431_public.xml	https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202613179349104431_public.xml	0aaa8d2055b83533d2060d88cc16754b362275d40520ef39166ec37b6bf58f7a
 The Nation, February 16, 2021	nation.html	https://www.thenation.com/article/environment/bill-gates-climate-book/	ecd7e00ff3d886d54879a7b89179a96e83d286d11f093b8a33cc342840a44f08
 IBTimes UK, January 20, 2026	ibtimes.html	https://www.ibtimes.co.uk/billionaire-bill-gates-trusts-fossil-fuel-holdings-rise-despite-divestment-claims-1772320	e8fabfd92f9a552e5ddb5a0441c418649dd97dd9a0ef64a9e713615e2467e17a
 Gates Foundation, page on the trust	foundation_trust.html	https://www.gatesfoundation.org/about/financials/foundation-trust	fc29a42c11f824494f5c6541e3d0e13d878d497f494530dcb0965ddeed5e5fd1
@@ -21,11 +22,11 @@ Citibank, notice of October 1, 2013, as it was published	citi_notice_2013.pdf	ht
 Photo, European Union 2021, CC BY 4.0, by way of Wikimedia Commons	gates_gentiloni.jpg	https://commons.wikimedia.org/wiki/File:Bill_Gates_and_Paolo_Gentiloni.jpg	1aee6be13ef369efcb110f313b8609a5cd0aa17845a394cc217ed4d2dbfd54bd
 Its license page	commons_file_page.html	https://commons.wikimedia.org/wiki/File:Bill_Gates_and_Paolo_Gentiloni.jpg	6c59fb3a85c4790fd7f3c4b8205c5154178010f93a282698820a9cd348e6a25e
 Closing prices of the US-traded share of Inpex (IPXHY), Yahoo Finance series read on June 22, 2026	inpex_us_share_prices.txt	https://finance.yahoo.com/quote/IPXHY/history/	a81c31637c5e203976d6aa63b651a32ff653770daee4fa01b61771d25ccf05fb
-Rows of the trust in the IRS lists of electronic returns	irs_index_rows.txt	https://apps.irs.gov/pub/epostcard/990/xml/2026/index_2026.csv	6b10adc69850f4cc80bd820c17c4e13ceaab3a9c10e7dc0a9be59b5014961cd9
+Rows of the trust in the IRS lists of electronic returns, read on December 30, 2026	irs_index_rows.txt	https://apps.irs.gov/pub/epostcard/990/xml/2026/index_2026.csv	6b10adc69850f4cc80bd820c17c4e13ceaab3a9c10e7dc0a9be59b5014961cd9
 Table of this page	inpex_price_and_stake.tsv	tables/inpex_price_and_stake.tsv	fcc3388119fcb27454444bdcc294c6e3be08a2332c450dca5bebd5e95a0da4ef
-Table of this page	looked_at_and_left_out.tsv	tables/looked_at_and_left_out.tsv	01578baced522628681a9b2622b865a9fe4d91921ae4113a50d73d818341a088
-Table of this page	oil_stock_by_year.tsv	tables/oil_stock_by_year.tsv	6a6ec08b2c875532c0c1e30bf77741d0c8a612a1d8d105312a7d1e3d63c97250
+Table of this page	looked_at_and_left_out.tsv	tables/looked_at_and_left_out.tsv	8d834c4c79266abd38a4e877b7743deaf6e27bbb39360b1b6e94e6be5ca7fc40
+Table of this page	oil_stock_by_year.tsv	tables/oil_stock_by_year.tsv	35b8163a16b00fa1886315bc97b1ae6217b7d30fc811723de7c09856d286d505
 Table of this page	some_bonds_2024.tsv	tables/some_bonds_2024.tsv	6aa2cf6ba4b8a8be6b26a1b35cdecd1c7c08be70cd4d84cee8c80fb087407413
-Table of this page	the_five_years.tsv	tables/the_five_years.tsv	a969f58aa64491093aa5754d4df0aad1c631af4dbf773c3ca2e3f0bb4a77f05a
+Table of this page	the_five_years.tsv	tables/the_five_years.tsv	61d75c2edbba4939467e6221901da3a6bb0c32e447ffd0b28be201f6684f9728
 Table of this page	the_sentences.tsv	tables/the_sentences.tsv	dc1ba1d163aefdd16ed75d66916ad5a2f27ff6f00e668d84f32d95e5d220a026
 Table of this page	oil_stock_end_of_2019.tsv	tables/oil_stock_end_of_2019.tsv	075066e88a8ffcd18932d23433f4464a8d4ce555cc67fd2063f5b04f87eca971
