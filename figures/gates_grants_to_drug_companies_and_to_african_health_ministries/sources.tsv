@@ -1,2 +1,4 @@
 source_id	what	address	sha256
 S1	Gates Foundation, committed grants, the download of the whole list, "Updated 1 December, 2026"	https://www.gatesfoundation.org/about/committed-grants/download	e44ef7ff098a9e9908b8062e70383f656459ab97b1ba8e3688544ffa1a07da6c
+S2	Gates Foundation, its page for the grant INV-044719 to Pfizer Inc., May 2022, saved December 30, 2026	https://www.gatesfoundation.org/about/committed-grants/2022/05/inv-044719	2f0a45fbe8363ea5a523b19e4c3b0737c1c668d80cfb2c5c3243aaa24df5f36f
+S3	Gates Foundation, committed grants, the same download two weeks later, "Updated 15 December, 2026", saved December 31, 2026; only for the point "The list changes" in LIMITS.md	https://www.gatesfoundation.org/about/committed-grants/download	5fc4ada8e8f1b258c7ce444c9db9ec2d05953672541eb523f4b6c94ddb7403ff

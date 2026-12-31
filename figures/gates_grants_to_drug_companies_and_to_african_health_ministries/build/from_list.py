@@ -39,4 +39,5 @@ if __name__=='__main__':
     W('companies',['company','large_american_european_or_japanese','names_on_the_list','grants','usd_committed'],[[k[0],'yes' if k[1] else 'no',' | '.join(sorted({r['GRANTEE'] for r in H})),len(H),round(sum(map(usd,H)))] for k,H in group(M,lambda r:maker(r['GRANTEE']))])
     for n,H in(('health_ministries',Q),('other_public_health_bodies',B)):W(n,['name','country','grants','usd_committed'],[[k[0],k[1],len(X),round(sum(map(usd,X)))] for k,X in group(H,lambda r:(r['GRANTEE'],r['GRANTEE COUNTRY']))])
     W('company_grants',['company']+h,[[maker(r['GRANTEE'])[0]]+row(r) for r in M]);W('ministry_grants',h,[row(r) for r in Q])
+    W('two_makers_not_counted',[x for x in h if x!='purpose'],[[y for y,k in zip(row(r),h) if k!='purpose'] for r in S if r['GRANTEE'] in('PT. Bio Farma (Persero)','Inventprise, Inc.')])
     for x in count(R):print(x)

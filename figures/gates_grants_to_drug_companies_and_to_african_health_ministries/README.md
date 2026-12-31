@@ -2,6 +2,16 @@
 
 ![Two bars from one line. Drug companies, $1.1 billion. Health ministries in Africa, $154 million](CARD.png)
 
+**Pfizer alone has more committed to it than all 19 ministries together: $174.8 million against $153.6 million.**
+
+![Thirteen bars on one scale. Pfizer, $174.8 million, is first. All 19 African health ministries on the list together, $153.6 million, are second. Then come eleven more drug companies, from Biological E with $147.9 million to Otsuka with $30.0 million](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [the companies behind the bars](tables/companies.tsv) · [the ministries](tables/health_ministries.tsv) · [what this page does not show](LIMITS.md)
+
+The largest of Pfizer's four grants is $100,000,000, committed in May 2022 "to support continued development of a maternal Group B streptococcus (GBS) vaccine to prevent infant morbidity and deaths". It stands on [the foundation's own page for that grant](https://www.gatesfoundation.org/about/committed-grants/2022/05/inv-044719).
+
+## How it was counted
+
 The Gates Foundation publishes a list of its grants, each with the name it was made to. This page adds up two groups of names. The harshest cut puts only the 14 large American, European and Japanese makers against every public health body in Africa that the list names.
 
 | | Names on the list | Grants | Committed |
@@ -11,7 +21,7 @@ The Gates Foundation publishes a list of its grants, each with the name it was m
 | Harshest cut: only the large makers | 24 | 62 | $668.2 million |
 | Harshest cut: ministries and every other public health body | 85 | 300 | $547.7 million |
 
-- **The tables:** [the companies](tables/companies.tsv), [every grant to them](tables/company_grants.tsv), [the ministries](tables/health_ministries.tsv), [every grant to them](tables/ministry_grants.tsv), [the other public health bodies](tables/other_public_health_bodies.tsv), [both ways to count](tables/both_ways_to_count.tsv).
+- **The tables:** [the companies](tables/companies.tsv), [every grant to them](tables/company_grants.tsv), [the ministries](tables/health_ministries.tsv), [every grant to them](tables/ministry_grants.tsv), [the other public health bodies](tables/other_public_health_bodies.tsv), [both ways to count](tables/both_ways_to_count.tsv), [the grants to Bio Farma and Inventprise, which are not counted](tables/two_makers_not_counted.tsv).
 - **The source:** the foundation's own [download of its committed grants](https://www.gatesfoundation.org/about/committed-grants/download), 42,796 grants with $105.7 billion, 1994 to December 1, 2026. Its hash is in [sources.tsv](sources.tsv).
 - **What it does not show:** what the foundation did for Africa's health systems through others, such as the World Health Organization. See [LIMITS.md](LIMITS.md).
 
@@ -103,4 +113,10 @@ python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. Both sums and the length of both bars come from the first two rows of `tables/both_ways_to_count.tsv`.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The second card has its own program, which draws it from the tables, compares it with the one here and ends with `card v2: PASS`:
+
+```sh
+python3 -IB build/draw_card_v2.py OUT.png
+```
+
+Both cards were drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. On the first card both sums and the length of both bars come from the first two rows of `tables/both_ways_to_count.tsv`.
