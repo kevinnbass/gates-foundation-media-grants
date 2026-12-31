@@ -232,7 +232,7 @@ def outputs(settings, tables, pictures, fonts):
 
 {table(settings, numbers, read)}
 
-- **The tables behind the card:**
+{''.join(t + chr(10) * 2 for t in p.get('more', []))}- **The tables behind the card:**
 {where}
 - **The source** (addresses with hashes in [sources.tsv](sources.tsv)):
 {source}

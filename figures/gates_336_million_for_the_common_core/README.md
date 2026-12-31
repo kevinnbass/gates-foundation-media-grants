@@ -21,6 +21,16 @@ In May 2016 the foundation's chief executive wrote that it had "underestimated t
 | 2011-06 | $6,526,252 | Louisiana Department of Education | to provide organizational support to the Louisiana Department of Education related to implementation of the Common Core State Standards & teacher development and evaluation systems |
 | 2009-11 | $5,549,352 | James B. Hunt, Jr. Institute for Educational Leadership and Policy Foundation, Inc. | to provide state-level policy and communications support to states seeking to rapidly implement the Common Core |
 
+## The dollars by year, and the letter of May 2016
+
+![Dollars promised for the Common Core by year, 2008 to 2019, in orange the years before the letter of May 23, 2016](PICTURE_DOLLARS_BY_YEAR.png)
+
+$305,656,018 of the $336,006,812 was committed by the end of 2015, before the chief executive's letter of May 23, 2016, which says that the foundation "missed an early opportunity to sufficiently engage educators - particularly teachers - but also parents and communities". The table: [dollars_by_year.tsv](tables/dollars_by_year.tsv). It is a sum of [grants.tsv](tables/grants.tsv) by year.
+
+![The foundation's own page of a grant of $2,000,000, with the words "reduce opposition to the Common Core" marked](PICTURE_GRANT_PAGE.png)
+
+The foundation's page of grant OPP1154045, July 2016, $2,000,000. To "reduce opposition to the Common Core" is one of several goals in its purpose; the page gives no split. No paper says that the letter and this grant have to do with each other.
+
 - **The tables behind the card:**
   - [grants.tsv](tables/grants.tsv): every one of the grants, the table above shows the twelve largest
   - [words.tsv](tables/words.tsv): the foundation's own words on it
