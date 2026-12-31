@@ -94,7 +94,7 @@ def draw():
     y += 50
     t(L, y, f'2  Eleven grants for research, {dollars(total-sums)}. Two for WHO, {dollars(sums)}.', 104, 760, width=RR-L)
     y = para(L, y+112, '“IPTi”: babies get a malaria drug at their vaccine visits. A bar is a grant, from start to listed end.', 72, RR-L, 540, SEC, 1.22)
-    y += 20
+    y -= 55
     top = y
     marks = [('yes', 'April 2009: WHO’s experts say yes, with conditions', 0, 'r'), ('no', 'October 2007: WHO’s experts say no', 1, 'r'), ('policy', 'March 2010:', 0, 'l'), ('policy', 'WHO says yes', 1, 'l')]
     step, bar = 93, 73
@@ -130,8 +130,9 @@ def draw():
             t(x, bottom+98, str(year), 72, 560, SEC, 'm' if year > FIRST else 'l')
     rule(bottom+136)
 
-    y = bottom+136+122
+    y = bottom+136+110
     need('severe adverse reactions' in q['reactions']['the words'] and 'severe skin reactions' in q['mitigated']['the words'], 'the reason')
+    need(q['larger']['the words'] == 'Nor were they reported from larger observational studies.', 'the larger studies')
     t(L, y, '3  Why WHO’s experts said no, and then yes', 104, 760, width=RR-L)
     y = para(L, y+112, 'In 2007, new trials had reported severe skin reactions. WHO’s experts wrote:', 80, RR-L, 560, INK, 1.22)-112
     x0, y0, x1 = BOX
@@ -148,7 +149,7 @@ def draw():
     d.rectangle((L, y, L+c.width-1, y+c.height-1), outline='#bdb6a6', width=4)
     y += c.height
     t(L, y+78, 'WHO’s expert group, on its meeting of October 2007 (“SP-IPTi” is the treatment)', 72, 540, SEC, width=RR-L)
-    y = para(L, y+204, 'In 2009 they had two more trials and a new analysis, which no longer counted the skin reactions as severe. The consortium that Gates’s foundation funded had made that analysis.', 80, RR-L, 560, INK, 1.24)
+    y = para(L, y+192, 'In 2009 they had two more trials and a new analysis, which no longer counted the skin reactions as severe. The consortium that Gates’s foundation funded had made that analysis. Larger field studies had not reported such reactions.', 80, RR-L, 560, INK, 1.24)
     rule(y-50)
     y = para(L, y+44, 'WHO’s experts decided, not the foundation. The treatment prevents about 30% of malaria cases in a baby’s first year. Committed isn’t the same as paid.', 76, RR-L, 540, SEC, 1.2)
     y = para(L, y+2, 'Sources: Gates Foundation, list of Dec. 15, 2026. WHO, 2009 and 2010. D’Souza and Parkhurst, 2018. Yellow is mine.', 62, RR-L, 480, MUTE, 1.2)

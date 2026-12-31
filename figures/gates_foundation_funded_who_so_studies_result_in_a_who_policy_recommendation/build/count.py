@@ -60,7 +60,7 @@ def count_again(folder, grants):
 def check(args):
     S, G, A = (draw_card.table(n) for n in ('the_record', 'the_13_grants', 'who_was_there_in_april_2009'))
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    need((len(S), len(G), len(A)) == (39, 13, 6), 'a row is missing')
+    need((len(S), len(G), len(A)) == (40, 13, 6), 'a row is missing')
     who = sum(int(r['dollars committed']) for r in G if r['side'] == 'WHO')
     rest = sum(int(r['dollars committed']) for r in G if r['side'] != 'WHO')
     need((who, rest) == (3611906, 30309817), 'the sums')
@@ -72,7 +72,7 @@ def check(args):
     need([int(r['people']) for r in A] == [9, 4, 5, 2, 1, 1], 'the people of April 2009')
     need(all(f"| {r['who']} | {r['people']} |" in page for r in A), 'the people on the page')
     need(page.startswith('# '+TITLE+'\n') and alt.startswith('Title: '+TITLE+'.') and len(alt) <= 1000, 'headline or ALT')
-    for words in ('eleven grants', '$30.3 million', '$3.6 million', '$2.2 million', 'severe skin reactions', 'October 2006 to July 2012', 'about 30%'):
+    for words in ('eleven grants', '$30.3 million', '$3.6 million', '$2.2 million', 'severe skin reactions', 'October 2006 to July 2012', 'about 30%', 'Larger field studies had not reported such reactions'):
         need(words in alt, 'missing in the description: '+words)
     said = [flat(r['the words']) for r in S]
     for name, words in (('the page', page), ('the limits', limits), ('the description', alt)):

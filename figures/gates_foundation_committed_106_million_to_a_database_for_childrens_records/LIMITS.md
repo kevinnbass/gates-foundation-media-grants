@@ -1,12 +1,12 @@
 # What this page does not show
 
-**That anybody took, sold or leaked children's records.** No document I have shows that.
+**That anybody took, sold or leaked children's records.** The page is about a contract, a manual and a court case, not about a theft, a sale or a leak.
 
 **That New York planned to record who is pregnant.** The manual shows what the database had room for. New York wrote that its exact data were still being worked out.
 
-**That a real child was marked "Pregnant" or "Perpetrator".** No document I have shows that, for any state.
+**That a real child was marked "Pregnant" or "Perpetrator".** The manual shows the boxes, not a real child's record.
 
-**Whether names went in.** No document I have shows that the names of New York's children did. By the parents' account, the commissioner said that the state had uploaded data without names, but avoided saying exactly which data. By the same account, a New York City school official said that much confidential data was already in. In Louisiana, names, sex and birth dates were stored.
+**That names of New York's students stayed in.** The state's deputy commissioner swore that a test file of about December 2012 held students' names, only from districts in the federal program Race to the Top, that only inBloom could see it, and that it was deleted around spring 2013. The statewide file of about September 2013 had no names. By the parents' account, the commissioner said that the state had uploaded data without names, but avoided saying exactly which data. By the same account, a New York City school official said that much confidential data was already in. In Louisiana, names, sex and birth dates were stored.
 
 **That every school or every child was in.** The nine states that inBloom listed had more than 11 million students together, but three of them only watched, and many took part with only a few districts. New York State had 2.7 million students. About 40 school districts had asked to leave by the end of 2013.
 
@@ -18,7 +18,7 @@
 
 **That the ban was a law of its own.** It was a clause in the state budget. It still let the state use a public board of school districts for such tools.
 
-**The ruling itself.** The judge's words come from Education Week.
+**The whole ruling.** The judge's words are quoted from Education Week. They stand on page 17 of the [ruling](https://www.classsizematters.org/wp-content/uploads/2014/02/Breslin-decision-2.5.14.pdf).
 
 **That only parents stopped it.** Unions, school boards, school districts and lawmakers were against it, too.
 

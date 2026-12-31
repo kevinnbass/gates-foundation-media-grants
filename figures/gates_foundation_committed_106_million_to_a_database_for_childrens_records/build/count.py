@@ -34,14 +34,15 @@ def check(args):
     G, B, M, E, S = [draw_card.table(n) for n in ('the_two_grants', 'the_boxes', 'the_limits_of_the_contract', 'the_days', 'the_sentences')]
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
     drawn = (ROOT/'build/draw_card.py').read_text(encoding='utf-8')
-    need((len(G), len(B), len(M), len(E), len(S)) == (2, 14, 3, 5, 51), 'a row is missing')
+    need((len(G), len(B), len(M), len(E), len(S)) == (2, 14, 3, 5, 55), 'a row is missing')
     need(page.startswith('# '+TITLE+'\n') and alt.startswith('Title: '+TITLE), 'headline or ALT')
     head, body = page.split('](CARD.png)', 1)
     total = sum(int(r[USD]) for r in G)
     need(total == 106027523 and f'**${total:,}**' in body, 'the sum of the grants')
     need(all(f"| {r['month committed']} | {r['grantee']} | ${int(r[USD]):,} | [{r[PURPOSE]}]" in body for r in G), 'a grant on the page')
     need(all(f"| {r['what it is about']} | {r['words of the manual']} | {r['list in the manual']} | {r['page']} |" in body for r in B), 'a box on the page')
-    need(int(G[1][USD]) == 18694189 and 'wind down' in G[1][PURPOSE] and 'The second one, $18,694,189, is described as money for closing it down.' in body and all('names of New York' in w for w in (page, limits, alt, drawn)), 'the grant for closing down, or the names')
+    need(int(G[1][USD]) == 18694189 and 'wind down' in G[1][PURPOSE] and 'The second one, $18,694,189, is described as money for closing it down.' in body , 'the grant for closing down')
+    need('student data, including names, only from' in body and "held students' names" in limits and not any(re.search(r"No document I have|names of New York.s children (went in|did)|haven't seen", w, re.I) for w in (page, limits, alt, drawn)), 'the names that went in for a test')
     need([(r['key'], int(r['dollars'])) for r in M] == [('privacy', 1000000), ('most_else', 100000), ('insurance', 2500000)], 'the limits of the contract')
     need(all(f"| ${int(r['dollars']):,} | {r['what it covers']} |" in body for r in M), 'a limit on the page')
     need(round(100*1000000/2700000) == 37 and '37 cents' in body and '37 cents' in alt, '37 cents')

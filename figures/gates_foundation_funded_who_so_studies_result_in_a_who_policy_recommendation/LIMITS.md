@@ -8,7 +8,7 @@
 
 **When the purpose line was written.** We read it on the foundation's website and in its list of December 2026.
 
-**That the treatment is useless or harmful.** It prevents about 30% of malaria cases in the first year of life. The skin reactions, looked at again, "were not classified as severe adverse reactions."
+**That the treatment is useless or harmful.** It prevents about 30% of malaria cases in the first year of life. The skin reactions, looked at again, "were not classified as severe adverse reactions." WHO adds: "Nor were they reported from larger observational studies."
 
 **What the observers said or did in April 2009.** The report only lists who was there.
 

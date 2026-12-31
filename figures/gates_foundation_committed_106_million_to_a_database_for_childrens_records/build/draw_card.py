@@ -159,7 +159,7 @@ def draw():
         low.append(para(x, y+172, r['on the card, words'], 60, 610, 540, INK, 1.2, serif=False))
     y = max(low)-20
     d.line((L, y, RR, y), fill=INK, width=4)
-    y = para(L, y+90, 'No document I have shows a real child marked “Pregnant” or “Perpetrator”, or that the names of New York’s children went in. The state promised not to sell the data. A judge found the deal lawful. Carnegie helped to pay. Committed doesn’t mean paid.', 80, RR-L, 580, INK, 1.24, serif=False)
+    y = para(L, y+90, 'The manual shows the boxes, not a real child marked “Pregnant” or “Perpetrator”. The state promised not to sell the data. A judge found the deal lawful. Carnegie helped to pay. Committed doesn’t mean paid.', 80, RR-L, 580, INK, 1.24, serif=False)
     y = para(L, y+2, 'Sources: inBloom’s manual; contract; state’s letter; Gates Foundation’s grants; Data & Society; Education Week; New York law. Yellow added.', 52, RR-L, 480, MUTE, 1.24, serif=False)
     return im.crop((0, 0, W, int(y+6)))
 

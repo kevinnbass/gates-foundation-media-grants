@@ -110,7 +110,9 @@ And WHO's:
 2. "Two additional randomized placebo controlled trials on the safety and efficacy of IPTi which have been submitted for publication."
 3. "The experience of implementation studies conducted by UNICEF in selected districts of 6 countries in Africa south of the Sahara", and another by the consortium.
 
-So part of it came from the consortium itself. The number of 30% did, too. The report names its source (page 7): "Statistical Working Group of the IPTi Consortium: Pooled analysis of the IPTi trials with SP, 12 April 2009."
+On the skin reactions WHO gave two reasons. The consortium's analysis no longer counted them as severe. And larger field studies had not reported such reactions. WHO's recommendation of 2010, page 3: "Nor were they reported from larger observational studies."
+
+So part of the new information came from the consortium itself. The number of 30% did, too. The report names its source (page 7): "Statistical Working Group of the IPTi Consortium: Pooled analysis of the IPTi trials with SP, 12 April 2009."
 
 They recommended that the treatment (page 5)
 
