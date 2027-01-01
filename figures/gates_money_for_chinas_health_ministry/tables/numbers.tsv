@@ -9,3 +9,6 @@ belt	$150,000	150000	sum of usd, 1 row in tables/grants.tsv, where grant_id is "
 disease	$59.7 million	59676349	sum of usd, 3 rows in tables/grants.tsv, where grant_id is one of "OPP49277", "OPP51914", "INV-006543"
 from	2007	2007	the first year of committed in tables/grants.tsv
 to	2023	2023	the last year of committed in tables/grants.tsv
+research_large	$1,500,000	1500000	sum of usd, 1 row in tables/research_center.tsv, where grant_id is "INV-010119"
+research_small	$89,728	89728	sum of usd, 1 row in tables/research_center.tsv, where grant_id is "INV-009826"
+with_research	$78,966,798	78966798	all plus research_large plus research_small

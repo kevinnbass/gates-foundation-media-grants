@@ -95,6 +95,9 @@ for a, sign, b in S.get("holds", []):
     x, y = (done[v] if v in done else Fraction(str(v)) for v in (a, b))
     if not {">": x > y, "<": x < y, "=": x == y}[sign]:
         wrong.append(f"does not hold: {a} {sign} {b}")
+foot = json.loads((F / "build/paper_card__health_diplomacy.json").read_text(encoding="utf-8"))["foot"][-1]
+if foot != f"Most of the {show(done['all'], '$0.0 million', False)} in {show(done['grants'], '0', False)} grants that name a Chinese health commission was for HIV and tuberculosis." or foot[1:] not in (F / "CARD_health_diplomacy__ALT.txt").read_text(encoding="utf-8") or not done["disease"] > done["all"] / 2:
+    wrong.append("the foot of the second card")
 if "--check" not in sys.argv:
     for name, n in S["numbers"].items():
         print(name, show(done[name], n["show"], n.get("down", False)), float(done[name]), sep="\t")

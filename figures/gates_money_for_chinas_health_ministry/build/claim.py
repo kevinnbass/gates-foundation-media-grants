@@ -222,7 +222,7 @@ def outputs(settings, tables, pictures, fonts):
 
 {(chr(10) * 2).join(map(say, p['text']))}
 
-{table(settings, numbers, read)}
+{table(settings, numbers, read)}{chr(10) * 2 + p['second_card'] if p.get('second_card') else ''}
 
 - **The tables behind the card:**
 {where}

@@ -6,7 +6,7 @@
    {
     "name": "",
     "tone": "accent",
-    "under": "committed to the ministry and its centers, 2007 to 2023",
+    "under": "committed in 14 grants that name a Chinese health commission, 2007 to 2023",
     "value": "$77 million"
    }
   ],
@@ -71,19 +71,19 @@
    "box": [
     130,
     1254,
-    1636,
-    1381
+    2202,
+    1382
    ],
-   "text": "committed to the ministry"
+   "text": "committed in 14 grants that name a"
   },
   {
    "box": [
     130,
     1426,
-    1871,
+    2631,
     1546
    ],
-   "text": "and its centers, 2007 to 2023"
+   "text": "Chinese health commission, 2007 to 2023"
   },
   {
    "box": [
