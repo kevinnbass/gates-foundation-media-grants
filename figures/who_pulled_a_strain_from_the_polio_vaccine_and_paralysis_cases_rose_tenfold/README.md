@@ -25,7 +25,7 @@
 The years after the switch add up to 3,393. So does the report's separate table of countries.
 
 ## How it paralyzes
-The drops hold a live, weakened virus. Where too few children are protected, it can pass from child to child, mutate and paralyze. The vaccine protects; the outbreaks grow where children haven't had enough of it.
+The drops hold a live, weakened virus. Where too few children are protected, it can pass from child to child, mutate and paralyze. The vaccine protects; the outbreaks grow where children haven't had enough of it. After the switch the program fought the outbreaks with drops that held the same strain, and some of those campaigns started new outbreaks. The report says of the countries that had stopped an outbreak that more than 60 percent reported another one later, "including due to seeding from their OPV2 outbreak response".
 
 ## What the board knew
 ![Three passages of the board's minutes, September 25, 2015 and April 12, 2016](CARD_2.png)
