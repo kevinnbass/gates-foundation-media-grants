@@ -34,6 +34,12 @@ Asia stays whole in all three rows, with the World Health Organization's country
 | Center for American Progress | 24 | $19.3 million |
 | American Enterprise Institute | 22 | $10.6 million |
 
+**A second card, the ten grants to USAID itself:**
+
+![The Gates Foundation committed $31.5 million to USAID itself, in ten grants from 2011 to 2023](CARD_usaid.png)
+
+[That card in words](CARD_usaid__ALT.txt). The ten are the rows with the name USAID in [washington_grants.tsv](tables/washington_grants.tsv).
+
 ## Check it
 
 ```sh

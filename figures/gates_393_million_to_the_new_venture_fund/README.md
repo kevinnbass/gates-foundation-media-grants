@@ -8,6 +8,12 @@
 
 [That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
 
+**A third card, three of the 109:**
+
+![Money for scholarships, and money for the story about them](CARD_story_bank.png)
+
+[That card in words](CARD_story_bank__ALT.txt). The three are INV-007872, INV-046755 and INV-010586 in [grants.tsv](tables/grants.tsv).
+
 The Gates Foundation's own list has 109 grants to the New Venture Fund, a public charity in Washington, 2008 to 2024. Together they come to $392,767,249.
 
 The fund's tax return for 2022 lists its largest contractors. Arabella Advisors, a consulting firm, had $33,114,389 for "ADMIN, OPERATIONS & MANAGEMENT SERVICES". The return says that the firm "PROVIDES ADMINISTRATIVE SERVICES TO NEW VENTURE FUND".

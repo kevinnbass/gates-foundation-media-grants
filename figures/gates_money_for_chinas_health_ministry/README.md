@@ -23,6 +23,12 @@ Most of it was for HIV and tuberculosis, $59.7 million in three grants. One of t
 | 2007-08 | $125,000 | National Health and Family Planning Commission | to support the establishment of a counterpart office at the State Council AIDS Working Committee Office (SCAWCO) |
 | 2023-08 | $100,000 | Population Culture Development Center of the National Health Commission | To support sharing China primary health care (PHC) development experience with other Low-and-middle-income countries (LMICs) to improve access to essential healthcare services worldwide. |
 
+**A second card, two of the fourteen:**
+
+![$1.25 million to China's health ministry for "Health Diplomacy"](CARD_health_diplomacy.png)
+
+[That card in words](CARD_health_diplomacy__ALT.txt).
+
 - **The tables behind the card:**
   - [grants.tsv](tables/grants.tsv): all 14 grants, with the ministry and its centers told apart in the last column
   - [numbers.tsv](tables/numbers.tsv): every number of this page with the rule that makes it

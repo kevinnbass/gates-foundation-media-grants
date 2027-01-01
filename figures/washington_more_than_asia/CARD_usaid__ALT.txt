@@ -1,0 +1,3 @@
+A card with the title "The Gates Foundation committed money to USAID itself", the number $31.5 million, "in ten grants to the U.S. government agency, 2011 to 2023", and the purpose of one of the ten, January 2012, $376,610, set in our type with "programs and policies" marked: "to hold a conference to strengthen the analysis, design, and implementation of programs and policies aimed at fostering development and reducing poverty in developing countries".
+Foot: most of the money was for mothers and newborns, water and small farmers.
+The ten grants are the rows of tables/washington_grants.tsv with the name USAID, $31,511,742 together. Page of the grant shown: https://www.gatesfoundation.org/about/committed-grants/2012/01/opp1045246
